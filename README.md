@@ -6,7 +6,7 @@
 
 A research project proposed by Jason K. Resch. The initial aim is an ordered dictionary of 20,000 common English headwords, with each occurrence linked to its intended meaning. The project will also ask what an unfamiliar reader can infer from relationships among words alone.
 
-**Current status** · Predictions recorded on 29 December 2026. Software checked on invented data. Corpus selection, annotation and scientific experiments are pending. No natural-language minimum has been measured here.
+**Exploratory release · 29 December 2026.** [Download the standalone pilot dictionary](dictionary/Acyclic-Dictionary-Pilot.html) using GitHub’s **Download raw file** button, then open the saved HTML in a modern browser. See the [first-pass scorecard](results/wordnet-pilot-1/README.md) and [source credits](dictionary/SOURCES.md). The graph has 74,460 senses and 3,756 supplied meanings. No global minimum is established.
 
 ## Begin here
 
@@ -69,6 +69,6 @@ Commit new work in small steps. Preserve dated amendments instead of revising pr
 
 ### Next milestone
 
-The neutral brief is ready. Verify an isolated worker and record the access checks before dispatch. Freeze source editions, ranking rules and an annotation plan in [a study plan](experiments/plan.md). Preserve digests before processing. Build a nested 2,000-lemma engineering pilot. Keep any pilot-driven design changes explicit. Complete the full 20,000-lemma inventory before evaluating primary forecasts. An independent lexicon and blinded review are needed for the alignment study.
+The exploratory pilot used procedural isolation. Confirmatory experiments still require a separate environment, independent review and the registered controls. Retain the initial matched target separately from any full-inventory extension.
 
 The repository has no public license selection yet. Source dictionaries retain their respective terms.

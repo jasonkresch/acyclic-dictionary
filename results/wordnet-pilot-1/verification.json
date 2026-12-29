@@ -1,0 +1,17 @@
+{
+  "registry_keys": 206941,
+  "result": "PASS",
+  "source_glosses": 117659,
+  "entries": 74460,
+  "tokens": 745748,
+  "unresolved_tokens": 14,
+  "source_verbatim": true,
+  "text_reconstructed": true,
+  "earlier_dependencies": true,
+  "graphlib_topological_sort": true,
+  "cycle_witnesses": 3756,
+  "all_labels_unique": true,
+  "closure": true,
+  "complete_flags": true,
+  "start_list": true
+}

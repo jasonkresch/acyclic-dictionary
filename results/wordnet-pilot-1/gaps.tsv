@@ -1,0 +1,89 @@
+id	label	synset	reason	span_start	span_end	surface	next_incomplete_dependency
+cbe0ed9a65f87861a3b2	amorality_s1	n04854893	no-match	21	27	amoral	
+bcf1de6515052b12a002	tod_s2	a02251773	no-match	10	12	on	
+bcf1de6515052b12a002	tod_s2	a02251773	no-match	13	17	your	
+bcf1de6515052b12a002	tod_s2	a02251773	no-match	18	21	own	
+058dbe32d503976927b9	float_s11	v02532079	no-match	34	38	test	
+058dbe32d503976927b9	float_s11	v02532079	no-match	39	42	the	
+058dbe32d503976927b9	float_s11	v02532079	no-match	43	49	waters	
+008f2e4c981ff630dd32	independently_s1	r00180611	no-match	0	2	on	
+008f2e4c981ff630dd32	independently_s1	r00180611	no-match	3	7	your	
+008f2e4c981ff630dd32	independently_s1	r00180611	no-match	8	11	own	
+2065c8981ad013f0acb7	absolute_s1	n05854474	inherited				008f2e4c981ff630dd32
+e143401de0752b2922c7	being_s2	n00004475	inherited				008f2e4c981ff630dd32
+bf3578b6d47b4a498777	comparative_s3	a00006032	inherited				2065c8981ad013f0acb7
+2f9788c5a96cd3c043eb	frame_s6	n06570805	inherited				008f2e4c981ff630dd32
+e6db1d336107e55276ab	helpless_s3	a00726317	inherited				008f2e4c981ff630dd32
+23b5cb94b5c63bf70561	lifeless_s2	a01087557	inherited				e143401de0752b2922c7
+a6704298966103ff9c8f	motility_s1	n04773761	inherited				008f2e4c981ff630dd32
+383581fcfac576cc7e8b	vested_s1	a00557108	inherited				2065c8981ad013f0acb7
+f47869963bb6ca4bb8cf	whine_s5	v00907930	no-match	9	18	whiningly	
+48e79c061e32b3c41a08	animate_s5	a00120252	inherited				e143401de0752b2922c7
+bf8bebadf7b80691442f	recipient_s2	n06333095	inherited				48e79c061e32b3c41a08
+66d43d7a2313560365fa	beneficiary_s2	n06332545	inherited				bf8bebadf7b80691442f
+87cb0cd8270507dcf97a	passive_s1	n13803431	inherited				bf8bebadf7b80691442f
+3b99318dfec89b45b34c	e-mail_s1	n06279326	inherited				bf8bebadf7b80691442f
+edd46989f6bef593ab1d	email_s1	n06279326	inherited				bf8bebadf7b80691442f
+33da59f3aaff5f2db0d2	emoticon_s1	n06279939	inherited				3b99318dfec89b45b34c
+a9ae0e042cfb27f00e41	junk_e-mail_s1	n06280347	inherited				3b99318dfec89b45b34c
+dfa609e50984460d3a24	messaging_s1	n06280477	inherited				3b99318dfec89b45b34c
+f9688faf3bb7250c4a33	smiley_s1	n06280162	inherited				33da59f3aaff5f2db0d2
+02f35ab22d6b558d7c17	spam_s2	n06280347	inherited				3b99318dfec89b45b34c
+aa57408b59cfa2a54d68	spam_s3	v01032715	inherited				a9ae0e042cfb27f00e41
+7d4fc1d64ca0519aa205	mayday_s1	n06803954	no-match	82	89	m'aider	
+1516d1c1a55b5396c277	backfire_s1	n07408965	no-match	33	41	unburned	
+6a9dffcea6580806310b	antisocial_personality_disorder_s1	n14388139	inherited				cbe0ed9a65f87861a3b2
+ab44f8080623a1682c3c	sociopathic_personality_s1	n14388139	inherited				cbe0ed9a65f87861a3b2
+15dd409dbdac1a59206a	pumpkin_s1	n12158443	no-match	137	141	pepo	
+66c81b07c24fbadaad4a	family_cucurbitaceae_s1	n12157276	inherited				15dd409dbdac1a59206a
+e590cf1db36472f751c2	cucurbitaceous_s1	a02707528	inherited				66c81b07c24fbadaad4a
+1f7bf8ca3d48db16ad2f	gourd_family_s1	n12157276	inherited				15dd409dbdac1a59206a
+74093d50f6d8aa47f847	melon_s1	n07755411	inherited				1f7bf8ca3d48db16ad2f
+462a354d05792207f34b	cucumber_s2	n07718472	inherited				74093d50f6d8aa47f847
+0c413ea7205e6d888f8e	cucumber-shaped_s1	a02050368	inherited				462a354d05792207f34b
+eac64128bda09c5eefb0	genus_cucumis_s1	n12164215	inherited				462a354d05792207f34b
+bf3d8cd6abe75da146bb	melon_vine_s1	n12163824	inherited				e590cf1db36472f751c2
+4dac4cca8374680a3b25	pickle_s1	n07824988	inherited				462a354d05792207f34b
+1fcd9256d9708253904a	watermelon_s2	n07756951	inherited				74093d50f6d8aa47f847
+17ed51862b6c7e9dbe07	reincarnation_s3	n06191212	inherited				e143401de0752b2922c7
+f08eaae4a3e1ef5a25cf	hinduism_s2	n06236802	inherited				17ed51862b6c7e9dbe07
+e7c1a4e5ddc9faf455ad	enlightenment_s2	n13988224	inherited				f08eaae4a3e1ef5a25cf
+dad28c6d7dad7268dafb	hindi_s2	a02923745	inherited				f08eaae4a3e1ef5a25cf
+1f173a7e4ec4d1846893	karma_s1	n07330362	inherited				f08eaae4a3e1ef5a25cf
+0db8eb1cf43a2e5c1f7c	nirvana_s1	n13988224	inherited				f08eaae4a3e1ef5a25cf
+d7247a16018783ce9c0f	lohan_s1	n09532837	inherited				0db8eb1cf43a2e5c1f7c
+35daab1415f8ba52be4f	bengali_s1	n09692430	inherited				f08eaae4a3e1ef5a25cf
+266762aba129221f3ecb	caste_s2	n08306194	inherited				f08eaae4a3e1ef5a25cf
+5009d786579c3f30cb12	jati_s1	n08306371	inherited				f08eaae4a3e1ef5a25cf
+06dc7ad80896881bbf54	kshatriya_s1	n10240821	inherited				266762aba129221f3ecb
+6bd7e74ca8656c3457ec	sanskrit_s1	n06969129	inherited				f08eaae4a3e1ef5a25cf
+af0e5a2ec7d50c068c87	mahabharata_s1	n06431496	inherited				f08eaae4a3e1ef5a25cf
+62a1306578bfe9e17ac5	muller_s5	n11195452	inherited				6bd7e74ca8656c3457ec
+96575ec63cb0fc8259ec	sanskrit_literature_s1	n06463347	inherited				6bd7e74ca8656c3457ec
+4cba37505b78da615d4b	dharma_s1	n09525579	inherited				266762aba129221f3ecb
+3770549b9cb8ae3ea0c1	sutra_s1	n06623997	inherited				96575ec63cb0fc8259ec
+e8e39c4754ad744ab769	hyoscyamine_s1	n03554795	inherited				a6704298966103ff9c8f
+54689b29f967f56dda7a	papaya_s2	n07762244	inherited				74093d50f6d8aa47f847
+b1576fc0c335250fee88	vedic_s1	a02823266	inherited				6bd7e74ca8656c3457ec
+75c228e49005bc179a63	soma_s2	n09529083	inherited				b1576fc0c335250fee88
+5f98dd62245e31d13416	varna_s2	n08306665	inherited				f08eaae4a3e1ef5a25cf
+b74e32087709a0214f06	brahmin_s3	n08306959	inherited				5f98dd62245e31d13416
+a5cdcd00cf093c6d3df1	brahmana_s1	n06465457	inherited				b74e32087709a0214f06
+4ba72af693d185dad518	aranyaka_s1	n06465623	inherited				a5cdcd00cf093c6d3df1
+e0cb3786c9ea6068902a	brahmin_s2	n09872557	inherited				5f98dd62245e31d13416
+3ee3b254ab8d6f1d1245	mahatma_s1	n10281896	inherited				f08eaae4a3e1ef5a25cf
+1c1486d15bd6aac79439	vedism_s1	n06245286	inherited				f08eaae4a3e1ef5a25cf
+2d9a576086f6725299e6	mantra_s2	n06466479	inherited				6bd7e74ca8656c3457ec
+43d5a29272b184405b47	bhagavad-gita_s1	n06431156	inherited				f08eaae4a3e1ef5a25cf
+040c17cccec387f0f766	gita_s1	n06431156	inherited				f08eaae4a3e1ef5a25cf
+54332463b3626dac634f	parashurama_s1	n09531515	inherited				06dc7ad80896881bbf54
+9ce749e1e4392a128d3e	rama_s1	n09530867	inherited				54332463b3626dac634f
+26319b545e1c2fec923d	zen_s1	n08099029	inherited				e7c1a4e5ddc9faf455ad
+4f55e5ec940bd82c4d45	zucchini_s2	n07716358	inherited				0c413ea7205e6d888f8e
+06748e58eaa00d4e3814	henbane_s1	n12904314	inherited				e8e39c4754ad744ab769
+8e854cad22e9f26ed3cc	hyoscyamus_s1	n12904148	inherited				06748e58eaa00d4e3814
+7c13aa06a3c35e6c90da	family_solanaceae_s1	n12892226	inherited				8e854cad22e9f26ed3cc
+334023b8abafb25dc381	potato_family_s1	n12892226	inherited				8e854cad22e9f26ed3cc
+f735c8c35aaca1819758	solanaceae_s1	n12892226	inherited				8e854cad22e9f26ed3cc
+db3406483b5e880b44e5	solanaceous_s1	a02799301	inherited				7c13aa06a3c35e6c90da
+3ecdbe4d1e170822abc6	mosaic_s2	n14280775	inherited				db3406483b5e880b44e5

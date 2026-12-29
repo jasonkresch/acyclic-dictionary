@@ -1,0 +1,31 @@
+spelling	included_senses	starting_labels	top50_labels
+not	1	not_s1	not_s1
+same	6	same_s4 same_s3	
+different	5	different_s1	
+if	0		
+or	2		
+one	9		
+many	1		
+more	5	more_s4 more_s2	
+less	5	less_s4 less_s1	
+part	18	part_s1 part_s12	part_s1
+near	9	near_s8	
+far	10		
+inside	10		
+outside	14		
+before	2		
+after	3		
+now	8	now_s2	now_s2
+change	20		
+move	21	move_s6 move_s7 move_s8	move_s6
+cause	7	cause_s6 cause_s7 cause_s1	cause_s6 cause_s7
+object	7	object_s1	
+interact	1		
+know	12		
+feel	17	feel_s5 feel_s11 feel_s14 feel_s12	
+experience	8	experience_s2 experience_s1	
+want	9	want_s5 want_s7	
+exist	2	exist_s1	
+thing	12	thing_s8	thing_s8
+property	5	property_s2 property_s1	
+relation	6	relation_s1	

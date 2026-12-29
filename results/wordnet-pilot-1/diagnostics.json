@@ -1,0 +1,70 @@
+{
+  "entries_sha256": "6691be7a56c496bce2bad3e565eb632ae86146be0ee50f235659f4b0f36ea976",
+  "direct_gaps": 8,
+  "incomplete_original_closure": 74379,
+  "S3": {
+    "observed_links": {
+      "all": {
+        "n": 74460,
+        "cyclic_senses": 19657,
+        "cyclic_merged": 56229,
+        "difference_pp": 49.11630405586892
+      },
+      "targets": {
+        "n": 59466,
+        "cyclic_senses": 13399,
+        "cyclic_merged": 44392,
+        "difference_pp": 52.11885783472909
+      }
+    },
+    "resolved_rows_only": {
+      "all": {
+        "n": 74452,
+        "cyclic_senses": 19654,
+        "cyclic_merged": 56222,
+        "difference_pp": 49.11620910116585
+      },
+      "targets": {
+        "n": 59459,
+        "cyclic_senses": 13397,
+        "cyclic_merged": 44387,
+        "difference_pp": 52.119948199599726
+      }
+    },
+    "closed_original_subset": {
+      "all": {
+        "n": 81,
+        "cyclic_senses": 19,
+        "cyclic_merged": 19,
+        "difference_pp": 0.0
+      },
+      "targets": {
+        "n": 57,
+        "cyclic_senses": 6,
+        "cyclic_merged": 6,
+        "difference_pp": 0.0
+      }
+    },
+    "complete_in_order": {
+      "all": {
+        "n": 74378,
+        "cyclic_senses": 19613,
+        "cyclic_merged": 56096,
+        "difference_pp": 49.05079458979806
+      },
+      "targets": {
+        "n": 59417,
+        "cyclic_senses": 13378,
+        "cyclic_merged": 44329,
+        "difference_pp": 52.091152363801605
+      }
+    }
+  },
+  "S1_shortlist": {
+    "starting_spellings": 18,
+    "top50_spellings": 6,
+    "shortlist": 30
+  },
+  "self_loops": 1306,
+  "base": 3756
+}

@@ -1,0 +1,24 @@
+{
+  "known_cyclic": 19657,
+  "forward_of_any_cycle_including_cycles": 24970,
+  "missing_tokens": 14,
+  "largest_remaining_cones": [
+    47,
+    46,
+    36,
+    32,
+    32,
+    30,
+    30,
+    29,
+    29,
+    28,
+    28,
+    26,
+    26,
+    26
+  ],
+  "max_cyclic": 25415,
+  "min_merged": 56229,
+  "min_delta_pp": 41.3832930432447
+}

@@ -1,0 +1,10 @@
+{
+  "sampled_synsets": 2693,
+  "manual_single_word": 6776,
+  "lexical_prediction": 6753,
+  "multiple_candidates": 6188,
+  "exact_key": 4299,
+  "exact_multiple": 3800,
+  "same_synset": 4303,
+  "grammar_if_hidden": 23
+}

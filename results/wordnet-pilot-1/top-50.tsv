@@ -1,0 +1,51 @@
+rank	label	pos	id	targets_reached	definition
+1	be_s2	verb	7c9650e45422ca63aa30	52807	have the quality of being; (copula, used with an adjective or a predicate noun)
+2	time_s1	noun	79c4e4eabca7a42c126e	52162	an instance or single occasion for some event
+3	place_s1	noun	9c5470bef4b468afad24	52109	a point located with respect to surface features of some region
+4	have_s2	verb	16c2613077ae1e92d270	52107	have or possess, either in a concrete or an abstract sense
+5	number_s1	noun	c0f2818c5c48997d4639	51784	the property possessed by a sum or total or indefinite quantity of units or individuals
+6	quantity_s1	noun	9f7245df5a987db79d83	51722	how much there is or how many there are of something that you can quantify
+7	large_s2	adjective	a65944fc2f572b11366b	51593	above average in size or number or quantity or magnitude or extent
+8	use_s8	verb	aed9a15fccbb7e81ba6e	51593	put into service; make work or employ for a particular purpose or for its inherent or natural purpose
+9	extent_s1	noun	cc6768931ffe10e90999	51575	the point or degree to which something extends
+10	kind_s1	noun	83383a85b38211b0b2db	51546	a category of things distinguished by some common characteristic or quality
+11	degree_s1	noun	e62ee5ccc3619f8e4496	51537	a position on a scale of intensity or amount or quality
+12	state_s2	noun	eb09040e192b63e144ff	51528	the way something is with respect to its main attributes
+13	relatively_s1	adverb	aaf8c316277b9349b247	51525	in a relative manner; by comparison to something else
+14	magnitude_s1	noun	58cc25f40cea0ced733f	51513	the property of relative size or extent (whether large or small)
+15	come_s4	verb	8ca06d734ee539acea10	51494	come to pass; arrive, as in due course
+16	thing_s8	noun	4ed0e7e95e88898c8a53	51484	an entity that is not named specifically
+17	pass_s24	verb	fd1654441ade0206ad1e	51478	come to pass
+18	not_s1	adverb	e2b39febe069d8ecabd3	51467	negation of a word or group of words
+19	particular_s4	adjective	dbdb8037dd5055ac50ec	51401	unique or specific to a person or thing or category
+20	abstract_s7	adjective	024d905456865b32e19c	51237	existing only in the mind; separated from embodiment
+21	certain_s1	adjective	e7f64a5fa46a298985ae	51213	definite but not specified or identified
+22	position_s1	noun	4e00da86026f15527373	51105	the particular portion of space occupied by something
+23	time_s2	noun	bde33bda91147f680b94	51089	a period of time considered as a resource under your control and sufficient to accomplish something
+24	engage_s1	verb	638eb93020fd40625608	51083	carry out or participate in an activity; be involved in
+25	cause_s6	verb	e76fcc622df7f665f993	51064	give rise to; cause to happen or occur, not always intentionally
+26	measure_s2	noun	48eb892a238d7f5dc0a4	51032	how much there is or how many there are of something that you can quantify
+27	express_s6	verb	568febe2cdd778ce6751	50997	serve as a means for expressing something
+28	part_s1	noun	5230b51a184633d94518	50996	something determined in relation to something that includes it
+29	given_s2	adjective	4865518c3773ff783702	50871	acknowledged as a supposition
+30	now_s2	adverb	4052af77716503433433	50870	in the historical present; at this point in the narration of a series of past events
+31	live_s1	verb	0ef8006dbf43ef56ae12	50866	inhabit or live in; be an inhabitant of
+32	feature_s1	noun	d1623f809043b8d0f002	50824	a prominent attribute or aspect of something
+33	together_s2	adverb	8eeec83a9958da7d6128	50822	in contact with each other or in proximity
+34	forth_s2	adverb	f8c91f2952bda415e40c	50816	from a particular thing or place or position (`forth' is obsolete)
+35	people_s1	noun	61bfebd2aec5f69714fb	50805	(plural) any group of human beings (men or women or children) collectively
+36	substance_s1	noun	a8ec11581a391e099dfa	50802	the real physical matter of which a person or thing consists
+37	form_s18	verb	e64772a7328940774ec9	50800	to compose or represent:
+38	determine_s1	verb	eed316f0c811d5d81b82	50768	establish after a calculation, investigation, experiment, survey, or study
+39	move_s6	verb	7ac81632d6ba1e8ffdc8	50767	change location; move, travel, or proceed, also metaphorically
+40	entity_s1	noun	1c713ac094b28ee1979f	50722	that which is perceived or known or inferred to have its own distinct existence (living or nonliving)
+41	physical_s1	adjective	6a3096edb6a990017c6e	50713	involving the body as distinguished from the mind or spirit
+42	money_s1	noun	69c9c0c2f22db48b8e9c	50709	the most common medium of exchange; functions as legal tender
+43	sense_s1	noun	d27f08a8e38f94c081d3	50660	a general conscious awareness
+44	look_on_s2	verb	69232a233a3b061a1e6e	50630	look on as or consider
+45	consider_s6	verb	741c3a8af3c4a07bf882	50630	judge or regard; look upon; judge
+46	cause_s7	verb	362aa227937f60f455e8	50616	cause to do; cause to act in a specified manner
+47	separate_s9	verb	e5c6e04e851f71a1737a	50572	make a division or separation
+48	go_s5	verb	04f8775a0396436e9438	50567	change location; move, travel, or proceed, also metaphorically
+49	whole_s1	noun	45f2a734ccc2926dbf2a	50542	all of something including all its component elements or parts
+50	quality_s1	noun	73da475e6010b7b33dfc	50507	an essential and distinguishing attribute of something or someone
