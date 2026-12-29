@@ -1,0 +1,72 @@
+# The acyclic dictionary
+
+> **Evaluation and archival repository.** Anyone constructing the dictionary or writing its construction code must work in a separate, isolated environment. Do not give this repository, its history, or its links to the builder. See the [29 December separation policy](research/amendments/2026-12-29-isolation.md) for the exposure declaration and handoff procedure.
+
+**Which meanings must a reader already know to learn the rest of a language from its definitions?**
+
+A research project proposed by Jason K. Resch. The initial aim is an ordered dictionary of 20,000 common English headwords, with each occurrence linked to its intended meaning. The project will also ask what an unfamiliar reader can infer from relationships among words alone.
+
+**Current status** · Predictions recorded on 29 December 2026. Software checked on invented data. Corpus selection, annotation and scientific experiments are pending. No natural-language minimum has been measured here.
+
+## Begin here
+
+- [The frozen predictions](research/prestudy/Predictions-v1.md) put the competing conjectures, prior exposure and scoring rules on record.
+- [The protocol](research/Protocol.md) separates source selection, cycle elimination and learning tests.
+- [The dictionary format](data/README.md) describes what must survive every revision.
+- [The Iota experiment](formal/README.md) asks how much information a language can place in structure.
+- [Run records](experiments/README.md), [evidence ledger](results/README.md) and [amendments](research/amendments/README.md) keep predictions, observations and changes separate.
+
+### The construction principle
+
+Treat each **meaning** as a node. Preserve every original definition. A new explanation is eligible only after review for meaning and clarity. A reader can use any complete eligible explanation once every meaning it relies on is available. Count every supplied starting meaning, including those outside the ranked vocabulary. Report assumed grammar separately.
+
+No preference for mathematics, physics, computation, mental vocabulary or any other foundation enters construction. Classify concepts only after solutions are frozen. The original cyclic dictionary remains a control. **Anyone editing or judging definitions blind should receive only the assigned material, without access to the prediction register.**
+
+### Try the evaluation prototypes
+
+The author of these prototypes had seen the predictions. The code can select a base and an ordering for engineering tests. **It is excluded from constructing the dictionaries used to test the forecasts.**
+
+Use Python 3.10 or later. The programs use only the standard library. From this directory run any of the following commands.
+
+```sh
+python3 -m unittest discover -s tests -v
+python3 lexicon.py tests/fixtures/toy.jsonl --mode original
+python3 lexicon.py tests/fixtures/toy.jsonl --mode reviewed
+python3 compare.py tests/fixtures/toy.jsonl scratch/first-demo --seeds 3
+python3 formal/iota.py
+```
+
+The demonstration uses six invented senses. The source requires two supplied meanings. The alternative explanation written for the fixture reduces that to one. This is a deliberately constructed unit test. The two counts have no evidential value for English. Each comparison needs a fresh output directory.
+
+| Program | What it does |
+| --- | --- |
+| lexicon.py | Checks input coverage, finds groups of mutually dependent senses, compares lemma and sense cycles, chooses a base and ordered definitions, checks the order and reports bounds. |
+| compare.py | Runs paired comparisons using the same inputs and seed range, records hashes and variation between bases, and preserves individual reports. |
+| formal/iota.py | Evaluates a tiny one-combinator language with an explicit application rule and a contraction budget. |
+| preserve.py | Creates a readable snapshot plus a Git bundle, clones it in isolation, checks history and reruns tests before delivery. |
+
+For small inputs the solver searches all relevant smaller seed sets, with a default limit of 14 senses. For larger inputs its greedy order supplies an upper bound. Disjoint closed groups supply a lower bound. Only coincident bounds or exhaustive search establish the optimum for that snapshot. Completeness of the senses and semantic equivalence are separate human judgments.
+
+## Reproduce the record
+
+The [first GitHub commit](https://github.com/jasonkresch/acyclic-dictionary/commit/e784becfadf4f5a2f8bb0f15737a72104adb1e44) contains only the prediction register. GitHub recorded it on 29 December 2026 at 16:29:38 UTC. This is a public record before corpus work. It has no independent study registration or peer review.
+
+```sh
+git show e784becfadf4f5a2f8bb0f15737a72104adb1e44:research/prestudy/Predictions-v1.md
+git diff e784becfadf4f5a2f8bb0f15737a72104adb1e44 HEAD -- research/prestudy/Predictions-v1.md
+shasum -a 256 research/prestudy/Predictions-v1.md
+```
+
+The [original offline history](archive/README.md) preserves six commits and two annotated Git tags. The GitHub upload created a separate history. Both histories start with exactly the same file.
+
+Expected SHA-256 of the file is `f872e8505b36d4186f145feabe26cbf12161b730bb4a9b6e45ffd2ae4ef66eee`.
+
+### Preservation
+
+Commit new work in small steps. Preserve dated amendments instead of revising predictions. Create a fresh versioned archive from a clean main checkout with `python3 preserve.py ../Acyclic-Dictionary-next.zip`. Preserve the archive and any restricted data that it omits in independent storage. The backup includes main and tags. Unmerged branches, ignored files and remote settings are outside the archive.
+
+### Next milestone
+
+Arrange an isolated handoff and document the contamination checks. Freeze source editions, ranking rules and an annotation plan in [a study plan](experiments/plan.md). Preserve digests before processing. Build a nested 2,000-lemma engineering pilot. Keep any pilot-driven design changes explicit. Complete the full 20,000-lemma inventory before evaluating primary forecasts. An independent lexicon and blinded review are needed for the alignment study.
+
+The repository has no public license selection yet. Source dictionaries retain their respective terms.

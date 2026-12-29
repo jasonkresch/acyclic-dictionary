@@ -1,0 +1,15 @@
+{
+  "edition_id": null,
+  "publisher": null,
+  "url": null,
+  "retrieved_utc": null,
+  "sha256": null,
+  "byte_count": null,
+  "license_url": null,
+  "attribution": null,
+  "redistribution_review": "pending",
+  "preserved_copy_locator": null,
+  "extractor_commit": null,
+  "sense_mapping_version": null,
+  "notes": "Template only. Replace nulls before a study run."
+}
