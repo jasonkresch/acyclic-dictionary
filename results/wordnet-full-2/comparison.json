@@ -1,0 +1,10 @@
+{
+  "identical_registry": true,
+  "identity_columns_sha256": "191851024c72f072719686a5c97d911b9689f443b4b65fbdd5ba7f77551b79e1",
+  "old_starts": 5041,
+  "new_starts": 3403,
+  "kept": 2061,
+  "added": 1342,
+  "removed": 2980,
+  "net_reduction": 1638
+}

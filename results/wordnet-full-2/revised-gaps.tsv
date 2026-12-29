@@ -1,0 +1,14 @@
+id	label	synset	reason	span_start	span_end	surface	next_incomplete_dependency
+85ea7ed062c66646d09c	family_osteoglossidae_s1	n02544754	no-match	59	67	bandfish	
+85ea7ed062c66646d09c	family_osteoglossidae_s1	n02544754	no-match	72	83	bonytongues	
+2e474110753c235cdf0c	osteoglossidae_s1	n02544754	no-match	59	67	bandfish	
+2e474110753c235cdf0c	osteoglossidae_s1	n02544754	no-match	72	83	bonytongues	
+af119e1d07d012654cad	et_al_s1	r00191178	no-match	119	123	alia	
+fe717e872017d779dbd7	et_al._s1	r00191178	no-match	119	123	alia	
+eb1d62e9aa016959da19	et_alia_s1	r00191178	no-match	119	123	alia	
+258587c959ad55a3565d	et_aliae_s1	r00191178	no-match	119	123	alia	
+7ab6b2dac8b77abf59e3	et_alii_s1	r00191178	no-match	119	123	alia	
+d2e5456cde0141fdd440	rastafarianism_s1	n06225855	no-match	128	136	Promised	
+ad27aee9de1991b295bc	rasta_s1	n09685922	inherited				d2e5456cde0141fdd440
+37dfbcfb4f5a6beb47fe	rastafarian_s3	a02925195	inherited				d2e5456cde0141fdd440
+5c62516f633ab54367e0	saint_emilion_s1	n07898117	no-match	51	58	Emilion	

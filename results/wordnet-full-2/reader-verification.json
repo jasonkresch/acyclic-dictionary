@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "html_sha256": "00753889f3ea561c808eb7c2a3083afb033c180f219c616fac416aecafde6300",
+  "heads": 147306,
+  "senses": 206941,
+  "tokens": 2269419,
+  "links": 1129662,
+  "max_depth": 402,
+  "cycle_witnesses": 3403,
+  "missing": 11,
+  "acyclic": true,
+  "learning_order_valid": true
+}

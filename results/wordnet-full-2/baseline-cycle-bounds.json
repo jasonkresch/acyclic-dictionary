@@ -1,0 +1,8 @@
+{
+  "stage": "baseline",
+  "frozen_graph_only": true,
+  "verified_cycles": 5062,
+  "self_loops": 1968,
+  "disjoint_cycles_lower_bound": 4584,
+  "recorded_order_cuts_including_blocked": 5062
+}

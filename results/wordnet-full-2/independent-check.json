@@ -1,0 +1,88 @@
+{
+  "stages": {
+    "baseline": {
+      "senses": 206941,
+      "spellings": 147306,
+      "synsets": 117659,
+      "starts": 5041,
+      "start_spellings": 4513,
+      "zero_deps": 5093,
+      "zero_spellings": 4564,
+      "incomplete": 491,
+      "longest_chain": 578,
+      "max_tokens": 82,
+      "median_tokens": 9,
+      "methods": {
+        "grammar": 837214,
+        "inferred": 374566,
+        "manual": 609661,
+        "auto": 293906,
+        "punctuation": 127265,
+        "unresolved": 230,
+        "mixed": 470
+      },
+      "entries_digest": "d477c17f81df6c14d8a00b79f4d7273936f1f8d4bb9ebe4246b6ac87615c6846",
+      "local_definitions": 0,
+      "direct_gap": 156,
+      "source_edges": 1150880,
+      "active_edges": 1112619,
+      "self_loops": 1968,
+      "definition_tokens_incl_starts": 2116047,
+      "definition_tokens_excl_starts": 2043421
+    },
+    "revised": {
+      "senses": 206941,
+      "spellings": 147306,
+      "synsets": 117659,
+      "starts": 3403,
+      "start_spellings": 3208,
+      "zero_deps": 3434,
+      "zero_spellings": 3237,
+      "incomplete": 11,
+      "longest_chain": 402,
+      "max_tokens": 82,
+      "median_tokens": 9,
+      "methods": {
+        "inferred": 377527,
+        "manual": 613714,
+        "grammar": 848661,
+        "punctuation": 131602,
+        "auto": 295411,
+        "local": 2022,
+        "mixed": 471,
+        "unresolved": 11
+      },
+      "entries_digest": "19e276785b56553c5ab3e59f805be4cd9fdb2a823e27cd525b043764217f2044",
+      "local_definitions": 1308,
+      "direct_gap": 9,
+      "source_edges": 1155313,
+      "active_edges": 1129662,
+      "self_loops": 902,
+      "definition_tokens_incl_starts": 2137817,
+      "definition_tokens_excl_starts": 2088384,
+      "local_spans": 2022,
+      "actual_text_changes": 1707,
+      "changed_link_sets": 3815,
+      "new_words_in_changed_rows": 21770
+    }
+  },
+  "comparison": {
+    "unchanged_starts": 2061,
+    "former_starts": 2980,
+    "new_starts": 1342,
+    "net_reduction": 1638,
+    "percent_reduction": 32.4936,
+    "revisions": {
+      "rewrite": 1563,
+      "repair": 2169,
+      "alternative": 144
+    },
+    "former_start_breakdown": {
+      "unchanged": 1648,
+      "rewrite": 428,
+      "repair": 867,
+      "alternative": 37
+    }
+  },
+  "registry_checked": true
+}

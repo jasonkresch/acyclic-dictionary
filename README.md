@@ -6,7 +6,18 @@
 
 A research project proposed by Jason K. Resch. The initial aim is an ordered dictionary of 20,000 common English headwords, with each occurrence linked to its intended meaning. The project will also ask what an unfamiliar reader can infer from relationships among words alone.
 
-**Exploratory release · 29 December 2026.** [Download the standalone pilot dictionary](dictionary/Acyclic-Dictionary-Pilot.html) using GitHub’s **Download raw file** button, then open the saved HTML in a modern browser. See the [first-pass scorecard](results/wordnet-pilot-1/README.md) and [source credits](dictionary/SOURCES.md). The graph has 74,460 senses and 3,756 supplied meanings. No global minimum is established.
+## Explore the dictionary
+
+**[Download the full WordNet dictionary](https://github.com/jasonkresch/acyclic-dictionary/raw/refs/heads/main/dictionary/Acyclic-Dictionary-WordNet.html)** · 13.6 MB · [View file on GitHub](dictionary/Acyclic-Dictionary-WordNet.html)
+
+Save the HTML and open it in a current browser. The reader works offline without installation. Click a definition to follow its sense, expand a tree or compare the foundations of two meanings. Open **Revisions** to compare the original and edited wording. All 206,941 WordNet senses are present. The revised order supplies 3,403 starting senses, down from 5,041 on the same inventory. Eleven entries still have direct or inherited gaps. Independent semantic review is pending.
+
+- [Full study, stage counts and reproducibility](results/wordnet-full-2/README.md)
+- [First pilot and scorecard for the 13 registered predictions](results/wordnet-pilot-1/README.md)
+- [Earlier 20,000-headword pilot HTML](dictionary/Acyclic-Dictionary-Pilot.html)
+- [Source credits, citations and notices](dictionary/SOURCES.md)
+
+This exploratory study uses **Princeton WordNet 3.0** and the **[Princeton WordNet Gloss Corpus](https://wordnetcode.princeton.edu/glosstag.shtml)**. The project is responsible for its readings, revisions and ordering.
 
 ## Begin here
 

@@ -1,0 +1,7 @@
+glosses 117060 match
+concepts 117659 match
+entries 206941 match
+witnesses 3403 match
+changes 3876 match
+prior 5041 match
+PASS. All six data collections match the standard export.

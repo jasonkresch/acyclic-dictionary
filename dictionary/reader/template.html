@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#f9f8f3"><title>Acyclic Dictionary</title>
+<style>/*FONTS*/
+/*STYLE*/</style></head>
+<body>
+<header><div class="wrap head">
+<button class="brand" onclick="home()" title="Open the first entry"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 15v21q12 0 21 7 9-7 21-7V15M24 40V14M9 14q11 3 15 14 4-11 15-14M9 22q11 3 15 12 4-9 15-12M9 30q8 1 15 9 7-8 15-9"/><circle cx="24" cy="8" r="4.5" stroke="none" fill="#bd7236"/><path d="M12 5q7 1 7 9-7-2-7-9M36 5q-7 1-7 9 7-2 7-9" fill="currentColor" stroke-width=".8"/></svg>Acyclic Dictionary</button>
+<div class="find" id="mainFind"></div>
+<div class="actions"><button onclick="randomEntry()" class="quiet" aria-label="Random word" title="Random word"><i data-i="dice"></i><span>Random</span></button><button onclick="drawer('saved')" class="quiet" aria-label="Saved senses" title="Saved senses"><i data-i="save"></i><span>Saved</span></button><button onclick="about()" class="iconBtn" aria-label="About this dictionary" title="About this dictionary"><i data-i="info"></i></button></div>
+</div></header>
+<main class="wrap">
+<div class="navigation">
+<nav id="tabs"><button data-page="explore" onclick="switchPage('explore')"><i data-i="book"></i>Explore</button><button data-page="compare" onclick="switchPage('compare')"><i data-i="compare"></i>Compare</button><button data-page="learn" onclick="switchPage('learn')"><i data-i="steps"></i>Learn</button><button data-page="revisions" onclick="switchPage('revisions')"><i data-i="layers"></i>Revisions</button></nav>
+<div class="groups" id="modes"><span>View</span><div class="seg"><button onclick="setMode(0)" title="Read linked prose">Plain</button><button onclick="setMode(1)" title="Show permanent sense labels">Labeled</button><button onclick="setMode(2)" title="Hide words behind random symbols">Anonymous</button></div></div>
+</div>
+<div id="page"><div class="loading"><div class="spin"></div><h2>Opening the dictionary…</h2><span id="loadtxt">Unpacking the offline index</span></div></div>
+<footer><span id="scope">WordNet 3.0</span><button onclick="about()">About this edition</button><button onclick="licenses()">Princeton WordNet Gloss Corpus</button><button onclick="licenses()">Sources &amp; licenses</button></footer>
+</main>
+<dialog id="modal" aria-labelledby="dTitle"><div class="dhead"><h2 id="dTitle"></h2><button class="iconBtn" onclick="closeModal()" aria-label="Close"><i data-i="close"></i></button></div><div id="dbody"></div></dialog>
+<div id="tooltip" role="tooltip"></div><div id="toast" role="status"></div>
+<script type="application/octet-stream" id="dataset">__DATA__</script>
+<script>const edition=__EDITION__;const notices=__LICENSES__;
+/*SCRIPT*/</script></body></html>

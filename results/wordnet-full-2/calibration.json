@@ -1,0 +1,10 @@
+{
+  "sampled_synsets": 5854,
+  "manual_single_word": 15393,
+  "predicted": 15348,
+  "original_correct": 9822,
+  "repaired_correct": 9846,
+  "changed": 48,
+  "old_correct_among_changed": 8,
+  "new_correct_among_changed": 32
+}
