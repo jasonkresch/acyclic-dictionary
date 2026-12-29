@@ -6,7 +6,13 @@ Use this directory for small, rights-cleared source manifests and versioned sens
 
 Put one manifest per edition in sources/. Use sources/template.json as a checklist. Record the original file's digest before extraction. Preserve the edition, download location, dates, rights, attribution, preprocessing code and a way to recover the exact bytes. Stop an import on a hash mismatch. An upstream URL can change. Preserve a rights-cleared snapshot if available. Keep distinct editions separate.
 
-## Working format v1
+## Required study records
+
+The [sense identity decision](../research/amendments/2026-12-29-sense-identity.md) governs future study submissions. Include the permanent label registry, grammatical and span annotations, concept links, revision history and paired exports. Associate each occurrence with its exact definition version. A lexical use of a grammatical word needs a sense ID even if a separate grammar rule also applies.
+
+## Prototype format v1
+
+The fields below describe the existing evaluation prototype only. They cannot certify a complete study submission.
 
 Store UTF-8 JSON Lines, one object per meaning. The synthetic example in tests/fixtures/toy.jsonl is complete. A target meaning counts toward evaluation. Support meanings close dependencies outside the ranked vocabulary. Neither role is free.
 

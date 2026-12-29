@@ -24,7 +24,9 @@ Preserve an unrestricted copy only when the source terms allow it. Keep [Princet
 
 ### 3 · Resolve meanings
 
-Freeze a rule for retaining common meanings by part of speech before counting cycles. Retain alternate senses needed to interpret definitions even if they are rare. Map each occurrence to its intended sense or an explicitly documented grammatical convention. Preserve syntax and word order even when the solver uses only the dependency sets. Include phrasal verbs and idioms as units where warranted. Log annotation source, uncertainty, separate readings and human adjudication. Resolve dependencies outside the target vocabulary recursively. Report unresolved tokens, boundary growth, omitted entries, lexicalized multiword expressions and grammatical assumptions.
+Apply the [sense identity decision](amendments/2026-12-29-sense-identity.md) before freezing the original graph. Each lexical sense has a permanent ID, a stable readable label and an explicit part of speech. Every word occurrence requires an intended sense, including grammatical words. Track additional grammatical conventions separately.
+
+Freeze a rule for retaining common meanings by part of speech before counting cycles. Retain alternate senses needed to interpret definitions even if they are rare. Preserve syntax and word order even when the solver uses only the dependency sets. Include phrasal verbs and idioms as units where warranted. Log annotation source, uncertainty, separate readings and human adjudication. Resolve dependencies outside the target vocabulary recursively. Report unresolved tokens, boundary growth, omitted entries, lexicalized multiword expressions and grammatical assumptions.
 
 ### 4 · Establish the original graph
 
@@ -59,6 +61,8 @@ Measure coverage, retained and auxiliary senses, base size, token count, prerequ
 Freeze a separate independent replication using different source definitions and review teams. Share a new dated analysis plan for each experiment before running it. Retain the original [predictions](prestudy/Predictions-v1.md) and all deviations.
 
 ## The reader experiments
+
+Complete the [independent handoff](../experiments/handoff.md) before making reader inputs. Generate each anonymous view after the construction freeze from the same sense inventory as the readable and labeled views. Verify its permitted projection using a withheld inverse mapping.
 
 Run the progression discussed at the outset. In each case give baseline and intervention the same evaluation material and compute budget. Avoid answer leakage via spelling, stable ID order, punctuation, cognates, identical glosses, source numbering, tokenization or a pretrained reader's access to the exact dictionary.
 

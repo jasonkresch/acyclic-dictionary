@@ -12,6 +12,8 @@ A research project proposed by Jason K. Resch. The initial aim is an ordered dic
 
 - [The frozen predictions](research/prestudy/Predictions-v1.md) put the competing conjectures, prior exposure and scoring rules on record.
 - [The protocol](research/Protocol.md) separates source selection, cycle elimination and learning tests.
+- [Permanent sense labels and three views](research/amendments/2026-12-29-sense-identity.md) define the required outputs and acceptance checks.
+- [The independent handoff](experiments/handoff.md) records the neutral assignment and the isolation checks required before construction.
 - [The dictionary format](data/README.md) describes what must survive every revision.
 - [The Iota experiment](formal/README.md) asks how much information a language can place in structure.
 - [Run records](experiments/README.md), [evidence ledger](results/README.md) and [amendments](research/amendments/README.md) keep predictions, observations and changes separate.
@@ -67,6 +69,6 @@ Commit new work in small steps. Preserve dated amendments instead of revising pr
 
 ### Next milestone
 
-Arrange an isolated handoff and document the contamination checks. Freeze source editions, ranking rules and an annotation plan in [a study plan](experiments/plan.md). Preserve digests before processing. Build a nested 2,000-lemma engineering pilot. Keep any pilot-driven design changes explicit. Complete the full 20,000-lemma inventory before evaluating primary forecasts. An independent lexicon and blinded review are needed for the alignment study.
+The neutral brief is ready. Verify an isolated worker and record the access checks before dispatch. Freeze source editions, ranking rules and an annotation plan in [a study plan](experiments/plan.md). Preserve digests before processing. Build a nested 2,000-lemma engineering pilot. Keep any pilot-driven design changes explicit. Complete the full 20,000-lemma inventory before evaluating primary forecasts. An independent lexicon and blinded review are needed for the alignment study.
 
 The repository has no public license selection yet. Source dictionaries retain their respective terms.
