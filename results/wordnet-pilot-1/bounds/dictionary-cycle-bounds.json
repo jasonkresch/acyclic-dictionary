@@ -1,0 +1,8 @@
+{
+  "stage": "dictionary",
+  "frozen_graph_only": true,
+  "verified_cycles": 3756,
+  "self_loops": 1306,
+  "disjoint_cycles_lower_bound": 3285,
+  "recorded_order_upper_bound_on_assigned_edges": 3756
+}

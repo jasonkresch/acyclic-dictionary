@@ -59,3 +59,15 @@ python check_bound.py /path/to/entries.jsonl new-results/diagnostics.json
 ```
 
 Data derive from [Princeton WordNet 3.0](https://wordnet.princeton.edu/) and the [Princeton WordNet Gloss Corpus](https://wordnetcode.princeton.edu/glosstag.shtml). See [notices](../../dictionary/SOURCES.md).
+
+## Bounds on this fixed source graph
+
+A [separate check](bounds/check_cycles.py) verified the cycle for each supplied meaning, then counted [3,285 vertex-disjoint cycles](bounds/dictionary-disjoint.tsv) among those witnesses. Each cycle requires its own cut. Thus the **minimum on the recorded lexical edges lies between 3,285 and 3,756**. At most 471 further starts could be removed by reordering alone. This does not limit what can be achieved by changing the definitions, repairing their readings, or using another inventory.
+
+The [original construction scripts](construction/) include the frozen historical notices and manifest. They describe the handoff at the time of the private trial. The standalone reader was subsequently authorized for public distribution with the [source acknowledgments](../../dictionary/SOURCES.md). Obtain the four [specified inputs](inputs.sha256) from Princeton and PyPI. In a clean working directory with the recorded Python environment, run the following from this folder.
+
+```sh
+bash construction/rebuild.sh /path/to/inputs dictionary cache
+(cd dictionary && sha256sum -c ../construction/MANIFEST.sha256)
+python bounds/check_cycles.py dictionary checked-bounds
+```
