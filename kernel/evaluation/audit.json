@@ -1,0 +1,102 @@
+{
+  "augend_s1": {
+    "decision": "retain",
+    "note": "As an operand role in an ordered expression, this distinguishes 2 + 3 from 3 + 2. The evaluated sum alone loses that distinction."
+  },
+  "be_s2": {
+    "decision": "retain",
+    "note": "Predication is supplied. The reading fits the copula in “John is rich.” It does not claim to define existence or identity."
+  },
+  "circular_s2": {
+    "decision": "hold",
+    "note": "The equality test requires a perfect planar outline. A roughly circular clearing or a circular table with a small dent can fit the English adjective and fail the test."
+  },
+  "contrary_s3": {
+    "decision": "retain",
+    "note": "Incompatible propositions with a common false valuation pass. A proposition and its negation fail the second condition, as required."
+  },
+  "difference_s5": {
+    "decision": "retain",
+    "note": "Adding the subtrahend back recovers the minuend. Over the stated scalars the result is unique even for a negative difference."
+  },
+  "differentiation_s2": {
+    "decision": "hold",
+    "note": "A whole derivative function on an open interval is only one case. One can differentiate at a single point where the function is differentiable without requiring a derivative on a neighborhood."
+  },
+  "division_s11": {
+    "decision": "retain",
+    "note": "For each nonzero real divisor the solution is unique. The explicit zero guard rejects 0/0. The kernel already supplies multiplication and division."
+  },
+  "fixed_s1": {
+    "decision": "retain",
+    "note": "Under the declared indexing of cases, any two unequal values refute constancy. All admissible cases must be represented."
+  },
+  "floating-point_representation_system_s1": {
+    "decision": "retain",
+    "note": "The expression gives the radix representation convention in the gloss. With radix 10, two digits, 12 and exponent −2 it denotes 0.0012. Specific storage formats are outside this reading."
+  },
+  "fourth_s1": {
+    "decision": "retain",
+    "note": "Counting earlier positions handles repeated values and excludes the third and fifth positions. The sequence order and counting operation are supplied."
+  },
+  "function_s1": {
+    "decision": "retain",
+    "note": "Multiple outputs for one input fail. The final clause treats the given range as the actual image. A larger codomain must be distinguished from the range."
+  },
+  "integral_s1": {
+    "decision": "retain",
+    "note": "For the indefinite, single-variable sense illustrated in the gloss, adding a constant preserves the test. A definite integral is a different reading."
+  },
+  "multiplication_s3": {
+    "decision": "retain",
+    "note": "The zero branch is necessary for a zero second factor. The inverse branch takes division as given. The two operation formulas cannot bootstrap one another."
+  },
+  "multiplier_s1": {
+    "decision": "retain",
+    "note": "This identifies the role in the declared ordered product notation. Reversing the operand convention would reverse the test."
+  },
+  "parallel_s7": {
+    "decision": "hold",
+    "note": "Two arbitrary singleton sets a positive distance apart pass. The test lacks the shape or alignment conditions that make the term appropriate for lines or rows."
+  },
+  "parity_s2": {
+    "decision": "retain",
+    "note": "Two integers have the same parity exactly when their difference is even. Equal inputs and negative integers are included."
+  },
+  "point_s1": {
+    "decision": "retain",
+    "note": "A point represented as a locus has exactly one position. The representation already assumes a Euclidean space of positions."
+  },
+  "predicate_s1": {
+    "decision": "retain",
+    "note": "Extracts the predicate slot even in a false clause. The typed clause and the ability to apply a predicate are supplied by the kernel."
+  },
+  "rational_number_s1": {
+    "decision": "retain",
+    "note": "The nonzero divisor excludes invalid ratios. Integers use denominator one. The test assumes an ambient real domain and embedded integers."
+  },
+  "real_number_s1": {
+    "decision": "retain",
+    "note": "The cut conditions exclude the empty and full sets and lower sets with a greatest element. This uses the rationals as given. The arithmetic module includes both number domains."
+  },
+  "reciprocal_s2": {
+    "decision": "retain",
+    "note": "For every nonzero real x exactly one y passes. No y passes for zero."
+  },
+  "right_angle_s1": {
+    "decision": "retain",
+    "note": "The two guards reject zero directions, which would otherwise satisfy a zero inner product. The representation assumes Euclidean geometry."
+  },
+  "same_s3": {
+    "decision": "retain",
+    "note": "Direct use of identity distinguishes the same object from a qualitatively identical copy. Identity is a kernel assumption."
+  },
+  "straight_line_s1": {
+    "decision": "hold",
+    "note": "The full affine trace excludes all bounded segments. The source example about the shortest distance between two points allows the segment reading, so the extent needs review."
+  },
+  "subtrahend_s1": {
+    "decision": "retain",
+    "note": "The subtrahend is the second operand of the displayed subtraction. The same result can come from many expressions, so the expression is needed."
+  }
+}

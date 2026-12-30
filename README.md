@@ -1,4 +1,4 @@
-# The acyclic dictionary
+# The acyclic dictionary · Mathematical edition
 
 > **Evaluation and archival repository.** Anyone constructing the dictionary or writing its construction code must work in a separate, isolated environment. Do not give this repository, its history, or its links to the builder. See the [29 December separation policy](research/amendments/2026-12-29-isolation.md) for the exposure declaration and handoff procedure.
 
@@ -6,7 +6,22 @@
 
 A research project proposed by Jason K. Resch. The initial aim is an ordered dictionary of 20,000 common English headwords, with each occurrence linked to its intended meaning. The project will also ask what an unfamiliar reader can infer from relationships among words alone.
 
-## Explore the dictionary
+## Mathematical kernel
+
+**[Download the mathematical dictionary](https://github.com/jasonkresch/acyclic-dictionary/raw/refs/heads/mathematical-kernel/dictionary/Acyclic-Dictionary-Kernel.html)** · [View file](dictionary/Acyclic-Dictionary-Kernel.html) · [English edition on main](https://github.com/jasonkresch/acyclic-dictionary/tree/main)
+
+Save the HTML file and open it in a recent browser. It works offline. The **Kernel** tab opens first. Every starting sense retains its English definition. Select a sense to inspect its place in the original reading order, its source wording and its cycle. The other 203,538 entries retain the English reader's behavior.
+
+**Of 3,403 starting senses, 19 have provisional derived definitions and 2 map directly to supplied operations. The reader also shows 102 proposals with external assumptions, 81 partial readings and 4 disputed candidates.**
+
+- [Read the results](results/kernel-1/README.md) or [browse the English and symbolic readings side by side](results/kernel-1/catalogue.md).
+- [Check all 3,403 starting senses](results/kernel-1/senses.tsv), including cases where no formula was proposed. The reader's **Save CSV** button exports the filtered selection.
+- [Explore all 512 module combinations](results/kernel-1/subsets.tsv), [the effect of each omission](results/kernel-1/omissions.tsv) and [the range at each module count](results/kernel-1/envelope.tsv).
+- [Read the study plan](kernel/PROTOCOL.md), [module definitions](kernel/construction/kernel.json) and [reproduction instructions](kernel/README.md).
+
+All results are provisional. The switches count the expressions tried in this edition. A new derivation could change the results. This branch leaves the original English study and registered predictions intact.
+
+## English comparison edition
 
 **[Download the full WordNet dictionary](https://github.com/jasonkresch/acyclic-dictionary/raw/refs/heads/main/dictionary/Acyclic-Dictionary-WordNet.html)** · 13.6 MB · [View file on GitHub](dictionary/Acyclic-Dictionary-WordNet.html)
 

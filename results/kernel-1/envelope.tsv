@@ -1,0 +1,11 @@
+modules_active	combinations	minimum_derived	maximum_derived	best_ties	first_best_mask	one_best_set	maximum_self_contained
+0	1	0	0	1	0		0
+1	9	0	0	9	1	identity	1
+2	36	0	2	1	33	identity arithmetic	3
+3	84	0	6	1	35	identity logic arithmetic	7
+4	126	0	10	1	51	identity logic relations arithmetic	11
+5	126	0	12	1	55	identity logic predicates relations arithmetic	14
+6	84	0	14	1	123	identity logic sets relations arithmetic order	15
+7	36	0	16	2	127	identity logic predicates sets relations arithmetic order	18
+8	9	1	18	1	383	identity logic predicates sets relations arithmetic order geometry	20
+9	1	19	19	1	511	identity logic predicates sets relations arithmetic order analysis geometry	21

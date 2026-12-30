@@ -1,0 +1,106 @@
+{
+  "input_sha256": "dbec5f724ff010b3f3c548e3ee0be8416117454c9b75a6e98dfa1378317724ca",
+  "output_sha256": "e034f4d86e63a8769e7fc6b70d83f15c87c9475f7cb976bcbbb975bc9fe5608f",
+  "total": 3403,
+  "review": {
+    "formula": 208,
+    "screen": 3049,
+    "triage": 146
+  },
+  "status": {
+    "conditional": 102,
+    "exact": 25,
+    "none": 3195,
+    "partial": 81
+  },
+  "basis": {
+    "anchored": 102,
+    "derived": 23,
+    "none": 3195,
+    "partial": 81,
+    "primitive": 2
+  },
+  "residual_by_review": {
+    "triage": {
+      "Change and action": 7,
+      "Container quantities": 7,
+      "Contextual criterion": 6,
+      "Domain method": 3,
+      "Empirical identification": 12,
+      "Geometry in context": 3,
+      "Grammar and convention": 5,
+      "Group or organization": 4,
+      "Incidental cue": 8,
+      "Institutional convention": 1,
+      "Insufficient structure": 8,
+      "Linguistic unit": 3,
+      "Measures and scales": 13,
+      "Named referent": 6,
+      "Physical interpretation": 3,
+      "Procedure or judgement": 5,
+      "Reasoning and representation": 13,
+      "Reference and existence": 6,
+      "Sense mismatch": 20,
+      "Spatial interpretation": 3,
+      "Taxonomic qualifications": 7,
+      "Unspecified scale": 3
+    },
+    "screen": {
+      "Capitalized spelling": 131,
+      "Name or historical cue": 238,
+      "Natural science cue": 229,
+      "Quantitative or relational cue": 565,
+      "Remaining adjective senses": 230,
+      "Remaining adverb senses": 30,
+      "Remaining noun senses": 739,
+      "Remaining verb senses": 469,
+      "Taxonomic cue": 418
+    }
+  },
+  "operator_ablation": {
+    "identity": {
+      "conditional": 47,
+      "exact": 23,
+      "partial": 44
+    },
+    "logic": {
+      "conditional": 79,
+      "exact": 20,
+      "partial": 58
+    },
+    "predicates": {
+      "conditional": 13,
+      "exact": 3,
+      "partial": 12
+    },
+    "sets": {
+      "conditional": 67,
+      "exact": 7,
+      "partial": 27
+    },
+    "relations": {
+      "conditional": 77,
+      "exact": 8,
+      "partial": 33
+    },
+    "arithmetic": {
+      "conditional": 62,
+      "exact": 19,
+      "partial": 60
+    },
+    "order": {
+      "conditional": 30,
+      "exact": 6,
+      "partial": 36
+    },
+    "analysis": {
+      "exact": 2,
+      "partial": 5
+    },
+    "geometry": {
+      "conditional": 2,
+      "exact": 5,
+      "partial": 12
+    }
+  }
+}

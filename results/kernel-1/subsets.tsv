@@ -1,0 +1,513 @@
+mask	modules	module_count	proposed_exact	retained_candidates	derived	primitive	anchored	partial	hold	none	disabled	candidate_concepts	derived_concepts	conditional_concepts	remaining_if_derived_accepted	remaining_if_all_retained_accepted
+0		0	0	0	0	0	0	0	0	3195	208	0	0	0	3403	3403
+1	identity	1	1	1	0	1	0	0	0	3195	207	1	0	0	3403	3402
+2	logic	1	0	0	0	0	0	1	0	3195	207	0	0	0	3403	3403
+3	identity logic	2	1	1	0	1	0	1	0	3195	206	1	0	0	3403	3402
+4	predicates	1	1	1	0	1	0	0	0	3195	207	1	0	0	3403	3402
+5	identity predicates	2	2	2	0	2	0	0	0	3195	206	2	0	0	3403	3401
+6	logic predicates	2	2	2	1	1	0	7	0	3195	199	2	1	0	3402	3401
+7	identity logic predicates	3	3	3	1	2	0	7	0	3195	198	3	1	0	3402	3400
+8	sets	1	0	0	0	0	0	0	0	3195	208	0	0	0	3403	3403
+9	identity sets	2	1	1	0	1	0	0	0	3195	207	1	0	0	3403	3402
+10	logic sets	2	0	0	0	0	1	2	0	3195	205	0	0	1	3403	3403
+11	identity logic sets	3	1	1	0	1	1	5	0	3195	201	1	0	1	3403	3402
+12	predicates sets	2	1	1	0	1	0	0	0	3195	207	1	0	0	3403	3402
+13	identity predicates sets	3	2	2	0	2	0	0	0	3195	206	2	0	0	3403	3401
+14	logic predicates sets	3	2	2	1	1	1	9	0	3195	196	2	1	1	3402	3401
+15	identity logic predicates sets	4	3	3	1	2	3	12	0	3195	190	3	1	2	3402	3400
+16	relations	1	0	0	0	0	0	0	0	3195	208	0	0	0	3403	3403
+17	identity relations	2	1	1	0	1	0	0	0	3195	207	1	0	0	3403	3402
+18	logic relations	2	0	0	0	0	0	1	0	3195	207	0	0	0	3403	3403
+19	identity logic relations	3	1	1	0	1	0	1	0	3195	206	1	0	0	3403	3402
+20	predicates relations	2	1	1	0	1	0	0	0	3195	207	1	0	0	3403	3402
+21	identity predicates relations	3	2	2	0	2	0	0	0	3195	206	2	0	0	3403	3401
+22	logic predicates relations	3	2	2	1	1	0	8	0	3195	198	2	1	0	3402	3401
+23	identity logic predicates relations	4	4	4	2	2	0	8	0	3195	196	4	2	0	3401	3399
+24	sets relations	2	0	0	0	0	1	0	0	3195	207	0	0	1	3403	3403
+25	identity sets relations	3	1	1	0	1	1	0	0	3195	206	1	0	1	3403	3402
+26	logic sets relations	3	0	0	0	0	25	4	0	3195	179	0	0	25	3403	3403
+27	identity logic sets relations	4	2	2	1	1	35	9	0	3195	162	2	1	34	3402	3401
+28	predicates sets relations	3	1	1	0	1	1	0	0	3195	206	1	0	1	3403	3402
+29	identity predicates sets relations	4	2	2	0	2	1	0	0	3195	205	2	0	1	3403	3401
+30	logic predicates sets relations	4	2	2	1	1	28	14	0	3195	164	2	1	28	3402	3401
+31	identity logic predicates sets relations	5	5	5	3	2	40	19	0	3195	144	5	3	38	3400	3398
+32	arithmetic	1	0	0	0	0	0	0	0	3195	208	0	0	0	3403	3403
+33	identity arithmetic	2	3	3	2	1	12	6	0	3195	187	3	2	12	3401	3400
+34	logic arithmetic	2	0	0	0	0	0	1	0	3195	207	0	0	0	3403	3403
+35	identity logic arithmetic	3	7	7	6	1	18	13	0	3195	170	7	6	18	3397	3396
+36	predicates arithmetic	2	1	1	0	1	0	0	0	3195	207	1	0	0	3403	3402
+37	identity predicates arithmetic	3	4	4	2	2	12	6	0	3195	186	4	2	12	3401	3399
+38	logic predicates arithmetic	3	2	2	1	1	0	7	0	3195	199	2	1	0	3402	3401
+39	identity logic predicates arithmetic	4	9	9	7	2	21	19	0	3195	159	9	7	21	3396	3394
+40	sets arithmetic	2	0	0	0	0	0	0	0	3195	208	0	0	0	3403	3403
+41	identity sets arithmetic	3	3	3	2	1	12	8	0	3195	185	3	2	12	3401	3400
+42	logic sets arithmetic	3	0	0	0	0	1	2	0	3195	205	0	0	1	3403	3403
+43	identity logic sets arithmetic	4	7	7	6	1	19	19	0	3195	163	7	6	19	3397	3396
+44	predicates sets arithmetic	3	1	1	0	1	0	0	0	3195	207	1	0	0	3403	3402
+45	identity predicates sets arithmetic	4	4	4	2	2	12	8	0	3195	184	4	2	12	3401	3399
+46	logic predicates sets arithmetic	4	2	2	1	1	1	9	0	3195	196	2	1	1	3402	3401
+47	identity logic predicates sets arithmetic	5	9	9	7	2	24	26	0	3195	149	9	7	23	3396	3394
+48	relations arithmetic	2	0	0	0	0	0	0	0	3195	208	0	0	0	3403	3403
+49	identity relations arithmetic	3	3	3	2	1	15	9	0	3195	181	3	2	15	3401	3400
+50	logic relations arithmetic	3	0	0	0	0	0	1	0	3195	207	0	0	0	3403	3403
+51	identity logic relations arithmetic	4	11	11	10	1	21	16	0	3195	160	11	10	21	3393	3392
+52	predicates relations arithmetic	3	1	1	0	1	0	0	0	3195	207	1	0	0	3403	3402
+53	identity predicates relations arithmetic	4	4	4	2	2	15	9	0	3195	180	4	2	15	3401	3399
+54	logic predicates relations arithmetic	4	2	2	1	1	0	8	0	3195	198	2	1	0	3402	3401
+55	identity logic predicates relations arithmetic	5	14	14	12	2	24	23	0	3195	147	14	12	24	3391	3389
+56	sets relations arithmetic	3	0	0	0	0	1	0	0	3195	207	0	0	1	3403	3403
+57	identity sets relations arithmetic	4	3	3	2	1	16	11	0	3195	178	3	2	16	3401	3400
+58	logic sets relations arithmetic	4	0	0	0	0	25	4	0	3195	179	0	0	25	3403	3403
+59	identity logic sets relations arithmetic	5	12	12	11	1	62	29	0	3195	105	12	11	61	3392	3391
+60	predicates sets relations arithmetic	4	1	1	0	1	1	0	0	3195	206	1	0	1	3403	3402
+61	identity predicates sets relations arithmetic	5	4	4	2	2	16	11	0	3195	177	4	2	16	3401	3399
+62	logic predicates sets relations arithmetic	5	2	2	1	1	28	14	0	3195	164	2	1	28	3402	3401
+63	identity logic predicates sets relations arithmetic	6	15	15	13	2	71	39	0	3195	83	15	13	69	3390	3388
+64	order	1	0	0	0	0	0	0	0	3195	208	0	0	0	3403	3403
+65	identity order	2	1	1	0	1	0	0	0	3195	207	1	0	0	3403	3402
+66	logic order	2	0	0	0	0	0	1	0	3195	207	0	0	0	3403	3403
+67	identity logic order	3	1	1	0	1	0	1	0	3195	206	1	0	0	3403	3402
+68	predicates order	2	1	1	0	1	0	0	0	3195	207	1	0	0	3403	3402
+69	identity predicates order	3	2	2	0	2	0	0	0	3195	206	2	0	0	3403	3401
+70	logic predicates order	3	2	2	1	1	0	7	0	3195	199	2	1	0	3402	3401
+71	identity logic predicates order	4	3	3	1	2	0	7	0	3195	198	3	1	0	3402	3400
+72	sets order	2	0	0	0	0	0	0	0	3195	208	0	0	0	3403	3403
+73	identity sets order	3	1	1	0	1	0	0	0	3195	207	1	0	0	3403	3402
+74	logic sets order	3	0	0	0	0	1	2	0	3195	205	0	0	1	3403	3403
+75	identity logic sets order	4	1	1	0	1	1	5	0	3195	201	1	0	1	3403	3402
+76	predicates sets order	3	1	1	0	1	0	0	0	3195	207	1	0	0	3403	3402
+77	identity predicates sets order	4	2	2	0	2	0	0	0	3195	206	2	0	0	3403	3401
+78	logic predicates sets order	4	2	2	1	1	1	9	0	3195	196	2	1	1	3402	3401
+79	identity logic predicates sets order	5	3	3	1	2	3	12	0	3195	190	3	1	2	3402	3400
+80	relations order	2	0	0	0	0	0	0	0	3195	208	0	0	0	3403	3403
+81	identity relations order	3	1	1	0	1	0	0	0	3195	207	1	0	0	3403	3402
+82	logic relations order	3	0	0	0	0	0	1	0	3195	207	0	0	0	3403	3403
+83	identity logic relations order	4	1	1	0	1	0	1	0	3195	206	1	0	0	3403	3402
+84	predicates relations order	3	1	1	0	1	0	0	0	3195	207	1	0	0	3403	3402
+85	identity predicates relations order	4	2	2	0	2	0	0	0	3195	206	2	0	0	3403	3401
+86	logic predicates relations order	4	2	2	1	1	0	8	0	3195	198	2	1	0	3402	3401
+87	identity logic predicates relations order	5	4	4	2	2	0	8	0	3195	196	4	2	0	3401	3399
+88	sets relations order	3	0	0	0	0	1	0	0	3195	207	0	0	1	3403	3403
+89	identity sets relations order	4	1	1	0	1	1	0	0	3195	206	1	0	1	3403	3402
+90	logic sets relations order	4	0	0	0	0	25	4	0	3195	179	0	0	25	3403	3403
+91	identity logic sets relations order	5	2	2	1	1	35	9	0	3195	162	2	1	34	3402	3401
+92	predicates sets relations order	4	1	1	0	1	1	0	0	3195	206	1	0	1	3403	3402
+93	identity predicates sets relations order	5	2	2	0	2	1	0	0	3195	205	2	0	1	3403	3401
+94	logic predicates sets relations order	5	2	2	1	1	28	14	0	3195	164	2	1	28	3402	3401
+95	identity logic predicates sets relations order	6	5	5	3	2	40	19	0	3195	144	5	3	38	3400	3398
+96	arithmetic order	2	0	0	0	0	0	1	0	3195	207	0	0	0	3403	3403
+97	identity arithmetic order	3	3	3	2	1	12	7	0	3195	186	3	2	12	3401	3400
+98	logic arithmetic order	3	0	0	0	0	0	5	0	3195	203	0	0	0	3403	3403
+99	identity logic arithmetic order	4	8	8	7	1	18	21	0	3195	161	8	7	18	3396	3395
+100	predicates arithmetic order	3	1	1	0	1	0	1	0	3195	206	1	0	0	3403	3402
+101	identity predicates arithmetic order	4	4	4	2	2	12	7	0	3195	185	4	2	12	3401	3399
+102	logic predicates arithmetic order	4	2	2	1	1	0	11	0	3195	195	2	1	0	3402	3401
+103	identity logic predicates arithmetic order	5	10	10	8	2	21	27	0	3195	150	10	8	21	3395	3393
+104	sets arithmetic order	3	0	0	0	0	0	1	0	3195	207	0	0	0	3403	3403
+105	identity sets arithmetic order	4	4	4	3	1	12	9	0	3195	183	4	3	12	3400	3399
+106	logic sets arithmetic order	4	0	0	0	0	1	6	0	3195	201	0	0	1	3403	3403
+107	identity logic sets arithmetic order	5	10	10	9	1	19	28	0	3195	151	10	9	19	3394	3393
+108	predicates sets arithmetic order	4	1	1	0	1	0	1	0	3195	206	1	0	0	3403	3402
+109	identity predicates sets arithmetic order	5	5	5	3	2	12	9	0	3195	182	5	3	12	3400	3398
+110	logic predicates sets arithmetic order	5	2	2	1	1	1	13	0	3195	192	2	1	1	3402	3401
+111	identity logic predicates sets arithmetic order	6	12	12	10	2	24	35	0	3195	137	12	10	23	3393	3391
+112	relations arithmetic order	3	0	0	0	0	7	8	0	3195	193	0	0	7	3403	3403
+113	identity relations arithmetic order	4	3	3	2	1	22	17	0	3195	166	3	2	22	3401	3400
+114	logic relations arithmetic order	4	0	0	0	0	9	15	0	3195	184	0	0	8	3403	3403
+115	identity logic relations arithmetic order	5	12	12	11	1	31	39	0	3195	126	12	11	30	3392	3391
+116	predicates relations arithmetic order	4	1	1	0	1	7	8	0	3195	192	1	0	7	3403	3402
+117	identity predicates relations arithmetic order	5	4	4	2	2	22	17	0	3195	165	4	2	22	3401	3399
+118	logic predicates relations arithmetic order	5	2	2	1	1	10	22	0	3195	174	2	1	9	3402	3401
+119	identity logic predicates relations arithmetic order	6	15	15	13	2	35	46	0	3195	112	15	13	34	3390	3388
+120	sets relations arithmetic order	4	0	0	0	0	8	8	0	3195	192	0	0	8	3403	3403
+121	identity sets relations arithmetic order	5	4	4	3	1	23	19	0	3195	162	4	3	23	3400	3399
+122	logic sets relations arithmetic order	5	0	0	0	0	49	18	0	3195	141	0	0	48	3403	3403
+123	identity logic sets relations arithmetic order	6	15	15	14	1	88	54	0	3195	51	15	14	86	3389	3388
+124	predicates sets relations arithmetic order	5	1	1	0	1	8	8	0	3195	191	1	0	8	3403	3402
+125	identity predicates sets relations arithmetic order	6	5	5	3	2	23	19	0	3195	161	5	3	23	3400	3398
+126	logic predicates sets relations arithmetic order	6	2	2	1	1	55	29	0	3195	122	2	1	54	3402	3401
+127	identity logic predicates sets relations arithmetic order	7	18	18	16	2	100	65	0	3195	25	18	16	97	3387	3385
+128	analysis	1	0	0	0	0	0	0	0	3195	208	0	0	0	3403	3403
+129	identity analysis	2	1	1	0	1	0	0	0	3195	207	1	0	0	3403	3402
+130	logic analysis	2	0	0	0	0	0	1	0	3195	207	0	0	0	3403	3403
+131	identity logic analysis	3	1	1	0	1	0	1	0	3195	206	1	0	0	3403	3402
+132	predicates analysis	2	1	1	0	1	0	0	0	3195	207	1	0	0	3403	3402
+133	identity predicates analysis	3	2	2	0	2	0	0	0	3195	206	2	0	0	3403	3401
+134	logic predicates analysis	3	2	2	1	1	0	7	0	3195	199	2	1	0	3402	3401
+135	identity logic predicates analysis	4	3	3	1	2	0	7	0	3195	198	3	1	0	3402	3400
+136	sets analysis	2	0	0	0	0	0	0	0	3195	208	0	0	0	3403	3403
+137	identity sets analysis	3	1	1	0	1	0	0	0	3195	207	1	0	0	3403	3402
+138	logic sets analysis	3	0	0	0	0	1	2	0	3195	205	0	0	1	3403	3403
+139	identity logic sets analysis	4	1	1	0	1	1	5	0	3195	201	1	0	1	3403	3402
+140	predicates sets analysis	3	1	1	0	1	0	0	0	3195	207	1	0	0	3403	3402
+141	identity predicates sets analysis	4	2	2	0	2	0	0	0	3195	206	2	0	0	3403	3401
+142	logic predicates sets analysis	4	2	2	1	1	1	9	0	3195	196	2	1	1	3402	3401
+143	identity logic predicates sets analysis	5	3	3	1	2	3	12	0	3195	190	3	1	2	3402	3400
+144	relations analysis	2	0	0	0	0	0	0	0	3195	208	0	0	0	3403	3403
+145	identity relations analysis	3	1	1	0	1	0	0	0	3195	207	1	0	0	3403	3402
+146	logic relations analysis	3	0	0	0	0	0	1	0	3195	207	0	0	0	3403	3403
+147	identity logic relations analysis	4	1	1	0	1	0	1	0	3195	206	1	0	0	3403	3402
+148	predicates relations analysis	3	1	1	0	1	0	0	0	3195	207	1	0	0	3403	3402
+149	identity predicates relations analysis	4	2	2	0	2	0	0	0	3195	206	2	0	0	3403	3401
+150	logic predicates relations analysis	4	2	2	1	1	0	8	0	3195	198	2	1	0	3402	3401
+151	identity logic predicates relations analysis	5	4	4	2	2	0	8	0	3195	196	4	2	0	3401	3399
+152	sets relations analysis	3	0	0	0	0	1	0	0	3195	207	0	0	1	3403	3403
+153	identity sets relations analysis	4	1	1	0	1	1	0	0	3195	206	1	0	1	3403	3402
+154	logic sets relations analysis	4	0	0	0	0	25	4	0	3195	179	0	0	25	3403	3403
+155	identity logic sets relations analysis	5	2	2	1	1	35	9	0	3195	162	2	1	34	3402	3401
+156	predicates sets relations analysis	4	1	1	0	1	1	0	0	3195	206	1	0	1	3403	3402
+157	identity predicates sets relations analysis	5	2	2	0	2	1	0	0	3195	205	2	0	1	3403	3401
+158	logic predicates sets relations analysis	5	2	2	1	1	28	14	0	3195	164	2	1	28	3402	3401
+159	identity logic predicates sets relations analysis	6	5	5	3	2	40	19	0	3195	144	5	3	38	3400	3398
+160	arithmetic analysis	2	0	0	0	0	0	0	0	3195	208	0	0	0	3403	3403
+161	identity arithmetic analysis	3	3	3	2	1	12	6	0	3195	187	3	2	12	3401	3400
+162	logic arithmetic analysis	3	0	0	0	0	0	1	0	3195	207	0	0	0	3403	3403
+163	identity logic arithmetic analysis	4	7	7	6	1	18	13	0	3195	170	7	6	18	3397	3396
+164	predicates arithmetic analysis	3	1	1	0	1	0	0	0	3195	207	1	0	0	3403	3402
+165	identity predicates arithmetic analysis	4	4	4	2	2	12	6	0	3195	186	4	2	12	3401	3399
+166	logic predicates arithmetic analysis	4	2	2	1	1	0	7	0	3195	199	2	1	0	3402	3401
+167	identity logic predicates arithmetic analysis	5	9	9	7	2	21	19	0	3195	159	9	7	21	3396	3394
+168	sets arithmetic analysis	3	0	0	0	0	0	0	0	3195	208	0	0	0	3403	3403
+169	identity sets arithmetic analysis	4	3	3	2	1	12	8	0	3195	185	3	2	12	3401	3400
+170	logic sets arithmetic analysis	4	0	0	0	0	1	2	0	3195	205	0	0	1	3403	3403
+171	identity logic sets arithmetic analysis	5	7	7	6	1	19	19	0	3195	163	7	6	19	3397	3396
+172	predicates sets arithmetic analysis	4	1	1	0	1	0	0	0	3195	207	1	0	0	3403	3402
+173	identity predicates sets arithmetic analysis	5	4	4	2	2	12	8	0	3195	184	4	2	12	3401	3399
+174	logic predicates sets arithmetic analysis	5	2	2	1	1	1	9	0	3195	196	2	1	1	3402	3401
+175	identity logic predicates sets arithmetic analysis	6	9	9	7	2	24	26	0	3195	149	9	7	23	3396	3394
+176	relations arithmetic analysis	3	0	0	0	0	0	0	0	3195	208	0	0	0	3403	3403
+177	identity relations arithmetic analysis	4	3	3	2	1	15	9	0	3195	181	3	2	15	3401	3400
+178	logic relations arithmetic analysis	4	0	0	0	0	0	1	0	3195	207	0	0	0	3403	3403
+179	identity logic relations arithmetic analysis	5	13	12	11	1	21	16	1	3195	158	12	11	21	3392	3391
+180	predicates relations arithmetic analysis	4	1	1	0	1	0	0	0	3195	207	1	0	0	3403	3402
+181	identity predicates relations arithmetic analysis	5	4	4	2	2	15	9	0	3195	180	4	2	15	3401	3399
+182	logic predicates relations arithmetic analysis	5	2	2	1	1	0	8	0	3195	198	2	1	0	3402	3401
+183	identity logic predicates relations arithmetic analysis	6	16	15	13	2	24	23	1	3195	145	15	13	24	3390	3388
+184	sets relations arithmetic analysis	4	0	0	0	0	1	0	0	3195	207	0	0	1	3403	3403
+185	identity sets relations arithmetic analysis	5	3	3	2	1	16	11	0	3195	178	3	2	16	3401	3400
+186	logic sets relations arithmetic analysis	5	0	0	0	0	25	4	0	3195	179	0	0	25	3403	3403
+187	identity logic sets relations arithmetic analysis	6	14	13	12	1	62	29	1	3195	103	13	12	61	3391	3390
+188	predicates sets relations arithmetic analysis	5	1	1	0	1	1	0	0	3195	206	1	0	1	3403	3402
+189	identity predicates sets relations arithmetic analysis	6	4	4	2	2	16	11	0	3195	177	4	2	16	3401	3399
+190	logic predicates sets relations arithmetic analysis	6	2	2	1	1	28	14	0	3195	164	2	1	28	3402	3401
+191	identity logic predicates sets relations arithmetic analysis	7	17	16	14	2	71	39	1	3195	81	16	14	69	3389	3387
+192	order analysis	2	0	0	0	0	0	0	0	3195	208	0	0	0	3403	3403
+193	identity order analysis	3	1	1	0	1	0	0	0	3195	207	1	0	0	3403	3402
+194	logic order analysis	3	0	0	0	0	0	1	0	3195	207	0	0	0	3403	3403
+195	identity logic order analysis	4	1	1	0	1	0	1	0	3195	206	1	0	0	3403	3402
+196	predicates order analysis	3	1	1	0	1	0	0	0	3195	207	1	0	0	3403	3402
+197	identity predicates order analysis	4	2	2	0	2	0	0	0	3195	206	2	0	0	3403	3401
+198	logic predicates order analysis	4	2	2	1	1	0	7	0	3195	199	2	1	0	3402	3401
+199	identity logic predicates order analysis	5	3	3	1	2	0	7	0	3195	198	3	1	0	3402	3400
+200	sets order analysis	3	0	0	0	0	0	0	0	3195	208	0	0	0	3403	3403
+201	identity sets order analysis	4	1	1	0	1	0	0	0	3195	207	1	0	0	3403	3402
+202	logic sets order analysis	4	0	0	0	0	1	2	0	3195	205	0	0	1	3403	3403
+203	identity logic sets order analysis	5	1	1	0	1	1	5	0	3195	201	1	0	1	3403	3402
+204	predicates sets order analysis	4	1	1	0	1	0	0	0	3195	207	1	0	0	3403	3402
+205	identity predicates sets order analysis	5	2	2	0	2	0	0	0	3195	206	2	0	0	3403	3401
+206	logic predicates sets order analysis	5	2	2	1	1	1	9	0	3195	196	2	1	1	3402	3401
+207	identity logic predicates sets order analysis	6	3	3	1	2	3	12	0	3195	190	3	1	2	3402	3400
+208	relations order analysis	3	0	0	0	0	0	0	0	3195	208	0	0	0	3403	3403
+209	identity relations order analysis	4	1	1	0	1	0	0	0	3195	207	1	0	0	3403	3402
+210	logic relations order analysis	4	0	0	0	0	0	1	0	3195	207	0	0	0	3403	3403
+211	identity logic relations order analysis	5	1	1	0	1	0	1	0	3195	206	1	0	0	3403	3402
+212	predicates relations order analysis	4	1	1	0	1	0	0	0	3195	207	1	0	0	3403	3402
+213	identity predicates relations order analysis	5	2	2	0	2	0	0	0	3195	206	2	0	0	3403	3401
+214	logic predicates relations order analysis	5	2	2	1	1	0	8	0	3195	198	2	1	0	3402	3401
+215	identity logic predicates relations order analysis	6	4	4	2	2	0	8	0	3195	196	4	2	0	3401	3399
+216	sets relations order analysis	4	0	0	0	0	1	0	0	3195	207	0	0	1	3403	3403
+217	identity sets relations order analysis	5	1	1	0	1	1	0	0	3195	206	1	0	1	3403	3402
+218	logic sets relations order analysis	5	0	0	0	0	25	4	0	3195	179	0	0	25	3403	3403
+219	identity logic sets relations order analysis	6	2	2	1	1	35	9	0	3195	162	2	1	34	3402	3401
+220	predicates sets relations order analysis	5	1	1	0	1	1	0	0	3195	206	1	0	1	3403	3402
+221	identity predicates sets relations order analysis	6	2	2	0	2	1	0	0	3195	205	2	0	1	3403	3401
+222	logic predicates sets relations order analysis	6	2	2	1	1	28	14	0	3195	164	2	1	28	3402	3401
+223	identity logic predicates sets relations order analysis	7	5	5	3	2	40	19	0	3195	144	5	3	38	3400	3398
+224	arithmetic order analysis	3	0	0	0	0	0	1	0	3195	207	0	0	0	3403	3403
+225	identity arithmetic order analysis	4	3	3	2	1	12	7	0	3195	186	3	2	12	3401	3400
+226	logic arithmetic order analysis	4	0	0	0	0	0	7	0	3195	201	0	0	0	3403	3403
+227	identity logic arithmetic order analysis	5	8	8	7	1	18	24	0	3195	158	8	7	18	3396	3395
+228	predicates arithmetic order analysis	4	1	1	0	1	0	1	0	3195	206	1	0	0	3403	3402
+229	identity predicates arithmetic order analysis	5	4	4	2	2	12	7	0	3195	185	4	2	12	3401	3399
+230	logic predicates arithmetic order analysis	5	2	2	1	1	0	13	0	3195	193	2	1	0	3402	3401
+231	identity logic predicates arithmetic order analysis	6	10	10	8	2	21	30	0	3195	147	10	8	21	3395	3393
+232	sets arithmetic order analysis	4	0	0	0	0	0	1	0	3195	207	0	0	0	3403	3403
+233	identity sets arithmetic order analysis	5	4	4	3	1	12	9	0	3195	183	4	3	12	3400	3399
+234	logic sets arithmetic order analysis	5	0	0	0	0	1	8	0	3195	199	0	0	1	3403	3403
+235	identity logic sets arithmetic order analysis	6	10	10	9	1	19	31	0	3195	148	10	9	19	3394	3393
+236	predicates sets arithmetic order analysis	5	1	1	0	1	0	1	0	3195	206	1	0	0	3403	3402
+237	identity predicates sets arithmetic order analysis	6	5	5	3	2	12	9	0	3195	182	5	3	12	3400	3398
+238	logic predicates sets arithmetic order analysis	6	2	2	1	1	1	15	0	3195	190	2	1	1	3402	3401
+239	identity logic predicates sets arithmetic order analysis	7	12	12	10	2	24	38	0	3195	134	12	10	23	3393	3391
+240	relations arithmetic order analysis	4	0	0	0	0	7	8	0	3195	193	0	0	7	3403	3403
+241	identity relations arithmetic order analysis	5	3	3	2	1	22	17	0	3195	166	3	2	22	3401	3400
+242	logic relations arithmetic order analysis	5	0	0	0	0	9	17	0	3195	182	0	0	8	3403	3403
+243	identity logic relations arithmetic order analysis	6	14	13	12	1	31	43	1	3195	120	13	12	30	3391	3390
+244	predicates relations arithmetic order analysis	5	1	1	0	1	7	8	0	3195	192	1	0	7	3403	3402
+245	identity predicates relations arithmetic order analysis	6	4	4	2	2	22	17	0	3195	165	4	2	22	3401	3399
+246	logic predicates relations arithmetic order analysis	6	2	2	1	1	10	24	0	3195	172	2	1	9	3402	3401
+247	identity logic predicates relations arithmetic order analysis	7	17	16	14	2	35	50	1	3195	106	16	14	34	3389	3387
+248	sets relations arithmetic order analysis	5	0	0	0	0	8	8	0	3195	192	0	0	8	3403	3403
+249	identity sets relations arithmetic order analysis	6	4	4	3	1	23	19	0	3195	162	4	3	23	3400	3399
+250	logic sets relations arithmetic order analysis	6	0	0	0	0	49	20	0	3195	139	0	0	48	3403	3403
+251	identity logic sets relations arithmetic order analysis	7	17	16	15	1	88	58	1	3195	45	16	15	86	3388	3387
+252	predicates sets relations arithmetic order analysis	6	1	1	0	1	8	8	0	3195	191	1	0	8	3403	3402
+253	identity predicates sets relations arithmetic order analysis	7	5	5	3	2	23	19	0	3195	161	5	3	23	3400	3398
+254	logic predicates sets relations arithmetic order analysis	7	2	2	1	1	55	31	0	3195	120	2	1	54	3402	3401
+255	identity logic predicates sets relations arithmetic order analysis	8	20	19	17	2	100	69	1	3195	19	19	17	97	3386	3384
+256	geometry	1	0	0	0	0	0	0	0	3195	208	0	0	0	3403	3403
+257	identity geometry	2	1	1	0	1	0	0	0	3195	207	1	0	0	3403	3402
+258	logic geometry	2	0	0	0	0	0	1	0	3195	207	0	0	0	3403	3403
+259	identity logic geometry	3	1	1	0	1	0	1	0	3195	206	1	0	0	3403	3402
+260	predicates geometry	2	1	1	0	1	0	0	0	3195	207	1	0	0	3403	3402
+261	identity predicates geometry	3	2	2	0	2	0	0	0	3195	206	2	0	0	3403	3401
+262	logic predicates geometry	3	2	2	1	1	0	7	0	3195	199	2	1	0	3402	3401
+263	identity logic predicates geometry	4	3	3	1	2	0	7	0	3195	198	3	1	0	3402	3400
+264	sets geometry	2	0	0	0	0	0	0	0	3195	208	0	0	0	3403	3403
+265	identity sets geometry	3	1	1	0	1	0	1	0	3195	206	1	0	0	3403	3402
+266	logic sets geometry	3	0	0	0	0	1	3	0	3195	204	0	0	1	3403	3403
+267	identity logic sets geometry	4	2	2	1	1	1	7	0	3195	198	2	1	1	3402	3401
+268	predicates sets geometry	3	1	1	0	1	0	0	0	3195	207	1	0	0	3403	3402
+269	identity predicates sets geometry	4	2	2	0	2	0	1	0	3195	205	2	0	0	3403	3401
+270	logic predicates sets geometry	4	2	2	1	1	1	10	0	3195	195	2	1	1	3402	3401
+271	identity logic predicates sets geometry	5	4	4	2	2	3	14	0	3195	187	4	2	2	3401	3399
+272	relations geometry	2	0	0	0	0	0	0	0	3195	208	0	0	0	3403	3403
+273	identity relations geometry	3	1	1	0	1	0	0	0	3195	207	1	0	0	3403	3402
+274	logic relations geometry	3	0	0	0	0	0	1	0	3195	207	0	0	0	3403	3403
+275	identity logic relations geometry	4	1	1	0	1	0	1	0	3195	206	1	0	0	3403	3402
+276	predicates relations geometry	3	1	1	0	1	0	0	0	3195	207	1	0	0	3403	3402
+277	identity predicates relations geometry	4	2	2	0	2	0	0	0	3195	206	2	0	0	3403	3401
+278	logic predicates relations geometry	4	2	2	1	1	0	8	0	3195	198	2	1	0	3402	3401
+279	identity logic predicates relations geometry	5	4	4	2	2	0	8	0	3195	196	4	2	0	3401	3399
+280	sets relations geometry	3	0	0	0	0	1	0	0	3195	207	0	0	1	3403	3403
+281	identity sets relations geometry	4	1	1	0	1	1	1	0	3195	205	1	0	1	3403	3402
+282	logic sets relations geometry	4	0	0	0	0	25	5	0	3195	178	0	0	25	3403	3403
+283	identity logic sets relations geometry	5	3	3	2	1	35	11	0	3195	159	3	2	34	3401	3400
+284	predicates sets relations geometry	4	1	1	0	1	1	0	0	3195	206	1	0	1	3403	3402
+285	identity predicates sets relations geometry	5	2	2	0	2	1	1	0	3195	204	2	0	1	3403	3401
+286	logic predicates sets relations geometry	5	2	2	1	1	28	15	0	3195	163	2	1	28	3402	3401
+287	identity logic predicates sets relations geometry	6	6	6	4	2	40	21	0	3195	141	6	4	38	3399	3397
+288	arithmetic geometry	2	0	0	0	0	0	0	0	3195	208	0	0	0	3403	3403
+289	identity arithmetic geometry	3	3	3	2	1	12	8	0	3195	185	3	2	12	3401	3400
+290	logic arithmetic geometry	3	0	0	0	0	0	1	0	3195	207	0	0	0	3403	3403
+291	identity logic arithmetic geometry	4	8	8	7	1	18	16	0	3195	166	8	7	18	3396	3395
+292	predicates arithmetic geometry	3	1	1	0	1	0	0	0	3195	207	1	0	0	3403	3402
+293	identity predicates arithmetic geometry	4	4	4	2	2	12	8	0	3195	184	4	2	12	3401	3399
+294	logic predicates arithmetic geometry	4	2	2	1	1	0	7	0	3195	199	2	1	0	3402	3401
+295	identity logic predicates arithmetic geometry	5	10	10	8	2	21	22	0	3195	155	10	8	21	3395	3393
+296	sets arithmetic geometry	3	0	0	0	0	0	0	0	3195	208	0	0	0	3403	3403
+297	identity sets arithmetic geometry	4	3	3	2	1	12	11	0	3195	182	3	2	12	3401	3400
+298	logic sets arithmetic geometry	4	0	0	0	0	1	3	0	3195	204	0	0	1	3403	3403
+299	identity logic sets arithmetic geometry	5	9	9	8	1	20	24	0	3195	155	9	8	20	3395	3394
+300	predicates sets arithmetic geometry	4	1	1	0	1	0	0	0	3195	207	1	0	0	3403	3402
+301	identity predicates sets arithmetic geometry	5	4	4	2	2	12	11	0	3195	181	4	2	12	3401	3399
+302	logic predicates sets arithmetic geometry	5	2	2	1	1	1	10	0	3195	195	2	1	1	3402	3401
+303	identity logic predicates sets arithmetic geometry	6	11	11	9	2	25	31	0	3195	141	11	9	24	3394	3392
+304	relations arithmetic geometry	3	0	0	0	0	0	0	0	3195	208	0	0	0	3403	3403
+305	identity relations arithmetic geometry	4	3	3	2	1	15	12	0	3195	178	3	2	15	3401	3400
+306	logic relations arithmetic geometry	4	0	0	0	0	0	1	0	3195	207	0	0	0	3403	3403
+307	identity logic relations arithmetic geometry	5	12	12	11	1	21	20	0	3195	155	12	11	21	3392	3391
+308	predicates relations arithmetic geometry	4	1	1	0	1	0	0	0	3195	207	1	0	0	3403	3402
+309	identity predicates relations arithmetic geometry	5	4	4	2	2	15	12	0	3195	177	4	2	15	3401	3399
+310	logic predicates relations arithmetic geometry	5	2	2	1	1	0	8	0	3195	198	2	1	0	3402	3401
+311	identity logic predicates relations arithmetic geometry	6	15	15	13	2	24	27	0	3195	142	15	13	24	3390	3388
+312	sets relations arithmetic geometry	4	0	0	0	0	1	0	0	3195	207	0	0	1	3403	3403
+313	identity sets relations arithmetic geometry	5	3	3	2	1	16	15	0	3195	174	3	2	16	3401	3400
+314	logic sets relations arithmetic geometry	5	0	0	0	0	25	5	0	3195	178	0	0	25	3403	3403
+315	identity logic sets relations arithmetic geometry	6	14	14	13	1	63	35	0	3195	96	14	13	62	3390	3389
+316	predicates sets relations arithmetic geometry	5	1	1	0	1	1	0	0	3195	206	1	0	1	3403	3402
+317	identity predicates sets relations arithmetic geometry	6	4	4	2	2	16	15	0	3195	173	4	2	16	3401	3399
+318	logic predicates sets relations arithmetic geometry	6	2	2	1	1	28	15	0	3195	163	2	1	28	3402	3401
+319	identity logic predicates sets relations arithmetic geometry	7	17	17	15	2	72	45	0	3195	74	17	15	70	3388	3386
+320	order geometry	2	0	0	0	0	0	0	0	3195	208	0	0	0	3403	3403
+321	identity order geometry	3	1	1	0	1	0	0	0	3195	207	1	0	0	3403	3402
+322	logic order geometry	3	0	0	0	0	0	1	0	3195	207	0	0	0	3403	3403
+323	identity logic order geometry	4	1	1	0	1	0	1	0	3195	206	1	0	0	3403	3402
+324	predicates order geometry	3	1	1	0	1	0	0	0	3195	207	1	0	0	3403	3402
+325	identity predicates order geometry	4	2	2	0	2	0	0	0	3195	206	2	0	0	3403	3401
+326	logic predicates order geometry	4	2	2	1	1	0	7	0	3195	199	2	1	0	3402	3401
+327	identity logic predicates order geometry	5	3	3	1	2	0	7	0	3195	198	3	1	0	3402	3400
+328	sets order geometry	3	0	0	0	0	0	0	0	3195	208	0	0	0	3403	3403
+329	identity sets order geometry	4	1	1	0	1	0	1	0	3195	206	1	0	0	3403	3402
+330	logic sets order geometry	4	0	0	0	0	1	3	0	3195	204	0	0	1	3403	3403
+331	identity logic sets order geometry	5	2	2	1	1	1	7	0	3195	198	2	1	1	3402	3401
+332	predicates sets order geometry	4	1	1	0	1	0	0	0	3195	207	1	0	0	3403	3402
+333	identity predicates sets order geometry	5	2	2	0	2	0	1	0	3195	205	2	0	0	3403	3401
+334	logic predicates sets order geometry	5	2	2	1	1	1	10	0	3195	195	2	1	1	3402	3401
+335	identity logic predicates sets order geometry	6	4	4	2	2	3	14	0	3195	187	4	2	2	3401	3399
+336	relations order geometry	3	0	0	0	0	0	0	0	3195	208	0	0	0	3403	3403
+337	identity relations order geometry	4	1	1	0	1	0	0	0	3195	207	1	0	0	3403	3402
+338	logic relations order geometry	4	0	0	0	0	0	1	0	3195	207	0	0	0	3403	3403
+339	identity logic relations order geometry	5	1	1	0	1	0	1	0	3195	206	1	0	0	3403	3402
+340	predicates relations order geometry	4	1	1	0	1	0	0	0	3195	207	1	0	0	3403	3402
+341	identity predicates relations order geometry	5	2	2	0	2	0	0	0	3195	206	2	0	0	3403	3401
+342	logic predicates relations order geometry	5	2	2	1	1	0	8	0	3195	198	2	1	0	3402	3401
+343	identity logic predicates relations order geometry	6	4	4	2	2	0	8	0	3195	196	4	2	0	3401	3399
+344	sets relations order geometry	4	0	0	0	0	1	0	0	3195	207	0	0	1	3403	3403
+345	identity sets relations order geometry	5	1	1	0	1	1	1	0	3195	205	1	0	1	3403	3402
+346	logic sets relations order geometry	5	0	0	0	0	25	5	0	3195	178	0	0	25	3403	3403
+347	identity logic sets relations order geometry	6	3	3	2	1	35	11	0	3195	159	3	2	34	3401	3400
+348	predicates sets relations order geometry	5	1	1	0	1	1	0	0	3195	206	1	0	1	3403	3402
+349	identity predicates sets relations order geometry	6	2	2	0	2	1	1	0	3195	204	2	0	1	3403	3401
+350	logic predicates sets relations order geometry	6	2	2	1	1	28	15	0	3195	163	2	1	28	3402	3401
+351	identity logic predicates sets relations order geometry	7	6	6	4	2	40	21	0	3195	141	6	4	38	3399	3397
+352	arithmetic order geometry	3	0	0	0	0	0	1	0	3195	207	0	0	0	3403	3403
+353	identity arithmetic order geometry	4	3	3	2	1	12	9	0	3195	184	3	2	12	3401	3400
+354	logic arithmetic order geometry	4	0	0	0	0	0	5	0	3195	203	0	0	0	3403	3403
+355	identity logic arithmetic order geometry	5	9	9	8	1	18	24	0	3195	157	9	8	18	3395	3394
+356	predicates arithmetic order geometry	4	1	1	0	1	0	1	0	3195	206	1	0	0	3403	3402
+357	identity predicates arithmetic order geometry	5	4	4	2	2	12	9	0	3195	183	4	2	12	3401	3399
+358	logic predicates arithmetic order geometry	5	2	2	1	1	0	11	0	3195	195	2	1	0	3402	3401
+359	identity logic predicates arithmetic order geometry	6	11	11	9	2	21	30	0	3195	146	11	9	21	3394	3392
+360	sets arithmetic order geometry	4	0	0	0	0	0	1	0	3195	207	0	0	0	3403	3403
+361	identity sets arithmetic order geometry	5	4	4	3	1	12	12	0	3195	180	4	3	12	3400	3399
+362	logic sets arithmetic order geometry	5	0	0	0	0	1	11	0	3195	196	0	0	1	3403	3403
+363	identity logic sets arithmetic order geometry	6	15	12	11	1	20	37	3	3195	136	12	11	20	3392	3391
+364	predicates sets arithmetic order geometry	5	1	1	0	1	0	1	0	3195	206	1	0	0	3403	3402
+365	identity predicates sets arithmetic order geometry	6	5	5	3	2	12	12	0	3195	179	5	3	12	3400	3398
+366	logic predicates sets arithmetic order geometry	6	2	2	1	1	1	18	0	3195	187	2	1	1	3402	3401
+367	identity logic predicates sets arithmetic order geometry	7	17	14	12	2	25	44	3	3195	122	14	12	24	3391	3389
+368	relations arithmetic order geometry	4	0	0	0	0	7	8	0	3195	193	0	0	7	3403	3403
+369	identity relations arithmetic order geometry	5	3	3	2	1	22	20	0	3195	163	3	2	22	3401	3400
+370	logic relations arithmetic order geometry	5	0	0	0	0	9	15	0	3195	184	0	0	8	3403	3403
+371	identity logic relations arithmetic order geometry	6	13	13	12	1	31	43	0	3195	121	13	12	30	3391	3390
+372	predicates relations arithmetic order geometry	5	1	1	0	1	7	8	0	3195	192	1	0	7	3403	3402
+373	identity predicates relations arithmetic order geometry	6	4	4	2	2	22	20	0	3195	162	4	2	22	3401	3399
+374	logic predicates relations arithmetic order geometry	6	2	2	1	1	10	22	0	3195	174	2	1	9	3402	3401
+375	identity logic predicates relations arithmetic order geometry	7	16	16	14	2	35	50	0	3195	107	16	14	34	3389	3387
+376	sets relations arithmetic order geometry	5	0	0	0	0	8	8	0	3195	192	0	0	8	3403	3403
+377	identity sets relations arithmetic order geometry	6	4	4	3	1	23	23	0	3195	158	4	3	23	3400	3399
+378	logic sets relations arithmetic order geometry	6	0	0	0	0	49	23	0	3195	136	0	0	48	3403	3403
+379	identity logic sets relations arithmetic order geometry	7	20	17	16	1	89	64	3	3195	35	17	16	87	3387	3386
+380	predicates sets relations arithmetic order geometry	6	1	1	0	1	8	8	0	3195	191	1	0	8	3403	3402
+381	identity predicates sets relations arithmetic order geometry	7	5	5	3	2	23	23	0	3195	157	5	3	23	3400	3398
+382	logic predicates sets relations arithmetic order geometry	7	2	2	1	1	55	35	0	3195	116	2	1	54	3402	3401
+383	identity logic predicates sets relations arithmetic order geometry	8	23	20	18	2	102	76	3	3195	7	20	18	99	3385	3383
+384	analysis geometry	2	0	0	0	0	0	0	0	3195	208	0	0	0	3403	3403
+385	identity analysis geometry	3	1	1	0	1	0	0	0	3195	207	1	0	0	3403	3402
+386	logic analysis geometry	3	0	0	0	0	0	1	0	3195	207	0	0	0	3403	3403
+387	identity logic analysis geometry	4	1	1	0	1	0	1	0	3195	206	1	0	0	3403	3402
+388	predicates analysis geometry	3	1	1	0	1	0	0	0	3195	207	1	0	0	3403	3402
+389	identity predicates analysis geometry	4	2	2	0	2	0	0	0	3195	206	2	0	0	3403	3401
+390	logic predicates analysis geometry	4	2	2	1	1	0	7	0	3195	199	2	1	0	3402	3401
+391	identity logic predicates analysis geometry	5	3	3	1	2	0	7	0	3195	198	3	1	0	3402	3400
+392	sets analysis geometry	3	0	0	0	0	0	0	0	3195	208	0	0	0	3403	3403
+393	identity sets analysis geometry	4	1	1	0	1	0	1	0	3195	206	1	0	0	3403	3402
+394	logic sets analysis geometry	4	0	0	0	0	1	3	0	3195	204	0	0	1	3403	3403
+395	identity logic sets analysis geometry	5	2	2	1	1	1	7	0	3195	198	2	1	1	3402	3401
+396	predicates sets analysis geometry	4	1	1	0	1	0	0	0	3195	207	1	0	0	3403	3402
+397	identity predicates sets analysis geometry	5	2	2	0	2	0	1	0	3195	205	2	0	0	3403	3401
+398	logic predicates sets analysis geometry	5	2	2	1	1	1	10	0	3195	195	2	1	1	3402	3401
+399	identity logic predicates sets analysis geometry	6	4	4	2	2	3	14	0	3195	187	4	2	2	3401	3399
+400	relations analysis geometry	3	0	0	0	0	0	0	0	3195	208	0	0	0	3403	3403
+401	identity relations analysis geometry	4	1	1	0	1	0	0	0	3195	207	1	0	0	3403	3402
+402	logic relations analysis geometry	4	0	0	0	0	0	1	0	3195	207	0	0	0	3403	3403
+403	identity logic relations analysis geometry	5	1	1	0	1	0	1	0	3195	206	1	0	0	3403	3402
+404	predicates relations analysis geometry	4	1	1	0	1	0	0	0	3195	207	1	0	0	3403	3402
+405	identity predicates relations analysis geometry	5	2	2	0	2	0	0	0	3195	206	2	0	0	3403	3401
+406	logic predicates relations analysis geometry	5	2	2	1	1	0	8	0	3195	198	2	1	0	3402	3401
+407	identity logic predicates relations analysis geometry	6	4	4	2	2	0	8	0	3195	196	4	2	0	3401	3399
+408	sets relations analysis geometry	4	0	0	0	0	1	0	0	3195	207	0	0	1	3403	3403
+409	identity sets relations analysis geometry	5	1	1	0	1	1	1	0	3195	205	1	0	1	3403	3402
+410	logic sets relations analysis geometry	5	0	0	0	0	25	5	0	3195	178	0	0	25	3403	3403
+411	identity logic sets relations analysis geometry	6	3	3	2	1	35	11	0	3195	159	3	2	34	3401	3400
+412	predicates sets relations analysis geometry	5	1	1	0	1	1	0	0	3195	206	1	0	1	3403	3402
+413	identity predicates sets relations analysis geometry	6	2	2	0	2	1	1	0	3195	204	2	0	1	3403	3401
+414	logic predicates sets relations analysis geometry	6	2	2	1	1	28	15	0	3195	163	2	1	28	3402	3401
+415	identity logic predicates sets relations analysis geometry	7	6	6	4	2	40	21	0	3195	141	6	4	38	3399	3397
+416	arithmetic analysis geometry	3	0	0	0	0	0	0	0	3195	208	0	0	0	3403	3403
+417	identity arithmetic analysis geometry	4	3	3	2	1	12	8	0	3195	185	3	2	12	3401	3400
+418	logic arithmetic analysis geometry	4	0	0	0	0	0	1	0	3195	207	0	0	0	3403	3403
+419	identity logic arithmetic analysis geometry	5	8	8	7	1	18	16	0	3195	166	8	7	18	3396	3395
+420	predicates arithmetic analysis geometry	4	1	1	0	1	0	0	0	3195	207	1	0	0	3403	3402
+421	identity predicates arithmetic analysis geometry	5	4	4	2	2	12	8	0	3195	184	4	2	12	3401	3399
+422	logic predicates arithmetic analysis geometry	5	2	2	1	1	0	7	0	3195	199	2	1	0	3402	3401
+423	identity logic predicates arithmetic analysis geometry	6	10	10	8	2	21	22	0	3195	155	10	8	21	3395	3393
+424	sets arithmetic analysis geometry	4	0	0	0	0	0	0	0	3195	208	0	0	0	3403	3403
+425	identity sets arithmetic analysis geometry	5	3	3	2	1	12	11	0	3195	182	3	2	12	3401	3400
+426	logic sets arithmetic analysis geometry	5	0	0	0	0	1	3	0	3195	204	0	0	1	3403	3403
+427	identity logic sets arithmetic analysis geometry	6	9	9	8	1	20	24	0	3195	155	9	8	20	3395	3394
+428	predicates sets arithmetic analysis geometry	5	1	1	0	1	0	0	0	3195	207	1	0	0	3403	3402
+429	identity predicates sets arithmetic analysis geometry	6	4	4	2	2	12	11	0	3195	181	4	2	12	3401	3399
+430	logic predicates sets arithmetic analysis geometry	6	2	2	1	1	1	10	0	3195	195	2	1	1	3402	3401
+431	identity logic predicates sets arithmetic analysis geometry	7	11	11	9	2	25	31	0	3195	141	11	9	24	3394	3392
+432	relations arithmetic analysis geometry	4	0	0	0	0	0	0	0	3195	208	0	0	0	3403	3403
+433	identity relations arithmetic analysis geometry	5	3	3	2	1	15	12	0	3195	178	3	2	15	3401	3400
+434	logic relations arithmetic analysis geometry	5	0	0	0	0	0	1	0	3195	207	0	0	0	3403	3403
+435	identity logic relations arithmetic analysis geometry	6	14	13	12	1	21	20	1	3195	153	13	12	21	3391	3390
+436	predicates relations arithmetic analysis geometry	5	1	1	0	1	0	0	0	3195	207	1	0	0	3403	3402
+437	identity predicates relations arithmetic analysis geometry	6	4	4	2	2	15	12	0	3195	177	4	2	15	3401	3399
+438	logic predicates relations arithmetic analysis geometry	6	2	2	1	1	0	8	0	3195	198	2	1	0	3402	3401
+439	identity logic predicates relations arithmetic analysis geometry	7	17	16	14	2	24	27	1	3195	140	16	14	24	3389	3387
+440	sets relations arithmetic analysis geometry	5	0	0	0	0	1	0	0	3195	207	0	0	1	3403	3403
+441	identity sets relations arithmetic analysis geometry	6	3	3	2	1	16	15	0	3195	174	3	2	16	3401	3400
+442	logic sets relations arithmetic analysis geometry	6	0	0	0	0	25	5	0	3195	178	0	0	25	3403	3403
+443	identity logic sets relations arithmetic analysis geometry	7	16	15	14	1	63	35	1	3195	94	15	14	62	3389	3388
+444	predicates sets relations arithmetic analysis geometry	6	1	1	0	1	1	0	0	3195	206	1	0	1	3403	3402
+445	identity predicates sets relations arithmetic analysis geometry	7	4	4	2	2	16	15	0	3195	173	4	2	16	3401	3399
+446	logic predicates sets relations arithmetic analysis geometry	7	2	2	1	1	28	15	0	3195	163	2	1	28	3402	3401
+447	identity logic predicates sets relations arithmetic analysis geometry	8	19	18	16	2	72	45	1	3195	72	18	16	70	3387	3385
+448	order analysis geometry	3	0	0	0	0	0	0	0	3195	208	0	0	0	3403	3403
+449	identity order analysis geometry	4	1	1	0	1	0	0	0	3195	207	1	0	0	3403	3402
+450	logic order analysis geometry	4	0	0	0	0	0	1	0	3195	207	0	0	0	3403	3403
+451	identity logic order analysis geometry	5	1	1	0	1	0	1	0	3195	206	1	0	0	3403	3402
+452	predicates order analysis geometry	4	1	1	0	1	0	0	0	3195	207	1	0	0	3403	3402
+453	identity predicates order analysis geometry	5	2	2	0	2	0	0	0	3195	206	2	0	0	3403	3401
+454	logic predicates order analysis geometry	5	2	2	1	1	0	7	0	3195	199	2	1	0	3402	3401
+455	identity logic predicates order analysis geometry	6	3	3	1	2	0	7	0	3195	198	3	1	0	3402	3400
+456	sets order analysis geometry	4	0	0	0	0	0	0	0	3195	208	0	0	0	3403	3403
+457	identity sets order analysis geometry	5	1	1	0	1	0	1	0	3195	206	1	0	0	3403	3402
+458	logic sets order analysis geometry	5	0	0	0	0	1	3	0	3195	204	0	0	1	3403	3403
+459	identity logic sets order analysis geometry	6	2	2	1	1	1	7	0	3195	198	2	1	1	3402	3401
+460	predicates sets order analysis geometry	5	1	1	0	1	0	0	0	3195	207	1	0	0	3403	3402
+461	identity predicates sets order analysis geometry	6	2	2	0	2	0	1	0	3195	205	2	0	0	3403	3401
+462	logic predicates sets order analysis geometry	6	2	2	1	1	1	10	0	3195	195	2	1	1	3402	3401
+463	identity logic predicates sets order analysis geometry	7	4	4	2	2	3	14	0	3195	187	4	2	2	3401	3399
+464	relations order analysis geometry	4	0	0	0	0	0	0	0	3195	208	0	0	0	3403	3403
+465	identity relations order analysis geometry	5	1	1	0	1	0	0	0	3195	207	1	0	0	3403	3402
+466	logic relations order analysis geometry	5	0	0	0	0	0	1	0	3195	207	0	0	0	3403	3403
+467	identity logic relations order analysis geometry	6	1	1	0	1	0	1	0	3195	206	1	0	0	3403	3402
+468	predicates relations order analysis geometry	5	1	1	0	1	0	0	0	3195	207	1	0	0	3403	3402
+469	identity predicates relations order analysis geometry	6	2	2	0	2	0	0	0	3195	206	2	0	0	3403	3401
+470	logic predicates relations order analysis geometry	6	2	2	1	1	0	8	0	3195	198	2	1	0	3402	3401
+471	identity logic predicates relations order analysis geometry	7	4	4	2	2	0	8	0	3195	196	4	2	0	3401	3399
+472	sets relations order analysis geometry	5	0	0	0	0	1	0	0	3195	207	0	0	1	3403	3403
+473	identity sets relations order analysis geometry	6	1	1	0	1	1	1	0	3195	205	1	0	1	3403	3402
+474	logic sets relations order analysis geometry	6	0	0	0	0	25	5	0	3195	178	0	0	25	3403	3403
+475	identity logic sets relations order analysis geometry	7	3	3	2	1	35	11	0	3195	159	3	2	34	3401	3400
+476	predicates sets relations order analysis geometry	6	1	1	0	1	1	0	0	3195	206	1	0	1	3403	3402
+477	identity predicates sets relations order analysis geometry	7	2	2	0	2	1	1	0	3195	204	2	0	1	3403	3401
+478	logic predicates sets relations order analysis geometry	7	2	2	1	1	28	15	0	3195	163	2	1	28	3402	3401
+479	identity logic predicates sets relations order analysis geometry	8	6	6	4	2	40	21	0	3195	141	6	4	38	3399	3397
+480	arithmetic order analysis geometry	4	0	0	0	0	0	1	0	3195	207	0	0	0	3403	3403
+481	identity arithmetic order analysis geometry	5	3	3	2	1	12	9	0	3195	184	3	2	12	3401	3400
+482	logic arithmetic order analysis geometry	5	0	0	0	0	0	7	0	3195	201	0	0	0	3403	3403
+483	identity logic arithmetic order analysis geometry	6	9	9	8	1	18	27	0	3195	154	9	8	18	3395	3394
+484	predicates arithmetic order analysis geometry	5	1	1	0	1	0	1	0	3195	206	1	0	0	3403	3402
+485	identity predicates arithmetic order analysis geometry	6	4	4	2	2	12	9	0	3195	183	4	2	12	3401	3399
+486	logic predicates arithmetic order analysis geometry	6	2	2	1	1	0	13	0	3195	193	2	1	0	3402	3401
+487	identity logic predicates arithmetic order analysis geometry	7	11	11	9	2	21	33	0	3195	143	11	9	21	3394	3392
+488	sets arithmetic order analysis geometry	5	0	0	0	0	0	1	0	3195	207	0	0	0	3403	3403
+489	identity sets arithmetic order analysis geometry	6	4	4	3	1	12	12	0	3195	180	4	3	12	3400	3399
+490	logic sets arithmetic order analysis geometry	6	0	0	0	0	1	13	0	3195	194	0	0	1	3403	3403
+491	identity logic sets arithmetic order analysis geometry	7	15	12	11	1	20	41	3	3195	132	12	11	20	3392	3391
+492	predicates sets arithmetic order analysis geometry	6	1	1	0	1	0	1	0	3195	206	1	0	0	3403	3402
+493	identity predicates sets arithmetic order analysis geometry	7	5	5	3	2	12	12	0	3195	179	5	3	12	3400	3398
+494	logic predicates sets arithmetic order analysis geometry	7	2	2	1	1	1	20	0	3195	185	2	1	1	3402	3401
+495	identity logic predicates sets arithmetic order analysis geometry	8	17	14	12	2	25	48	3	3195	118	14	12	24	3391	3389
+496	relations arithmetic order analysis geometry	5	0	0	0	0	7	8	0	3195	193	0	0	7	3403	3403
+497	identity relations arithmetic order analysis geometry	6	3	3	2	1	22	20	0	3195	163	3	2	22	3401	3400
+498	logic relations arithmetic order analysis geometry	6	0	0	0	0	9	17	0	3195	182	0	0	8	3403	3403
+499	identity logic relations arithmetic order analysis geometry	7	15	14	13	1	31	47	1	3195	115	14	13	30	3390	3389
+500	predicates relations arithmetic order analysis geometry	6	1	1	0	1	7	8	0	3195	192	1	0	7	3403	3402
+501	identity predicates relations arithmetic order analysis geometry	7	4	4	2	2	22	20	0	3195	162	4	2	22	3401	3399
+502	logic predicates relations arithmetic order analysis geometry	7	2	2	1	1	10	24	0	3195	172	2	1	9	3402	3401
+503	identity logic predicates relations arithmetic order analysis geometry	8	18	17	15	2	35	54	1	3195	101	17	15	34	3388	3386
+504	sets relations arithmetic order analysis geometry	6	0	0	0	0	8	8	0	3195	192	0	0	8	3403	3403
+505	identity sets relations arithmetic order analysis geometry	7	4	4	3	1	23	23	0	3195	158	4	3	23	3400	3399
+506	logic sets relations arithmetic order analysis geometry	7	0	0	0	0	49	25	0	3195	134	0	0	48	3403	3403
+507	identity logic sets relations arithmetic order analysis geometry	8	22	18	17	1	89	69	4	3195	28	18	17	87	3386	3385
+508	predicates sets relations arithmetic order analysis geometry	7	1	1	0	1	8	8	0	3195	191	1	0	8	3403	3402
+509	identity predicates sets relations arithmetic order analysis geometry	8	5	5	3	2	23	23	0	3195	157	5	3	23	3400	3398
+510	logic predicates sets relations arithmetic order analysis geometry	8	2	2	1	1	55	37	0	3195	114	2	1	54	3402	3401
+511	identity logic predicates sets relations arithmetic order analysis geometry	9	25	21	19	2	102	81	4	3195	0	21	19	99	3384	3382

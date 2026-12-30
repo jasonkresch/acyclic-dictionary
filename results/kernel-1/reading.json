@@ -1,0 +1,19 @@
+{
+  "denominator_nonstarts": 203538,
+  "derived": {
+    "selected": 19,
+    "touching_any": 183132,
+    "also_other_starts": 183131,
+    "only_selected_starts": 1,
+    "already_no_starts": 31,
+    "other_starts_only": 20375
+  },
+  "self_contained": {
+    "selected": 21,
+    "touching_any": 199342,
+    "also_other_starts": 199334,
+    "only_selected_starts": 8,
+    "already_no_starts": 31,
+    "other_starts_only": 4165
+  }
+}

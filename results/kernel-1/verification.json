@@ -1,0 +1,7 @@
+{
+  "englishDatasetByteIdentical": true,
+  "englishStartsMatched": 3403,
+  "annotationsMatched": 3403,
+  "allSubsetsVerified": 512,
+  "validationScope": "Structural and numerical checks only. Semantic adequacy remains open."
+}

@@ -1,0 +1,56 @@
+[
+  {
+    "id": "identity",
+    "name": "Identity",
+    "operators": "= ≠",
+    "description": "Identity of values of the same sort. Inequality is the complementary comparison."
+  },
+  {
+    "id": "logic",
+    "name": "Logic",
+    "operators": "¬ ∧ ∨ ⇒ ⇔ ∀ ∃ ∃!",
+    "description": "Classical two-valued logic. B is truth, W a nonempty space of admissible valuations. Propositions are truth functions on W. Quantification is over the displayed domain."
+  },
+  {
+    "id": "predicates",
+    "name": "Predication",
+    "operators": "P(x) ⟨x ⊢ P⟩",
+    "description": "A unary predicate maps an object to a truth value. A copular clause has two ordered slots, subject and predicate, and takes the truth value of their application."
+  },
+  {
+    "id": "sets",
+    "name": "Membership and sets",
+    "operators": "∈ ⊆ ∪ ∩ ∖ # {…}",
+    "description": "Extensional sets over a specified universe. Inclusion allows equality. # counts distinct elements. Comprehension filters a given domain."
+  },
+  {
+    "id": "relations",
+    "name": "Relations and tuples",
+    "operators": "⟨x, y⟩ R(x,y) f(x) × R⁺",
+    "description": "Ordered pairs, binary relation graphs, maps and nonempty finite paths. R⁺ is transitive closure. Application uses the displayed argument order."
+  },
+  {
+    "id": "arithmetic",
+    "name": "Arithmetic",
+    "operators": "ℤ ℚ ℝ + − · / ^ |·| ⌊·⌋",
+    "description": "Integer, rational and real scalars with ordinary field arithmetic where defined. Decimals are exact literals. Ordered arithmetic expressions keep operand positions before evaluation."
+  },
+  {
+    "id": "order",
+    "name": "Order",
+    "operators": "< ≤ > ≥",
+    "description": "Usual scalar order or a specified strict linear order. Index domains may be finite or countably infinite."
+  },
+  {
+    "id": "analysis",
+    "name": "Real analysis",
+    "operators": "lim log₁₀ inf sup",
+    "description": "Punctured real limits must exist and be finite. Undefined limits fail the defining test. Base-ten logarithms have positive arguments. Bounds are taken over the stated set."
+  },
+  {
+    "id": "geometry",
+    "name": "Euclidean geometry",
+    "operators": "E E² ⟨·,·⟩ d ∥·∥ ∂",
+    "description": "Euclidean coordinates of a fixed common finite dimension, vectors with inner product, metric, point-to-set distance by infimum, and topological boundary. E² and E³ fix dimension."
+  }
+]

@@ -1,0 +1,11 @@
+mask	modules	module_count	proposed_exact	retained_candidates	derived	primitive	anchored	partial	hold	none	disabled	candidate_concepts	derived_concepts	conditional_concepts	remaining_if_derived_accepted	remaining_if_all_retained_accepted
+0		0	0	0	0	0	0	0	0	3195	208	0	0	0	3403	3403
+1	identity	1	1	1	0	1	0	0	0	3195	207	1	0	0	3403	3402
+3	identity logic	2	1	1	0	1	0	1	0	3195	206	1	0	0	3403	3402
+7	identity logic predicates	3	3	3	1	2	0	7	0	3195	198	3	1	0	3402	3400
+15	identity logic predicates sets	4	3	3	1	2	3	12	0	3195	190	3	1	2	3402	3400
+31	identity logic predicates sets relations	5	5	5	3	2	40	19	0	3195	144	5	3	38	3400	3398
+63	identity logic predicates sets relations arithmetic	6	15	15	13	2	71	39	0	3195	83	15	13	69	3390	3388
+127	identity logic predicates sets relations arithmetic order	7	18	18	16	2	100	65	0	3195	25	18	16	97	3387	3385
+255	identity logic predicates sets relations arithmetic order analysis	8	20	19	17	2	100	69	1	3195	19	19	17	97	3386	3384
+511	identity logic predicates sets relations arithmetic order analysis geometry	9	25	21	19	2	102	81	4	3195	0	21	19	99	3384	3382

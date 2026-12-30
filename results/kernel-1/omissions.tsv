@@ -1,0 +1,10 @@
+omitted	lost_retained_candidates	lost_derived	lost_primitive	lost_anchored	lost_partial	candidate_labels
+identity	19	18	1	47	44	augend_s1 difference_s5 division_s11 fixed_s1 floating-point_representation_system_s1 fourth_s1 function_s1 integral_s1 multiplication_s3 multiplier_s1 parity_s2 point_s1 predicate_s1 rational_number_s1 real_number_s1 reciprocal_s2 right_angle_s1 same_s3 subtrahend_s1
+logic	16	16	0	79	58	augend_s1 contrary_s3 division_s11 fixed_s1 floating-point_representation_system_s1 function_s1 integral_s1 multiplication_s3 multiplier_s1 parity_s2 point_s1 predicate_s1 rational_number_s1 real_number_s1 right_angle_s1 subtrahend_s1
+predicates	3	2	1	13	12	be_s2 contrary_s3 predicate_s1
+sets	4	4	0	67	27	fourth_s1 function_s1 point_s1 real_number_s1
+relations	7	7	0	77	33	augend_s1 fixed_s1 function_s1 integral_s1 multiplier_s1 predicate_s1 subtrahend_s1
+arithmetic	15	15	0	62	60	augend_s1 difference_s5 division_s11 fixed_s1 floating-point_representation_system_s1 fourth_s1 integral_s1 multiplication_s3 multiplier_s1 parity_s2 rational_number_s1 real_number_s1 reciprocal_s2 right_angle_s1 subtrahend_s1
+order	3	3	0	30	36	floating-point_representation_system_s1 fourth_s1 real_number_s1
+analysis	1	1	0	0	5	integral_s1
+geometry	2	2	0	2	12	point_s1 right_angle_s1
