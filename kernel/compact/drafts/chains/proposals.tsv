@@ -1,0 +1,214 @@
+away_s4	from a particular thing, place or position	particular_s4 thing_s8 place_s1 position_s1	Omit usage history.	ready
+include_s1	have as a part	have_s2 part_s1	Keep part relation without locative reading.	ready
+divide_s3	separate into parts	separate_s9 part_s1	Use the general partition sense.	ready
+element_s1	an abstract part of something	abstract_s7 part_s1	Use the general part relation.	ready
+principal_s7	most important	most_s3 important_s1	Express the superlative as an adjective.	ready
+useful_s1	of use for a purpose	use_s3 purpose_s1	Use service in its functional sense.	ready
+public_s3	open to or concerning the people as a whole	open_s19 concern_s6 people_s1 whole_s1	State scope directly.	ready
+common_s2	belonging to or shared by a community as a whole	belong_s1 share_s6 community_s1 whole_s1	Make participation collective.	ready
+separate_s16	independent of one another and not united	independent_s3 not_s1 unite_s1	Retain independence and lack of union.	ready
+characterize_s1	describe the qualities of someone or something	describe_s1 quality_s1	Use distinguishing attributes.	ready
+distinctive_s1	having a feature that distinguishes a person or thing	have_s3 feature_s1 distinguish_s1 person_s1 thing_s8	Name the distinguishing function.	ready
+effort_s1	earnest activity intended to accomplish something	earnest_s4 activity_s1 intend_s1 accomplish_s1	Preserve purpose and exertion.	ready
+common_s4	shared by multiple people or groups	share_s6 multiple_s2 people_s1 group_s1	Use the participants rather than political parties.	ready
+interrelated_s1	each having a relation to the other	have_s2 relation_s1	State reciprocity explicitly.	ready
+unusual_s1	different from what is usual	different_s1 be_s2 usual_s1	Use the ordinary frequency sense.	review
+intense_s1	having a feature to a high degree	have_s3 feature_s1 high_s8 degree_s1	State increased degree directly.	ready
+intensity_s2	a high degree of a quality	high_s8 degree_s1 quality_s1	Avoid recourse to the related adjective.	ready
+mental_state_s1	a mental condition with relatively constant qualities	mental_s2 condition_s1 relatively_s1 constant_s3 quality_s1	Keep stability without the personality sense.	ready
+place_s9	the particular part of space that something occupies	particular_s4 part_s1 space_s1 occupy_s3	Use physical space.	ready
+originate_s1	begin to exist	begin_s7 exist_s1	Use temporal onset.	ready
+generative_s1	having the ability to cause something to exist	have_s2 ability_s1 cause_s6 exist_s1	Direct account of production.	ready
+yield_s5	cause something to happen or exist	cause_s6 happen_s1 exist_s1	State productive causation.	ready
+obscurity_s1	the quality of being hard to understand	quality_s1 be_s2 hard_s1 understand_s1	Use comprehension directly.	ready
+clarity_s1	the quality of being easy to understand	quality_s1 be_s2 easy_s1 understand_s1	Use comprehension directly.	ready
+detail_s1	a fact considered separately from the whole	fact_s1 consider_s2 separately_s1 whole_s2	State isolation once.	ready
+idea_s2	what someone intends to do	someone_s1 intend_s1 do_s4	Use planned action.	ready
+intention_s1	the outcome someone intends to achieve	outcome_s2 someone_s1 intend_s1 achieve_s1	Keep the prospective goal.	ready
+practice_s3	doing what one intends to do	do_s5 intend_s1	Express realization through action.	ready
+practical_s1	concerned with actual use	concern_s6 actual_s1 use_s1	Use the application sense.	ready
+leg_s1	the human limb with a knee and ankle, or strictly the part between them	human_s4 limb_s1 knee_s1 ankle_s1 strictly_s1 part_s1	Preserve both anatomical scopes.	ready
+psychological_feature_s1	a feature of an organism's mental life	feature_s1 organism_s1 mental_s2 life_s1	Remove the unrelated lifelike sense.	ready
+motivation_s1	a mental feature that causes an organism to act toward a goal	mental_s2 feature_s1 cause_s7 organism_s1 act_s6 goal_s1	Express the drive toward a goal.	ready
+emotional_s1	determined by emotion instead of reason	determine_s2 emotion_s1 reason_s3	Use influence rather than calculation.	ready
+fundamental_principle_s1	a principle from which other truths can be derived	principle_s3 other_s1 truth_s1 derive_s1	Use logical derivation.	ready
+know-how_s1	the practical knowledge and skill required to do something	practical_s1 knowledge_s1 skill_s1 require_s1 do_s5	Preserve the practical competence.	ready
+unable_s1	lacking the means, knowledge or skill required to do something	lack_s2 means_s1 knowledge_s1 skill_s1 require_s1 do_s5	State kinds of inability.	ready
+fail_s1	leave something undone	leave_s6 undone_s1	Use the state left behind.	ready
+exclude_s3	not include	not_s1 include_s1	Direct negation of inclusion.	ready
+torso_s1	the body apart from the head, neck and limbs	body_s1 head_s1 neck_s1 limb_s1	Use an exception construction.	ready
+signal_s1	a nonverbal action that encodes a message	nonverbal_s1 action_s1 encode_s1 message_s2	Gestures are included in actions.	ready
+spoken_s1	expressed in speech	express_s4 speech_s2	State the mode of expression.	ready
+express_s11	stated explicitly in words	state_s9 explicitly_s1 word_s1	State overt expression.	ready
+obligation_s1	a social force that compels a person to act in a particular way	social_s2 force_s1 compel_s1 person_s1 act_s6 particular_s4 way_s1	Preserve social compulsion.	ready
+hasty_s2	done quickly and without sufficient deliberation	do_s5 quickly_s1 sufficient_s1 deliberation_s2	Remove the financial reading.	ready
+message_s1	a communication that someone writes, speaks or signals	communication_s2 someone_s1 write_s2 speak_s1 signal_s4	Use communicative writing.	ready
+isthmus_s1	a narrow strip of land joining two larger areas of land, with water on both sides	narrow_s6 strip_s1 land_s4 join_s4 large_s2 area_s1 water_s2 both_s1 side_s1	Use spatial sides.	ready
+west_s4	the direction opposite east	direction_s2 opposite_s5 east_s4	Anchor the direction to its opposite.	ready
+western_s5	lying in or toward the west	lie_s4 west_s4	Use the direction rather than a US region.	ready
+northern_s3	lying in or oriented toward the north	lie_s4 orient_s3 north_s5	Use the direction rather than a US region.	ready
+ancient_s3	belonging to a time long past	belong_to_s1 time_s3 long_s11 past_s4	Keep the general historical sense.	ready
+asia_s1	the largest continent, joined to Europe on the west	large_s2 continent_s1 join_s6 europe_s1 west_s4	Use distinctive geography without population estimates.	ready
+atlantic_ocean_s1	the second largest ocean, separating North and South America from Europe and Africa	second_s13 large_s2 ocean_s1 separate_s3 north_america_s1 south_america_s1 europe_s1 africa_s1	Preserve relative size and both shores.	ready
+north_atlantic_s1	the part of the Atlantic Ocean north of the equator	part_s1 atlantic_ocean_s1 north_s5 equator_s1	Use geographic direction.	ready
+scotland_s1	the country of the United Kingdom north of England on the same island	country_s2 united_kingdom_s1 north_s5 england_s1 same_s3 island_s1	Use England to identify the island.	ready
+great_britain_s2	the island comprising England, Scotland and Wales	island_s1 comprise_s1 england_s1 scotland_s1 wales_s1	Retain constituent countries.	ready
+great_britain_s1	the monarchy comprising England, Scotland, Wales and Northern Ireland	monarchy_s1 comprise_s1 england_s1 scotland_s1 wales_s1 northern_ireland_s1	Distinguish the state from the island.	ready
+north_sea_s1	the sea between the British Isles and Scandinavia forming part of the North Atlantic	sea_s1 british_isles_s1 scandinavia_s1 form_s18 part_s1 north_atlantic_s1	Avoid the statesman sense and omit oil history.	ready
+indonesia_s1	a republic in southeastern Asia comprising an archipelago of more than 13,000 islands	republic_s2 southeastern_s1 asia_s1 comprise_s1 archipelago_s1 more_s3 island_s1	Use geographic direction and island count.	ready
+mean_s1	an average computed by adding a function of each number and dividing by a function of the count	average_s1 compute_s1 add_s6 function_s1 number_s2 divide_s4 count_s1	Replace the variable with its meaning.	ready
+instrument_s6	a device used to produce musical sounds	device_s1 use_s8 produce_s4 musical_s4 sound_s1	Avoid musical notation.	ready
+in_use_s1	unavailable for use by others because someone is using it	unavailable_s1 use_s1 someone_s1 use_s8	Keep the busy sense and omit regional examples.	review
+pore_s1	a tiny hole through which liquid or gas can pass	tiny_s1 hole_s1 liquid_s3 gas_s2 pass_s17	Use a physical opening.	ready
+blood_clotting_s1	the process by which liquid blood becomes a semisolid mass	process_s6 liquid_s5 blood_s1 become_s1 semisolid_s1 mass_s5	Use mass as matter.	ready
+plasma_s1	the watery fluid of blood and lymph in which blood cells are suspended	watery_s3 fluid_s1 blood_s1 lymph_s1 blood_cell_s1 suspend_s2	Keep the suspending fluid distinct from the cells.	ready
+epithelial_cell_s1	one of the closely packed cells forming the epithelium	closely_s1 packed_s2 cell_s2 form_s18 epithelium_s1	Use biological cells rather than a blood preparation.	ready
+bank_account_s1	a fund from which a customer can make withdrawals after entrusting it to a bank	fund_s1 customer_s1 make_s18 withdrawal_s2 entrust_s2 bank_s2	Use financial withdrawals.	ready
+banking_s1	the business of holding money for customers, exchanging money and providing loans and credit	business_s2 hold_s13 money_s1 customer_s1 exchange_s15 provide_s1 loan_s1 credit_s2	Describe banking functions.	review
+tie_s2	a social or business relationship	social_s2 business_s2 relationship_s3	Avoid the specialized contract reading.	ready
+king_s1	a male monarch	male_s4 monarch_s1	Use the noun for a sovereign.	ready
+kingdom_s3	a domain ruled by a monarch	domain_s2 rule_s13 monarch_s1	Keep rule by a monarch.	review
+royal_s3	relating to or characteristic of a monarch	relate_s2 characteristic_s5 monarch_s1	Include all monarchs.	ready
+sovereignty_s2	the authority of a monarch	authority_s1 monarch_s1	Preserve the monarchical sense.	ready
+subject_s14	under another's power or authority	power_s1 authority_s1	Describe subordination directly.	ready
+harsh_s6	disagreeable to a high degree	disagreeable_s1 high_s8 degree_s1	Use intensity rather than aggression.	ready
+supply_s6	give what is needed or desired	give_s4 need_s6 desire_s4	Retain both grounds for supplying.	ready
+power_s10	provide the energy required for something to function	provide_s1 energy_s1 require_s1 function_s9	Use physical energy.	ready
+navigate_s2	plan and direct the path of a vehicle and determine its position	plan_s5 direct_s11 path_s4 vehicle_s1 determine_s1 position_s1	Use the general conveyance category.	ready
+compass_s1	a navigational instrument used to determine direction	navigational_instrument_s1 use_s8 determine_s1 direction_s2	Use deliberate determination.	ready
+orientation_s3	position relative to specific directions	position_s1 relative_s4 specific_s3 direction_s2	Compass bearings are examples of directions.	review
+upright_s3	in a vertical position	vertical_s3 position_s1	State orientation positively.	ready
+upright_s5	vertical in position or posture	vertical_s3 position_s1 posture_s1	Keep the bodily sense.	ready
+secure_s9	unlikely to fail or collapse	unlikely_s1 fail_s4 collapse_s8	Keep reliability and structural stability.	ready
+absolutely_s1	completely and without restriction	completely_s1 restriction_s1	Preserve unqualified degree.	ready
+acquaint_s2	make someone familiar with something	make_s4 someone_s1 familiar_s6	Use the informed sense of familiar.	ready
+governing_s2	responsible for enacting and enforcing rules and laws	responsible_s1 enact_s1 enforce_s1 rule_s1 law_s1	Specify legislative action.	ready
+employer_s1	a person or business that employs workers	person_s1 business_s1 employ_s3 worker_s1	Use the enterprise sense.	ready
+compound_s1	a whole formed by joining multiple parts	whole_s2 form_s17 join_s4 multiple_s2 part_s1	Use joining instead of a labor union.	ready
+effective_s1	producing or capable of producing the intended result	produce_s4 capable_s1 intended_s1 result_s1	Keep the result criterion.	ready
+efficient_s2	capable of accomplishing a purpose	capable_s1 accomplish_s1 purpose_s1	Preserve the efficacy sense.	ready
+competent_s1	having the qualifications or ability required for a task	have_s2 qualification_s1 ability_s1 require_s1 task_s1	Keep competence relative to a task.	ready
+cognitive_content_s1	the whole of what someone has perceived, discovered or learned	whole_s1 someone_s1 perceive_s2 discover_s1 learn_s1	Use learning rather than erudition.	ready
+belief_s1	something held to be true	hold_s14 be_s2 true_s3	State the relation to truth directly.	ready
+criterion_s1	a basis for comparison or judgment	basis_s1 comparison_s1 judgment_s1	Avoid the reference point example.	ready
+central_s2	forming an essential part of something	form_s18 essential_s2 part_s1	Express necessity directly.	ready
+figurative_s1	using figures of speech	use_s8 figure_of_speech_s1	Use the established linguistic expression.	ready
+locate_s2	determine the place or limits of something	determine_s1 place_s1 limit_s1	Keep the surveying sense.	ready
+lie_s4	be in a particular place or position	be_s2 particular_s4 place_s1 position_s1	Use the location sense.	ready
+long_s2	of relatively great or specified duration	relatively_s1 great_s2 specified_s1 duration_s1	Keep duration including neutral measurement.	ready
+control_s12	exercise authority or power over	exercise_s6 authority_s1 power_s1	Distinguish exercising power from practicing a profession.	ready
+conduct_s3	direct or manage an activity	direct_s4 manage_s2 activity_s1	Keep management of a course of action.	ready
+court_s1	an assembly including judges that decides legal matters	assembly_s4 include_s1 judge_s1 decide_s1 legal_s1 matter_s1	Keep adjudication and judges.	review
+legal_s2	relating to the study of law	relate_s2 study_s2 law_s1	Express jurisprudence without extending to legal validity.	ready
+evidence_s1	knowledge on which someone bases a belief or a decision not to believe	knowledge_s1 someone_s1 base_s21 belief_s1 decision_s1 not_s1 believe_s1	Cover both acceptance and disbelief.	ready
+assertion_s1	a statement made emphatically	statement_s1 make_s18 emphatically_s1	Use the manner of stating.	ready
+fact_s2	a statement of verified information	statement_s1 verified_s1 information_s1	Preserve verification.	ready
+hypothesis_s1	a proposal intended to explain certain facts	proposal_s1 intend_s1 explain_s1 certain_s1 fact_s1	Use facts as observations rather than statements.	ready
+wealth_s4	property with monetary value or value in exchange	property_s1 monetary_value_s1 value_s3 exchange_s4	Keep both forms of economic value.	ready
+connectedness_s2	a relation between things or events, as when one causes another	relation_s1 thing_s8 event_s1 cause_s6	Avoid the generosity sense of sharing.	ready
+wrong_s2	harm caused by the violation of a legal right	harm_s2 cause_s6 violation_s2 legal_right_s1	Preserve the legal origin of harm.	ready
+distinction_s2	high status resulting from marked superiority	high_status_s1 result_s5 marked_s1 superiority_s1	Remove monetary indebtedness.	ready
+politics_s1	social relations involving plots to gain authority or power	social_relation_s1 involve_s3 plot_s1 gain_s5 authority_s1 power_s1	Use covert schemes without assuming malign ends.	ready
+governmental_s1	relating to the affairs or structure of government	relate_s2 affairs_s2 structure_s2 government_s3	Use the arrangement of parts.	ready
+mammal_s1	a warm-blooded vertebrate whose females nourish their young with milk	warm-blooded_s1 vertebrate_s1 female_s1 nourish_s1 young_s1 milk_s2	Keep the distinctive feeding trait.	ready
+protein_s1	a nitrogenous organic compound composed of polymers of amino acids	nitrogenous_s1 organic_compound_s1 compose_s1 polymer_s1 amino_acid_s1	Use composition without dietary examples.	ready
+legume_s3	the seedpod of a leguminous plant	seedpod_s1 leguminous_plant_s1	Retain botanical sense.	ready
+invert_s3	turn inside out or upside down	turn_s13 inside_out_s1 upside_down_s1	Use multiword directions instead of bird down.	ready
+berry_s1	a small, pulpy edible fruit used in desserts or preserves	small_s3 pulpy_s1 edible_fruit_s1 use_s8 dessert_s1 preserves_s1	Keep the culinary sense.	review
+make_s6	cause someone to perform a specified action	cause_s6 someone_s1 perform_s1 specified_s1 action_s1	Express causation of an action.	review
+operate_s2	perform as expected when used	perform_s1 expected_s1 use_s8	Use the intended application.	ready
+temporal_s3	relating to time	relate_s2 time_s5	Use time as a continuum.	ready
+short_s6	of relatively small duration	relatively_s1 small_s3 duration_s1	Keep the time sense.	ready
+many_s1	amounting to a large but indefinite number	amount_s6 large_s2 indefinite_s1 number_s1	Omit examples of quantifier syntax.	ready
+collection_s1	things grouped or considered as a whole	thing_s8 group_s4 consider_s6 whole_s2	Express grouping.	ready
+content_s5	the whole of what someone has perceived, discovered or learned	whole_s1 someone_s1 perceive_s2 discover_s1 learn_s1	Use learning rather than erudition.	ready
+idea_s1	the main thing someone is thinking about	main_s3 thing_s8 someone_s1 think_about_s1	State the object of thought.	ready
+state_s9	express in words	express_s4 word_s1	Use expression rather than vocalization.	ready
+design_s9	plan something for a particular purpose, role or effect	plan_s5 particular_s4 purpose_s1 role_s3 effect_s1	Use particular, not explicitly stated.	ready
+modification_s1	the act of making something different	act_s2 make_s4 different_s1	Avoid the clothing example.	ready
+motion_s3	a change of position without a change of location	change_s1 position_s1 location_s1	Preserve motion in place.	review
+constituent_s1	an artifact that forms an individual part of a composite entity	artifact_s1 form_s18 individual_s3 part_s2 composite_s3 entity_s1	Keep artifact and part relation.	ready
+separate_s7	divide something into the parts that form it	divide_s3 part_s1 form_s18	Preserve division into parts.	ready
+break_down_s7	divide a substance into the parts that form it	divide_s3 substance_s1 part_s1 form_s18	Use compositional division.	ready
+ground_s1	the solid part of the earth's surface	solid_s5 part_s1 earth_s1 surface_s2	Use physical solidity.	ready
+rationalize_s3	structure and manage something on rational or scientific principles to achieve desired results	structure_s6 manage_s2 rational_s2 scientific_s2 principle_s3 achieve_s1 desired_s2 result_s1	Use management rather than running on foot.	ready
+ethically_s1	in an ethical manner	ethical_s3 manner_s1	Use the moral sense.	ready
+exact_s3	completely correct in every detail	completely_s1 correct_s9 detail_s1	Express factual precision directly.	ready
+essentially_s1	by the nature of the thing itself	nature_s1 thing_s8	Keep inherent character.	ready
+substitute_s4	put one person or thing in the place of another	put_s2 person_s1 thing_s8 place_s5	Use the role being filled.	ready
+still_s15	without change or interruption in an action or condition	change_s1 interruption_s1 action_s1 condition_s1	Use a condition as a state.	ready
+stand_still_s1	remain in the same place without moving	remain_s2 same_s3 place_s1 move_s8	Preserve lack of movement.	ready
+stationary_s1	remaining in the same position	remain_s2 same_s3 position_s1	Use fixed position.	ready
+circulate_s4	move through a space or system and return to the starting point	move_s6 space_s1 system_s2 return_s14 starting_point_s1	Use the general path rather than electrical circuitry.	ready
+navy_s1	a country's organization of military vessels for warfare at sea	country_s1 organization_s1 military_s3 vessel_s2 warfare_s1 sea_s1	Use craft rather than bodily tubes.	ready
+standing_s4	having a base for support	have_s2 base_s2 support_s7	Use structural base.	ready
+stand_s13	be in an upright position	be_s2 upright_s3 position_s1	State posture instead of having a base.	ready
+demonstrate_s3	show something by providing evidence for it	show_s8 provide_s1 evidence_s1	Use evidence rather than physical posture.	ready
+superficial_s1	concerned only with what is apparent or obvious	concern_s6 only_s3 be_s2 apparent_s2 obvious_s1	Use directly observable features.	ready
+resemblance_s1	similarity in appearance or visible details	similarity_s1 appearance_s1 visible_s1 detail_s1	Preserve outward similarity.	ready
+white_s2	the achromatic color of greatest lightness	achromatic_color_s1 great_s2 lightness_s4	Define by the maximal lightness.	ready
+change_s1	an event in which something passes from one state to another	event_s1 pass_s35 state_s2	Use transition between states.	ready
+completely_s1	to the full extent or degree	full_s7 extent_s1 degree_s1	Use gradation and scope.	ready
+expectation_s1	a belief or mental image of the future	belief_s1 mental_image_s1 future_s1	Use the cognitive picture directly.	ready
+ideal_s1	an idea of something perfect that one hopes to attain	idea_s1 perfect_s3 hope_s7 attain_s1	Use expectation and desire.	ready
+definite_s1	precise and explicit	precise_s1 explicit_s1	Use both criteria.	ready
+intent_s1	an outcome someone intends to achieve	outcome_s2 someone_s1 intend_s1 achieve_s1	Keep goal orientation.	ready
+unintentional_s2	not done on purpose	not_s1 do_s5 purpose_s1	Use purposeful action directly.	ready
+rightness_s2	the quality of conduct that is appropriate	quality_s1 conduct_s1 be_s2 appropriate_s3	Preserve the conduct sense.	ready
+right_s15	socially appropriate or correct	socially_s1 appropriate_s3 correct_s11	Use the social norm.	ready
+orderliness_s2	a condition of regular arrangement	condition_s1 regular_s5 arrangement_s3	Keep regularity.	ready
+frame_of_reference_s1	a system of coordinates used to determine position	system_s2 coordinate_s1 use_s8 determine_s1 position_s1	Use spatial position.	ready
+physical_s6	impelled by physical force	impel_s2 physical_s1 force_s2	Preserve propulsion.	ready
+forceful_s1	showing great force or strength	show_s10 great_s2 force_s3 strength_s3	Keep force and strength.	review
+active_s8	acting or moving energetically	act_s6 move_s6 energetically_s1	Use activity rather than a personality trait.	ready
+even_s6	equal in degree, extent or amount	equal_s5 degree_s1 extent_s1 amount_s3	Retain measurable parity.	ready
+even_s7	level or regular in shape or texture, or at the same height	level_s17 regular_s7 shape_s2 texture_s1 same_s3 height_s4	Keep physical and comparative readings.	review
+rounded_s1	curved and somewhat round in shape	curved_s1 somewhat_s1 round_s22 shape_s1	Use shape directly.	ready
+reverence_s3	an act expressing respect	act_s2 express_s4 respect_s3	Use the esteem sense.	ready
+incline_s5	lower the head or bend the upper body	lower_s2 head_s1 bend_s10 upper_s4 body_s1	Preserve bodily movement.	ready
+flat_s8	having a horizontal surface	have_s2 horizontal_s2 surface_s2	Define by orientation.	ready
+plastic_s1	a synthetic or semisynthetic material that can be molded or extruded	synthetic_s2 semisynthetic_s1 material_s1 mold_s11 extrude_s1	Keep the defining material properties.	ready
+record_s2	a sound recording on a disk with a continuous groove	sound_recording_s1 disk_s2 continuous_s1 groove_s1	Use physical disk and recording.	ready
+story_s1	a message telling the details of an act or series of events	message_s2 tell_s4 detail_s1 act_s2 series_s1 event_s1	Keep the narrative content.	ready
+writer_s1	a person who writes professionally for pay	person_s1 write_s1 professionally_s1 pay_s1	Use literary writing as an occupation.	ready
+doctrine_s1	a belief or system of beliefs that a group accepts as authoritative	belief_s1 system_s2 group_s1 accept_s1 authoritative_s3	Keep group acceptance and authority.	ready
+financial_institution_s1	an institution that collects funds from the public or other institutions and invests them in financial assets	institution_s1 collect_s6 funds_s1 public_s1 other_s1 invest_s1 financial_s1 assets_s1	Use gathering rather than a prayer.	ready
+hostile_s6	of an unsolicited attempt to acquire a company, opposed by its management	unsolicited_s1 attempt_s1 acquire_s1 company_s1 oppose_s1 management_s2	Preserve opposition by management.	review
+watching_s1	the act of observing something with attention	act_s2 observe_s4 attention_s1	Use observation rather than endurance.	ready
+spirit_s4	an incorporeal supernatural being that can become visible or audible to human beings	incorporeal_s1 supernatural_being_s1 become_s1 visible_s1 audible_s2 human_being_s1	Use perceptibility by hearing.	ready
+current_s4	belonging to the present time	belong_to_s1 present_s17 time_s5	Keep temporal use.	ready
+nature_s1	the essential qualities by which something is identified	essential_s2 quality_s1 identify_s1	Use identification rather than sensory detection.	ready
+change_s11	make something different	make_s4 different_s1	Preserve transitive causation.	ready
+combined_s1	joined into a single whole	join_s7 single_s4 whole_s2	Express unity directly.	ready
+manufacture_s3	put together from parts	put_together_s1 part_s1	Keep assembly from components.	ready
+produce_s3	create a product	create_s1 product_s2	Use the artifact sense of product.	ready
+task_s1	work that someone undertakes	work_s1 someone_s1 undertake_s1	Use work as activity.	ready
+abundant_s1	existing in great quantity	exist_s1 great_s2 quantity_s1	Use measurable amount.	ready
+fundamental_s3	forming an essential part	form_s18 essential_s2 part_s1	Use the component sense.	ready
+sense_of_touch_s1	the faculty of perceiving objects or forces through contact with the body	faculty_s1 perceive_s1 object_s1 force_s2 contact_s3 body_s1	Use physical objects and forces.	ready
+coordinate_s1	a number identifying a position relative to an axis	number_s2 identify_s1 position_s1 relative_s4 axis_s1	Use spatial position.	ready
+forcible_s1	impelled by physical force	impel_s2 physical_s1 force_s2	Keep the source of propulsion.	ready
+broken_s11	no longer working	no_longer_s1 working_s5	Keep the inoperative sense.	ready
+change_s3	the action of making something different	action_s1 make_s4 different_s1	Use alteration rather than exchange.	ready
+possibility_s3	a concept not yet verified that would explain certain facts or natural phenomena if true	concept_s1 not_s1 yet_s1 verify_s1 explain_s3 certain_s1 fact_s1 natural_s4 phenomenon_s1 true_s3	Preserve provisional status and explanatory role.	ready
+apart_s4	excluded from consideration	exclude_s3 consideration_s2	Keep the exclusion sense.	ready
+abstract_s5	consider something separately from any particular instance	consider_s2 separately_s1 particular_s4 instance_s1	Keep mental separation.	ready
+register_s8	record in writing	record_s9 writing_s2	Keep the written record sense.	ready
+oath_s2	a solemn commitment to tell the truth	solemn_s2 commitment_s4 tell_s2 truth_s3	Keep the pledge to be truthful.	ready
+undisputed_s1	generally agreed upon	generally_s1 agree_s1	Use general agreement.	ready
+deference_s1	a courteous act or statement expressing respect	courteous_s1 act_s2 statement_s1 express_s4 respect_s3	Use acts rather than legal deeds.	ready
+worst_s5	most lacking in quality, value or condition	most_s3 lacking_s1 quality_s1 value_s2 condition_s1	Retain the superlative without the praise sense.	ready
+year_s3	the period of time a planet takes to make one revolution around the sun	period_of_time_s1 planet_s3 take_s4 make_s18 revolution_s3 sun_s1	Use orbital revolution rather than social change.	ready
+prevail_s1	be greater in number, quantity, power, status or importance	be_s2 great_s2 number_s1 quantity_s1 power_s1 status_s1 importance_s1	Use controlling power rather than exponents.	ready
+irregular_s3	contrary to a rule or accepted practice	contrary_s4 rule_s1 accepted_s1 practice_s1	Use a standard of conduct.	ready
+release_s1	merchandise issued for sale or public showing	merchandise_s1 issue_s12 sale_s2 public_s3 showing_s2	Keep distribution purpose without examples.	ready
+open_s12	have an opening or passage through which something can pass	have_s3 opening_s1 passage_s3 pass_s17	Use a physical passage.	ready
+rule_s13	exercise authority over a nation or other group	exercise_s6 authority_s1 nation_s1 other_s1 group_s1	Use the exercise of power.	ready
+affirmation_s2	the act of asserting or stating something	act_s2 assert_s4 state_s9	Use assertion rather than a reply.	ready
+finger_s1	a digit of the hand, sometimes excluding the thumb	digit_s3 hand_s1 sometimes_s1 exclude_s3 thumb_s1	Use anatomy rather than a delivery route.	ready
+palm_s1	the inner surface of the hand between the wrist and the base of the fingers	inner_s1 surface_s2 hand_s1 wrist_s1 base_s4 finger_s1	Use a physical base.	ready
+jaw_s2	the bones of the skull that frame the mouth and hold the teeth	bone_s1 skull_s1 frame_s12 mouth_s1 hold_s19 tooth_s1	Retain both anatomical relationships.	ready
+sale_s2	the activity of selling	activity_s1 sell_s2	Keep selling as an activity.	ready
+mental_s1	involving the mind	involve_s3 mind_s1	Use the mental domain.	ready
+vague_s3	lacking clarity	lack_s2 clarity_s1	Keep the absence of clarity.	ready
+cause_s1	an event or events that cause something to happen	event_s1 cause_s6 happen_s1	Use the causative verb for the event relation.	review

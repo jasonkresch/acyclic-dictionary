@@ -1,0 +1,310 @@
+sense	draft	depth	reading	inputs
+power_s10	chains/76	22	provide the energy required for something to function	provide_s1 energy_s1 require_s1 function_s9
+happen_s1	idioms/1	1	become real at some point in time	become_s1 real_s4 point_in_time_s1
+grammatic_s1	editing/699	1	of grammar	grammar_s1
+grammatical_s1	editing/700	1	of grammar	grammar_s1
+produce_s4	idioms/16	3	cause something to happen or exist	cause_s6 happen_s1 exist_s1
+alchemistic_s1	editing/722	1	of alchemists	alchemist_s1
+alchemistical_s1	editing/723	1	of alchemists	alchemist_s1
+antigenic_s1	editing/726	1	of antigens	antigen_s1
+appetitive_s1	editing/727	1	of appetite	appetite_s1
+arabic_s2	editing/728	1	of or characteristic of Arabs	characteristic_s5 arab_s1
+artefactual_s1	editing/729	1	of artifacts	artifact_s1
+artifactual_s1	editing/730	1	of artifacts	artifact_s1
+billiard_s1	editing/734	1	of billiards	billiards_s1
+bulgarian_s3	editing/737	1	of or characteristic of Bulgaria or its people	characteristic_s5 bulgaria_s1 people_s1
+capillary_s3	editing/739	1	of hair	hair_s1
+carpal_s2	editing/740	1	of the wrist	wrist_s1
+chaetognathan_s1	editing/745	1	of arrowworms	arrowworm_s1
+chaetognathous_s1	editing/746	1	of arrowworms	arrowworm_s1
+christian_s2	editing/747	1	of or characteristic of Christianity	characteristic_s5 christianity_s1
+clerical_s2	editing/748	1	of the clergy	clergy_s1
+cytoplasmatic_s1	editing/751	1	of cytoplasm	cytoplasm_s1
+cytoplasmic_s1	editing/752	1	of cytoplasm	cytoplasm_s1
+gnostic_s2	editing/763	1	of Gnosticism	gnosticism_s1
+irish_s4	editing/766	1	of or characteristic of Ireland or its people	characteristic_s5 ireland_s2 people_s1
+malian_s2	editing/774	1	of or characteristic of Mali or its people	characteristic_s5 mali_s1 people_s1
+marsupial_s2	editing/777	1	of the marsupials	marsupial_s1
+medullary_s2	editing/779	1	of the medulla oblongata	medulla_oblongata_s1
+norman_s4	editing/785	1	of or characteristic of Normandy	characteristic_s5 normandy_s1
+pan-hellenic_s1	editing/788	1	of all the Greeks	greek_s1
+panhellenic_s1	editing/789	1	of all the Greeks	greek_s1
+penial_s1	editing/793	1	of the penis	penis_s1
+penile_s1	editing/794	1	of the penis	penis_s1
+phenomenal_s1	editing/796	1	of a phenomenon	phenomenon_s1
+pilar_s1	editing/802	1	of a hair	hair_s1
+protozoal_s1	editing/804	1	of the Protozoa	protozoa_s1
+protozoan_s2	editing/805	1	of the Protozoa	protozoa_s1
+protozoic_s1	editing/806	1	of the Protozoa	protozoa_s1
+roman_s4	editing/829	1	of or characteristic of people of Rome	characteristic_s5 people_s1 rome_s1
+great_s2	idioms/5	1	large for its kind	large_s2 kind_s1
+period_s1	idioms/46	2	an interval of time	interval_s1 time_s5
+away_s4	chains/1	3	from a particular thing, place or position	particular_s4 thing_s8 place_s1 position_s1
+high_s8	idioms/25	4	greater than normal in degree or amount	great_s2 normal_s2 degree_s1 amount_s3
+low_s6	idioms/26	4	less than normal in degree or amount	less_s1 normal_s2 degree_s1 amount_s3
+current_s4	chains/179	3	belonging to the present time	belong_to_s1 present_s17 time_s5
+craftiness_s2	editing/905	3	being crafty	be_s2 crafty_s1
+deceit_s1	editing/906	3	being fraudulent	be_s2 fraudulent_s1
+deceitfulness_s1	editing/907	3	being crafty	be_s2 crafty_s1
+duplicability_s1	editing/911	2	being reproducible	be_s2 reproducible_s1
+fraudulence_s2	editing/914	3	being fraudulent	be_s2 fraudulent_s1
+guile_s2	editing/916	3	being crafty	be_s2 crafty_s1
+humanity_s2	editing/917	1	being human	be_s2 human_s1
+humanness_s1	editing/918	1	being human	be_s2 human_s1
+manhood_s2	editing/921	1	being human	be_s2 human_s1
+nature_s1	chains/180	5	the essential qualities by which something is identified	essential_s2 quality_s1 identify_s1
+pastness_s1	editing/927	3	being past	be_s2 past_s4
+reproducibility_s1	editing/932	2	being reproducible	be_s2 reproducible_s1
+statistical_s1	editing/963	1	of statistics	statistics_s1
+pronounced_s1	editing/177	2	easily noticeable	easily_s1 noticeable_s1
+sympathetic_s1	editing/986	1	of the sympathetic nervous system	sympathetic_nervous_system_s1
+condition_s1	idioms/10	1	a state at a particular point in time	state_s2 particular_s4 point_in_time_s1
+event_s1	idioms/11	3	something that happens at a particular place and time	happen_s1 particular_s4 place_s1 time_s5
+change_s1	chains/150	6	an event in which something passes from one state to another	event_s1 pass_s35 state_s2
+include_s1	chains/2	1	have as a part	have_s2 part_s1
+divide_s3	chains/3	1	separate into parts	separate_s9 part_s1
+element_s1	chains/4	1	an abstract part of something	abstract_s7 part_s1
+universalistic_s2	editing/1148	1	of the whole	whole_s2
+vestal_s2	editing/1219	1	of Vesta	vesta_s1
+wide_s1	idioms/39	5	of great or specified width	great_s2 specified_s1 width_s1
+contain_s1	idioms/33	3	have something as a component	have_s2 component_s2
+operate_s2	chains/119	1	perform as expected when used	perform_s1 expected_s1 use_s8
+mental_s1	chains/212	3	involving the mind	involve_s3 mind_s1
+useful_s1	chains/6	2	of use for a purpose	use_s3 purpose_s1
+public_s3	chains/7	2	open to or concerning the people as a whole	open_s19 concern_s6 people_s1 whole_s1
+common_s2	chains/8	2	belonging to or shared by a community as a whole	belong_s1 share_s6 community_s1 whole_s1
+separate_s16	chains/9	1	independent of one another and not united	independent_s3 not_s1 unite_s1
+change_s11	chains/181	8	make something different	make_s4 different_s1
+manufacture_s3	chains/183	1	put together from parts	put_together_s1 part_s1
+task_s1	chains/185	6	work that someone undertakes	work_s1 someone_s1 undertake_s1
+temporal_s3	chains/120	2	relating to time	relate_s2 time_s5
+short_s6	chains/121	4	of relatively small duration	relatively_s1 small_s3 duration_s1
+all_s3	editing/207	14	to the full extent	full_s7 extent_s1
+altogether_s2	editing/208	14	to the full extent	full_s7 extent_s1
+completely_s1	chains/151	14	to the full extent or degree	full_s7 extent_s1 degree_s1
+entirely_s1	editing/210	14	to the full extent	full_s7 extent_s1
+few_s2	idioms/52	1	small but indefinite in number	small_s3 indefinite_s1 number_s1
+characterize_s1	chains/10	5	describe the qualities of someone or something	describe_s1 quality_s1
+affectional_s1	editing/1407	5	with emotion	emotion_s1
+affective_s1	editing/1408	5	with emotion	emotion_s1
+effort_s1	chains/12	9	earnest activity intended to accomplish something	earnest_s4 activity_s1 intend_s1 accomplish_s1
+emotive_s1	editing/1416	5	with emotion	emotion_s1
+heterosporous_s1	editing/1423	1	with heterospory	heterospory_s1
+many_s1	idioms/51	1	large but indefinite in number	large_s2 indefinite_s1 number_s1
+rectilineal_s1	editing/1453	2	with a straight line or lines	straight_line_s1
+rectilinear_s1	editing/1454	2	with a straight line or lines	straight_line_s1
+distinctive_s1	chains/11	9	having a feature that distinguishes a person or thing	have_s3 feature_s1 distinguish_s1 person_s1 thing_s8
+collection_s1	chains/123	4	things grouped or considered as a whole	thing_s8 group_s4 consider_s6 whole_s2
+cognitive_content_s1	chains/91	13	the whole of what someone has perceived, discovered or learned	whole_s1 someone_s1 perceive_s2 discover_s1 learn_s1
+belief_s1	chains/92	3	something held to be true	hold_s14 be_s2 true_s3
+content_s5	chains/124	13	the whole of what someone has perceived, discovered or learned	whole_s1 someone_s1 perceive_s2 discover_s1 learn_s1
+expectation_s1	chains/152	7	a belief or mental image of the future	belief_s1 mental_image_s1 future_s1
+ideal_s1	chains/153	17	an idea of something perfect that one hopes to attain	idea_s1 perfect_s3 hope_s7 attain_s1
+totally_s1	editing/211	14	to the full extent	full_s7 extent_s1
+common_s4	chains/13	16	shared by multiple people or groups	share_s6 multiple_s2 people_s1 group_s1
+interrelated_s1	chains/14	5	each having a relation to the other	have_s2 relation_s1
+intense_s1	chains/16	5	having a feature to a high degree	have_s3 feature_s1 high_s8 degree_s1
+whole_s8	editing/212	14	to the full extent	full_s7 extent_s1
+criterion_s1	chains/93	7	a basis for comparison or judgment	basis_s1 comparison_s1 judgment_s1
+abundant_s1	chains/186	4	existing in great quantity	exist_s1 great_s2 quantity_s1
+right_s15	chains/158	25	socially appropriate or correct	socially_s1 appropriate_s3 correct_s11
+intensity_s2	chains/17	5	a high degree of a quality	high_s8 degree_s1 quality_s1
+old_s2	idioms/45	17	having lived for a long time or attained a specified age	live_s5 long_time_s1 attain_s2 specified_s1 age_s1
+central_s2	chains/94	1	forming an essential part of something	form_s18 essential_s2 part_s1
+fundamental_s3	chains/187	1	forming an essential part	form_s18 essential_s2 part_s1
+figurative_s1	chains/95	1	using figures of speech	use_s8 figure_of_speech_s1
+definite_s1	chains/154	1	precise and explicit	precise_s1 explicit_s1
+mental_state_s1	chains/18	7	a mental condition with relatively constant qualities	mental_s2 condition_s1 relatively_s1 constant_s3 quality_s1
+place_s9	chains/19	7	the particular part of space that something occupies	particular_s4 part_s1 space_s1 occupy_s3
+originate_s1	chains/20	5	begin to exist	begin_s7 exist_s1
+generative_s1	chains/21	3	having the ability to cause something to exist	have_s2 ability_s1 cause_s6 exist_s1
+extent_s2	idioms/37	14	the distance, area, or volume over which something extends	distance_s1 area_s6 volume_s1 extend_s2
+locate_s2	chains/96	4	determine the place or limits of something	determine_s1 place_s1 limit_s1
+lie_s4	chains/97	3	be in a particular place or position	be_s2 particular_s4 place_s1 position_s1
+state_s9	chains/126	9	express in words	express_s4 word_s1
+yield_s5	chains/22	3	cause something to happen or exist	cause_s6 happen_s1 exist_s1
+obscurity_s1	chains/23	5	the quality of being hard to understand	quality_s1 be_s2 hard_s1 understand_s1
+clarity_s1	chains/24	12	the quality of being easy to understand	quality_s1 be_s2 easy_s1 understand_s1
+vague_s3	chains/213	13	lacking clarity	lack_s2 clarity_s1
+sale_s2	chains/211	20	the activity of selling	activity_s1 sell_s2
+long_s2	idioms/43	3	of great or specified duration	great_s2 specified_s1 duration_s1
+long_s3	idioms/38	5	of great or specified length	great_s2 specified_s1 length_s1
+control_s12	chains/99	11	exercise authority or power over	exercise_s6 authority_s1 power_s1
+conduct_s3	chains/100	11	direct or manage an activity	direct_s4 manage_s2 activity_s1
+legal_s2	chains/102	12	relating to the study of law	relate_s2 study_s2 law_s1
+evidence_s1	chains/103	5	knowledge on which someone bases a belief or a decision not to believe	knowledge_s1 someone_s1 base_s21 belief_s1 decision_s1 not_s1 believe_s1
+rightness_s2	chains/157	19	the quality of conduct that is appropriate	quality_s1 conduct_s1 be_s2 appropriate_s3
+orderliness_s2	chains/159	15	a condition of regular arrangement	condition_s1 regular_s5 arrangement_s3
+rule_s13	chains/206	19	exercise authority over a nation or other group	exercise_s6 authority_s1 nation_s1 other_s1 group_s1
+specialistic_s1	editing/2322	27	of or characteristic of specialists	characteristic_s5 specialist_s1
+design_s9	chains/127	15	plan something for a particular purpose, role or effect	plan_s5 particular_s4 purpose_s1 role_s3 effect_s1
+modification_s1	chains/128	8	the act of making something different	act_s2 make_s4 different_s1
+constituent_s1	chains/130	23	an artifact that forms an individual part of a composite entity	artifact_s1 form_s18 individual_s3 part_s2 composite_s3 entity_s1
+detail_s1	chains/25	16	a fact considered separately from the whole	fact_s1 consider_s2 separately_s1 whole_s2
+intent_s1	chains/155	13	an outcome someone intends to achieve	outcome_s2 someone_s1 intend_s1 achieve_s1
+intention_s1	chains/27	13	the outcome someone intends to achieve	outcome_s2 someone_s1 intend_s1 achieve_s1
+idea_s2	chains/26	2	what someone intends to do	someone_s1 intend_s1 do_s4
+practice_s3	chains/28	2	doing what one intends to do	do_s5 intend_s1
+separate_s7	chains/131	2	divide something into the parts that form it	divide_s3 part_s1 form_s18
+break_down_s7	chains/132	8	divide a substance into the parts that form it	divide_s3 substance_s1 part_s1 form_s18
+assertion_s1	chains/104	16	a statement made emphatically	statement_s1 make_s18 emphatically_s1
+fact_s2	chains/105	4	a statement of verified information	statement_s1 verified_s1 information_s1
+leg_s1	chains/30	20	the human limb with a knee and ankle, or strictly the part between them	human_s4 limb_s1 knee_s1 ankle_s1 strictly_s1 part_s1
+buy_s2	editing/130	5	acquire something in exchange for money	acquire_s1 exchange_s4 money_s1
+unintentional_s2	chains/156	2	not done on purpose	not_s1 do_s5 purpose_s1
+corporatist_s2	editing/2725	46	of corporatism	corporatism_s1
+graphic_s4	editing/2727	1	of the graphic arts	graphic_art_s1
+psychological_feature_s1	chains/31	4	a feature of an organism's mental life	feature_s1 organism_s1 mental_s2 life_s1
+motivation_s1	chains/32	10	a mental feature that causes an organism to act toward a goal	mental_s2 feature_s1 cause_s7 organism_s1 act_s6 goal_s1
+emotional_s1	chains/33	37	determined by emotion instead of reason	determine_s2 emotion_s1 reason_s3
+fundamental_principle_s1	chains/34	1	a principle from which other truths can be derived	principle_s3 other_s1 truth_s1 derive_s1
+high_s9	idioms/41	39	having great or specified height or elevation	have_s2 great_s2 specified_s1 height_s1 elevation_s5
+ground_s1	chains/133	27	the solid part of the earth's surface	solid_s5 part_s1 earth_s1 surface_s2
+rationalize_s3	chains/134	13	structure and manage something on rational or scientific principles to achieve desired results	structure_s6 manage_s2 rational_s2 scientific_s2 principle_s3 achieve_s1 desired_s2 result_s1
+ethically_s1	chains/135	3	in an ethical manner	ethical_s3 manner_s1
+know-how_s1	chains/35	10	the practical knowledge and skill required to do something	practical_s1 knowledge_s1 skill_s1 require_s1 do_s5
+fail_s1	chains/37	11	leave something undone	leave_s6 undone_s1
+exclude_s3	chains/38	2	not include	not_s1 include_s1
+sense_of_touch_s1	chains/188	20	the faculty of perceiving objects or forces through contact with the body	faculty_s1 perceive_s1 object_s1 force_s2 contact_s3 body_s1
+signal_s1	chains/40	11	a nonverbal action that encodes a message	nonverbal_s1 action_s1 encode_s1 message_s2
+spoken_s1	chains/41	9	expressed in speech	express_s4 speech_s2
+express_s11	chains/42	10	stated explicitly in words	state_s9 explicitly_s1 word_s1
+hypothesis_s1	chains/106	19	a proposal intended to explain certain facts	proposal_s1 intend_s1 explain_s1 certain_s1 fact_s1
+obligation_s1	chains/43	25	a social force that compels a person to act in a particular way	social_s2 force_s1 compel_s1 person_s1 act_s6 particular_s4 way_s1
+exact_s3	chains/136	39	completely correct in every detail	completely_s1 correct_s9 detail_s1
+go_s30	editing/112	21	be the right size or shape	be_s2 right_s13 size_s1 shape_s1
+demonstrate_s2	editing/186	7	show by evidence that something is valid	show_s7 evidence_s1 be_s2 valid_s1
+shew_s1	editing/187	7	show by evidence that something is valid	show_s7 evidence_s1 be_s2 valid_s1
+show_s6	editing/188	7	show by evidence that something is valid	show_s7 evidence_s1 be_s2 valid_s1
+essentially_s1	chains/137	6	by the nature of the thing itself	nature_s1 thing_s8
+substitute_s4	chains/138	28	put one person or thing in the place of another	put_s2 person_s1 thing_s8 place_s5
+wealth_s4	chains/107	20	property with monetary value or value in exchange	property_s1 monetary_value_s1 value_s3 exchange_s4
+connectedness_s2	chains/108	5	a relation between things or events, as when one causes another	relation_s1 thing_s8 event_s1 cause_s6
+wrong_s2	chains/109	49	harm caused by the violation of a legal right	harm_s2 cause_s6 violation_s2 legal_right_s1
+distinction_s2	chains/110	28	high status resulting from marked superiority	high_status_s1 result_s5 marked_s1 superiority_s1
+affirmation_s2	chains/207	27	the act of asserting or stating something	act_s2 assert_s4 state_s9
+hasty_s2	chains/44	19	done quickly and without sufficient deliberation	do_s5 quickly_s1 sufficient_s1 deliberation_s2
+message_s1	chains/45	41	a communication that someone writes, speaks or signals	communication_s2 someone_s1 write_s2 speak_s1 signal_s4
+coordinate_s1	chains/189	46	a number identifying a position relative to an axis	number_s2 identify_s1 position_s1 relative_s4 axis_s1
+forcible_s1	chains/190	26	impelled by physical force	impel_s2 physical_s1 force_s2
+physical_s6	chains/161	26	impelled by physical force	impel_s2 physical_s1 force_s2
+active_s8	chains/163	31	acting or moving energetically	act_s6 move_s6 energetically_s1
+even_s6	chains/164	5	equal in degree, extent or amount	equal_s5 degree_s1 extent_s1 amount_s3
+parent_s1	editing/509	26	a person who begets, gives birth to, or raises a child	person_s1 beget_s1 give_birth_s1 raise_s10 child_s2
+begetter_s1	editing/67	26	a man who begets a child	man_s1 beget_s1 child_s2
+male_parent_s1	editing/68	26	a man who begets a child	man_s1 beget_s1 child_s2
+prevail_s1	chains/202	25	be greater in number, quantity, power, status or importance	be_s2 great_s2 number_s1 quantity_s1 power_s1 status_s1 importance_s1
+irregular_s3	chains/203	20	contrary to a rule or accepted practice	contrary_s4 rule_s1 accepted_s1 practice_s1
+politics_s1	chains/111	45	social relations involving plots to gain authority or power	social_relation_s1 involve_s3 plot_s1 gain_s5 authority_s1 power_s1
+king_s1	chains/69	62	a male monarch	male_s4 monarch_s1
+royal_s3	chains/71	62	relating to or characteristic of a monarch	relate_s2 characteristic_s5 monarch_s1
+sovereignty_s2	chains/72	62	the authority of a monarch	authority_s1 monarch_s1
+subject_s14	chains/73	11	under another's power or authority	power_s1 authority_s1
+harsh_s6	chains/74	10	disagreeable to a high degree	disagreeable_s1 high_s8 degree_s1
+supply_s6	chains/75	7	give what is needed or desired	give_s4 need_s6 desire_s4
+broken_s11	chains/191	4	no longer working	no_longer_s1 working_s5
+change_s3	chains/192	8	the action of making something different	action_s1 make_s4 different_s1
+still_s15	chains/139	7	without change or interruption in an action or condition	change_s1 interruption_s1 action_s1 condition_s1
+possibility_s3	chains/193	36	a concept not yet verified that would explain certain facts or natural phenomena if true	concept_s1 not_s1 yet_s1 verify_s1 explain_s3 certain_s1 fact_s1 natural_s4 phenomenon_s1 true_s3
+apart_s4	chains/194	20	excluded from consideration	exclude_s3 consideration_s2
+abstract_s5	chains/195	16	consider something separately from any particular instance	consider_s2 separately_s1 particular_s4 instance_s1
+navigate_s2	chains/77	40	plan and direct the path of a vehicle and determine its position	plan_s5 direct_s11 path_s4 vehicle_s1 determine_s1 position_s1
+upright_s3	chains/80	4	in a vertical position	vertical_s3 position_s1
+stand_still_s1	chains/140	10	remain in the same place without moving	remain_s2 same_s3 place_s1 move_s8
+stationary_s1	chains/141	10	remaining in the same position	remain_s2 same_s3 position_s1
+circulate_s4	chains/142	21	move through a space or system and return to the starting point	move_s6 space_s1 system_s2 return_s14 starting_point_s1
+actinometric_s1	editing/4576	17	of actinometry	actinometry_s1
+actinometrical_s1	editing/4577	17	of actinometry	actinometry_s1
+register_s8	chains/196	40	record in writing	record_s9 writing_s2
+absolutely_s1	chains/83	21	completely and without restriction	completely_s1 restriction_s1
+acquaint_s2	chains/84	3	make someone familiar with something	make_s4 someone_s1 familiar_s6
+governing_s2	chains/85	42	responsible for enacting and enforcing rules and laws	responsible_s1 enact_s1 enforce_s1 rule_s1 law_s1
+governmental_s1	chains/112	27	relating to the affairs or structure of government	relate_s2 affairs_s2 structure_s2 government_s3
+employer_s1	chains/86	24	a person or business that employs workers	person_s1 business_s1 employ_s3 worker_s1
+compound_s1	chains/87	16	a whole formed by joining multiple parts	whole_s2 form_s17 join_s4 multiple_s2 part_s1
+standing_s4	chains/144	12	having a base for support	have_s2 base_s2 support_s7
+stand_s13	chains/145	5	be in an upright position	be_s2 upright_s3 position_s1
+demonstrate_s3	chains/146	17	show something by providing evidence for it	show_s8 provide_s1 evidence_s1
+superficial_s1	chains/147	8	concerned only with what is apparent or obvious	concern_s6 only_s3 be_s2 apparent_s2 obvious_s1
+resemblance_s1	chains/148	17	similarity in appearance or visible details	similarity_s1 appearance_s1 visible_s1 detail_s1
+effective_s1	chains/88	15	producing or capable of producing the intended result	produce_s4 capable_s1 intended_s1 result_s1
+efficient_s2	chains/89	9	capable of accomplishing a purpose	capable_s1 accomplish_s1 purpose_s1
+competent_s1	chains/90	17	having the qualifications or ability required for a task	have_s2 qualification_s1 ability_s1 require_s1 task_s1
+rounded_s1	chains/166	22	curved and somewhat round in shape	curved_s1 somewhat_s1 round_s22 shape_s1
+reverence_s3	chains/167	56	an act expressing respect	act_s2 express_s4 respect_s3
+incline_s5	chains/168	7	lower the head or bend the upper body	lower_s2 head_s1 bend_s10 upper_s4 body_s1
+flat_s8	chains/169	4	having a horizontal surface	have_s2 horizontal_s2 surface_s2
+northern_s3	chains/49	4	lying in or oriented toward the north	lie_s4 orient_s3 north_s5
+arctic_s3	editing/5092	48	of the Arctic	arctic_s1
+north-polar_s1	editing/5096	48	of the Arctic	arctic_s1
+oath_s2	chains/197	61	a solemn commitment to tell the truth	solemn_s2 commitment_s4 tell_s2 truth_s3
+isthmus_s1	chains/46	55	a narrow strip of land joining two larger areas of land, with water on both sides	narrow_s6 strip_s1 land_s4 join_s4 large_s2 area_s1 water_s2 both_s1 side_s1
+asia_s1	chains/51	57	the largest continent, joined to Europe on the west	large_s2 continent_s1 join_s6 europe_s1 west_s4
+atlantic_ocean_s1	chains/52	58	the second largest ocean, separating North and South America from Europe and Africa	second_s13 large_s2 ocean_s1 separate_s3 north_america_s1 south_america_s1 europe_s1 africa_s1
+north_atlantic_s1	chains/53	59	the part of the Atlantic Ocean north of the equator	part_s1 atlantic_ocean_s1 north_s5 equator_s1
+america_s1	editing/353	63	the North American republic of 50 states	north_american_s2 republic_s2 state_s1
+the_states_s1	editing/354	63	the North American republic of 50 states	north_american_s2 republic_s2 state_s1
+u.s._s2	editing/355	63	the North American republic of 50 states	north_american_s2 republic_s2 state_s1
+u.s.a._s1	editing/356	63	the North American republic of 50 states	north_american_s2 republic_s2 state_s1
+united_states_of_america_s1	editing/357	63	the North American republic of 50 states	north_american_s2 republic_s2 state_s1
+us_s1	editing/358	63	the North American republic of 50 states	north_american_s2 republic_s2 state_s1
+usa_s1	editing/359	63	the North American republic of 50 states	north_american_s2 republic_s2 state_s1
+western_s5	chains/48	19	lying in or toward the west	lie_s4 west_s4
+ancient_s3	chains/50	11	belonging to a time long past	belong_to_s1 time_s3 long_s11 past_s4
+mean_s1	chains/59	45	an average computed by adding a function of each number and dividing by a function of the count	average_s1 compute_s1 add_s6 function_s1 number_s2 divide_s4 count_s1
+linguistic_communication_s1	editing/394	28	a systematic means of communication through sounds or conventional symbols	systematic_s1 means_s2 communication_s1 sound_s1 conventional_s6 symbol_s1
+instrument_s6	chains/60	28	a device used to produce musical sounds	device_s1 use_s8 produce_s4 musical_s4 sound_s1
+west_s4	chains/47	18	the direction opposite east	direction_s2 opposite_s5 east_s4
+white_s2	chains/149	53	the achromatic color of greatest lightness	achromatic_color_s1 great_s2 lightness_s4
+achromatic_colour_s1	editing/332	52	a color without hue	color_s1 hue_s1
+great_britain_s2	chains/55	59	the island comprising England, Scotland and Wales	island_s1 comprise_s1 england_s1 scotland_s1 wales_s1
+scotland_s1	chains/54	58	the country of the United Kingdom north of England on the same island	country_s2 united_kingdom_s1 north_s5 england_s1 same_s3 island_s1
+plastic_s1	chains/170	62	a synthetic or semisynthetic material that can be molded or extruded	synthetic_s2 semisynthetic_s1 material_s1 mold_s11 extrude_s1
+acetylic_s1	editing/5935	6	of acetic acid	acetic_acid_s1
+record_s2	chains/171	75	a sound recording on a disk with a continuous groove	sound_recording_s1 disk_s2 continuous_s1 groove_s1
+release_s1	chains/204	64	merchandise issued for sale or public showing	merchandise_s1 issue_s12 sale_s2 public_s3 showing_s2
+open_s12	chains/205	30	have an opening or passage through which something can pass	have_s3 opening_s1 passage_s3 pass_s17
+story_s1	chains/172	17	a message telling the details of an act or series of events	message_s2 tell_s4 detail_s1 act_s2 series_s1 event_s1
+pore_s1	chains/62	31	a tiny hole through which liquid or gas can pass	tiny_s1 hole_s1 liquid_s3 gas_s2 pass_s17
+mammal_s1	chains/113	60	a warm-blooded vertebrate whose females nourish their young with milk	warm-blooded_s1 vertebrate_s1 female_s1 nourish_s1 young_s1 milk_s2
+undisputed_s1	chains/198	7	generally agreed upon	generally_s1 agree_s1
+invert_s3	chains/116	55	turn inside out or upside down	turn_s13 inside_out_s1 upside_down_s1
+writer_s1	chains/173	49	a person who writes professionally for pay	person_s1 write_s1 professionally_s1 pay_s1
+doctrine_s1	chains/174	13	a belief or system of beliefs that a group accepts as authoritative	belief_s1 system_s2 group_s1 accept_s1 authoritative_s3
+fatalist_s2	editing/6546	46	of fatalism	fatalism_s2
+fatalistic_s1	editing/6547	46	of fatalism	fatalism_s2
+deference_s1	chains/199	56	a courteous act or statement expressing respect	courteous_s1 act_s2 statement_s1 express_s4 respect_s3
+worst_s5	chains/200	35	most lacking in quality, value or condition	most_s3 lacking_s1 quality_s1 value_s2 condition_s1
+blood-red_s1	editing/380	51	of a color resembling that of blood	color_s1 resemble_s1 blood_s1
+carmine_s3	editing/381	51	of a color resembling that of blood	color_s1 resemble_s1 blood_s1
+cerise_s2	editing/382	51	of a color resembling that of blood	color_s1 resemble_s1 blood_s1
+cherry_s5	editing/383	51	of a color resembling that of blood	color_s1 resemble_s1 blood_s1
+cherry-red_s1	editing/384	51	of a color resembling that of blood	color_s1 resemble_s1 blood_s1
+crimson_s3	editing/385	51	of a color resembling that of blood	color_s1 resemble_s1 blood_s1
+reddish_s1	editing/386	51	of a color resembling that of blood	color_s1 resemble_s1 blood_s1
+ruby_s4	editing/387	51	of a color resembling that of blood	color_s1 resemble_s1 blood_s1
+ruby-red_s1	editing/388	51	of a color resembling that of blood	color_s1 resemble_s1 blood_s1
+ruddy_s2	editing/389	51	of a color resembling that of blood	color_s1 resemble_s1 blood_s1
+scarlet_s2	editing/390	51	of a color resembling that of blood	color_s1 resemble_s1 blood_s1
+year_s3	chains/201	38	the period of time a planet takes to make one revolution around the sun	period_of_time_s1 planet_s3 take_s4 make_s18 revolution_s3 sun_s1
+citric_s1	editing/6707	6	of citric acid	citric_acid_s1
+blessed_virgin_s1	editing/254	78	the mother of Jesus	mother_s1 jesus_s1
+madonna_s1	editing/255	78	the mother of Jesus	mother_s1 jesus_s1
+mary_s1	editing/256	78	the mother of Jesus	mother_s1 jesus_s1
+financial_institution_s1	chains/175	41	an institution that collects funds from the public or other institutions and invests them in financial assets	institution_s1 collect_s6 funds_s1 public_s1 other_s1 invest_s1 financial_s1 assets_s1
+finger_s1	chains/208	65	a digit of the hand, sometimes excluding the thumb	digit_s3 hand_s1 sometimes_s1 exclude_s3 thumb_s1
+palm_s1	chains/209	66	the inner surface of the hand between the wrist and the base of the fingers	inner_s1 surface_s2 hand_s1 wrist_s1 base_s4 finger_s1
+the_virgin_s1	editing/257	78	the mother of Jesus	mother_s1 jesus_s1
+blood_clotting_s1	chains/63	73	the process by which liquid blood becomes a semisolid mass	process_s6 liquid_s5 blood_s1 become_s1 semisolid_s1 mass_s5
+watching_s1	chains/177	27	the act of observing something with attention	act_s2 observe_s4 attention_s1
+spirit_s4	chains/178	24	an incorporeal supernatural being that can become visible or audible to human beings	incorporeal_s1 supernatural_being_s1 become_s1 visible_s1 audible_s2 human_being_s1
+legume_s3	chains/115	91	the seedpod of a leguminous plant	seedpod_s1 leguminous_plant_s1
+protein_s1	chains/114	57	a nitrogenous organic compound composed of polymers of amino acids	nitrogenous_s1 organic_compound_s1 compose_s1 polymer_s1 amino_acid_s1
+plasma_s1	chains/64	14	the watery fluid of blood and lymph in which blood cells are suspended	watery_s3 fluid_s1 blood_s1 lymph_s1 blood_cell_s1 suspend_s2
+bank_account_s1	chains/66	65	a fund from which a customer can make withdrawals after entrusting it to a bank	fund_s1 customer_s1 make_s18 withdrawal_s2 entrust_s2 bank_s2
+tie_s2	chains/68	25	a social or business relationship	social_s2 business_s2 relationship_s3
+north_sea_s1	chains/57	71	the sea between the British Isles and Scandinavia forming part of the North Atlantic	sea_s1 british_isles_s1 scandinavia_s1 form_s18 part_s1 north_atlantic_s1
+indonesia_s1	chains/58	71	a republic in southeastern Asia comprising an archipelago of more than 13,000 islands	republic_s2 southeastern_s1 asia_s1 comprise_s1 archipelago_s1 more_s3 island_s1
+deutschland_s1	editing/40	63	a central European republic reunited in 1990	central_s3 european_s2 republic_s2 reunite_s2
+federal_republic_of_germany_s2	editing/41	63	a central European republic reunited in 1990	central_s3 european_s2 republic_s2 reunite_s2
+frg_s1	editing/42	63	a central European republic reunited in 1990	central_s3 european_s2 republic_s2 reunite_s2

@@ -1,0 +1,101 @@
+sense	affected	direct_users	depth	reading	inputs
+location_s1	197129	242	1	a point or extent in space	space_s1 point_s1
+distance_s1	196467	71	2	the property created by the space between two objects or points	location_s1
+move_s6	195230	998	3	change location; move, travel, or proceed, also metaphorically	interval_s1 distance_s1
+direct_s2	194648	85	4	intend (something) to move towards a certain goal	intend_s1 move_s6 certain_s1 goal_s1
+work_s1	194638	715	5	activity directed toward making or doing something	activity_s1 direct_s2 make_s5 do_s4
+employ_s3	194630	171	6	engage or hire for work	engage_s1 hire_s3 work_s1
+work_s9	194620	24	7	be employed	employ_s3
+put_to_work_s1	194609	1	8	cause to work	cause_s6 work_s9
+use_s8	194608	9754	9	put something to work for a particular purpose	put_to_work_s1 particular_s4 purpose_s1
+exert_s1	194401	114	10	put to use	put_s3 use_s8
+in_effect_s1	194346	17	11	exerting force or influence	exert_s1 force_s1 influence_s1
+carry_out_s1	194329	61	12	put in effect	put_s3 in_effect_s1
+perform_s1	194281	632	13	carry out an action	carry_out_s1 action_s1
+capacity_s1	184439	164	14	capability to perform or produce	capability_s1 perform_s1 produce_s4
+capable_s1	184428	908	15	having the capacity to perform	have_s2 capacity_s1 perform_s1
+possible_s3	182766	187	16	capable of happening or existing	capable_s1 happen_s1 exist_s1
+actual_s1	182562	42	17	presently existing in fact and not merely potential or possible	presently_s2 exist_s1 fact_s1 not_s1 merely_s1 potential_s3 possible_s3
+case_s4	182521	23	18	the actual state of things	actual_s1 state_s2 thing_s1
+likely_s1	182508	82	19	has a good chance of being the case or of coming about	have_s2 good_s5 chance_s1 be_s2 case_s4 come_about_s1
+probable_s2	181745	28	20	likely but not certain to be or become true or real	likely_s1 not_s1 certain_s1 be_s2 become_s1 true_s3 real_s4
+expect_s1	181717	164	21	regard something as probable or likely	regard_as_s1 probable_s2 likely_s1
+require_s2	181691	74	22	request something and expect it to be provided	request_s3 expect_s1 provide_s1
+required_s2	181662	22	23	required by rule	require_s2 rule_s1
+requirement_s1	181617	46	24	required activity	required_s2 activity_s1
+fulfill_s2	181594	10	25	meet the requirements or expectations of	meet_s6 requirement_s1 expectation_s1
+meet_s7	181591	29	26	satisfy or fulfill	satisfy_s3 fulfill_s2
+fulfill_s3	181498	7	27	fill or meet a want or need	fill_s3 meet_s7 want_s3 need_s2
+sufficient_s1	181379	82	28	of a quantity that can fulfill a need or requirement but without being abundant	quantity_s2 fulfill_s3 need_s2 requirement_s2 be_s2 abundant_s1
+adequate_s2	181322	10	29	sufficient for the purpose	sufficient_s1 purpose_s1
+serve_s13	181299	2	30	be sufficient; be adequate, either in quality or quantity	be_s2 sufficient_s1 adequate_s2 quality_s1 quantity_s2
+serve_s2	181168	957	31	serve a purpose, role, or function	serve_s13 purpose_s2 role_s3 function_s2
+beginning_s6	180893	4	32	serving to begin	serve_s2 begin_s2
+first_s8	180891	29	33	indicating the beginning unit in a series	indicate_s1 beginning_s6 unit_s1 series_s1
+origin_s3	180887	102	34	an event that is a beginning; a first part or stage of subsequent events	event_s1 be_s2 beginning_s1 first_s8 part_s1 stage_s7 subsequent_s1
+cause_s1	180864	248	35	events that provide the generative force that is the origin of something	event_s1 provide_s1 generative_s1 force_s1 be_s2 origin_s3
+causal_s1	180730	15	36	involving or constituting a cause; causing	involve_s1 constitute_s1 cause_s1 cause_s6
+causally_s1	180721	3	37	in a causal fashion	causal_s1 fashion_s1
+related_s1	180719	308	38	being connected either logically or causally or by shared characteristics	connect_s1 logically_s1 causally_s1 shared_s1 characteristic_s1
+relative_s4	180668	81	39	properly related in size or degree or other measurable characteristics; usually followed by `to'	properly_s1 related_s1 size_s1 degree_s1 other_s1 measurable_s1 characteristic_s1 usually_s1 follow_s1
+passage_s9	178113	58	40	the motion of one object relative to another	motion_s2 object_s1 relative_s4
+open_s17	178096	70	41	affording free passage or access	afford_s4 free_s13 passage_s9 access_s1
+gap_s2	178038	28	42	an open or empty space in or between things	open_s17 empty_s7 space_s2 thing_s8
+distance_s3	178033	246	43	size of the gap between two places	size_s1 gap_s2 place_s1
+interval_s3	177905	21	44	the distance between things	distance_s3 thing_s8
+space_s10	177900	12	45	place at intervals	place_s17 interval_s3
+spatially_s1	177885	27	46	with regard to space	space_s10
+point_s2	177324	297	47	the precise location of something; a spatially limited location	precise_s1 location_s1 spatially_s1 limited_s3
+direction_s1	177123	484	48	a line leading to a place or point	line_s11 lead_s18 place_s1 point_s2
+indicate_s2	174787	41	49	indicate a place, direction, person, or thing; either spatially or figuratively	indicate_s1 place_s1 direction_s1 person_s1 thing_s8 spatially_s1 figuratively_s1
+situate_s1	174428	165	50	determine or indicate the place, site, or limits of, as if by an instrument or by a survey	determine_s1 indicate_s2 place_s1 site_s1 limit_s1 instrument_s2 survey_s1
+outermost_s1	174358	26	51	situated at the farthest possible point from a center	situate_s1 farthest_s1 possible_s3 point_s2 center_s1
+extremity_s4	174357	14	52	the outermost or farthest region or point	outermost_s1 farthest_s1 region_s1 point_s2
+end_s1	174351	594	53	either extremity of something that has length	extremity_s4 have_s2 length_s1
+end_s15	173881	124	54	have an end, in a temporal, spatial, or quantitative sense; either spatial or metaphorical	have_s2 end_s1 temporal_s3 spatial_s1 quantitative_s1 sense_s1 metaphorical_s1
+result_s5	172595	904	55	end in a specified way or state	end_s15 specified_s1 way_s1 state_s2
+experience_s1	169377	214	56	the accumulation of knowledge or skill that results from direct participation in events or activities	accumulation_s1 knowledge_s1 skill_s1 result_s5 direct_s15 participation_s1 event_s1 activity_s1
+information_s2	169121	93	57	knowledge acquired through study or experience or instruction	knowledge_s1 acquire_s6 study_s2 experience_s1 instruction_s2
+consideration_s2	169052	38	58	information that should be kept in mind when making a decision	information_s2 keep_s4 mind_s5 make_s18 decision_s2
+theoretical_s1	169017	25	59	concerned primarily with theories or hypotheses rather than practical considerations	concern_s6 primarily_s1 theory_s1 hypothesis_s1 rather_s1 practical_s1 consideration_s2
+distribution_s1	169008	155	60	(statistics) an arrangement of values of a variable showing their observed or theoretical frequency of occurrence	statistics_s1 arrangement_s3 value_s1 variable_s2 show_s8 observe_s1 theoretical_s1 frequency_s2 occurrence_s2
+economy_s1	168973	59	61	the system of production and distribution and consumption	system_s2 production_s7 distribution_s1 consumption_s3
+economic_s1	168966	131	62	of or relating to an economy, the system of production and management of material wealth	relate_s2 economy_s1 system_s1 production_s7 management_s1 material_s6 wealth_s4
+society_s1	168959	182	63	an extended social group having a distinctive cultural and economic organization	extended_s1 social_group_s1 have_s2 distinctive_s1 cultural_s2 economic_s1 organization_s1
+position_s5	156660	79	64	the relative position or standing of things or especially persons in a society	relative_s3 position_s1 standing_s1 thing_s8 especially_s2 person_s1 society_s1
+rank_s4	156547	68	65	position in a social hierarchy	position_s5 social_s3 hierarchy_s1
+common_s3	156529	51	67	having no special distinction or quality; widely known or commonly encountered; average or ordinary or usual	have_s2 special_s4 distinction_s1 quality_s1 widely_s1 known_s1 commonly_s1 encounter_s6 average_s8 ordinary_s7 usual_s1
+exceptional_s2	156449	24	68	surpassing what is common or usual or expected	surpass_s1 be_s2 common_s3 usual_s1 expected_s1
+ordinary_s6	154933	121	69	not exceptional in any way especially in quality or ability or size or degree	not_s1 exceptional_s2 way_s1 especially_s1 quality_s2 ability_s1 size_s1 degree_s1
+out-of-the-way_s1	154611	8	70	out of the ordinary	out_s15 ordinary_s6
+aside_s4	154567	3	71	out of the way (especially away from one's thoughts)	out-of-the-way_s1 away_s5 thought_s1
+change_s14	154564	71	72	lay aside, abandon, or leave for another	lay_s3 aside_s4 abandon_s3 leave_s4
+movement_s2	154447	150	73	the act of changing location from one place to another	act_s1 change_s14 location_s1 place_s1
+change_of_location_s1	153020	4	74	a movement through space that changes the location of something	movement_s2 space_s1 change_s1 location_s1
+motion_s3	152879	143	75	a change of position that does not entail a change of location	change_s4 position_s4 do_s4 not_s1 entail_s3 change_of_location_s1
+pull_s11	152753	11	76	apply force so as to cause motion towards the source of the motion	apply_s6 force_s1 so_s2 cause_s6 motion_s2 source_s1 motion_s3
+pull_s8	151872	200	77	cause to move by pulling	cause_s6 move_s7 pull_s11
+separate_s4	151812	98	78	force, take, or pull apart	force_s11 take_s6 pull_s8 apart_s8
+disconnect_s3	150525	7	79	separate things that are connected	separate_s4 thing_s8 connect_s1
+separation_s9	150522	31	80	the act of dividing or disconnecting	act_s1 divide_s3 disconnect_s3
+isolated_s3	140497	20	81	marked by separation of or from usually contiguous elements	mark_s18 separation_s9 usually_s1 contiguous_s3 element_s2
+point_s4	140488	21	82	an isolated fact that is considered separately from the whole	isolated_s3 fact_s1 consider_s1 separately_s1 whole_s2
+respect_s1	140423	118	83	(usually preceded by `in') a detail or point	usually_s1 precede_s1 detail_s1 point_s4
+highly_s1	139493	397	84	to a high degree or extent; favorably or with much respect	high_s8 degree_s1 extent_s1 favorably_s1 respect_s1
+extraordinary_s1	138016	16	85	beyond what is ordinary or usual; highly unusual or exceptional or remarkable	be_s2 ordinary_s6 usual_s1 highly_s1 unusual_s3 exceptional_s1 remarkable_s1
+greatly_s1	137995	77	86	to an extraordinary extent or degree	extraordinary_s1 extent_s1 degree_s1
+delighted_s1	137947	4	87	greatly pleased	greatly_s1 pleased_s1
+admiration_s1	137933	29	88	a feeling of delighted approval and liking	feeling_s1 delighted_s1 approval_s2 liking_s1
+esteem_s3	130139	12	89	an attitude of admiration or esteem	attitude_s1 admiration_s1 esteem_s1
+regard_s6	130044	7	90	a feeling of friendship and esteem	feeling_s1 friendship_s1 esteem_s3
+love_s1	130043	119	91	a strong positive emotion of regard and affection	strong_s1 positive_s3 emotion_s1 regard_s6 affection_s1
+warmth_s5	129954	22	92	a quality proceeding from feelings of affection or love	quality_s1 proceed_s3 feeling_s1 affection_s1 love_s1
+warm_s6	129911	6	93	having or displaying warmth or affection	have_s2 display_s7 warmth_s5 affection_s1
+familiarity_s3	129907	3	94	close or warm friendship	close_s21 warm_s6 friendship_s1
+intimate_s4	129906	9	95	marked by close acquaintance, association, or familiarity	mark_s18 close_s22 acquaintance_s2 association_s2 familiarity_s3
+intimately_s2	129900	10	96	with great or especially intimate knowledge	great_s2 especially_s2 intimate_s4 knowledge_s1
+well-known_s2	129887	2	97	frequently experienced; known closely or intimately	frequently_s1 experience_s4 know_s5 closely_s1 intimately_s2
+familiar_s4	129822	28	98	well known or easily recognized	well-known_s2 easily_s1 recognize_s3
+familiarity_s2	129704	3	99	usualness by virtue of being familiar or well known	usualness_s1 be_s2 familiar_s4 well-known_s1
+technical_s3	129698	54	101	of or relating to technique or proficiency in a practical skill	relate_s2 technique_s2 proficiency_s2 practical_s1 skill_s1
+notation_s1	129675	38	102	a technical system of symbols used to represent special things	technical_s3 system_s1 symbol_s1 use_s8 represent_s1 special_s4 thing_s8

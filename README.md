@@ -6,9 +6,17 @@
 
 A research project proposed by Jason K. Resch. The initial aim is an ordered dictionary of 20,000 common English headwords, with each occurrence linked to its intended meaning. The project will also ask what an unfamiliar reader can infer from relationships among words alone.
 
+## Starting senses and cumulative coverage · Study VI
+
+**[Interactive coverage table](https://github.com/jasonkresch/acyclic-dictionary/raw/refs/heads/mathematical-kernel/dictionary/Acyclic-Dictionary-Coverage.html)** · **[Complete offline dictionary](https://github.com/jasonkresch/acyclic-dictionary/raw/refs/heads/mathematical-kernel/dictionary/Acyclic-Dictionary-Compact.html)** · [Findings and tables](results/kernel-6/) · [Rebuild and test](kernel/compact/)
+
+Open either file in a recent browser. Coverage ranks starting senses by distinct downstream reach and reports what can be derived using each prefix. Select a percentage to jump to the first matching rank. Compare five reading orders and download their tables. The full reader also includes original glosses, new readings, individual edit trials, dependency paths and remaining loops.
+
+The most compact trial reduces 2,920 English starts to 2,434. The first 562 cover half the 206,941 senses. The first 989 cover 90% when supplied entries count as known, or 1,004 for derived definitions alone. The Balanced order keeps 2,528 starts and reduces average depth from 222.58 to 64.51. These are experimental graph results. The definitions still require semantic review.
+
 ## Grammar, particle equations and two observers
 
-**[Download the latest single-file dictionary](https://github.com/jasonkresch/acyclic-dictionary/raw/refs/heads/mathematical-kernel/dictionary/Acyclic-Dictionary-Structure.html)** · [What did Grammar hide?](results/kernel-5/) · [Form directory](results/kernel-5/grammar-forms.tsv) · [Rebuild and test](kernel/grammar/)
+**[Download the Structure edition](https://github.com/jasonkresch/acyclic-dictionary/raw/refs/heads/mathematical-kernel/dictionary/Acyclic-Dictionary-Structure.html)** · [What did Grammar hide?](results/kernel-5/) · [Form directory](results/kernel-5/grammar-forms.tsv) · [Rebuild and test](kernel/grammar/)
 
 The new reader opens on the electron. Choose **Ψ Particles** to compare the field equations and move one observer relative to another. Choose **¶ Grammar** to inspect all 2,507 forms, search the actual uses of *without*, or review the 31 entries whose entire gloss received that tag. Both additions are inspection tools. All previous study data remain intact.
 

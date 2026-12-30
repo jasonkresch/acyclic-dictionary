@@ -1,0 +1,214 @@
+away4|from a particular thing, place or position|particular4 thing8 place1 position1|Omit usage history.
+include1|have as a part|have2 part1|Keep part relation without locative reading.
+divide3|separate into parts|separate9 part1|Use the general partition sense.
+element1|an abstract part of something|abstract7 part1|Use the general part relation.
+principal7|most important|most3 important1|Express the superlative as an adjective.
+useful1|of use for a purpose|use3 purpose1|Use service in its functional sense.
+public3|open to or concerning the people as a whole|open19 concern6 people1 whole1|State scope directly.
+common2|belonging to or shared by a community as a whole|belong1 share6 community1 whole1|Make participation collective.
+separate16|independent of one another and not united|independent3 not1 unite1|Retain independence and lack of union.
+characterize1|describe the qualities of someone or something|describe1 quality1|Use distinguishing attributes.
+distinctive1|having a feature that distinguishes a person or thing|have3 feature1 distinguish1 person1 thing8|Name the distinguishing function.
+effort1|earnest activity intended to accomplish something|earnest4 activity1 intend1 accomplish1|Preserve purpose and exertion.
+common4|shared by multiple people or groups|share6 multiple2 people1 group1|Use the participants rather than political parties.
+interrelated1|each having a relation to the other|have2 relation1|State reciprocity explicitly.
+unusual1|different from what is usual|different1 be2 usual1|Use the ordinary frequency sense.|review
+intense1|having a feature to a high degree|have3 feature1 high8 degree1|State increased degree directly.
+intensity2|a high degree of a quality|high8 degree1 quality1|Avoid recourse to the related adjective.
+mental_state1|a mental condition with relatively constant qualities|mental2 condition1 relatively1 constant3 quality1|Keep stability without the personality sense.
+place9|the particular part of space that something occupies|particular4 part1 space1 occupy3|Use physical space.
+originate1|begin to exist|begin7 exist1|Use temporal onset.
+generative1|having the ability to cause something to exist|have2 ability1 cause6 exist1|Direct account of production.
+yield5|cause something to happen or exist|cause6 happen1 exist1|State productive causation.
+obscurity1|the quality of being hard to understand|quality1 be2 hard1 understand1|Use comprehension directly.
+clarity1|the quality of being easy to understand|quality1 be2 easy1 understand1|Use comprehension directly.
+detail1|a fact considered separately from the whole|fact1 consider2 separately1 whole2|State isolation once.
+idea2|what someone intends to do|someone1 intend1 do4|Use planned action.
+intention1|the outcome someone intends to achieve|outcome2 someone1 intend1 achieve1|Keep the prospective goal.
+practice3|doing what one intends to do|do5 intend1|Express realization through action.
+practical1|concerned with actual use|concern6 actual1 use1|Use the application sense.
+leg1|the human limb with a knee and ankle, or strictly the part between them|human4 limb1 knee1 ankle1 strictly1 part1|Preserve both anatomical scopes.
+psychological_feature1|a feature of an organism's mental life|feature1 organism1 mental2 life1|Remove the unrelated lifelike sense.
+motivation1|a mental feature that causes an organism to act toward a goal|mental2 feature1 cause7 organism1 act6 goal1|Express the drive toward a goal.
+emotional1|determined by emotion instead of reason|determine2 emotion1 reason3|Use influence rather than calculation.
+fundamental_principle1|a principle from which other truths can be derived|principle3 other1 truth1 derive1|Use logical derivation.
+know-how1|the practical knowledge and skill required to do something|practical1 knowledge1 skill1 require1 do5|Preserve the practical competence.
+unable1|lacking the means, knowledge or skill required to do something|lack2 means1 knowledge1 skill1 require1 do5|State kinds of inability.
+fail1|leave something undone|leave6 undone1|Use the state left behind.
+exclude3|not include|not1 include1|Direct negation of inclusion.
+torso1|the body apart from the head, neck and limbs|body1 head1 neck1 limb1|Use an exception construction.
+signal1|a nonverbal action that encodes a message|nonverbal1 action1 encode1 message2|Gestures are included in actions.
+spoken1|expressed in speech|express4 speech2|State the mode of expression.
+express11|stated explicitly in words|state9 explicitly1 word1|State overt expression.
+obligation1|a social force that compels a person to act in a particular way|social2 force1 compel1 person1 act6 particular4 way1|Preserve social compulsion.
+hasty2|done quickly and without sufficient deliberation|do5 quickly1 sufficient1 deliberation2|Remove the financial reading.
+message1|a communication that someone writes, speaks or signals|communication2 someone1 write2 speak1 signal4|Use communicative writing.
+isthmus1|a narrow strip of land joining two larger areas of land, with water on both sides|narrow6 strip1 land4 join4 large2 area1 water2 both1 side1|Use spatial sides.
+west4|the direction opposite east|direction2 opposite5 east4|Anchor the direction to its opposite.
+western5|lying in or toward the west|lie4 west4|Use the direction rather than a US region.
+northern3|lying in or oriented toward the north|lie4 orient3 north5|Use the direction rather than a US region.
+ancient3|belonging to a time long past|belong_to1 time3 long11 past4|Keep the general historical sense.
+asia1|the largest continent, joined to Europe on the west|large2 continent1 join6 europe1 west4|Use distinctive geography without population estimates.
+atlantic_ocean1|the second largest ocean, separating North and South America from Europe and Africa|second13 large2 ocean1 separate3 north_america1 south_america1 europe1 africa1|Preserve relative size and both shores.
+north_atlantic1|the part of the Atlantic Ocean north of the equator|part1 atlantic_ocean1 north5 equator1|Use geographic direction.
+scotland1|the country of the United Kingdom north of England on the same island|country2 united_kingdom1 north5 england1 same3 island1|Use England to identify the island.
+great_britain2|the island comprising England, Scotland and Wales|island1 comprise1 england1 scotland1 wales1|Retain constituent countries.
+great_britain1|the monarchy comprising England, Scotland, Wales and Northern Ireland|monarchy1 comprise1 england1 scotland1 wales1 northern_ireland1|Distinguish the state from the island.
+north_sea1|the sea between the British Isles and Scandinavia forming part of the North Atlantic|sea1 british_isles1 scandinavia1 form18 part1 north_atlantic1|Avoid the statesman sense and omit oil history.
+indonesia1|a republic in southeastern Asia comprising an archipelago of more than 13,000 islands|republic2 southeastern1 asia1 comprise1 archipelago1 more3 island1|Use geographic direction and island count.
+mean1|an average computed by adding a function of each number and dividing by a function of the count|average1 compute1 add6 function1 number2 divide4 count1|Replace the variable with its meaning.
+instrument6|a device used to produce musical sounds|device1 use8 produce4 musical4 sound1|Avoid musical notation.
+in_use1|unavailable for use by others because someone is using it|unavailable1 use1 someone1 use8|Keep the busy sense and omit regional examples.|review
+pore1|a tiny hole through which liquid or gas can pass|tiny1 hole1 liquid3 gas2 pass17|Use a physical opening.
+blood_clotting1|the process by which liquid blood becomes a semisolid mass|process6 liquid5 blood1 become1 semisolid1 mass5|Use mass as matter.
+plasma1|the watery fluid of blood and lymph in which blood cells are suspended|watery3 fluid1 blood1 lymph1 blood_cell1 suspend2|Keep the suspending fluid distinct from the cells.
+epithelial_cell1|one of the closely packed cells forming the epithelium|closely1 packed2 cell2 form18 epithelium1|Use biological cells rather than a blood preparation.
+bank_account1|a fund from which a customer can make withdrawals after entrusting it to a bank|fund1 customer1 make18 withdrawal2 entrust2 bank2|Use financial withdrawals.
+banking1|the business of holding money for customers, exchanging money and providing loans and credit|business2 hold13 money1 customer1 exchange15 provide1 loan1 credit2|Describe banking functions.|review
+tie2|a social or business relationship|social2 business2 relationship3|Avoid the specialized contract reading.
+king1|a male monarch|male4 monarch1|Use the noun for a sovereign.
+kingdom3|a domain ruled by a monarch|domain2 rule13 monarch1|Keep rule by a monarch.|review
+royal3|relating to or characteristic of a monarch|relate2 characteristic5 monarch1|Include all monarchs.
+sovereignty2|the authority of a monarch|authority1 monarch1|Preserve the monarchical sense.
+subject14|under another's power or authority|power1 authority1|Describe subordination directly.
+harsh6|disagreeable to a high degree|disagreeable1 high8 degree1|Use intensity rather than aggression.
+supply6|give what is needed or desired|give4 need6 desire4|Retain both grounds for supplying.
+power10|provide the energy required for something to function|provide1 energy1 require1 function9|Use physical energy.
+navigate2|plan and direct the path of a vehicle and determine its position|plan5 direct11 path4 vehicle1 determine1 position1|Use the general conveyance category.
+compass1|a navigational instrument used to determine direction|navigational_instrument1 use8 determine1 direction2|Use deliberate determination.
+orientation3|position relative to specific directions|position1 relative4 specific3 direction2|Compass bearings are examples of directions.|review
+upright3|in a vertical position|vertical3 position1|State orientation positively.
+upright5|vertical in position or posture|vertical3 position1 posture1|Keep the bodily sense.
+secure9|unlikely to fail or collapse|unlikely1 fail4 collapse8|Keep reliability and structural stability.
+absolutely1|completely and without restriction|completely1 restriction1|Preserve unqualified degree.
+acquaint2|make someone familiar with something|make4 someone1 familiar6|Use the informed sense of familiar.
+governing2|responsible for enacting and enforcing rules and laws|responsible1 enact1 enforce1 rule1 law1|Specify legislative action.
+employer1|a person or business that employs workers|person1 business1 employ3 worker1|Use the enterprise sense.
+compound1|a whole formed by joining multiple parts|whole2 form17 join4 multiple2 part1|Use joining instead of a labor union.
+effective1|producing or capable of producing the intended result|produce4 capable1 intended1 result1|Keep the result criterion.
+efficient2|capable of accomplishing a purpose|capable1 accomplish1 purpose1|Preserve the efficacy sense.
+competent1|having the qualifications or ability required for a task|have2 qualification1 ability1 require1 task1|Keep competence relative to a task.
+cognitive_content1|the whole of what someone has perceived, discovered or learned|whole1 someone1 perceive2 discover1 learn1|Use learning rather than erudition.
+belief1|something held to be true|hold14 be2 true3|State the relation to truth directly.
+criterion1|a basis for comparison or judgment|basis1 comparison1 judgment1|Avoid the reference point example.
+central2|forming an essential part of something|form18 essential2 part1|Express necessity directly.
+figurative1|using figures of speech|use8 figure_of_speech1|Use the established linguistic expression.
+locate2|determine the place or limits of something|determine1 place1 limit1|Keep the surveying sense.
+lie4|be in a particular place or position|be2 particular4 place1 position1|Use the location sense.
+long2|of relatively great or specified duration|relatively1 great2 specified1 duration1|Keep duration including neutral measurement.
+control12|exercise authority or power over|exercise6 authority1 power1|Distinguish exercising power from practicing a profession.
+conduct3|direct or manage an activity|direct4 manage2 activity1|Keep management of a course of action.
+court1|an assembly including judges that decides legal matters|assembly4 include1 judge1 decide1 legal1 matter1|Keep adjudication and judges.|review
+legal2|relating to the study of law|relate2 study2 law1|Express jurisprudence without extending to legal validity.
+evidence1|knowledge on which someone bases a belief or a decision not to believe|knowledge1 someone1 base21 belief1 decision1 not1 believe1|Cover both acceptance and disbelief.
+assertion1|a statement made emphatically|statement1 make18 emphatically1|Use the manner of stating.
+fact2|a statement of verified information|statement1 verified1 information1|Preserve verification.
+hypothesis1|a proposal intended to explain certain facts|proposal1 intend1 explain1 certain1 fact1|Use facts as observations rather than statements.
+wealth4|property with monetary value or value in exchange|property1 monetary_value1 value3 exchange4|Keep both forms of economic value.
+connectedness2|a relation between things or events, as when one causes another|relation1 thing8 event1 cause6|Avoid the generosity sense of sharing.
+wrong2|harm caused by the violation of a legal right|harm2 cause6 violation2 legal_right1|Preserve the legal origin of harm.
+distinction2|high status resulting from marked superiority|high_status1 result5 marked1 superiority1|Remove monetary indebtedness.
+politics1|social relations involving plots to gain authority or power|social_relation1 involve3 plot1 gain5 authority1 power1|Use covert schemes without assuming malign ends.
+governmental1|relating to the affairs or structure of government|relate2 affairs2 structure2 government3|Use the arrangement of parts.
+mammal1|a warm-blooded vertebrate whose females nourish their young with milk|warm-blooded1 vertebrate1 female1 nourish1 young1 milk2|Keep the distinctive feeding trait.
+protein1|a nitrogenous organic compound composed of polymers of amino acids|nitrogenous1 organic_compound1 compose1 polymer1 amino_acid1|Use composition without dietary examples.
+legume3|the seedpod of a leguminous plant|seedpod1 leguminous_plant1|Retain botanical sense.
+invert3|turn inside out or upside down|turn13 inside_out1 upside_down1|Use multiword directions instead of bird down.
+berry1|a small, pulpy edible fruit used in desserts or preserves|small3 pulpy1 edible_fruit1 use8 dessert1 preserves1|Keep the culinary sense.|review
+make6|cause someone to perform a specified action|cause6 someone1 perform1 specified1 action1|Express causation of an action.|review
+operate2|perform as expected when used|perform1 expected1 use8|Use the intended application.
+temporal3|relating to time|relate2 time5|Use time as a continuum.
+short6|of relatively small duration|relatively1 small3 duration1|Keep the time sense.
+many1|amounting to a large but indefinite number|amount6 large2 indefinite1 number1|Omit examples of quantifier syntax.
+collection1|things grouped or considered as a whole|thing8 group4 consider6 whole2|Express grouping.
+content5|the whole of what someone has perceived, discovered or learned|whole1 someone1 perceive2 discover1 learn1|Use learning rather than erudition.
+idea1|the main thing someone is thinking about|main3 thing8 someone1 think_about1|State the object of thought.
+state9|express in words|express4 word1|Use expression rather than vocalization.
+design9|plan something for a particular purpose, role or effect|plan5 particular4 purpose1 role3 effect1|Use particular, not explicitly stated.
+modification1|the act of making something different|act2 make4 different1|Avoid the clothing example.
+motion3|a change of position without a change of location|change1 position1 location1|Preserve motion in place.|review
+constituent1|an artifact that forms an individual part of a composite entity|artifact1 form18 individual3 part2 composite3 entity1|Keep artifact and part relation.
+separate7|divide something into the parts that form it|divide3 part1 form18|Preserve division into parts.
+break_down7|divide a substance into the parts that form it|divide3 substance1 part1 form18|Use compositional division.
+ground1|the solid part of the earth's surface|solid5 part1 earth1 surface2|Use physical solidity.
+rationalize3|structure and manage something on rational or scientific principles to achieve desired results|structure6 manage2 rational2 scientific2 principle3 achieve1 desired2 result1|Use management rather than running on foot.
+ethically1|in an ethical manner|ethical3 manner1|Use the moral sense.
+exact3|completely correct in every detail|completely1 correct9 detail1|Express factual precision directly.
+essentially1|by the nature of the thing itself|nature1 thing8|Keep inherent character.
+substitute4|put one person or thing in the place of another|put2 person1 thing8 place5|Use the role being filled.
+still15|without change or interruption in an action or condition|change1 interruption1 action1 condition1|Use a condition as a state.
+stand_still1|remain in the same place without moving|remain2 same3 place1 move8|Preserve lack of movement.
+stationary1|remaining in the same position|remain2 same3 position1|Use fixed position.
+circulate4|move through a space or system and return to the starting point|move6 space1 system2 return14 starting_point1|Use the general path rather than electrical circuitry.
+navy1|a country's organization of military vessels for warfare at sea|country1 organization1 military3 vessel2 warfare1 sea1|Use craft rather than bodily tubes.
+standing4|having a base for support|have2 base2 support7|Use structural base.
+stand13|be in an upright position|be2 upright3 position1|State posture instead of having a base.
+demonstrate3|show something by providing evidence for it|show8 provide1 evidence1|Use evidence rather than physical posture.
+superficial1|concerned only with what is apparent or obvious|concern6 only3 be2 apparent2 obvious1|Use directly observable features.
+resemblance1|similarity in appearance or visible details|similarity1 appearance1 visible1 detail1|Preserve outward similarity.
+white2|the achromatic color of greatest lightness|achromatic_color1 great2 lightness4|Define by the maximal lightness.
+change1|an event in which something passes from one state to another|event1 pass35 state2|Use transition between states.
+completely1|to the full extent or degree|full7 extent1 degree1|Use gradation and scope.
+expectation1|a belief or mental image of the future|belief1 mental_image1 future1|Use the cognitive picture directly.
+ideal1|an idea of something perfect that one hopes to attain|idea1 perfect3 hope7 attain1|Use expectation and desire.
+definite1|precise and explicit|precise1 explicit1|Use both criteria.
+intent1|an outcome someone intends to achieve|outcome2 someone1 intend1 achieve1|Keep goal orientation.
+unintentional2|not done on purpose|not1 do5 purpose1|Use purposeful action directly.
+rightness2|the quality of conduct that is appropriate|quality1 conduct1 be2 appropriate3|Preserve the conduct sense.
+right15|socially appropriate or correct|socially1 appropriate3 correct11|Use the social norm.
+orderliness2|a condition of regular arrangement|condition1 regular5 arrangement3|Keep regularity.
+frame_of_reference1|a system of coordinates used to determine position|system2 coordinate1 use8 determine1 position1|Use spatial position.
+physical6|impelled by physical force|impel2 physical1 force2|Preserve propulsion.
+forceful1|showing great force or strength|show10 great2 force3 strength3|Keep force and strength.|review
+active8|acting or moving energetically|act6 move6 energetically1|Use activity rather than a personality trait.
+even6|equal in degree, extent or amount|equal5 degree1 extent1 amount3|Retain measurable parity.
+even7|level or regular in shape or texture, or at the same height|level17 regular7 shape2 texture1 same3 height4|Keep physical and comparative readings.|review
+rounded1|curved and somewhat round in shape|curved1 somewhat1 round22 shape1|Use shape directly.
+reverence3|an act expressing respect|act2 express4 respect3|Use the esteem sense.
+incline5|lower the head or bend the upper body|lower2 head1 bend10 upper4 body1|Preserve bodily movement.
+flat8|having a horizontal surface|have2 horizontal2 surface2|Define by orientation.
+plastic1|a synthetic or semisynthetic material that can be molded or extruded|synthetic2 semisynthetic1 material1 mold11 extrude1|Keep the defining material properties.
+record2|a sound recording on a disk with a continuous groove|sound_recording1 disk2 continuous1 groove1|Use physical disk and recording.
+story1|a message telling the details of an act or series of events|message2 tell4 detail1 act2 series1 event1|Keep the narrative content.
+writer1|a person who writes professionally for pay|person1 write1 professionally1 pay1|Use literary writing as an occupation.
+doctrine1|a belief or system of beliefs that a group accepts as authoritative|belief1 system2 group1 accept1 authoritative3|Keep group acceptance and authority.
+financial_institution1|an institution that collects funds from the public or other institutions and invests them in financial assets|institution1 collect6 funds1 public1 other1 invest1 financial1 assets1|Use gathering rather than a prayer.
+hostile6|of an unsolicited attempt to acquire a company, opposed by its management|unsolicited1 attempt1 acquire1 company1 oppose1 management2|Preserve opposition by management.|review
+watching1|the act of observing something with attention|act2 observe4 attention1|Use observation rather than endurance.
+spirit4|an incorporeal supernatural being that can become visible or audible to human beings|incorporeal1 supernatural_being1 become1 visible1 audible2 human_being1|Use perceptibility by hearing.
+current4|belonging to the present time|belong_to1 present17 time5|Keep temporal use.
+nature1|the essential qualities by which something is identified|essential2 quality1 identify1|Use identification rather than sensory detection.
+change11|make something different|make4 different1|Preserve transitive causation.
+combined1|joined into a single whole|join7 single4 whole2|Express unity directly.
+manufacture3|put together from parts|put_together1 part1|Keep assembly from components.
+produce3|create a product|create1 product2|Use the artifact sense of product.
+task1|work that someone undertakes|work1 someone1 undertake1|Use work as activity.
+abundant1|existing in great quantity|exist1 great2 quantity1|Use measurable amount.
+fundamental3|forming an essential part|form18 essential2 part1|Use the component sense.
+sense_of_touch1|the faculty of perceiving objects or forces through contact with the body|faculty1 perceive1 object1 force2 contact3 body1|Use physical objects and forces.
+coordinate1|a number identifying a position relative to an axis|number2 identify1 position1 relative4 axis1|Use spatial position.
+forcible1|impelled by physical force|impel2 physical1 force2|Keep the source of propulsion.
+broken11|no longer working|no_longer1 working5|Keep the inoperative sense.
+change3|the action of making something different|action1 make4 different1|Use alteration rather than exchange.
+possibility3|a concept not yet verified that would explain certain facts or natural phenomena if true|concept1 not1 yet1 verify1 explain3 certain1 fact1 natural4 phenomenon1 true3|Preserve provisional status and explanatory role.
+apart4|excluded from consideration|exclude3 consideration2|Keep the exclusion sense.
+abstract5|consider something separately from any particular instance|consider2 separately1 particular4 instance1|Keep mental separation.
+register8|record in writing|record9 writing2|Keep the written record sense.
+oath2|a solemn commitment to tell the truth|solemn2 commitment4 tell2 truth3|Keep the pledge to be truthful.
+undisputed1|generally agreed upon|generally1 agree1|Use general agreement.
+deference1|a courteous act or statement expressing respect|courteous1 act2 statement1 express4 respect3|Use acts rather than legal deeds.
+worst5|most lacking in quality, value or condition|most3 lacking1 quality1 value2 condition1|Retain the superlative without the praise sense.
+year3|the period of time a planet takes to make one revolution around the sun|period_of_time1 planet3 take4 make18 revolution3 sun1|Use orbital revolution rather than social change.
+prevail1|be greater in number, quantity, power, status or importance|be2 great2 number1 quantity1 power1 status1 importance1|Use controlling power rather than exponents.
+irregular3|contrary to a rule or accepted practice|contrary4 rule1 accepted1 practice1|Use a standard of conduct.
+release1|merchandise issued for sale or public showing|merchandise1 issue12 sale2 public3 showing2|Keep distribution purpose without examples.
+open12|have an opening or passage through which something can pass|have3 opening1 passage3 pass17|Use a physical passage.
+rule13|exercise authority over a nation or other group|exercise6 authority1 nation1 other1 group1|Use the exercise of power.
+affirmation2|the act of asserting or stating something|act2 assert4 state9|Use assertion rather than a reply.
+finger1|a digit of the hand, sometimes excluding the thumb|digit3 hand1 sometimes1 exclude3 thumb1|Use anatomy rather than a delivery route.
+palm1|the inner surface of the hand between the wrist and the base of the fingers|inner1 surface2 hand1 wrist1 base4 finger1|Use a physical base.
+jaw2|the bones of the skull that frame the mouth and hold the teeth|bone1 skull1 frame12 mouth1 hold19 tooth1|Retain both anatomical relationships.
+sale2|the activity of selling|activity1 sell2|Keep selling as an activity.
+mental1|involving the mind|involve3 mind1|Use the mental domain.
+vague3|lacking clarity|lack2 clarity1|Keep the absence of clarity.
+cause1|an event or events that cause something to happen|event1 cause6 happen1|Use the causative verb for the event relation.|review

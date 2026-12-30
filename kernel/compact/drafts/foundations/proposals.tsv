@@ -1,0 +1,200 @@
+small_s3	less than average in number, quantity, magnitude, or extent	less_s1 average_s7 number_s1 quantity_s1 magnitude_s1 extent_s1	Compare each dimension with its norm.	ready
+little_s2	less than average in number, quantity, magnitude, or extent	less_s1 average_s7 number_s1 quantity_s1 magnitude_s1 extent_s1	Use the same comparison for the shared concept.	ready
+small_s8	of a letter that is not a capital letter	letter_s2 be_s2 not_s1 capital_letter_s1	Distinguish letter case independently of size.	ready
+other_s1	not the same as the one or ones previously referred to	not_s1 same_s3 previously_s1 refer_s1	Allow either implicit or explicit reference.	ready
+people_s1	persons considered as a whole	person_s1 consider_s1 whole_s2	Use the collective reading without an exhaustive list.	ready
+man_s1	a male adult	male_s4 adult_s1	Use the sex adjective and the human adult noun.	ready
+member_s1	a person who is part of a social group	person_s1 be_s2 part_s1 social_group_s1	Limit membership to the social sense.	ready
+various_s1	purposefully arranged but of many different kinds	purposefully_s1 arrange_s1 many_s1 different_s1 kind_s1	Diversity expresses the absence of uniformity.	ready
+language_s1	a systematic means of communicating through sounds or conventional symbols	systematic_s1 means_s2 communicate_s1 sound_s1 conventional_s2 symbol_s1	Use audible effects and accepted symbols without presupposing speech units.	ready
+variety_s1	a collection of things of different kinds	collection_s1 thing_s8 different_s1 kind_s1	Require diversity within a collection.	ready
+kind_s1	a group of things distinguished by a feature they share	group_s1 thing_s8 distinguish_s3 feature_s1 share_s6	Classify by a shared distinctive feature.	ready
+form_s2	a group of things distinguished by a feature they share	group_s1 thing_s8 distinguish_s3 feature_s1 share_s6	Use the class reading of form.	ready
+physical_s1	of the body as distinguished from the mind	body_s1 distinguish_s1 mind_s1	Restrict the adjective to its bodily sense.	ready
+property_s2	an essential attribute shared by the things in a class	essential_s3 attribute_s2 share_s6 thing_s8 class_s1	Capture an attribute of the class as a whole.	ready
+property_s1	something that someone owns	someone_s1 own_s1	Derive the object of ownership without limiting its substance.	ready
+kill_s3	cause someone or something to die, usually intentionally or knowingly	cause_s6 someone_s1 die_s4 usually_s1 intentionally_s1 knowingly_s1	Combine causation and death with the usual intent qualification.	ready
+classification_s1	the grouping of things into classes by type	group_s4 thing_s8 class_s1 type_s1	Group by type without using the legal sense of act.	ready
+method_s1	a systematic way of doing something, usually in a logical series of steps	systematic_s1 way_s1 do_s5 usually_s1 logical_s3 series_s1 step_s1	Specify the usual sequence of actions.	ready
+capable_s1	having the capacity to perform	have_s2 capacity_s1 perform_s1	Relate capacity to carrying out an action.	ready
+resemble_s1	appear similar to someone or something	appear_s1 similar_s1 someone_s1	Combine apparent likeness with its comparison target.	ready
+result_s5	end in a specified way or state	end_s15 specified_s1 way_s1 state_s2	Identify the endpoint reading.	ready
+basic_s3	pertaining to or constituting the basis of something	pertain_s1 constitute_s1 basis_s2	The assumptions sense of basis may be too narrow.	review
+port_s1	a place, such as an airport, where people or merchandise can enter or leave a country	place_s2 people_s1 merchandise_s1 enter_s1 leave_s4 country_s2 airport_s1	Retain the international entry and exit function.	ready
+extinct_s1	no longer existing	no_longer_s1 exist_s1	Distinguish loss of existence from mere absence.	ready
+lose_s1	cease to have something	cease_s3 have_s2	Express cessation of possession broadly.	ready
+raise_s5	increase the level or quantity of something	increase_s7 level_s1 quantity_s1	Use causative increase and the general quantity noun.	ready
+actor_s1	a person who gives a theatrical performance	person_s1 perform_s3 theatrical_s3	Use the performance sense of the verb and the theatrical restriction.	ready
+available_s1	ready for use and either obtainable or accessible	obtainable_s1 accessible_s1 ready_s4 use_s1	Require both access and readiness.	ready
+process_s6	a sustained phenomenon or one marked by a series of gradual changes of state	sustain_s1 phenomenon_s1 mark_s18 series_s1 gradual_s2 change_s1 state_s2	Use the general state sense rather than states of matter.	ready
+mother_s1	a woman who has given birth to a child	woman_s1 give_birth_s1 child_s1	Use the birth relation without the circular address example.	ready
+appropriate_s3	suitable for a particular person, location, or condition	suitable_s1 particular_s4 person_s1 location_s1 condition_s1	Select a spatial location rather than a proper position.	ready
+product_s2	an artifact made by a person or through a process	artifact_s1 make_s5 person_s1 process_s1	Specify the agent or process of creation.	ready
+subject_s9	cause someone to experience something or make them liable to it	cause_s6 someone_s1 experience_s4 make_s4 liable_s3	Allow actual experience and exposure to its possibility.	ready
+feature_s1	a prominent attribute of something	prominent_s1 attribute_s2	Use salience to identify a distinguishing attribute.	ready
+successful_s1	having a favorable outcome	have_s2 favorable_s1 outcome_s1	Define by the result.	ready
+admit_s1	declare that something is true or that it exists	declare_s4 be_s2 true_s3 exist_s1	Allow recognition of truth or existence.	ready
+abstract_s7	existing only in the mind	exist_s1 only_s3 mind_s1	Mental existence excludes embodiment.	ready
+fit_s6	have a suitable size or shape	have_s2 suitable_s1 size_s1 shape_s1	Use suitability rather than direction.	ready
+chew_s3	bite and grind food with the teeth	bite_s10 grind_s9 food_s1 tooth_s1	Use mechanical reduction rather than the sound sense.	ready
+purchase_s5	obtain something through a financial transaction	obtain_s1 financial_s1 transaction_s1	Specify the means of acquisition.	ready
+represent_s4	be a proxy or substitute for someone	be_s2 proxy_s1 substitute_s1 someone_s1	Use the authorized or substituting person sense.	ready
+destroy_s2	damage something irreparably	damage_s6 irreparably_s1	Require irreversibility of damage.	ready
+organized_s1	formed into a coherent whole	form_s17 coherent_s1 whole_s2	Use coherence of the resulting whole.	ready
+defendant_s1	a person or institution sued or accused in a court of law	person_s1 institution_s1 sue_s2 accuse_s1 court_of_law_s1	Keep civil and criminal proceedings.	ready
+cure_s2	make someone healthy again	make_s4 someone_s1 healthy_s1 again_s1	Specify restored health.	ready
+use_s8	put something to work for a particular purpose	put_to_work_s1 particular_s4 purpose_s1	Connect instrumental action with its intended outcome.	ready
+risk_s1	a possibility of loss or misfortune	possibility_s2 loss_s3 misfortune_s1	Specify the adverse possibilities.	ready
+imaginary_s2	not based on fact	not_s1 base_s21 fact_s1	Identify the missing factual basis.	ready
+blue_s1	a color resembling that of a cloudless sky in the daytime	color_s1 resemble_s1 cloudless_s1 sky_s1 daytime_s1	Use the visible comparison from the gloss.	ready
+red_s5	of the color at one end of the color spectrum that resembles the color of vertebrate blood	color_s1 end_s1 color_spectrum_s1 resemble_s1 vertebrate_s1 blood_s1	Identify the end by the blood comparison given in the senses.	ready
+deliver_s2	bring something to its destination	bring_s1 destination_s1	Combine taking something along with reaching the intended place.	ready
+expected_s1	considered likely to happen or to come	consider_s1 likely_s1 happen_s1 come_s2	Distinguish predicted events and arrivals.	ready
+best_s5	having the most positive qualities	have_s2 most_s3 positive_s5 quality_s1	The superlative may concern number or degree.	review
+open_s5	cause something to open	cause_s6 open_s7	Build the causative verb from the change of state.	ready
+open_s7	become open	become_s1 open_s17	Check whether the adjective allowing access covers all intended changes of state.	review
+practice_s6	perform the work of a job or profession	perform_s1 work_s1 job_s1 profession_s2	Restrict the activity to occupational practice.	ready
+professional_s4	engaged in a profession or in an activity as a job	engage_s1 profession_s2 activity_s1 job_s1	Cover a profession and an activity pursued for earnings.	ready
+adopt_s1	choose and follow an idea, strategy, or plan	choose_s1 follow_s7 idea_s1 strategy_s1 plan_s1	Require selection and subsequent adherence.	ready
+crime_s1	an act punishable by law and usually considered evil	act_s2 punishable_s2 law_s1 usually_s1 consider_s1 evil_s4	Use the event sense of act and qualify the moral judgment.	ready
+pigment_s1	a dry material that gives color, especially a powder mixed with a liquid	dry_s4 material_s1 give_s3 color_s1 especially_s1 powder_s1 mix_s8 liquid_s1	Use the color imparted and the common physical form.	ready
+law_s2	a legal document setting forth rules governing a particular kind of activity	legal_s1 document_s1 set_forth_s1 rule_s3 govern_s1 particular_s4 kind_s1 activity_s1	Describe the document by its regulatory content.	ready
+sticky_s1	tending to adhere to surfaces	tend_s1 adhere_s3 surface_s1	Express the tendency to resist separation.	ready
+write_s2	communicate or express something through written symbols	communicate_s2 express_s4 written_symbol_s1	Identify the medium of expression.	ready
+marriage_s3	a ceremony in which people marry	ceremony_s1 people_s1 marry_s1	Distinguish the ceremony from the resulting relationship.	ready
+marked_s1	easily noticeable	easily_s1 noticeable_s1	Describe the degree of perceptibility.	ready
+intricate_s1	having many complexly arranged elements	have_s2 many_s1 complexly_s1 arranged_s1 element_s1	Require both multiplicity and complex arrangement.	ready
+imperfect_s2	not perfect	not_s1 perfect_s3	Negate the adjective of completeness and freedom from defects.	ready
+profession_s2	an occupation requiring special education	occupation_s1 require_s1 special_s4 education_s1	Distinguish occupations by educational requirements.	ready
+save_s2	protect someone or something from ruin, destruction, or harm	protect_s1 someone_s1 ruin_s4 destruction_s1 harm_s2	Specify the threats averted.	ready
+account_s1	a record or description of past events	record_s1 description_s1 past_s4 event_s1	Keep both recorded and described events.	ready
+experiment_s1	an investigation conducted under controlled conditions	investigation_s2 conduct_s3 controlled_s1 condition_s1	Use control to distinguish the form of inquiry.	ready
+distinct_s2	easy to perceive	easy_s1 perceive_s1	Use the sensory rather than the difference reading.	ready
+sorrow_s1	great sadness associated with loss, especially the loss of a loved one	great_s2 sadness_s1 associate_s6 loss_s3 especially_s1 loss_s5	Distinguish general loss and bereavement.	ready
+belgian_s2	of or characteristic of Belgium or its people	characteristic_s5 belgium_s1 people_s1	Derive the adjective from the country and its people.	ready
+thallus_s1	a plant body without true stems, roots, leaves, or a vascular system	plant_s2 body_s1 true_s7 stem_s2 root_s1 leaf_s1 vascular_system_s1	Specify the absent differentiated parts.	ready
+sleeve_s1	the part of a garment that provides a cloth covering for the arm	part_s1 garment_s1 provide_s1 cloth_s1 covering_s2 arm_s1	Identify the garment part by function and location.	ready
+pure_s3	of a color not mixed with white, grey, or black	color_s1 not_s1 mix_s8 white_s2 grey_s5 black_s1	Exclude the three achromatic additions.	ready
+outdoor_s2	pertaining to the outdoors or to activities there	pertain_s1 outdoors_s1 activity_s1	Relate activities to their setting.	ready
+venture_s1	an undertaking with an uncertain outcome	undertaking_s1 uncertain_s2 outcome_s1	Identify uncertainty in the result.	ready
+scramble_s4	climb awkwardly	climb_s4 awkwardly_s1	Combine ascent with its manner.	ready
+derive_s1	establish something by deduction	establish_s3 deduction_s4	Specify the method of establishing a conclusion.	ready
+interested_s1	having or showing interest, especially curiosity	have_s2 show_s10 interest_s1 especially_s1 curiosity_s1	Include both the feeling and its expression.	ready
+pitted_s1	having cell-like cavities, as in a honeycomb	have_s2 cell-like_s1 cavity_s2 honeycomb_s1	Use the enclosed space sense of cavity.	ready
+fowl_s2	the flesh of a wild or domestic bird used as food	flesh_s1 wild_s4 domestic_s5 bird_s1 use_s8 food_s2	Identify the edible substance rather than the animal.	ready
+comb_s1	a flat device with narrow pointed teeth along one edge for arranging hair	flat_s8 device_s1 narrow_s6 pointed_s1 tooth_s2 edge_s1 arrange_s1 hair_s1	Use the projecting tooth sense with shape and purpose.	ready
+affliction_s1	a state of great suffering caused by adversity	state_s2 great_s2 suffering_s1 cause_s6 adversity_s2	Identify suffering by degree and cause.	ready
+ear_s5	the fruiting spike of a cereal plant	fruiting_s1 spike_s4 cereal_s4 plant_s2	Use the botanical flower cluster sense of spike.	ready
+unmarried_s1	not married	not_s1 married_s2	Negate current marital status.	ready
+disgusting_s1	arousing aversion or disgust	arouse_s1 aversion_s1 disgust_s1	Define by the emotional response.	ready
+animation_s3	the quality of being active and vigorous	quality_s1 be_s2 active_s8 vigorous_s1	Use energetic activity and vigor.	ready
+tone_s2	a pitch or change in pitch of the voice that distinguishes words	pitch_s1 change_s2 voice_s1 distinguish_s1 word_s1	Distinguish the lexical use of vocal pitch.	ready
+uniform_s3	having the same character in all occurrences	have_s2 same_s3 character_s2 all_s1 occurrence_s2	Require invariance of character.	ready
+housing_s1	the structures in which people live, considered collectively	structure_s1 people_s1 live_s1 consider_s1 collectively_s1	Use the dwelling relation and collective scope.	ready
+ceremonial_s2	marked by ceremony or formality	mark_s18 ceremony_s3 formality_s1	Use conventional solemn behavior and requirements of custom.	ready
+movable_s2	of property that can be moved from place to place, especially by hand	property_s1 move_s7 place_s1 especially_s1 by_hand_s1	Use transportability to qualify property.	ready
+order_s2	a degree in a continuum of size or quantity	degree_s1 continuum_s1 size_s1 quantity_s1	Use physical magnitude and general quantity.	ready
+allegiance_s2	the loyalty citizens owe their country or its sovereign	loyalty_s1 citizen_s1 owe_s2 country_s1 sovereign_s1	Citizenship may be narrower than the original relation to a sovereign.	review
+education_s2	knowledge acquired through what one is taught	knowledge_s1 acquire_s6 teach_s2	Define the result of learning through instruction.	ready
+rug_s1	a floor covering consisting of a piece of thick, heavy fabric, usually with a pile	floor_covering_s1 consist_s4 piece_s1 thick_s2 heavy_s3 fabric_s1 usually_s1 pile_s7	Preserve the material and usual surface texture.	ready
+pile_s7	the yarn that stands up from the weave of a fabric	yarn_s2 stand_up_s4 weave_s1 fabric_s1	Identify the upright yarn without a fabric example.	ready
+comprehensible_s1	capable of being understood	capable_s1 understand_s1	Use possibility of understanding.	ready
+grating_s4	unpleasantly harsh in sound	unpleasantly_s1 harsh_s2 sound_s1	Specify the auditory quality.	ready
+keep_s6	continue to have something in one's possession	continue_s1 have_s2 possession_s1	Combine persistence with possession.	ready
+cereal_s3	food prepared from grain for breakfast	food_s2 prepare_s1 grain_s7 breakfast_s1	Use cereal grass fruit and the meal it is served at.	ready
+decayed_s1	damaged by decay and hence useless	damage_s6 decay_s3 hence_s1 useless_s1	Link rotting to damage and loss of use.	ready
+man-made_s1	made artificially by people	make_s5 artificially_s1 people_s1	Specify artificial origin and human agency.	ready
+warm_s4	friendly and responsive	friendly_s2 responsive_s2	Combine the two social qualities.	ready
+concentration_s5	full attention or intense mental effort	full_s5 attention_s1 intense_s1 mental_s1 effort_s2	Use the process of attending rather than the faculty.	ready
+nymph_s2	the larva of an insect with incomplete metamorphosis	larva_s1 insect_s1 incomplete_s1 metamorphosis_s1	Retain the developmental distinction in the gloss.	ready
+educational_institution_s1	an institution dedicated to education	institution_s1 dedicate_s1 education_s1	Use the activity of instruction rather than the teaching profession.	ready
+humble_s4	marked by modesty and not arrogant or prideful	mark_s18 modesty_s1 not_s1 arrogant_s1 prideful_s1	Use the absence of pride to specify modesty.	ready
+lighthearted_s1	carefree and happy	carefree_s1 happy_s1	Combine freedom from worry with happiness.	ready
+brace_s1	a support that strengthens something or keeps it steady	support_s7 strengthen_s1 keep_s4 steady_s6	Use the structural support and secure position senses.	ready
+fix_s8	decide on something definitely	decide_s1 definitely_s1	Mark the finality of the decision.	ready
+found_s4	use something as a basis for something else	use_s8 basis_s2	The assumptions sense of basis may be too narrow.	review
+post_s12	affix something in a public place	affix_s2 public_s3 place_s1	Combine attachment with a public location.	ready
+armchair_s1	a chair with a support on each side for the arms	chair_s1 support_s7 each_s1 side_s1 arm_s1	Specify the body parts supported rather than chair parts.	ready
+computation_s1	a procedure for determining something by mathematical or logical methods	procedure_s1 determine_s1 mathematical_s1 logical_s1 method_s1	Specify the two types of method.	ready
+prop_root_s1	a root that grows from and supports a plant's stem above the ground	root_s1 grow_s3 support_s15 plant_s2 stem_s2 ground_s1	Locate the origin and specify the physical support.	ready
+written_symbol_s1	a symbol that is written or printed	symbol_s1 written_s1 print_s8	Distinguish the symbol by its medium.	ready
+announce_s2	state something publicly or officially	state_s9 publicly_s1 officially_s2	Specify how the statement is made.	ready
+make_clean_s1	remove filth or other unwanted substances from something	remove_s2 filth_s1 other_s1 unwanted_s1 substance_s1	Use actual material rather than the state of dirtiness.	ready
+name_s14	make a list of names	make_s5 list_s1 name_s1	Use the listing sense.	ready
+oyster_s2	the edible body of an oyster	edible_s2 body_s1 oyster_s1	Derive the food from the mollusk sense.	ready
+visual_percept_s1	a percept arising from the eyes	percept_s1 arise_s1 eye_s1	Identify the percept by its sensory origin.	ready
+flare_s13	widen, usually at one end	widen_s1 usually_s1 end_s1	Specify the usual position of the widening.	ready
+obedient_s1	complying with the commands or instructions of those in authority	comply_s1 command_s1 instruction_s1 authority_s1	Specify the source of the directions.	ready
+pointed_arch_s1	an arch with a pointed apex	arch_s4 pointed_s1 apex_s1	Identify the architectural shape at its highest point.	ready
+uncle_s1	a brother of one's father or mother, or the husband of a sister of either parent	brother_s1 father_s1 mother_s1 husband_s1 sister_s1 parent_s1	Expand the kinship relation through either parent's sister.	ready
+young_person_s1	a person who is young, especially one who is male	person_s1 be_s2 young_s10 especially_s1 male_s4	Distinguish the age qualification and usual male example.	ready
+uncommon_s2	marked by an unusual quality, especially one that is extreme or superlative of its kind	mark_s18 unusual_s1 quality_s1 especially_s1 extreme_s3 superlative_s4 kind_s1 be_s2	Keep the exceptional quality reading.	ready
+unflagging_s1	showing sustained vitality and enthusiasm in action	show_s8 sustain_s1 vitality_s1 enthusiasm_s1 action_s1	Preserve both persistence and energetic action.	ready
+unshaken_s1	firm in purpose	firm_s7 purpose_s1	Specify resistance to change in one's purpose.	ready
+unmoved_s1	not affected emotionally	not_s1 affect_s2 emotionally_s2	Negate an emotional effect.	ready
+unfathomable_s2	having a depth that is unmeasurable	have_s2 depth_s1 be_s2 unmeasurable_s1	Restrict immeasurability to spatial depth.	ready
+undivided_s4	not separated into parts	not_s1 separate_s6 part_s1	Negate partitioning rather than distraction.	ready
+unconsecrated_s1	not holy because not consecrated or because impure or defiled	not_s1 holy_s2 consecrated_s2 impure_s3 defiled_s1	Supply the religious and ceremonial causes.	ready
+young_s10	in an early period of life or growth	early_s1 period_s1 life_s5 growth_s1	Use the temporal sense of early and the lifespan sense of life.	ready
+youngness_s1	the quality of being young	quality_s1 be_s2 young_s10	Express the age quality independently of oldness.	ready
+superior_s7	of high quality	high_s8 quality_s2	Use degree of excellence.	ready
+withdraw_s2	cease to participate actively	cease_s3 participate_s2 actively_s1	End involvement in an activity.	ready
+conifer_s1	a gymnospermous tree or shrub that bears cones	gymnospermous_s1 tree_s1 shrub_s1 bear_s7 cone_s3	Use distinct botanical senses for growth form and reproductive structure.	ready
+step_s2	the distance covered by a step	distance_s3 cover_s13 step_s3	Derive the measure from the foot movement.	ready
+step_s4	a support on which to rest a foot while ascending or descending	support_s7 rest_s15 foot_s1 ascend_s1 descend_s1	Identify the structural support by its role.	ready
+steps_s1	a series of steps from one floor or landing to the next	series_s1 step_s4 floor_s2 landing_s1 next_s1	Use the component and limits specified by the flight sense.	ready
+homonym_s1	a word with the same pronunciation or spelling as another word but a different meaning	word_s1 same_s3 pronunciation_s2 spelling_s1 different_s1 meaning_s1	Allow either kind of match while requiring different meanings.	ready
+homograph_s1	a word with the same spelling as another word but a different meaning	word_s1 same_s3 spelling_s1 different_s1 meaning_s1	Match the spelling and distinguish the meanings.	ready
+heteronym_s1	a word with the same spelling as another word but a different pronunciation	word_s1 same_s3 spelling_s1 different_s1 pronunciation_s2	Match the spelling and distinguish the pronunciations.	ready
+homophone_s1	a word with the same pronunciation as another word but a different meaning or spelling or both	word_s1 same_s3 pronunciation_s2 different_s1 meaning_s1 spelling_s1 both_s1	Require a pronunciation match and at least one difference.	ready
+antonym_s1	a word whose meaning is opposite to that of another word	word_s1 meaning_s1 be_s2 opposite_s10	Use the adjective for opposed extremes.	ready
+clean_s4	make the house clean and tidy it up	make_clean_s1 house_s1 tidy_up_s1	Combine removal of dirt with putting the house in order.	ready
+family_s4	people descended from the same person	people_s1 descend_s2 same_s3 person_s1	Express common ancestry through descent.	ready
+stock_s8	a liquid in which meat and vegetables are simmered, used for example as a basis for sauces	liquid_s1 meat_s1 vegetable_s1 simmer_s2 use_s8 basis_s3 sauce_s1 e.g._s1	Describe the cooking process and give one culinary use.	ready
+partner_s1	the person to whom someone is married	person_s1 be_s2 married_s2	Apply the marital relation to the other person.	ready
+loved_one_s1	a person for whom one feels love, usually a relative	person_s1 feel_s5 love_s1 usually_s1 relative_s1	Use the emotional noun and qualify the usual kinship.	ready
+relative_s3	estimated by comparison	estimate_s6 comparison_s1	Specify the comparative basis of an estimate.	ready
+unvarying_s1	not changing in nature	not_s1 change_s12 nature_s1	Negate change in essential character.	ready
+unknown_s5	being or having a source that is not known or not named	be_s2 have_s2 source_s6 not_s1 known_s1 name_s8	The proposed source sense assumes a person originated something.	review
+unnamed_s1	being or having a source that is not known or not named	be_s2 have_s2 source_s6 not_s1 known_s1 name_s8	The proposed source sense assumes a person originated something.	review
+perform_s1	carry out an action	carry_out_s1 action_s1	Use the verb meaning to put into effect.	ready
+act_s2	something that people do or cause to happen	people_s1 do_s5 cause_s6 happen_s1	Distinguish performing from causing.	ready
+social_s3	living together in communities or organized groups	live_s1 together_s2 community_s1 organized_s1 group_s1	Check compatibility with the organized entry before adoption.	review
+letter_s1	a written message intended for a person or organization	written_s1 message_s1 intended_s1 person_s1 organization_s1	Identify the medium and recipient.	ready
+review_s8	a second judicial examination of a court's proceedings	second_s13 judicial_s3 examination_s1 court_s1 proceedings_s1	Specify judicial reconsideration without implying witness questioning.	ready
+mild_s2	humble in spirit or manner	humble_s4 spirit_s3 manner_s2	Specify the unassuming manner.	ready
+chainlike_s1	having a form resembling a chain	have_s2 form_s3 resemble_s1 chain_s3	Use the flexible series of links as the comparison.	ready
+apartment_s1	a series of connected rooms used as a single home, usually on one floor of a building	series_s1 connected_s2 room_s1 use_s8 home_s1 usually_s1 floor_s2 building_s1 single_s4	Expand the suite sense into connected living quarters.	ready
+perfect_s3	complete of its kind and without defect or blemish	complete_s6 kind_s1 defect_s3 blemish_s1	The defect sense may be too specific to objects.	review
+arable_s1	of land that can be farmed productively	land_s2 farm_s4 productively_s1	Use the cultivation sense of farming.	ready
+cane_s2	a strong, slender, often flexible stem, as of a reed	strong_s1 slender_s1 often_s1 flexible_s2 stem_s2 reed_s1	Specify the physical ability to bend.	ready
+perfection_s2	a perfect embodiment of a concept	perfect_s3 embodiment_s2 concept_s1	Identify a concrete instance as an ideal representation.	ready
+proper_name_s1	a noun that refers to a particular entity	noun_s1 refer_s1 particular_s4 entity_s1	Identify the word by reference rather than capitalization.	ready
+sidewalk_s1	a paved walk for pedestrians, usually beside a roadway	paved_s1 walk_s5 pedestrian_s1 usually_s1 roadway_s1	Specify surface, users, and usual position.	ready
+sincerity_s2	the quality of being open and truthful	quality_s1 be_s2 open_s35 truthful_s1	Combine candor with truthfulness.	ready
+inefficient_s1	not producing the desired results	not_s1 produce_s4 desired_s2 result_s1	The result criterion does not capture every form of waste.	review
+run_over_s2	flow over a limit or brim	flow_s9 limit_s3 brim_s1	Use the liquid sense of flow.	ready
+take_apart_s1	separate something into its parts	separate_s6 part_s1	Decompose a whole into parts.	ready
+stuffing_s2	padding put in cushions or upholstered furniture	padding_s1 put_s2 cushion_s3 upholster_s1 furniture_s1	Mattresses are omitted because their sense depends on stuffing.	review
+drink_down_s1	drink something entirely	drink_s6 entirely_s1	Require complete consumption.	ready
+detach_s1	cause something to become separated	cause_s6 become_s1 separated_s4	Use the resulting state of disconnection.	ready
+downcast_s3	filled with melancholy and feeling disheartened	fill_s3 melancholy_s1 feel_s5 disheartened_s1	Keep both sadness and loss of hope.	ready
+pain_s1	a symptom of physical injury or disorder	symptom_s1 physical_s1 injury_s1 disorder_s1	Use bodily injury rather than feelings of hurt.	ready
+combine_s6	join things to form a whole	join_s4 thing_s8 form_s18 whole_s2	Require one whole as the outcome.	ready
+evidence_s3	the means of establishing or disproving an alleged fact in court proceedings	means_s1 establish_s3 disprove_s1 alleged_s1 fact_s1 court_s1 proceedings_s1	Preserve the legal setting and both uses.	ready
+forget_s3	fail to remember to do something	fail_s1 remember_s1 do_s5	Specify the intended action that escapes recall.	ready
+impose_s2	subject someone to something unpleasant	subject_s9 someone_s1 unpleasant_s1	Use the causative experience sense of subject.	ready
+give_up_s3	admit defeat or stop trying for lack of hope	admit_s1 defeat_s1 stop_s13 try_s2 lack_s1 hope_s2	Cover conceding defeat and abandoning the effort.	ready
+satyr_s2	a woodland deity who is an attendant of Bacchus	woodland_s1 deity_s1 be_s2 attendant_s1 bacchus_s1	Identify the figure by setting and mythological role.	ready
+therapy_s1	medical care for someone, as through medication or remedial training	medical_s2 care_s1 someone_s1 medication_s1 remedial_s2 training_s1	Use the medical context and two forms of care.	ready
+given_name_s1	a person's name that precedes the name used to identify their family	person_s1 name_s1 precede_s2 use_s8 identify_s1 family_s4	Expand the family identifier within the supplied naming convention.	ready
+ring_s7	a platform for boxing or wrestling, usually marked off by ropes	platform_s1 boxing_s1 wrestling_s2 usually_s1 mark_off_s1 rope_s1	Identify the sports and usual boundary.	ready
+empty_talk_s1	loud, confused talk that is empty of significance	loud_s1 confused_s2 talk_s1 be_s2 empty_s8 significance_s1	Use the sense of empty that lacks a point.	review
+truth_s1	a fact that has been established	fact_s1 establish_s3	Establishment of validity is the proposed reading of verification.	review
+wear_out_s1	make someone tired or become tired through overuse or great strain	make_s4 become_s1 tired_s1 overuse_s1 great_s2 strain_s2 someone_s1	Preserve both causation and the resulting exhaustion.	ready
+work_s8	make a mental or physical effort for a purpose or from necessity	make_s18 mental_s1 physical_s1 effort_s2 purpose_s1 necessity_s1	Specify effort and its motivation.	ready
+occupy_s1	keep someone actively engaged in an activity	keep_s4 someone_s1 actively_s1 engage_s1 activity_s1	Specify continuing involvement.	ready
+freedom_s1	the condition of being free to act, speak, or think without external restraint	condition_s1 be_s2 free_s13 act_s6 speak_s1 think_s4 external_s2 restraint_s1	Specify autonomy in action, speech, and thought.	ready
+place_of_business_s1	an establishment where business is conducted, goods are made, stored, or processed, or services are provided	establishment_s4 business_s2 conduct_s3 good_s4 make_s8 store_s5 process_s7 service_s1 provide_s1	Use articles of commerce and services rather than benefit.	ready
+domestic_s5	converted or adapted for domestic use	convert_s3 adapt_s1 domestic_s3 use_s1	Check whether the household sense covers all intended uses.	review
+father_s1	a male who begets a child or raises one as his own	male_s2 beget_s1 child_s1 raise_s10 own_s2	Expand the parental relation, with social parenthood requiring review.	review

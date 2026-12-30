@@ -1,0 +1,25 @@
+sense	prior_direct_users	depth_in_fewer_starts	alternative_in_fewer_starts	inputs_in_fewer_starts
+abstract_s7	85	13	existing only in the mind	exist_s1 only_s3 mind_s1
+profit_s1	84	203	the excess of revenues over outlays in a given period of time (including depreciation and other non-cash expenses)	excess_s1 revenue_s1 outlay_s2 given_s2 period_of_time_s1 include_s1 depreciation_s1 other_s1 non-cash_expense_s1
+relative_s4	81	39	properly related in size or degree or other measurable characteristics; usually followed by `to'	properly_s1 related_s1 size_s1 degree_s1 other_s1 measurable_s1 characteristic_s1 usually_s1 follow_s1
+conifer_s1	77	211	a gymnospermous tree or shrub that bears cones	gymnospermous_s1 tree_s1 shrub_s1 bear_s7 cone_s3
+require_s2	74	22	request something and expect it to be provided	request_s3 expect_s1 provide_s1
+utterance_s1	65	88	the use of uttered sounds for auditory communication	use_s1 uttered_s1 sound_s6 auditory_communication_s1
+weave_s3	57	159	interlace strands of thread	interlace_s1 strand_s4 thread_s1
+proof_s1	51	28	any factual evidence that helps to establish the truth of something	factual_s1 evidence_s1 help_s5 establish_s1 truth_s1
+wash_s10	47	230	clean one's body with soap and water	clean_s2 body_s1 soap_s1 water_s1
+perfect_s3	45	22	without any defect or blemish	defect_s3 blemish_s1
+care_s2	40	72	judiciousness in avoiding harm or danger	judiciousness_s1 avoid_s2 harm_s2 danger_s3
+justice_s1	39	93	the quality of being just or fair	quality_s1 be_s2 just_s5 fair_s17
+sorrow_s1	39	181	great sadness associated with loss, especially the loss of a loved one	great_s2 sadness_s1 associate_s6 loss_s3 especially_s1 loss_s5
+interrupt_s2	38	59	temporarily halt something	temporarily_s1 halt_s4
+pursue_s2	31	115	follow someone or something to catch them	follow_s1 someone_s1 catch_s14
+so_s1	29	113	the syllable naming the fifth (dominant) note of any musical scale in solmization	syllable_s1 name_s7 fifth_s4 dominant_s1 note_s3 musical_scale_s1 solmization_s1
+obstacle_s1	25	133	something immaterial that stands in the way and must be circumvented or surmounted	immaterial_s2 stand_s13 way_s7 circumvent_s2 surmount_s1
+loved_one_s1	21	144	a person who you love, usually a member of your family	person_s1 love_s3 usually_s1 member_s1 family_s5
+association_s2	19	76	the act of consorting with or joining with others	act_s1 consort_s3 join_s3
+natural_s5	19	92	existing in or produced by nature; not artificial or imitation	exist_s1 produce_s4 nature_s1 not_s1 artificial_s1 imitation_s1
+disconnect_s3	7	79	separate things that are connected	separate_s4 thing_s8 connect_s1
+courteous_s2	6	200	polite and gracious in manner	polite_s1 gracious_s1 manner_s2
+indicator_s2	6	36	a signal for attracting attention	signal_s1 attract_s1 attention_s1
+formality_s2	4	191	a manner that strictly observes all forms and ceremonies	manner_s2 strictly_s3 observe_s6 form_s11 ceremony_s3

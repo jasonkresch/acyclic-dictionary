@@ -1,0 +1,195 @@
+{
+  "senses": 206941,
+  "fixed_lower": 2788,
+  "shortest_cycles": {
+    "1": 781,
+    "13": 10,
+    "10": 16,
+    "7": 14,
+    "4": 69,
+    "2": 1667,
+    "6": 24,
+    "3": 216,
+    "9": 15,
+    "14": 6,
+    "8": 21,
+    "5": 24,
+    "15": 7,
+    "12": 10,
+    "11": 17,
+    "16": 6,
+    "24": 2,
+    "27": 1,
+    "31": 1,
+    "18": 1,
+    "19": 2,
+    "22": 2,
+    "25": 1,
+    "17": 3,
+    "20": 1,
+    "26": 1,
+    "42": 1,
+    "28": 1
+  },
+  "ready_rules": 2570,
+  "skipped": {
+    "review": 5891
+  },
+  "necessary_given_options": 2406,
+  "candidate_sizes": {
+    "2435": 6,
+    "2434": 6,
+    "2439": 2,
+    "2442": 2,
+    "2437": 5,
+    "2440": 3,
+    "2436": 4,
+    "2441": 2,
+    "2438": 2
+  },
+  "sets_tested": [
+    [
+      2435,
+      28733520,
+      217
+    ],
+    [
+      2434,
+      31733002,
+      256
+    ],
+    [
+      2435,
+      33788260,
+      268
+    ],
+    [
+      2434,
+      31624351,
+      252
+    ],
+    [
+      2434,
+      29697409,
+      246
+    ],
+    [
+      2434,
+      33651765,
+      266
+    ],
+    [
+      2434,
+      32844104,
+      263
+    ],
+    [
+      2434,
+      31532274,
+      257
+    ]
+  ],
+  "before": {
+    "english": 2920,
+    "terminals": 3004,
+    "edges": 1126372,
+    "mean": 222.58315171957224,
+    "median": 265,
+    "p90": 334,
+    "maximum": 370,
+    "walk": 3.3820869532486024,
+    "deepest": "proconsul_s3"
+  },
+  "fast": {
+    "english": 2920,
+    "terminals": 3004,
+    "edges": 1125608,
+    "mean": 60.69250655984073,
+    "median": 66,
+    "p90": 92,
+    "maximum": 112,
+    "walk": 3.2950271493691377,
+    "deepest": "phytophthora_infestans_s1"
+  },
+  "compact": {
+    "english": 2434,
+    "terminals": 2518,
+    "edges": 1128229,
+    "mean": 143.50664682204106,
+    "median": 152,
+    "p90": 228,
+    "maximum": 246,
+    "walk": 3.7072180175616354,
+    "deepest": "costanoan_s2"
+  },
+  "changed": 861,
+  "by_family": {
+    "selfref": 170,
+    "restored": 26,
+    "foundations": 171,
+    "pairs": 82,
+    "editing": 207,
+    "idioms": 24,
+    "chains": 181
+  },
+  "shorter": 182507,
+  "longer": 15421,
+  "words_before": 10201,
+  "words_after": 7562,
+  "restored": 26,
+  "starts": {
+    "no new wording": 2123,
+    "derived": 486,
+    "joint choice": 28,
+    "still circular": 38,
+    "held for review": 244,
+    "protected": 1
+  },
+  "candidates_for_starts": 756,
+  "with_ready": 507,
+  "concepts_before": 2860,
+  "concepts_after": 2384,
+  "removed_loop_lengths": {
+    "1": 253,
+    "10": 4,
+    "6": 5,
+    "2": 152,
+    "3": 19,
+    "4": 15,
+    "13": 4,
+    "14": 1,
+    "8": 7,
+    "16": 3,
+    "17": 1,
+    "20": 1,
+    "11": 3,
+    "15": 2,
+    "12": 3,
+    "9": 3,
+    "5": 1,
+    "22": 2,
+    "42": 1,
+    "28": 1,
+    "31": 1,
+    "18": 1,
+    "19": 1,
+    "25": 1,
+    "24": 1
+  },
+  "directly_reworded": 455,
+  "eligible_trials": 275,
+  "trials": 32,
+  "unchanged_loops": 2294,
+  "window_cutoff": "critical-1",
+  "window": {
+    "english": 2528,
+    "terminals": 2612,
+    "edges": 1127838,
+    "mean": 64.50612493415998,
+    "median": 69,
+    "p90": 100,
+    "maximum": 122,
+    "walk": 3.361876273845747,
+    "deepest": "phytophthora_infestans_s1"
+  }
+}

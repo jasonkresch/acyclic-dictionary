@@ -1,0 +1,768 @@
+sense	draft	depth	reading	inputs
+aba_s1	selfref/1	93	A loose sleeveless outer garment made from aba cloth and worn by Arabs.	loose_s5 sleeveless_s1 outer_garment_s1 make_s5 aba_s2 cloth_s1 wear_s4 arab_s1
+abel_s2	selfref/2	101	(Old Testament) He and Cain were the first children of Adam and Eve born after the Fall of Man. He was killed by Cain.	old_s2 testament_s1 cain_s1 be_s2 first_s7 child_s1 adam_s1 eve_s1 bear_s4 fall_of_man_s1 kill_s3
+academic_s2	pairs/102	65	associated with an academy or with university teaching and research	associate_s6 academy_s3 university_s3 teaching_s3 research_s1
+account_s1	foundations/70	54	a record or description of past events	record_s1 description_s1 past_s4 event_s1
+accredit_s2	pairs/8	58	provide an envoy with official credentials	provide_s1 envoy_s2 official_s3 credentials_s1
+achromatic_color_s1	editing/331	59	a color without hue	color_s1 hue_s1
+adjust_s1	pairs/120	36	alter something to achieve accuracy or conform to a standard	alter_s1 achieve_s1 accuracy_s1 conform_to_s3 standard_s1
+affliction_s1	foundations/86	102	a state of great suffering caused by adversity	state_s2 great_s2 suffering_s1 cause_s6 adversity_s2
+american_foxhound_s1	selfref/4	89	A breed of American foxhounds used for hunting both in packs and individually.	american_s4 foxhound_s1 breed_s1 use_s8 hunting_s1 both_s1 pack_s6 individually_s1
+animation_s3	foundations/90	32	the quality of being active and vigorous	quality_s1 be_s2 active_s8 vigorous_s1
+announce_s2	foundations/121	48	state something publicly or officially	state_s9 publicly_s1 officially_s2
+anthophyta_s1	editing/455	98	flowering plants that produce seeds enclosed in an ovary	flowering_s3 plant_s2 produce_s2 seed_s2 enclose_s3 ovary_s1
+antonym_s1	foundations/150	39	a word whose meaning is opposite to that of another word	word_s1 meaning_s1 be_s2 opposite_s10
+apartment_s1	foundations/167	81	a series of connected rooms used as a single home, usually on one floor of a building	series_s1 connected_s2 room_s1 use_s8 home_s1 usually_s1 floor_s2 building_s1 single_s4
+arable_s1	foundations/169	56	of land that can be farmed productively	land_s2 farm_s4 productively_s1
+armchair_s1	foundations/117	54	a chair with a support on each side for the arms	chair_s1 support_s7 each_s1 side_s1 arm_s1
+articulatory_s1	pairs/55	51	relating to the production of speech sounds	relate_s2 production_s1 speech_sound_s1
+baal_s1	selfref/13	89	Any of numerous local fertility and nature deities worshipped by ancient Semitic peoples. The Hebrews considered such a deity a false god.	numerous_s1 local_s3 fertility_s3 nature_s2 deity_s1 worship_s4 ancient_s3 semitic_s3 people_s1 hebrews_s1 consider_s1 such_s2 false_s5 god_s2
+barbados_gooseberry_s2	selfref/14	104	Small yellow to orange fruit of the Barbados gooseberry cactus used in desserts and preserves and jellies.	small_s3 yellow_s3 orange_s6 fruit_s1 barbados_gooseberry_s1 cactus_s1 use_s8 dessert_s1 preserves_s1 jelly_s2
+basin_s2	selfref/15	63	The quantity that a basin will hold.	quantity_s1 basin_s1 hold_s27
+bearing_s4	selfref/16	58	The characteristic way one bears one’s body.	characteristic_s5 way_s1 bear_s14 body_s1
+belgian_s2	foundations/74	86	of or characteristic of Belgium or its people	characteristic_s5 belgium_s1 people_s1
+biennial_s1	editing/235	91	a plant whose life cycle normally takes two seasons from germination to death	plant_s2 life_cycle_s2 normally_s1 take_s4 season_s2 germination_s1 death_s1
+blank_s2	selfref/21	32	An empty gap or a missing part.	empty_s7 gap_s3 miss_s4 part_s1
+bloat_s3	pairs/1	28	cause to swell	cause_s6 swell_s7
+blue_s1	foundations/49	58	a color resembling that of a cloudless sky in the daytime	color_s1 resemble_s1 cloudless_s1 sky_s1 daytime_s1
+brace_s1	foundations/113	106	a support that strengthens something or keeps it steady	support_s7 strengthen_s1 keep_s4 steady_s6
+braid_s5	pairs/27	73	interweave three or more strands	interweave_s1 three_s3 more_s3 strand_s2
+brass_s7	selfref/22	68	A memorial made of brass.	memorial_s3 make_s14 brass_s1
+brass_s5	selfref/23	68	An ornament or utensil made of brass.	ornament_s1 utensil_s1 make_s14 brass_s1
+breton_s1	selfref/24	82	A native or inhabitant of Brittany (especially one who speaks the Breton language).	native_s1 inhabitant_s1 brittany_s1 speak_s3 breton_s2 language_s1
+buddy_s1	selfref/25	37	A close friend who accompanies his close friends in their activities.	close_s21 friend_s1 accompany_s1 activity_s1
+button_s3	selfref/26	11	Any of various plant parts that resemble buttons.	various_s1 plant_part_s1 resemble_s1 button_s1
+cage_s2	selfref/27	67	Something that restricts freedom as a cage restricts movement.	restrict_s3 freedom_s1 cage_s1 movement_s3
+cajun_s1	selfref/29	96	A Louisianian descended from Acadian immigrants from Nova Scotia (the name comes from ‘Acadian’).	louisianian_s1 descend_s2 acadian_s1 immigrant_s1 nova_scotia_s2 name_s1 come_s2
+call_forth_s1	pairs/72	6	cause something to occur	cause_s6 occur_s1
+cambria_s1	selfref/30	49	One of the four countries that make up the United Kingdom of Great Britain and Northern Ireland. During Roman times the region was known by this name.	country_s2 make_up_s1 united_kingdom_of_great_britain_and_northern_ireland_s1 roman_times_s1 region_s3 know_s5 name_s1
+can_s2	selfref/31	77	The quantity contained in a can.	quantity_s1 contain_s1 can_s1
+cancer_s2	selfref/32	83	(astrology) a person who is born while the sun is in Cancer.	astrology_s1 person_s1 be_born_s1 sun_s1 be_s2 cancer_s4
+cane_s2	foundations/170	58	a strong, slender, often flexible stem, as of a reed	strong_s1 slender_s1 often_s1 flexible_s2 stem_s2 reed_s1
+capture_s8	pairs/84	46	succeed in seizing someone or something, especially after following them	succeed_s1 seize_s1 someone_s1 especially_s1 follow_s1
+caribou_s1	editing/313	90	an Arctic deer with large antlers in both sexes	arctic_s3 deer_s1 large_s2 antler_s1 both_s1 sex_s2
+carton_s1	selfref/33	76	The quantity contained in a carton.	quantity_s1 contain_s1 carton_s2
+cedar_s3	selfref/35	3	Any tree of the genus Cedrus.	tree_s1 genus_cedrus_s1
+censure_s3	pairs/95	15	formally express strong disapproval of someone or something	formally_s2 express_s4 strong_s1 disapproval_s1 someone_s1
+cereal_s3	foundations/104	58	food prepared from grain for breakfast	food_s2 prepare_s1 grain_s7 breakfast_s1
+ceremonial_s2	foundations/94	67	marked by ceremony or formality	mark_s18 ceremony_s3 formality_s1
+chainlike_s1	foundations/166	67	having a form resembling a chain	have_s2 form_s3 resemble_s1 chain_s3
+cheerful_s1	pairs/109	28	having or showing a happy mood	have_s2 show_s8 happy_s1 mood_s1
+cherry_s4	selfref/39	58	A red of the color of ripe cherries.	red_s5 color_s1 ripe_s1 cherry_s3
+chew_s3	foundations/39	87	bite and grind food with the teeth	bite_s10 grind_s9 food_s1 tooth_s1
+circassian_s3	selfref/41	112	A northern Caucasian language spoken by the Circassians.	northern_s2 caucasian_language_s1 speak_s3 circassian_s1
+circumstance_s2	editing/223	9	the set of facts surrounding a situation or event	set_s1 fact_s1 surround_s2 situation_s2 event_s1
+class_angiospermae_s1	editing/456	98	flowering plants that produce seeds enclosed in an ovary	flowering_s3 plant_s2 produce_s2 seed_s2 enclose_s3 ovary_s1
+class_ginkgopsida_s1	selfref/45	103	Ginkgos, classified in some systems as a class and in others as a subdivision. Used in some classifications for one of five subdivisions of Gymnospermophyta.	ginkgo_s1 system_s1 classify_s1 class_s7 subdivision_s3 use_s8 classification_s1 gymnospermophyta_s1
+clean_s4	foundations/151	55	make the house clean and tidy it up	make_clean_s1 house_s1 tidy_up_s1
+cleanable_s1	pairs/2	56	capable of being cleaned	capable_s1 clean_s2
+close_s18	pairs/65	31	block an opening	block_s22 opening_s1
+comb_s1	foundations/85	61	a flat device with narrow pointed teeth along one edge for arranging hair	flat_s8 device_s1 narrow_s6 pointed_s1 tooth_s2 edge_s1 arrange_s1 hair_s1
+combine_s6	pairs/122	5	unite to form a whole	unite_s2 form_s17 whole_s2
+comparable_s1	pairs/86	24	suitable for comparison	suitable_s1 comparison_s1
+comprehensible_s1	foundations/101	1	capable of being understood	capable_s1 understand_s1
+computation_s1	foundations/118	45	a procedure for determining something by mathematical or logical methods	procedure_s1 determine_s1 mathematical_s1 logical_s1 method_s1
+concentration_s5	foundations/108	11	full attention or intense mental effort	full_s5 attention_s1 intense_s1 mental_s1 effort_s2
+consider_s6	pairs/56	2	regard someone as something	regard_s8 someone_s1
+copper_s2	selfref/52	78	A penny of copper.	copper_s1 penny_s2
+cortex_s1	selfref/55	65	The layer of unmyelinated neurons (the grey matter) forming the cortex of the cerebrum.	layer_s5 unmyelinated_s1 neuron_s1 grey_matter_s1 form_s18 cortex_s2 cerebrum_s1
+courting_s1	selfref/56	65	A man courting a woman by seeking her affections, usually with the hope of marriage.	man_s1 court_s12 woman_s1 seek_s2 affection_s1 usually_s1 hope_s1 marriage_s1
+crochet_s2	restored	73	create by looping or crocheting	create_s6 loop_s12 crocheting_s2
+crown_s1	editing/101	65	the reigning monarch as a symbol of the power and authority of a monarchy	reigning_s1 monarch_s1 symbol_s2 power_s1 authority_s1 monarchy_s1
+crucifixion_s2	selfref/58	81	The death of Jesus by crucifixion.	death_s1 jesus_s1 crucifixion_s1
+cupid's_bow_s1	selfref/59	87	The double curve of the upper lip when considered to resemble Cupid’s bow.	double_s14 curve_s1 upper_s4 lip_s1 consider_s1 resemble_s1 cupid's_bow_s2
+cure_s2	foundations/45	3	make someone healthy again	make_s4 someone_s1 healthy_s1 again_s1
+damson_s1	selfref/63	100	A dark purple plum of the damson plum tree.	dark_s7 purple_s5 plum_s2 damson_plum_s2 tree_s1
+decayed_s1	foundations/105	72	damaged by decay and hence useless	damage_s6 decay_s3 hence_s1 useless_s1
+defendant_s1	foundations/44	80	a person or institution sued or accused in a court of law	person_s1 institution_s1 sue_s2 accuse_s1 court_of_law_s1
+deliver_s2	foundations/51	43	bring something to its destination	bring_s1 destination_s1
+demand_s9	pairs/17	57	assert a legal right to something	assert_s3 legal_s1 right_s1
+derive_s1	foundations/81	28	establish something by deduction	establish_s3 deduction_s4
+destroy_s2	foundations/42	31	damage something irreparably	damage_s6 irreparably_s1
+detach_s1	foundations/180	13	cause something to become separated	cause_s6 become_s1 separated_s4
+detailed_s1	pairs/112	9	executed with careful attention to small particulars	execute_s3 careful_s1 attention_s1 small_s3 particular_s2
+detection_s3	selfref/65	12	The detection of a signal being received.	detection_s1 signal_s1 receive_s1
+disapproval_s2	selfref/66	9	The expression of disapproval.	expression_s3 disapproval_s1
+disgusting_s1	foundations/89	17	arousing aversion or disgust	arouse_s1 aversion_s1 disgust_s1
+disjoint_s3	pairs/28	39	separate things that were joined	separate_s4 thing_s8 join_s4
+distinct_s2	foundations/72	12	easy to perceive	easy_s1 perceive_s1
+dolby_s1	selfref/67	85	United States electrical engineer who devised the system with his name used to reduce background noise in tape recording.	united_states_s1 electrical_engineer_s1 devise_s3 name_s1 system_s1 use_s8 reduce_s1 background_noise_s1 tape_record_s1
+doorhandle_s1	selfref/68	75	A knob used to release the catch when opening a door (often called by this name in Great Britain).	knob_s2 use_s8 release_s13 catch_s7 open_s7 door_s1 often_s1 call_s14 name_s1 great_britain_s1
+dope_s3	selfref/69	95	Carbonated drink flavored with extract from kola nuts (the term is a southernism in the United States).	carbonated_s1 drink_s3 flavor_s4 extract_s1 kola_nut_s1 term_s1 be_s2 southernism_s1 united_states_s1
+downcast_s3	pairs/40	40	filled with melancholy	fill_s3 melancholy_s1
+dragoman_s1	selfref/70	92	An interpreter and guide in the Near East. In the Ottoman Empire in the 18th and 19th centuries a translator of European languages for the Turkish and Arab authorities. Most of these translators were Greek (many reached high positions in the government).	interpreter_s1 guide_s1 near_east_s1 ottoman_empire_s1 18th_s1 19th_s1 century_s1 translator_s2 european_s2 language_s1 turkish_s2 arab_s1 authority_s2 be_s2 greek_s1 reach_s6 high_s8 position_s1 government_s3
+drink_down_s1	foundations/179	25	drink something entirely	drink_s6 entirely_s1
+ear_s5	foundations/87	100	the fruiting spike of a cereal plant	fruiting_s1 spike_s4 cereal_s4 plant_s2
+education_s2	foundations/98	13	knowledge acquired through what one is taught	knowledge_s1 acquire_s6 teach_s2
+educational_institution_s1	foundations/110	16	an institution dedicated to education	institution_s1 dedicate_s1 education_s1
+elisabethville_s1	selfref/73	110	A city in southeastern Congo near the border with Zambia. A copper mining center. This was its former name until 1966.	city_s1 southeastern_s1 congo_s1 near_s2 border_s1 zambia_s1 copper_s1 mining_s1 center_s1 former_s3 name_s1 be_s2
+empty_talk_s1	selfref/74	47	Loud, confused and empty talk.	loud_s1 confused_s2 empty_s8 talk_s1
+endive_s2	selfref/75	103	Variety of endive having leaves with irregular frilled edges.	variety_s1 endive_s1 have_s2 leaf_s1 irregular_s3 frilled_s1 edge_s1
+ephesians_s1	selfref/76	96	A New Testament book containing the epistle from Saint Paul to the Ephesians which explains the divine plan for the world and the consummation of this in Christ.	new_testament_s1 book_s10 contain_s1 epistle_s1 saint_paul_s1 ephesian_s1 explain_s1 divine_s5 plan_s1 world_s1 consummation_s2 christ_s1
+erupt_s5	pairs/98	77	spew out lava and rocks	spew_s2 lava_s1 rock_s2
+establish_s3	editing/184	7	show by evidence that something is valid	show_s7 evidence_s1 be_s2 valid_s1
+etruscan_s1	selfref/77	29	A native or inhabitant of ancient Etruria. These people influenced the Romans (who had suppressed them by about 200 BC).	native_s1 inhabitant_s1 ancient_s3 etruria_s1 people_s1 influence_s6 roman_s2 have_s2 suppress_s1 about_s2 bc_s1
+euro_s1	selfref/78	110	The basic monetary unit of most members of the European Union (introduced in 1999). In 2002 twelve European nations (Germany, France, Belgium, Luxembourg, the Netherlands, Italy, Spain, Portugal, Ireland, Greece, Austria, Finland) adopted it as their basic unit of money and abandoned their traditional currencies.	basic_s4 monetary_unit_s1 member_s1 european_union_s1 introduce_s2 european_nation_s1 germany_s1 france_s1 belgium_s1 luxembourg_s2 the_netherlands_s1 italy_s1 spain_s1 portugal_s1 ireland_s1 greece_s1 austria_s1 finland_s1 adopt_s1 unit_s1 money_s1 abandon_s3 traditional_s1 currency_s1
+exodus_s2	selfref/81	86	The second book of the Old Testament. Tells of the departure of the Israelites out of slavery in Egypt led by Moses. God gave them the Ten Commandments and the rest of Mosaic law on Mount Sinai during this exodus.	second_s13 book_s10 old_testament_s1 tell_s4 departure_s1 israelites_s1 out_s15 slavery_s1 egypt_s2 lead_s18 moses_s1 god_s1 give_s2 ten_commandments_s1 rest_s1 mosaic_law_s1 mount_sinai_s1 exodus_s1
+expected_s1	foundations/52	12	considered likely to happen or to come	consider_s1 likely_s1 happen_s1 come_s2
+expectorate_s2	pairs/10	85	expel mucus from the lungs through the mouth	expel_s4 mucus_s1 lung_s1 mouth_s1
+experiment_s1	foundations/71	48	an investigation conducted under controlled conditions	investigation_s2 conduct_s3 controlled_s1 condition_s1
+falkner_s1	selfref/82	61	United States novelist (originally of this name) who wrote about people in the southern United States (1897-1962).	united_states_s1 novelist_s1 originally_s2 name_s1 write_about_s1 people_s1 southern_s1
+fall_short_s1	pairs/58	18	not meet an expectation or standard	not_s1 meet_s7 expectation_s1 standard_s1
+family_s4	foundations/152	13	people descended from the same person	people_s1 descend_s2 same_s3 person_s1
+fibrinase_s1	selfref/84	99	In the clotting of blood, the active form of factor XIII. Thrombin catalyzes the conversion of factor XIII into this form, which causes fibrin to form a stable clot.	clotting_s1 blood_s1 thrombin_s1 catalyze_s1 factor_s1 xiii_s1 active_s9 form_s2 cause_s6 fibrin_s1 form_s18 stable_s3 clot_s1 conversion_s1
+fit_s6	editing/111	21	be the right size or shape	be_s2 right_s13 size_s1 shape_s1
+fix_s8	foundations/114	16	decide on something definitely	decide_s1 definitely_s1
+flare_s13	foundations/126	42	widen, usually at one end	widen_s1 usually_s1 end_s1
+fly_poison_s1	selfref/87	107	A plant that is highly toxic in all its parts, with a bulb pounded and used as a poison for flies. Sometimes placed in the subfamily Melanthiaceae.	part_s1 plant_s2 be_s2 highly_s1 toxic_s1 bulb_s1 pound_s15 use_s8 fly_s1 poison_s1 sometimes_s1 place_s24 subfamily_s1 melanthiaceae_s1
+for_the_most_part_s1	pairs/35	1	in large part	large_s2 part_s1
+forbidden_city_s1	selfref/88	72	The sacred city of Lamaism. Known by this name for its former inaccessibility and hostility to strangers.	sacred_s3 city_s1 lamaism_s1 know_s5 name_s1 former_s5 inaccessibility_s1 hostility_s2 stranger_s1
+forget_s3	foundations/185	12	fail to remember to do something	fail_s1 remember_s1 do_s5
+fowl_s2	foundations/84	62	the flesh of a wild or domestic bird used as food	flesh_s1 wild_s4 domestic_s5 bird_s1 use_s8 food_s2
+free_s2	editing/113	32	grant freedom from confinement	grant_s12 freedom_s1 confinement_s3
+free_state_s3	selfref/91	80	A province in central South Africa that was colonized by the Boers. Given this name in 1997.	province_s1 central_s3 south_africa_s1 be_s2 colonized_s1 boer_s1 give_s2 name_s1
+frunze_s1	selfref/92	75	The capital of Kyrgyzstan (known by this name from 1926 to 1991).	capital_s3 kyrgyzstan_s1 know_s5 name_s1
+fugue_s1	selfref/93	56	Dissociative disorder in which a person forgets who they are and leaves home to create a new life. During this state there is no memory of the former life. After recovering, the person has no memory of events during the dissociative state.	dissociative_disorder_s1 person_s1 forget_s2 be_s2 leave_s1 home_s1 create_s2 new_s1 life_s1 memory_s1 former_s2 recover_s3 event_s1 dissociative_s1 state_s2 have_s2
+furthest_s2	pairs/18	2	to the greatest degree or extent	great_s2 degree_s1 extent_s1
+future_s5	restored	45	effective in or looking toward the future	effective_s4 look_s12 future_s1
+galatians_s1	selfref/96	95	A New Testament book containing the epistle from Saint Paul to the Galatians.	new_testament_s1 book_s10 contain_s1 epistle_s1 saint_paul_s1 galatian_s1
+get_together_s2	pairs/75	7	cause people to meet	cause_s7 people_s1 meet_s2
+girondist_s1	selfref/99	71	A member of the moderate republican party that was in power during the French Revolution. The members of this party were overthrown by their more radical rivals the Jacobins.	member_s1 moderate_s8 republican_s5 party_s1 be_s2 power_s1 french_revolution_s1 overthrow_s4 many_s1 radical_s3 rival_s1 jacobin_s1
+give_suck_s1	editing/481	64	feed with milk from the breast	feed_s3 milk_s2 breast_s2
+give_up_s3	foundations/187	48	admit defeat or stop trying for lack of hope	admit_s1 defeat_s1 stop_s13 try_s2 lack_s1 hope_s2
+given_name_s1	foundations/190	49	a person's name that precedes the name used to identify their family	person_s1 name_s1 precede_s2 use_s8 identify_s1 family_s4
+goose_s3	selfref/105	90	Flesh of a goose (domestic or wild).	flesh_s1 goose_s1 domestic_s5 wild_s4
+gop_s1	selfref/106	70	The younger of two major political parties in the United States. The term is an acronym for Grand Old Party.	young_s13 major_s6 political_party_s1 term_s1 be_s2 acronym_s1 grand_s3 old_s3 party_s1 united_states_s1
+govern_s1	pairs/108	20	bring into conformity with rules or principles	bring_s2 conformity_s2 rule_s3 principle_s2
+granite_s2	selfref/107	107	Something having the quality of granite (unyielding firmness).	have_s2 quality_s1 granite_s1 unyielding_s2 firmness_s4
+grapefruit_peel_s1	selfref/108	105	Strips of the peel of a grapefruit, cooked in sugar syrup and coated with sugar.	strip_s1 grapefruit_s2 peel_s2 cook_s4 sugar_syrup_s1 coated_s1 sugar_s1
+grating_s4	foundations/102	28	unpleasantly harsh in sound	unpleasantly_s1 harsh_s2 sound_s1
+greek_s1	restored	91	the Hellenic branch of the Indo-European family of languages	hellenic_s4 branch_s1 indo-european_s2 family_s3 language_s1
+groove_s1	editing/143	79	a long narrow furrow cut by a natural process or a tool	long_s3 narrow_s6 furrow_s2 cut_s26 natural_process_s1 tool_s1
+guard_s5	selfref/111	75	The person who plays the position of guard on a basketball team.	person_s1 play_s18 position_s1 guard_s10 basketball_team_s1
+gypsy_s3	selfref/114	76	The Indic language of the Gypsies.	indic_s1 language_s1 gypsy_s2
+haler_s1	selfref/115	107	A monetary subunit in Slovakia, 100 of which equal one koruna.	monetary_s1 subunit_s1 equal_s2 koruna_s1 slovakia_s1
+hardened_s1	pairs/50	71	made emotionally insensitive by experience	make_s4 emotionally_s2 insensitive_s2 experience_s1
+harlequin_s1	selfref/116	108	A clown or buffoon (after the character of this name in the commedia dell’arte).	clown_s2 buffoon_s1 name_s1 character_s1 commedia_dell'arte_s1
+head_s28	selfref/118	78	(usually plural) the obverse side of a coin that usually bears the representation of a person’s head.	usually_s1 plural_s1 obverse_s2 side_s5 coin_s1 bear_s3 representation_s2 person_s1 head_s1
+hearing_s4	editing/453	1	hearing attentively	hear_s1 attentively_s1
+helipterum_s1	selfref/121	103	Genus of South African and Australian herbs or shrubs grown as everlastings. The various species of this genus are currently in process of being assigned to other genera especially genera Pteropogon and Hyalosperma.	genus_s2 south_african_s2 australian_s1 herb_s1 shrub_s1 grow_s3 everlasting_s1 various_s1 species_s1 be_s2 currently_s1 process_s1 assign_s1 other_s1 especially_s1 genus_pteropogon_s1 genus_hyalosperma_s1
+heteronym_s1	foundations/148	71	a word with the same spelling as another word but a different pronunciation	word_s1 same_s3 spelling_s1 different_s1 pronunciation_s2
+highness_s1	selfref/125	65	A title used to address a royal person, with “Your”, “His” or “Her”.	title_s6 use_s8 address_s14 royal_s5 person_s1
+hiroshima_s1	selfref/126	91	A port city on the southwestern coast of Honshu in Japan. On August 6, 1945 it was almost completely destroyed by the first atomic bomb dropped on a populated area.	port_s1 city_s1 southwestern_s2 coast_s1 honshu_s1 japan_s2 august_6_s1 be_s2 almost_s1 completely_s1 destroy_s2 first_s7 atomic_bomb_s1 drop_s10 populated_area_s1
+homograph_s1	foundations/147	71	a word with the same spelling as another word but a different meaning	word_s1 same_s3 spelling_s1 different_s1 meaning_s1
+homonym_s1	foundations/146	71	a word with the same pronunciation or spelling as another word but a different meaning	word_s1 same_s3 pronunciation_s2 spelling_s1 different_s1 meaning_s1
+homophone_s1	foundations/149	71	a word with the same pronunciation as another word but a different meaning or spelling or both	word_s1 same_s3 pronunciation_s2 different_s1 meaning_s1 spelling_s1 both_s1
+hook_s2	selfref/130	66	A sharp curve or crook. A shape resembling a hook.	sharp_s13 curve_s1 crook_s2 shape_s1 resemble_s1 hook_s5
+hoover_s3	selfref/132	88	31st President of the United States. In 1929 the stock market crashed and the economy collapsed. He was defeated for reelection by Franklin Roosevelt (1874-1964).	31st_s1 president_of_the_united_states_s1 stock_market_s1 crash_s16 economy_s1 collapse_s5 be_s2 defeat_s4 reelection_s1 franklin_roosevelt_s1
+hope_s7	pairs/87	16	expect and desire something	expect_s1 desire_s4
+hopeful_s2	pairs/66	20	having or showing hope	have_s2 show_s8 hope_s2
+hospital_attendant_s1	selfref/133	102	A male attendant in a hospital who has general duties that do not involve the medical treatment of patients.	male_s4 hospital_s2 attendant_s1 have_s2 general_s6 duty_s2 do_s4 not_s1 involve_s1 medical_s3 treatment_s1 patient_s1
+housing_s1	foundations/93	14	the structures in which people live, considered collectively	structure_s1 people_s1 live_s1 consider_s1 collectively_s1
+humble_s4	foundations/111	85	marked by modesty and not arrogant or prideful	mark_s18 modesty_s1 not_s1 arrogant_s1 prideful_s1
+imaginary_s2	foundations/48	2	not based on fact	not_s1 base_s21 fact_s1
+impose_s2	foundations/186	20	subject someone to something unpleasant	subject_s9 someone_s1 unpleasant_s1
+imprisoned_s1	pairs/61	47	held as a prisoner	hold_s37 prisoner_s1
+indebted_s1	pairs/62	18	grateful to someone for help	grateful_s1 someone_s1 help_s1
+interested_s1	foundations/82	18	having or showing interest, especially curiosity	have_s2 show_s10 interest_s1 especially_s1 curiosity_s1
+intricate_s1	foundations/66	28	having many complexly arranged elements	have_s2 many_s1 complexly_s1 arranged_s1 element_s1
+isthmus_of_darien_s1	selfref/135	57	The isthmus that connects Central America and South America. Was formerly called by this name.	isthmus_s1 connect_s1 central_america_s1 south_america_s1 be_s2 formerly_s1 call_s14 name_s1
+jamaica_quassia_s2	selfref/139	106	A West Indian tree that yields the drug Jamaica quassia.	west_indian_s1 tree_s1 yield_s5 drug_s1 jamaica_quassia_s1
+jell-o_s1	selfref/140	89	Fruit-flavored dessert (this is the trademark) made from a commercially prepared gelatin powder.	fruit_s1 flavor_s4 dessert_s1 trademark_s2 be_s2 make_s5 commercially_s1 prepared_s1 gelatin_s1 powder_s1
+john_s2	selfref/142	93	Youngest son of Henry II. King of England from 1199 to 1216. Succeeded to the throne on the death of his brother Richard I. Lost his French possessions. In 1215 he was compelled by the barons to sign the Magna Carta (1167-1216).	young_s10 son_s1 henry_ii_s2 king_of_england_s1 succeed_s2 throne_s3 death_s1 brother_s1 richard_i_s1 lose_s1 french_s5 possession_s5 compel_s1 baron_s2 sign_s12 magna_carta_s1
+jointly_s1	pairs/88	17	together for a common purpose	together_s7 common_s4 purpose_s1
+joliot-curie_s2	selfref/143	108	French nuclear physicist who was Marie Curie’s assistant and who worked with Marie Curie’s daughter, whom he married (taking this name). He and his wife discovered how to synthesize new radioactive elements (1900-1958).	french_s5 nuclear_physicist_s1 be_s2 marie_curie_s1 assistant_s1 work_s8 daughter_s1 marry_s1 take_s3 name_s1 wife_s1 discover_s3 synthesize_s1 new_s1 radioactive_s1 element_s3
+joseph_s2	selfref/145	86	(Old Testament) the 11th son of Jacob and one of the 12 patriarchs of Israel. Jacob gave him a coat of many colors, which made his brothers jealous and they sold him into slavery in Egypt.	old_s2 testament_s2 11th_s1 son_s1 jacob_s2 patriarch_s3 israel_s2 give_s2 coat_s1 color_s1 make_s4 brother_s1 jealous_s1 sell_s2 slavery_s1 egypt_s2
+jostling_s1	selfref/146	69	The act of jostling, or forcing your way by pushing.	act_s1 jostle_s2 force_s11 way_s8 pushing_s1
+keel_s1	selfref/149	82	A projection or ridge that suggests a keel.	projection_s5 ridge_s1 suggest_s1 keel_s3
+keep_s6	foundations/103	3	continue to have something in one's possession	continue_s1 have_s2 possession_s1
+khomeini_s1	selfref/150	89	Iranian religious leader of the Shiites. When Shah Pahlavi’s regime fell, he established a new constitution giving himself supreme powers (1900-1989).	iranian_s3 religious_leader_s1 shiite_s1 shah_s1 pahlavi_s1 regime_s1 fall_s25 establish_s1 new_s1 constitution_s1 give_s2 supreme_s2 power_s4
+laboratory_s2	selfref/152	57	A region resembling a laboratory inasmuch as it offers opportunities for observation and practice and experimentation.	region_s3 resemble_s1 laboratory_s1 offer_s4 opportunity_s1 observation_s1 practice_s2 experimentation_s2
+latona_s1	selfref/154	74	Wife or mistress of Zeus and mother of Apollo and Artemis in ancient mythology. Called by this name in Roman mythology.	wife_s1 mistress_s1 zeus_s1 mother_s1 apollo_s1 artemis_s1 ancient_s3 mythology_s1 call_s14 name_s1 roman_mythology_s1
+laundromat_s1	selfref/155	105	A self-service laundry (this is the service mark) where coin-operated washing machines are available to individual customers.	self-service_s2 laundry_s2 service_s4 mark_s1 be_s2 coin-operated_s1 washing_machine_s1 available_s1 individual_s3 customer_s1
+lava_s1	editing/276	76	molten rock issuing from a volcano	molten_s1 rock_s2 issue_s15 volcano_s2
+leak_s8	pairs/51	32	pass in or out through a hole or crack	pass_s17 hole_s1 crack_s1
+letter_s1	foundations/163	43	a written message intended for a person or organization	written_s1 message_s1 intended_s1 person_s1 organization_s1
+lighthearted_s1	foundations/112	63	carefree and happy	carefree_s1 happy_s1
+literature_s2	selfref/159	57	The humanistic study of a body of literature.	humanistic_s3 study_s6 body_s6 literature_s1
+lobbyist_s1	selfref/160	70	Someone who is employed to persuade legislators to vote for legislation that favors that person’s employer.	someone_s1 employ_s2 persuade_s1 legislator_s1 vote_s6 legislation_s1 favor_s6 employer_s1 person_s1
+look_forward_s1	pairs/47	17	anticipate with pleasure	anticipate_s1 pleasure_s1
+lotus_s3	selfref/163	88	A white Egyptian water lily of Egypt to southeastern Africa, held sacred by the Egyptians.	white_s14 egyptian_s3 water_lily_s1 egypt_s1 southeastern_s1 africa_s1 hold_s14 sacred_s4 egyptian_s1
+luluabourg_s1	selfref/164	87	A city in southwestern Congo. This was its former name until 1966.	city_s1 southwestern_s2 congo_s1 former_s3 name_s1 be_s2
+lymantria_s1	selfref/165	104	Type genus of the Lymantriidae. A pest (the name means ‘destroyer’).	type_genus_s1 lymantriidae_s1 pest_s4 name_s1 mean_s4 destroyer_s1
+macadamize_s1	pairs/3	71	surface a road with compacted layers of crushed stone	surface_s8 road_s1 compact_s7 layer_s1 crush_s8 stone_s3
+madras_s2	selfref/166	98	A city in Tamil Nadu on the Bay of Bengal. Formerly known by this name.	city_s1 tamil_nadu_s1 bay_of_bengal_s1 formerly_s1 know_s5 name_s1
+madras_s1	selfref/167	96	A state in southeastern India on the Bay of Bengal (south of Andhra Pradesh). Formerly known by this name.	state_s1 southeastern_s2 india_s1 bay_of_bengal_s1 south_s6 andhra_pradesh_s1 formerly_s1 know_s5 name_s1
+magenta_s1	selfref/168	89	A primary subtractive color for light. A dark purple-red color. The dye for this color was discovered in 1859, the year of the battle of Magenta.	primary_subtractive_color_for_light_s1 dark_s7 purple-red_s1 color_s1 dye_s1 discover_s1 year_s1 battle_of_magenta_s1
+magnoliophyta_s1	editing/457	98	flowering plants that produce seeds enclosed in an ovary	flowering_s3 plant_s2 produce_s2 seed_s2 enclose_s3 ovary_s1
+mak_s1	selfref/171	90	A terrorist organization founded by Osama bin Laden in the 1980s to provide money and recruit fighters around the world. Enlisted and transported thousands of men to Afghanistan to fight the Russians. A split in the group led bin Laden and its extremist faction to form al-Qaeda.	terrorist_organization_s1 found_s2 osama_bin_laden_s1 1980s_s1 provide_s1 money_s1 recruit_s5 fighter_s3 world_s4 enlist_s3 transport_s7 thousand_s1 man_s2 afghanistan_s1 fight_s7 russian_s1 split_s1 group_s1 lead_s18 bin_laden_s1 extremist_s2 faction_s2 form_s17 al-qaeda_s1
+make_clean_s1	foundations/122	54	remove filth or other unwanted substances from something	remove_s2 filth_s1 other_s1 unwanted_s1 substance_s1
+mali_s1	selfref/172	76	A landlocked republic in northwestern Africa. Achieved independence from France in 1960. It was a center of West African civilization for more than 4,000 years.	landlocked_s1 republic_s2 northwestern_s1 africa_s1 achieve_s1 independence_s1 france_s1 be_s2 center_s1 west_african_s2 civilization_s3 more_s4 year_s1
+man-made_s1	pairs/76	7	created by people	create_s2 people_s1
+manchu_s2	selfref/174	73	The last imperial dynasty of China (1644 to 1912), overthrown by revolutionaries. During this dynasty China was ruled by the Manchu.	last_s12 imperial_s3 dynasty_s1 china_s1 overthrow_s4 revolutionary_s1 rule_s13 manchu_s1
+mandrake_s1	selfref/176	98	The root of the mandrake plant. Used medicinally or as a narcotic.	root_s1 mandrake_s2 plant_s2 use_s8 medicinally_s1 narcotic_s1
+manifest_s2	restored	25	provide evidence for; stand as proof of; show by one's behavior, attitude, or external attributes	provide_s1 evidence_s2 stand_s13 proof_s1 show_s8 behavior_s1 attitude_s1 external_s2 attribute_s1
+maple_s1	selfref/177	94	Wood of any of various maple trees. Especially the hard close-grained wood of the sugar maple. Used especially for furniture and flooring.	wood_s1 various_s1 maple_s2 tree_s1 hard_s1 close-grained_s1 sugar_maple_s1 use_s8 furniture_s1 flooring_s2
+march_s13	pairs/4	34	cause to walk with regular steps	cause_s7 walk_s8 regular_s10 step_s3
+marked_s1	foundations/65	2	easily noticeable	easily_s1 noticeable_s1
+marriage_s3	foundations/64	70	a ceremony in which people marry	ceremony_s1 people_s1 marry_s1
+match_s17	pairs/29	18	set in rivalry with each other	set_s14 rivalry_s1
+mercurochrome_s1	selfref/181	69	A mercurial compound applied topically as an antiseptic. This term is the trademark.	mercurial_s4 compound_s2 apply_s4 topically_s1 antiseptic_s1 term_s1 be_s2 trademark_s2
+mercury_poisoning_s1	selfref/182	94	A toxic condition caused by ingesting or inhaling mercury. When acute, it causes a metallic taste and vomiting and diarrhea and kidney problems that may lead to death.	toxic_condition_s1 cause_s6 ingest_s1 inhale_s2 mercury_s1 acute_s2 metallic_s3 taste_s1 vomiting_s1 diarrhea_s1 kidney_s1 problem_s1 lead_s18 death_s1
+metrazol_s1	selfref/183	80	A drug used as a circulatory and respiratory stimulant. Larger doses cause convulsions in shock therapy. This term is a trademark.	drug_s1 use_s8 circulatory_s2 respiratory_s1 stimulant_s2 large_s2 dose_s1 cause_s6 convulsion_s2 shock_therapy_s1 term_s1 be_s2 trademark_s2
+mild_s2	foundations/165	86	humble in spirit or manner	humble_s4 spirit_s3 manner_s2
+minos_s1	selfref/185	83	Son of Zeus and Europa. King of ancient Crete. Ordered Daedalus to build the labyrinth. After death he became a judge in the underworld.	son_s1 zeus_s1 europa_s1 king_s1 ancient_s3 crete_s1 ordered_s1 daedalus_s1 build_s3 labyrinth_s1 death_s1 become_s1 judge_s1 underworld_s2
+misleading_s1	pairs/100	33	likely to give a false impression, deliberately or inadvertently	likely_s1 give_s2 false_s1 impression_s1 deliberately_s1 inadvertently_s1
+missouri_s1	selfref/186	93	A midwestern state in central United States. A border state during the American Civil War, it was admitted to the Confederacy without actually seceding from the Union.	midwestern_s1 state_s1 central_s3 united_states_s1 border_s1 american_civil_war_s1 be_s2 admit_s1 confederacy_s1 actually_s1 secede_s1 union_s2
+mmpi_s1	selfref/188	62	A self-report personality inventory consisting of 550 items that describe feelings or actions which the person is asked to agree with or disagree with. Many scales estimating traits and qualities of personality have been developed using its items.	self-report_personality_inventory_s1 consist_s1 item_s1 describe_s1 feeling_s2 action_s2 person_s1 ask_s2 agree_s1 disagree_s1 scale_s1 estimate_s6 trait_s1 quality_s1 personality_s1 have_s2 develop_s4 using_s1
+mordvinian_s2	selfref/189	112	The Finnic language spoken by the Mordvinians.	finnic_s1 language_s1 speak_s3 mordvinian_s1
+movable_s2	foundations/95	18	of property that can be moved from place to place, especially by hand	property_s1 move_s7 place_s1 especially_s1 by_hand_s1
+mysore_s2	selfref/195	49	State in southern India. Formerly known by this name.	state_s1 southern_s3 india_s1 formerly_s1 know_s5 name_s1
+nagasaki_s1	selfref/196	91	A city in southern Japan on Kyushu. A leading port and shipbuilding center. On August 9, 1945 it became the second populated area to receive an atomic bomb.	city_s1 southern_s3 japan_s2 kyushu_s1 leading_s4 port_s1 shipbuilding_s1 center_s1 august_s1 become_s1 second_s13 populated_area_s1 receive_s1 atomic_bomb_s1
+name_s14	foundations/123	49	make a list of names	make_s5 list_s1 name_s1
+neck_s3	selfref/197	108	A cut of meat from an animal’s neck.	cut_of_meat_s1 neck_s1 animal_s1
+neobiotic_s1	selfref/198	98	An antibiotic obtained from an actinomycete and used (as a sulphate under this trade name) as an intestinal antiseptic in surgery.	antibiotic_s1 obtain_s1 actinomycete_s1 use_s8 sulphate_s1 trade_name_s1 intestinal_s1 antiseptic_s1 surgery_s4
+newspaper_s3	selfref/200	68	The physical object that is the product of a newspaper publisher.	physical_object_s1 be_s2 product_s2 newspaper_s1 publisher_s1
+nile_s1	selfref/201	73	The world’s longest river (4150 miles). Flows northward through eastern Africa into the Mediterranean. The valley of this river in Egypt was the site of the world’s first great civilization.	world_s4 long_s2 river_s1 mile_s1 flow_s8 northward_s3 eastern_s1 africa_s1 mediterranean_s1 valley_s1 egypt_s1 be_s2 site_s1 first_s7 great_s2 civilization_s1
+nonelective_s1	pairs/63	72	of an office, filled by appointing someone without an election	office_s7 fill_s8 appoint_s1 someone_s1 election_s1
+nourish_s1	pairs/74	42	provide someone or something with food	provide_s1 someone_s1 food_s1
+nymph_s2	foundations/109	54	the larva of an insect with incomplete metamorphosis	larva_s1 insect_s1 incomplete_s1 metamorphosis_s1
+obedient_s1	foundations/127	16	complying with the commands or instructions of those in authority	comply_s1 command_s1 instruction_s1 authority_s1
+open_s5	foundations/54	3	cause something to open	cause_s6 open_s7
+openly_s1	pairs/114	46	without concealment	concealment_s3
+order_s2	foundations/96	7	a degree in a continuum of size or quantity	degree_s1 continuum_s1 size_s1 quantity_s1
+ore_s2	selfref/203	107	A monetary subunit in Denmark and Norway and Sweden. 100 of these equal 1 krona.	monetary_s1 subunit_s1 denmark_s1 norway_s1 sweden_s1 equal_s2 krona_s1
+organized_s1	foundations/43	23	formed into a coherent whole	form_s17 coherent_s1 whole_s2
+orlon_s1	selfref/205	86	An acrylic fiber or the lightweight crease-resistant fabric made with yarns of this fiber.	acrylic_fiber_s1 lightweight_s5 crease-resistant_s1 fabric_s1 make_s8 yarn_s2
+osage_s1	selfref/206	103	A member of the Siouan people formerly living in Missouri in the valleys of the Missouri and Osage rivers. Oil was found on their lands early in the 20th century.	member_s1 siouan_s3 people_s1 formerly_s1 live_s1 missouri_s1 valley_s1 missouri_river_s1 osage_s2 oil_s1 find_s5 land_s1 early_s7 20th_s1 century_s1
+ostrich_s1	selfref/207	70	A person who refuses to face reality or recognize the truth (a reference to the popular notion that the ostrich hides from danger by burying its head in the sand).	person_s1 refuse_s3 face_s14 reality_s3 recognize_s1 truth_s2 reference_s7 popular_s1 notion_s1 ostrich_s2 hide_s3 danger_s3 bury_s5 head_s1 sand_s1
+ostyak-samoyed_s1	selfref/208	112	One of the people of mixed Ostyak and Samoyed origin in Siberia.	people_s1 mix_s8 ostyak_s1 samoyed_s1 origin_s6 siberia_s1
+outdoor_s2	foundations/78	30	pertaining to the outdoors or to activities there	pertain_s1 outdoors_s1 activity_s1
+overpowering_s1	pairs/52	58	too strong to resist	too_s1 strong_s1 resist_s4
+oyster_s2	foundations/124	75	the edible body of an oyster	edible_s2 body_s1 oyster_s1
+paiute_s1	selfref/210	79	A member of either of two Shoshonean peoples (one northern and one southern) related to the Aztecs and living in the southwestern United States.	member_s1 shoshonean_s1 people_s1 northern_s2 southern_s3 related_s2 aztec_s1 live_s1 southwestern_united_states_s1
+paphiopedilum_s1	selfref/213	110	Horticulturally important genus of mainly terrestrial orchids including many hybrids. Southeastern Asia and Indonesia to Philippines and Solomon Islands. Species of this genus sometimes included in genus Cypripedium.	horticulturally_s1 important_s1 genus_s2 mainly_s1 terrestrial_s3 orchid_s1 include_s1 hybrid_s3 southeastern_s2 asia_s1 indonesia_s1 philippines_s2 solomon_islands_s1 species_s1 sometimes_s1 genus_cypripedium_s1
+parthian_s2	selfref/215	112	The Iranian language spoken in the Parthian kingdom (250 BC to AD 226).	iranian_language_s1 speak_s1 parthian_s3 kingdom_s1 bc_s1 ad_s2
+partita_s1	selfref/216	75	One of the variations contained in a partita.	variation_s3 contain_s1 partita_s2
+partner_s1	foundations/154	72	the person to whom someone is married	person_s1 be_s2 married_s2
+penni_s1	selfref/218	107	A monetary subunit in Finland, 100 of which formerly equaled one markka.	monetary_s1 subunit_s1 formerly_s1 equal_s2 markka_s1 finland_s1
+perfection_s2	foundations/171	53	a perfect embodiment of a concept	perfect_s3 embodiment_s2 concept_s1
+personally_s4	pairs/30	4	without involving anyone else	involve_s2
+pfennig_s1	selfref/222	107	A monetary subunit in Germany, 100 of which formerly equaled one Deutsche Mark.	monetary_s1 subunit_s1 formerly_s1 equal_s2 deutsche_mark_s1 germany_s1
+phrenitis_s1	selfref/225	89	Inflammation of the brain usually caused by a virus. Symptoms include headache and neck pain and drowsiness and nausea and fever (the term is no longer in scientific use).	inflammation_s1 brain_s1 usually_s1 cause_s6 virus_s1 symptom_s1 include_s1 headache_s2 neck_s1 pain_s1 drowsiness_s1 nausea_s1 fever_s1 term_s1 be_s2 no_s3 long_s2 scientific_s1 use_s8
+pile_s7	foundations/100	86	the yarn that stands up from the weave of a fabric	yarn_s2 stand_up_s4 weave_s1 fabric_s1
+pimp_s1	selfref/226	74	Someone who procures customers for whores (in England they call such a person a ponce).	someone_s1 procure_s1 customer_s1 whore_s1 england_s1 call_s16 such_s2 person_s1 ponce_s1
+pitted_s1	foundations/83	94	having cell-like cavities, as in a honeycomb	have_s2 cell-like_s1 cavity_s2 honeycomb_s1
+place_of_business_s1	foundations/198	64	an establishment where business is conducted, goods are made, stored, or processed, or services are provided	establishment_s4 business_s2 conduct_s3 good_s4 make_s8 store_s5 process_s7 service_s1 provide_s1
+plastic_s3	pairs/80	61	of a soft material, capable of being shaped by pressure	soft_s1 material_s1 capable_s1 shape_s11 pressure_s1
+plug_s8	pairs/45	90	close tightly with or as if with a plug	close_s18 tightly_s2 plug_s1
+pointed_arch_s1	foundations/128	99	an arch with a pointed apex	arch_s4 pointed_s1 apex_s1
+position_s4	restored	17	the arrangement of the body and its limbs	arrangement_s4 body_s5 limb_s1
+post_s12	foundations/116	18	affix something in a public place	affix_s2 public_s3 place_s1
+pot_s3	selfref/230	97	The quantity a pot contains.	quantity_s1 contain_s1 pot_s1
+potato_peelings_s1	selfref/231	98	Crisp fried potato peel.	crisp_s4 fried_s1 potato_s1 peel_s2
+power_s10	chains/76	23	provide the energy required for something to function	provide_s1 energy_s1 require_s1 function_s9
+privacy_s1	restored	30	the quality of being secluded from the presence or view of others	quality_s1 secluded_s1 presence_s2 view_s3
+profession_s2	foundations/68	17	an occupation requiring special education	occupation_s1 require_s1 special_s4 education_s1
+prolix_s1	pairs/21	34	tediously prolonged, especially in speech or writing	tediously_s1 prolonged_s1 especially_s1 speech_s3 writing_s1
+prop_root_s1	foundations/119	66	a root that grows from and supports a plant's stem above the ground	root_s1 grow_s3 support_s15 plant_s2 stem_s2 ground_s1
+proper_name_s1	foundations/172	12	a noun that refers to a particular entity	noun_s1 refer_s1 particular_s4 entity_s1
+protectorate_s1	selfref/234	81	A state or territory partly controlled by (but not a possession of) a stronger state but autonomous in internal affairs. Such territories or states are established by treaty.	state_s3 territory_s3 partly_s1 control_s12 not_s1 possession_s5 strong_s1 autonomous_s1 internal_s1 affairs_s2 such_s2 establish_s1 treaty_s1
+protege_s1	selfref/235	67	A person who receives support and protection from an influential patron who furthers that person’s career.	person_s1 receive_s1 support_s3 protection_s4 influential_s1 patron_s3 further_s2 career_s2
+prove_s2	editing/185	7	show by evidence that something is valid	show_s7 evidence_s1 be_s2 valid_s1
+psa_s1	selfref/236	108	A protein manufactured exclusively by the prostate gland. It is produced for the ejaculate where it liquifies the semen and allows sperm cells to swim freely. Elevated levels of this protein in blood serum are associated with benign prostatic hyperplasia and prostate cancer.	protein_s1 manufacture_s3 exclusively_s1 prostate_gland_s1 produce_s4 ejaculate_s1 liquify_s1 semen_s1 allow_s1 sperm_cell_s1 swim_s2 freely_s1 elevated_s2 level_s1 blood_serum_s1 associate_s6 benign_prostatic_hyperplasia_s1 prostate_cancer_s1
+pteridaceae_s1	selfref/238	49	One of a number of families into which the family Polypodiaceae has been subdivided in some classification systems. This family is itself in turn sometimes further subdivided.	number_s1 family_s6 family_polypodiaceae_s1 have_s2 subdivide_s2 classification_system_s1 be_s2 turn_s13 sometimes_s1 further_s4
+pulitzer_s1	selfref/239	69	United States newspaper publisher (born in Hungary) who established the prizes with his name (1847-1911).	united_states_s1 newspaper_publisher_s1 bear_s4 hungary_s1 establish_s1 name_s1 prize_s1
+purchase_s5	editing/129	7	acquire something in exchange for money	acquire_s1 exchange_s4 money_s1
+pure_s3	foundations/77	62	of a color not mixed with white, grey, or black	color_s1 not_s1 mix_s8 white_s2 grey_s5 black_s1
+qing_s1	selfref/242	73	The last imperial dynasty of China (1644 to 1912), overthrown by revolutionaries. During this dynasty China was ruled by the Manchu.	last_s12 imperial_s3 dynasty_s1 china_s1 overthrow_s4 revolutionary_s1 manchu_s1 rule_s13
+ramadan_s2	selfref/244	91	(Islam) a fast (held from sunrise to sunset) that is carried out during the Islamic month of Ramadan.	islam_s2 fast_s1 hold_s12 sunrise_s1 sunset_s1 carry_out_s2 islamic_s1 month_s1 ramadan_s1
+ream_s2	selfref/245	51	A quantity of paper of 480 or 500 sheets that equals 20 quires.	quantity_s1 paper_s1 sheet_s2 equal_s2 quire_s1
+reclining_s1	selfref/246	60	The act of assuming or maintaining a position in which one reclines.	act_s1 assume_s5 maintain_s1 recline_s3 position_s4
+redness_s1	selfref/247	71	A response of body tissues to injury or irritation. Characterized by pain and swelling and redness and heat.	response_s2 body_s1 tissue_s1 injury_s1 irritation_s3 characterize_s1 pain_s1 swelling_s1 redness_s2 heat_s2
+reflect_s2	editing/301	45	think deeply about a subject	think_s4 deeply_s1 subject_s1
+reindeer_s1	editing/314	90	an Arctic deer with large antlers in both sexes	arctic_s3 deer_s1 large_s2 antler_s1 both_s1 sex_s2
+relative_s3	foundations/156	1	estimated by comparison	estimate_s6 comparison_s1
+replay_s4	pairs/11	72	perform a melody again	perform_s3 melody_s1 again_s1
+represent_s4	pairs/104	10	act or speak for another person	act_s6 speak_s1 person_s1
+resolution_s7	selfref/248	113	(computer science) the number of pixels per square inch on a computer-generated display. The greater this number, the better the picture.	computer_s1 science_s1 number_s1 pixel_s1 square_inch_s1 generate_s1 display_s1 great_s2 better_s8 picture_s1
+review_s8	foundations/164	78	a second judicial examination of a court's proceedings	second_s13 judicial_s3 examination_s1 court_s1 proceedings_s1
+rib_s1	selfref/249	59	Support resembling the rib of an animal.	support_s7 resemble_s1 rib_s2 animal_s1
+ring_s7	foundations/191	70	a platform for boxing or wrestling, usually marked off by ropes	platform_s1 boxing_s1 wrestling_s2 usually_s1 mark_off_s1 rope_s1
+risk_s1	foundations/47	50	a possibility of loss or misfortune	possibility_s2 loss_s3 misfortune_s1
+roneo_s1	selfref/252	77	A rotary duplicator that uses a stencil through which ink is pressed (this is the trademark).	rotary_s3 duplicator_s1 use_s8 stencil_s1 ink_s1 press_s10 trademark_s2 be_s2
+rosy_s2	pairs/33	62	having the pinkish color of health	have_s2 pinkish_s1 color_s1 health_s1
+rug_s1	foundations/99	87	a floor covering consisting of a piece of thick, heavy fabric, usually with a pile	floor_covering_s1 consist_s4 piece_s1 thick_s2 heavy_s3 fabric_s1 usually_s1 pile_s7
+run_over_s2	foundations/176	63	flow over a limit or brim	flow_s9 limit_s3 brim_s1
+saigon_s1	selfref/255	97	A city in South Vietnam. Formerly (under this name) it was the capital of French Indochina.	city_s1 south_vietnam_s1 formerly_s1 name_s1 be_s2 capital_s1 french_indochina_s1
+same_s4	pairs/118	6	closely similar in quality, quantity, or degree	closely_s1 similar_s1 quality_s1 quantity_s1 degree_s1
+sardinia_s1	selfref/256	85	The Italian region on the island of Sardinia. The kingdom of Sardinia was the nucleus for uniting Italy during the 19th century.	italian_region_s1 island_s1 sardinia_s2 kingdom_s2 be_s2 nucleus_s1 uniting_s1 italy_s1 19th_s1 century_s1
+satyr_s2	foundations/188	77	a woodland deity who is an attendant of Bacchus	woodland_s1 deity_s1 be_s2 attendant_s1 bacchus_s1
+save_s2	foundations/69	56	protect someone or something from ruin, destruction, or harm	protect_s1 someone_s1 ruin_s4 destruction_s1 harm_s2
+scepter_s1	selfref/257	69	The imperial authority symbolized by a scepter.	imperial_s3 authority_s1 symbolize_s1 scepter_s2
+scholarly_s1	pairs/92	23	characteristic of careful study and research	characteristic_s5 careful_s1 study_s2 research_s1
+school_s5	selfref/258	19	The period of instruction in a school, the time period when the school is in session.	period_s1 instruction_s2 school_s1 time_period_s1 be_s2 session_s2
+scramble_s4	foundations/80	70	climb awkwardly	climb_s4 awkwardly_s1
+scuba_s1	selfref/259	66	A device (trade name Aqua-Lung) that lets divers breathe under water. The term is an acronym for self-contained underwater breathing apparatus.	device_s1 trade_name_s1 let_s3 diver_s1 breathe_s1 water_s1 term_s1 be_s2 acronym_s1 self-contained_s1 underwater_s1 breathing_apparatus_s1
+see_s13	pairs/13	39	pay someone a social visit	pay_s9 someone_s1 social_s7 visit_s1
+sente_s1	selfref/262	107	A monetary subunit in Lesotho, 100 of which equal one loti. Each is worth one-hundredth of a loti.	monetary_s1 subunit_s1 worth_s5 equal_s2 loti_s1 lesotho_s1 be_s2 one-hundredth_s1
+shampoo_s2	selfref/264	105	The act of washing your hair with shampoo.	act_s1 wash_s10 hair_s1 shampoo_s1
+sheet-metal_work_s1	selfref/265	76	The craft of doing work in sheet metal, as in ventilation systems.	craft_s1 do_s4 sheet_metal_s1 work_s1 ventilation_system_s1
+shogun_s1	selfref/266	59	A hereditary military dictator of Japan. These dictators ruled Japan until the revolution of 1867-68.	hereditary_s2 military_s3 dictator_s2 japan_s2 rule_s13 revolution_s1
+sidewalk_s1	foundations/173	51	a paved walk for pedestrians, usually beside a roadway	paved_s1 walk_s5 pedestrian_s1 usually_s1 roadway_s1
+signature_s5	selfref/267	66	A sheet with several pages printed on it. It folds to page size and is bound with other such sheets to form a book.	sheet_s2 several_s1 page_s1 print_s8 fold_s8 page_s7 size_s1 bind_s9 other_s1 such_s2 form_s17 book_s2
+sincerity_s2	foundations/174	60	the quality of being open and truthful	quality_s1 be_s2 open_s35 truthful_s1
+sleeve_s1	foundations/76	75	the part of a garment that provides a cloth covering for the arm	part_s1 garment_s1 provide_s1 cloth_s1 covering_s2 arm_s1
+small_s8	foundations/3	66	of a letter that is not a capital letter	letter_s2 be_s2 not_s1 capital_letter_s1
+smear_s5	pairs/68	77	stain a surface by spreading a dirty substance over it	stain_s8 surface_s2 spread_s20 dirty_s2 substance_s1
+smoothly_s2	pairs/49	92	with ease and tact	ease_s4 tact_s1
+snp_s1	selfref/271	94	(genetics) genetic variation in a DNA sequence that occurs when a single nucleotide in a genome is altered. Such variations are usually considered to be point mutations that have been evolutionarily successful enough to recur in a significant proportion of the population of a species.	genetics_s1 genetic_s1 variation_s1 dna_s1 sequence_s1 occur_s1 single_s4 nucleotide_s1 genome_s1 alter_s1 such_s2 be_s2 usually_s1 consider_s1 point_mutation_s1 have_s2 evolutionarily_s1 successful_s1 enough_s3 recur_s1 significant_s1 proportion_s1 population_s1 species_s1
+socialist_s2	editing/243	80	advocating or following the principles of socialism	advocate_s3 follow_s19 principle_s3 socialism_s1
+solomon_islands_s1	selfref/273	85	The southern Solomon Islands that have formed an independent state in the British Commonwealth since 1978.	southern_s3 solomon_islands_s2 form_s2 independent_s3 state_s7 british_commonwealth_s1 have_s2
+spice_s3	selfref/276	98	The property of being seasoned with spice and so highly flavored.	property_s2 season_s4 spice_s2 so_s2 highly_s1 flavor_s4
+squash_s2	selfref/277	97	Edible fruit of a squash plant. Eaten as a vegetable.	edible_fruit_s1 squash_s1 plant_s2 eat_s1 vegetable_s1
+squid_s1	selfref/278	90	(Italian cuisine) squid prepared as food.	italian_s3 cuisine_s1 squid_s2 prepare_s1 food_s2
+ss_s2	selfref/279	90	Special police force in Nazi Germany founded as a personal bodyguard for Adolf Hitler in 1925. It administered the concentration camps.	special_s4 police_force_s1 nazi_germany_s1 found_s2 personal_s2 bodyguard_s2 adolf_hitler_s1 administer_s1 concentration_camp_s1
+st._augustine_s1	selfref/280	95	(Roman Catholic Church) one of the great Fathers of the early Christian church. After a dramatic conversion to Christianity he became bishop of Hippo Regius in North Africa. He emphasized man’s need for grace (354-430).	roman_s1 catholic_s1 church_s1 great_s3 father_s4 early_s1 christian_church_s1 dramatic_s2 conversion_s6 christianity_s1 become_s1 bishop_s1 hippo_regius_s1 north_africa_s1 emphasize_s1 man_s1 need_s1 grace_s1
+stalinabad_s1	selfref/282	84	The capital of Tajikistan. Formerly known by this name from 1926 to 1991.	capital_s3 tajikistan_s1 formerly_s1 know_s5 name_s1
+step_s4	foundations/144	108	a support on which to rest a foot while ascending or descending	support_s7 rest_s15 foot_s1 ascend_s1 descend_s1
+step_s2	foundations/143	34	the distance covered by a step	distance_s3 cover_s13 step_s3
+steps_s1	foundations/145	111	a series of steps from one floor or landing to the next	series_s1 step_s4 floor_s2 landing_s1 next_s1
+sticky_s1	foundations/62	59	tending to adhere to surfaces	tend_s1 adhere_s3 surface_s1
+stillborn_s2	pairs/6	38	of an infant, dead at birth	infant_s1 dead_s3 birth_s2
+stock_s8	foundations/153	107	a liquid in which meat and vegetables are simmered, used for example as a basis for sauces	liquid_s1 meat_s1 vegetable_s1 simmer_s2 use_s8 basis_s3 sauce_s1 e.g._s1
+stress_s1	editing/231	71	the relative prominence of a syllable or musical note	relative_s3 prominence_s1 syllable_s1 musical_note_s1
+strew_s1	pairs/53	22	spread irregularly over a surface	spread_s11 irregularly_s1 surface_s2
+stroke_s1	restored	92	(sports) the act of swinging or striking at a ball with a club or racket or bat or cue or hand	sport_s1 act_s1 swing_s10 strike_s7 ball_s1 club_s5 racket_s4 bat_s5 cue_s4 hand_s1
+sycamore_s4	selfref/286	113	Thick-branched wide-spreading tree of Africa and adjacent southwestern Asia often buttressed with branches rising from near the ground. Produces cluster of edible but inferior figs on short leafless twigs. The biblical tree of this name.	thick-branched_s1 wide_s1 spreading_s1 tree_s1 africa_s1 adjacent_s3 southwestern_s2 asia_s1 often_s1 buttress_s2 branch_s2 rise_s11 near_s8 ground_s1 produce_s2 cluster_s1 edible_s2 inferior_s4 fig_s4 short_s7 leafless_s1 twig_s1 biblical_s1 name_s1
+take_apart_s1	foundations/177	4	separate something into its parts	separate_s6 part_s1
+taliban_s1	selfref/287	88	A fundamentalist Islamic militia. In 1995 this militia took over Afghanistan and in 1996 took Kabul and set up an Islamic government.	fundamentalist_s2 islamic_s1 militia_s1 take_over_s1 afghanistan_s1 take_s3 kabul_s1 set_up_s1 government_s3
+tanga_s1	selfref/289	107	A monetary subunit, 100 of which equal one Tajikistani ruble.	monetary_s1 subunit_s1 equal_s2 tajikistani_s1 ruble_s1
+tank_s3	selfref/290	63	As much as a tank will hold.	much_s3 tank_s2 hold_s27
+tea_s2	selfref/293	90	A light midafternoon meal of tea and sandwiches or cakes.	light_s29 midafternoon_s1 meal_s1 tea_s1 sandwich_s1 cake_s3
+tenaciously_s1	pairs/37	46	with persistent determination	persistent_s1 determination_s2
+tenno_s1	selfref/295	67	The emperor of Japan. When regarded as a religious leader the emperor is called by this name.	emperor_s1 japan_s2 regard_as_s1 religious_leader_s1 call_s14 name_s1
+thallus_s1	foundations/75	66	a plant body without true stems, roots, leaves, or a vascular system	plant_s2 body_s1 true_s7 stem_s2 root_s1 leaf_s1 vascular_system_s1
+therapy_s1	foundations/189	62	medical care for someone, as through medication or remedial training	medical_s2 care_s1 someone_s1 medication_s1 remedial_s2 training_s1
+threaded_s1	pairs/83	66	having a helical ridge	have_s2 helical_s1 ridge_s2
+threaten_s3	pairs/91	32	indicate a possible danger	indicate_s1 possible_s3 danger_s3
+tibur_s1	selfref/298	73	A town twenty miles to the east of Rome (this is the ancient name). A summer resort during the Roman empire. Noted for its waterfalls.	town_s1 mile_s1 east_s7 rome_s1 be_s2 ancient_s3 name_s1 summer_s1 resort_s2 roman_empire_s1 note_s10 waterfall_s1
+tide_s2	selfref/300	51	Something that may increase or decrease (like the tides of the sea).	increase_s6 decrease_s5 like_s8 tide_s1 sea_s1
+tilt_s9	pairs/22	85	charge an opponent on horseback with a lance	charge_s16 opponent_s1 horseback_s1 lance_s1
+tone_s2	foundations/91	59	a pitch or change in pitch of the voice that distinguishes words	pitch_s1 change_s2 voice_s1 distinguish_s1 word_s1
+toothed_s3	editing/156	89	with an irregularly notched margin as though gnawed	irregularly_s4 notched_s1 margin_s1 gnaw_s1
+topaz_s3	selfref/303	65	A light brown of the color of topaz.	light_brown_s1 color_s1 topaz_s2
+train_s13	pairs/23	55	teach and supervise someone, as in sports	teach_s2 supervise_s1 someone_s1 sport_s1
+true_statement_s1	selfref/304	3	A statement that is true.	statement_s1 true_s3
+tub_s3	selfref/305	63	The amount that a tub will hold.	amount_s1 tub_s2 hold_s27
+turbulent_s1	pairs/78	78	characterized by disorder or insubordination	characterize_s2 disorder_s3 insubordination_s1
+ulster_s1	selfref/308	109	A historic division of Ireland located in the northeastern part of the island. Six of its nine counties are in Northern Ireland.	historic_s1 division_s12 ireland_s2 locate_s1 northeastern_s1 part_s1 island_s1 county_s1 be_s2 northern_ireland_s1
+uncle_s1	foundations/129	74	a brother of one's father or mother, or the husband of a sister of either parent	brother_s1 father_s1 mother_s1 husband_s1 sister_s1 parent_s1
+uncommon_s2	foundations/131	31	marked by an unusual quality, especially one that is extreme or superlative of its kind	mark_s18 unusual_s1 quality_s1 especially_s1 extreme_s3 superlative_s4 kind_s1 be_s2
+unconsecrated_s1	foundations/137	78	not holy because not consecrated or because impure or defiled	not_s1 holy_s2 consecrated_s2 impure_s3 defiled_s1
+undivided_s4	foundations/136	4	not separated into parts	not_s1 separate_s6 part_s1
+unfathomable_s2	foundations/135	17	having a depth that is unmeasurable	have_s2 depth_s1 be_s2 unmeasurable_s1
+unflagging_s1	foundations/132	47	showing sustained vitality and enthusiasm in action	show_s8 sustain_s1 vitality_s1 enthusiasm_s1 action_s1
+uniform_s3	foundations/92	39	having the same character in all occurrences	have_s2 same_s3 character_s2 all_s1 occurrence_s2
+unmarried_s1	foundations/88	72	not married	not_s1 married_s2
+unmoved_s1	foundations/134	17	not affected emotionally	not_s1 affect_s2 emotionally_s2
+unshaken_s1	foundations/133	47	firm in purpose	firm_s7 purpose_s1
+unvarying_s1	foundations/157	6	not changing in nature	not_s1 change_s12 nature_s1
+ursus_s1	selfref/309	68	Type genus of Ursidae. Brown bears. In some classifications this genus includes all bears.	type_genus_s1 ursidae_s1 brown_bear_s1 classification_s1 genus_s2 include_s1 all_s1 bear_s1
+venture_s1	foundations/79	31	an undertaking with an uncertain outcome	undertaking_s1 uncertain_s2 outcome_s1
+village_s3	selfref/312	98	A mainly residential district of Manhattan. It became a home for many writers and artists in the 20th century.	mainly_s1 residential_district_s1 manhattan_s1 become_s1 home_s1 writer_s1 artist_s1 20th_s1 century_s1
+virgin_mary_s1	editing/253	79	the mother of Jesus	mother_s1 jesus_s1
+visual_percept_s1	foundations/125	24	a percept arising from the eyes	percept_s1 arise_s1 eye_s1
+vldl_s1	selfref/314	103	Large lipoproteins rich in triglycerides. They circulate through the blood giving up their triglycerides to fat and muscle tissue until their remnants are modified and converted into LDL.	large_s2 lipoprotein_s1 rich_s2 triglyceride_s1 circulate_s4 blood_s1 give_up_s1 fat_s2 muscle_s1 tissue_s1 remnant_s1 modify_s3 convert_s3 ldl_s1
+wad_s3	selfref/315	104	A wad of something chewable, such as tobacco.	wad_s1 chewable_s1 tobacco_s1 such_s2
+warm_s4	foundations/107	38	friendly and responsive	friendly_s2 responsive_s2
+warmhearted_s1	pairs/24	22	showing sympathy and generosity	show_s8 sympathy_s2 generosity_s1
+wart_s2	selfref/316	70	An imperfection in someone or something that is suggestive of a wart (especially in smallness or unattractiveness).	imperfection_s1 someone_s1 be_s2 suggestive_s1 wart_s3 smallness_s1 unattractiveness_s1
+wattle_s3	selfref/317	84	Any of various Australasian trees yielding slender poles suitable for wattle.	various_s1 australasian_s1 tree_s1 yield_s5 slender_s1 pole_s1 suitable_s1 wattle_s2
+wear_out_s1	foundations/194	62	make someone tired or become tired through overuse or great strain	make_s4 become_s1 tired_s1 overuse_s1 great_s2 strain_s2 someone_s1
+weigh_s5	pairs/16	27	be burdensome	be_s2 burdensome_s1
+weird_s3	pairs/25	73	strikingly odd	strikingly_s1 odd_s4
+western_s3	editing/183	61	of or characteristic of the West	characteristic_s5 west_s1
+wholly_s1	editing/206	14	to the full extent	full_s7 extent_s1
+withdraw_s2	foundations/141	43	cease to participate actively	cease_s3 participate_s2 actively_s1
+woodcut_s1	selfref/320	78	A print made from a woodcut.	print_s2 make_s11 woodcut_s2
+write_s2	foundations/63	18	communicate or express something through written symbols	communicate_s2 express_s4 written_symbol_s1
+written_symbol_s1	foundations/120	1	a symbol that is written or printed	symbol_s1 written_s1 print_s8
+yam_s1	selfref/322	67	The edible tuber of any of several yams.	edible_s2 tuber_s1 several_s1 yam_s2
+yet_s4	pairs/64	13	at some later time	later_s1 time_s3
+young_person_s1	foundations/130	18	a person who is young, especially one who is male	person_s1 be_s2 young_s10 especially_s1 male_s4
+youngness_s1	foundations/139	5	the quality of being young	quality_s1 be_s2 young_s10
+breastfeed_s1	editing/482	64	feed with milk from the breast	feed_s3 milk_s2 breast_s2
+lactate_s2	editing/483	64	feed with milk from the breast	feed_s3 milk_s2 breast_s2
+listening_s1	editing/454	1	hearing attentively	hear_s1 attentively_s1
+nurse_s7	editing/484	64	feed with milk from the breast	feed_s3 milk_s2 breast_s2
+happen_s1	idioms/1	1	become real at some point in time	become_s1 real_s4 point_in_time_s1
+better_half_s1	editing/134	72	the person to whom one is married	person_s1 be_s2 married_s2
+married_person_s1	editing/135	72	the person to whom one is married	person_s1 be_s2 married_s2
+mate_s4	editing/136	72	the person to whom one is married	person_s1 be_s2 married_s2
+grammatic_s1	editing/699	1	of grammar	grammar_s1
+grammatical_s1	editing/700	1	of grammar	grammar_s1
+produce_s4	idioms/16	3	cause something to happen or exist	cause_s6 happen_s1 exist_s1
+alchemistic_s1	editing/722	1	of alchemists	alchemist_s1
+alchemistical_s1	editing/723	1	of alchemists	alchemist_s1
+antigenic_s1	editing/726	1	of antigens	antigen_s1
+appetitive_s1	editing/727	1	of appetite	appetite_s1
+arabic_s2	editing/728	1	of or characteristic of Arabs	characteristic_s5 arab_s1
+artefactual_s1	editing/729	1	of artifacts	artifact_s1
+artifactual_s1	editing/730	1	of artifacts	artifact_s1
+billiard_s1	editing/734	1	of billiards	billiards_s1
+bulgarian_s3	editing/737	1	of or characteristic of Bulgaria or its people	characteristic_s5 bulgaria_s1 people_s1
+capillary_s3	editing/739	1	of hair	hair_s1
+carpal_s2	editing/740	1	of the wrist	wrist_s1
+chaetognathan_s1	editing/745	1	of arrowworms	arrowworm_s1
+chaetognathous_s1	editing/746	1	of arrowworms	arrowworm_s1
+christian_s2	editing/747	1	of or characteristic of Christianity	characteristic_s5 christianity_s1
+clerical_s2	editing/748	1	of the clergy	clergy_s1
+cytoplasmatic_s1	editing/751	1	of cytoplasm	cytoplasm_s1
+cytoplasmic_s1	editing/752	1	of cytoplasm	cytoplasm_s1
+gnostic_s2	editing/763	1	of Gnosticism	gnosticism_s1
+irish_s4	editing/766	1	of or characteristic of Ireland or its people	characteristic_s5 ireland_s2 people_s1
+marsupial_s2	editing/777	1	of the marsupials	marsupial_s1
+medullary_s2	editing/779	1	of the medulla oblongata	medulla_oblongata_s1
+norman_s4	editing/785	1	of or characteristic of Normandy	characteristic_s5 normandy_s1
+penial_s1	editing/793	1	of the penis	penis_s1
+penile_s1	editing/794	1	of the penis	penis_s1
+phenomenal_s1	editing/796	1	of a phenomenon	phenomenon_s1
+pilar_s1	editing/802	1	of a hair	hair_s1
+protozoal_s1	editing/804	1	of the Protozoa	protozoa_s1
+protozoan_s2	editing/805	1	of the Protozoa	protozoa_s1
+protozoic_s1	editing/806	1	of the Protozoa	protozoa_s1
+roman_s4	editing/829	1	of or characteristic of people of Rome	characteristic_s5 people_s1 rome_s1
+great_s2	idioms/5	1	large for its kind	large_s2 kind_s1
+period_s1	idioms/46	2	an interval of time	interval_s1 time_s5
+away_s4	chains/1	3	from a particular thing, place or position	particular_s4 thing_s8 place_s1 position_s1
+high_s8	idioms/25	4	greater than normal in degree or amount	great_s2 normal_s2 degree_s1 amount_s3
+low_s6	idioms/26	4	less than normal in degree or amount	less_s1 normal_s2 degree_s1 amount_s3
+current_s4	chains/179	3	belonging to the present time	belong_to_s1 present_s17 time_s5
+craftiness_s2	editing/905	3	being crafty	be_s2 crafty_s1
+deceit_s1	editing/906	3	being fraudulent	be_s2 fraudulent_s1
+deceitfulness_s1	editing/907	3	being crafty	be_s2 crafty_s1
+duplicability_s1	editing/911	2	being reproducible	be_s2 reproducible_s1
+fraudulence_s2	editing/914	3	being fraudulent	be_s2 fraudulent_s1
+guile_s2	editing/916	3	being crafty	be_s2 crafty_s1
+humanity_s2	editing/917	1	being human	be_s2 human_s1
+humanness_s1	editing/918	1	being human	be_s2 human_s1
+manhood_s2	editing/921	1	being human	be_s2 human_s1
+nature_s1	chains/180	5	the essential qualities by which something is identified	essential_s2 quality_s1 identify_s1
+pastness_s1	editing/927	3	being past	be_s2 past_s4
+reproducibility_s1	editing/932	2	being reproducible	be_s2 reproducible_s1
+spouse_s1	editing/137	72	the person to whom one is married	person_s1 be_s2 married_s2
+statistical_s1	editing/963	1	of statistics	statistics_s1
+pronounced_s1	editing/177	2	easily noticeable	easily_s1 noticeable_s1
+suck_s8	editing/485	64	feed with milk from the breast	feed_s3 milk_s2 breast_s2
+suckle_s2	editing/486	64	feed with milk from the breast	feed_s3 milk_s2 breast_s2
+sympathetic_s1	editing/986	1	of the sympathetic nervous system	sympathetic_nervous_system_s1
+condition_s1	idioms/10	1	a state at a particular point in time	state_s2 particular_s4 point_in_time_s1
+event_s1	idioms/11	3	something that happens at a particular place and time	happen_s1 particular_s4 place_s1 time_s5
+change_s1	chains/150	6	an event in which something passes from one state to another	event_s1 pass_s35 state_s2
+include_s1	chains/2	1	have as a part	have_s2 part_s1
+divide_s3	chains/3	1	separate into parts	separate_s9 part_s1
+element_s1	chains/4	1	an abstract part of something	abstract_s7 part_s1
+context_s2	editing/224	9	the set of facts surrounding a situation or event	set_s1 fact_s1 surround_s2 situation_s2 event_s1
+setting_s4	editing/225	9	the set of facts surrounding a situation or event	set_s1 fact_s1 surround_s2 situation_s2 event_s1
+universalistic_s2	editing/1148	1	of the whole	whole_s2
+vestal_s2	editing/1219	1	of Vesta	vesta_s1
+wet-nurse_s2	editing/487	64	feed with milk from the breast	feed_s3 milk_s2 breast_s2
+wide_s1	idioms/39	5	of great or specified width	great_s2 specified_s1 width_s1
+contain_s1	idioms/33	3	have something as a component	have_s2 component_s2
+operate_s2	chains/119	13	perform as expected when used	perform_s1 expected_s1 use_s8
+mental_s1	chains/212	3	involving the mind	involve_s3 mind_s1
+useful_s1	chains/6	2	of use for a purpose	use_s3 purpose_s1
+public_s3	chains/7	2	open to or concerning the people as a whole	open_s19 concern_s6 people_s1 whole_s1
+common_s2	chains/8	2	belonging to or shared by a community as a whole	belong_s1 share_s6 community_s1 whole_s1
+separate_s16	chains/9	1	independent of one another and not united	independent_s3 not_s1 unite_s1
+change_s11	chains/181	8	make something different	make_s4 different_s1
+manufacture_s3	chains/183	1	put together from parts	put_together_s1 part_s1
+produce_s3	chains/184	4	create a product	create_s1 product_s2
+task_s1	chains/185	6	work that someone undertakes	work_s1 someone_s1 undertake_s1
+temporal_s3	chains/120	2	relating to time	relate_s2 time_s5
+short_s6	chains/121	4	of relatively small duration	relatively_s1 small_s3 duration_s1
+all_s3	editing/207	14	to the full extent	full_s7 extent_s1
+altogether_s2	editing/208	14	to the full extent	full_s7 extent_s1
+completely_s1	chains/151	14	to the full extent or degree	full_s7 extent_s1 degree_s1
+entirely_s1	editing/210	14	to the full extent	full_s7 extent_s1
+belt_down_s1	editing/489	25	drink something entirely	drink_s6 entirely_s1
+bolt_down_s1	editing/490	25	drink something entirely	drink_s6 entirely_s1
+down_s6	editing/491	25	drink something entirely	drink_s6 entirely_s1
+few_s2	idioms/52	1	small but indefinite in number	small_s3 indefinite_s1 number_s1
+characterize_s1	chains/10	5	describe the qualities of someone or something	describe_s1 quality_s1
+effort_s1	chains/12	9	earnest activity intended to accomplish something	earnest_s4 activity_s1 intend_s1 accomplish_s1
+heterosporous_s1	editing/1423	1	with heterospory	heterospory_s1
+kill_s13	editing/492	25	drink something entirely	drink_s6 entirely_s1
+many_s1	idioms/51	1	large but indefinite in number	large_s2 indefinite_s1 number_s1
+pop_s14	editing/493	25	drink something entirely	drink_s6 entirely_s1
+pour_down_s1	editing/494	25	drink something entirely	drink_s6 entirely_s1
+rectilineal_s1	editing/1453	2	with a straight line or lines	straight_line_s1
+rectilinear_s1	editing/1454	2	with a straight line or lines	straight_line_s1
+distinctive_s1	chains/11	9	having a feature that distinguishes a person or thing	have_s3 feature_s1 distinguish_s1 person_s1 thing_s8
+collection_s1	chains/123	4	things grouped or considered as a whole	thing_s8 group_s4 consider_s6 whole_s2
+cognitive_content_s1	chains/91	13	the whole of what someone has perceived, discovered or learned	whole_s1 someone_s1 perceive_s2 discover_s1 learn_s1
+belief_s1	chains/92	3	something held to be true	hold_s14 be_s2 true_s3
+content_s5	chains/124	13	the whole of what someone has perceived, discovered or learned	whole_s1 someone_s1 perceive_s2 discover_s1 learn_s1
+expectation_s1	chains/152	15	a belief or mental image of the future	belief_s1 mental_image_s1 future_s1
+ideal_s1	chains/153	17	an idea of something perfect that one hopes to attain	idea_s1 perfect_s3 hope_s7 attain_s1
+toss_off_s2	editing/495	25	drink something entirely	drink_s6 entirely_s1
+totally_s1	editing/211	14	to the full extent	full_s7 extent_s1
+common_s4	chains/13	16	shared by multiple people or groups	share_s6 multiple_s2 people_s1 group_s1
+interrelated_s1	chains/14	5	each having a relation to the other	have_s2 relation_s1
+intense_s1	chains/16	5	having a feature to a high degree	have_s3 feature_s1 high_s8 degree_s1
+whole_s8	editing/212	14	to the full extent	full_s7 extent_s1
+criterion_s1	chains/93	7	a basis for comparison or judgment	basis_s1 comparison_s1 judgment_s1
+abundant_s1	chains/186	4	existing in great quantity	exist_s1 great_s2 quantity_s1
+right_s15	chains/158	25	socially appropriate or correct	socially_s1 appropriate_s3 correct_s11
+intensity_s2	chains/17	5	a high degree of a quality	high_s8 degree_s1 quality_s1
+old_s2	idioms/45	17	having lived for a long time or attained a specified age	live_s5 long_time_s1 attain_s2 specified_s1 age_s1
+central_s2	chains/94	1	forming an essential part of something	form_s18 essential_s2 part_s1
+fundamental_s3	chains/187	1	forming an essential part	form_s18 essential_s2 part_s1
+figurative_s1	chains/95	1	using figures of speech	use_s8 figure_of_speech_s1
+ruin_s7	editing/139	31	damage irreparably	damage_s6 irreparably_s1
+definite_s1	chains/154	1	precise and explicit	precise_s1 explicit_s1
+mental_state_s1	chains/18	8	a mental condition with relatively constant qualities	mental_s2 condition_s1 relatively_s1 constant_s3 quality_s1
+place_s9	chains/19	7	the particular part of space that something occupies	particular_s4 part_s1 space_s1 occupy_s3
+originate_s1	chains/20	5	begin to exist	begin_s7 exist_s1
+generative_s1	chains/21	3	having the ability to cause something to exist	have_s2 ability_s1 cause_s6 exist_s1
+liberate_s2	editing/114	32	grant freedom from confinement	grant_s12 freedom_s1 confinement_s3
+loose_s1	editing/115	32	grant freedom from confinement	grant_s12 freedom_s1 confinement_s3
+release_s14	editing/116	32	grant freedom from confinement	grant_s12 freedom_s1 confinement_s3
+extent_s2	idioms/37	18	the distance, area, or volume over which something extends	distance_s1 area_s6 volume_s1 extend_s2
+locate_s2	chains/96	4	determine the place or limits of something	determine_s1 place_s1 limit_s1
+lie_s4	chains/97	3	be in a particular place or position	be_s2 particular_s4 place_s1 position_s1
+catenulate_s2	editing/478	67	with the form of a chain	form_s3 chain_s3
+unloose_s1	editing/117	32	grant freedom from confinement	grant_s12 freedom_s1 confinement_s3
+unloosen_s1	editing/118	32	grant freedom from confinement	grant_s12 freedom_s1 confinement_s3
+state_s9	chains/126	9	express in words	express_s4 word_s1
+yield_s5	chains/22	3	cause something to happen or exist	cause_s6 happen_s1 exist_s1
+obscurity_s1	chains/23	5	the quality of being hard to understand	quality_s1 be_s2 hard_s1 understand_s1
+clarity_s1	chains/24	12	the quality of being easy to understand	quality_s1 be_s2 easy_s1 understand_s1
+vague_s3	chains/213	13	lacking clarity	lack_s2 clarity_s1
+sale_s2	chains/211	20	the activity of selling	activity_s1 sell_s2
+long_s2	idioms/43	3	of great or specified duration	great_s2 specified_s1 duration_s1
+long_s3	idioms/38	5	of great or specified length	great_s2 specified_s1 length_s1
+control_s12	chains/99	11	exercise authority or power over	exercise_s6 authority_s1 power_s1
+conduct_s3	chains/100	11	direct or manage an activity	direct_s4 manage_s2 activity_s1
+legal_s2	chains/102	12	relating to the study of law	relate_s2 study_s2 law_s1
+evidence_s1	chains/103	5	knowledge on which someone bases a belief or a decision not to believe	knowledge_s1 someone_s1 base_s21 belief_s1 decision_s1 not_s1 believe_s1
+rightness_s2	chains/157	19	the quality of conduct that is appropriate	quality_s1 conduct_s1 be_s2 appropriate_s3
+orderliness_s2	chains/159	15	a condition of regular arrangement	condition_s1 regular_s5 arrangement_s3
+rule_s13	chains/206	25	exercise authority over a nation or other group	exercise_s6 authority_s1 nation_s1 other_s1 group_s1
+design_s9	chains/127	15	plan something for a particular purpose, role or effect	plan_s5 particular_s4 purpose_s1 role_s3 effect_s1
+modification_s1	chains/128	8	the act of making something different	act_s2 make_s4 different_s1
+constituent_s1	chains/130	23	an artifact that forms an individual part of a composite entity	artifact_s1 form_s18 individual_s3 part_s2 composite_s3 entity_s1
+detail_s1	chains/25	16	a fact considered separately from the whole	fact_s1 consider_s2 separately_s1 whole_s2
+intent_s1	chains/155	13	an outcome someone intends to achieve	outcome_s2 someone_s1 intend_s1 achieve_s1
+intention_s1	chains/27	13	the outcome someone intends to achieve	outcome_s2 someone_s1 intend_s1 achieve_s1
+idea_s2	chains/26	2	what someone intends to do	someone_s1 intend_s1 do_s4
+practice_s3	chains/28	2	doing what one intends to do	do_s5 intend_s1
+separate_s7	chains/131	2	divide something into the parts that form it	divide_s3 part_s1 form_s18
+break_down_s7	chains/132	8	divide a substance into the parts that form it	divide_s3 substance_s1 part_s1 form_s18
+chew_over_s1	editing/302	45	think deeply about a subject	think_s4 deeply_s1 subject_s1
+contemplate_s4	editing/303	45	think deeply about a subject	think_s4 deeply_s1 subject_s1
+excogitate_s2	editing/304	45	think deeply about a subject	think_s4 deeply_s1 subject_s1
+meditate_s1	editing/305	45	think deeply about a subject	think_s4 deeply_s1 subject_s1
+mull_s3	editing/306	45	think deeply about a subject	think_s4 deeply_s1 subject_s1
+mull_over_s1	editing/307	45	think deeply about a subject	think_s4 deeply_s1 subject_s1
+muse_s3	editing/308	45	think deeply about a subject	think_s4 deeply_s1 subject_s1
+ponder_s1	editing/309	45	think deeply about a subject	think_s4 deeply_s1 subject_s1
+ruminate_s2	editing/310	45	think deeply about a subject	think_s4 deeply_s1 subject_s1
+speculate_s3	editing/311	45	think deeply about a subject	think_s4 deeply_s1 subject_s1
+assertion_s1	chains/104	16	a statement made emphatically	statement_s1 make_s18 emphatically_s1
+fact_s2	chains/105	9	a statement of verified information	statement_s1 verified_s1 information_s1
+leg_s1	chains/30	20	the human limb with a knee and ankle, or strictly the part between them	human_s4 limb_s1 knee_s1 ankle_s1 strictly_s1 part_s1
+think_over_s1	editing/312	45	think deeply about a subject	think_s4 deeply_s1 subject_s1
+buy_s2	editing/130	7	acquire something in exchange for money	acquire_s1 exchange_s4 money_s1
+unintentional_s2	chains/156	2	not done on purpose	not_s1 do_s5 purpose_s1
+corporatist_s2	editing/2725	47	of corporatism	corporatism_s1
+graphic_s4	editing/2727	1	of the graphic arts	graphic_art_s1
+psychological_feature_s1	chains/31	4	a feature of an organism's mental life	feature_s1 organism_s1 mental_s2 life_s1
+motivation_s1	chains/32	10	a mental feature that causes an organism to act toward a goal	mental_s2 feature_s1 cause_s7 organism_s1 act_s6 goal_s1
+emotional_s1	chains/33	38	determined by emotion instead of reason	determine_s2 emotion_s1 reason_s3
+fundamental_principle_s1	chains/34	29	a principle from which other truths can be derived	principle_s3 other_s1 truth_s1 derive_s1
+high_s9	idioms/41	40	having great or specified height or elevation	have_s2 great_s2 specified_s1 height_s1 elevation_s5
+angiospermae_s1	editing/458	98	flowering plants that produce seeds enclosed in an ovary	flowering_s3 plant_s2 produce_s2 seed_s2 enclose_s3 ovary_s1
+division_anthophyta_s1	editing/459	98	flowering plants that produce seeds enclosed in an ovary	flowering_s3 plant_s2 produce_s2 seed_s2 enclose_s3 ovary_s1
+division_magnoliophyta_s1	editing/460	98	flowering plants that produce seeds enclosed in an ovary	flowering_s3 plant_s2 produce_s2 seed_s2 enclose_s3 ovary_s1
+ground_s1	chains/133	27	the solid part of the earth's surface	solid_s5 part_s1 earth_s1 surface_s2
+rationalize_s3	chains/134	17	structure and manage something on rational or scientific principles to achieve desired results	structure_s6 manage_s2 rational_s2 scientific_s2 principle_s3 achieve_s1 desired_s2 result_s1
+ethically_s1	chains/135	3	in an ethical manner	ethical_s3 manner_s1
+know-how_s1	chains/35	10	the practical knowledge and skill required to do something	practical_s1 knowledge_s1 skill_s1 require_s1 do_s5
+fail_s1	chains/37	11	leave something undone	leave_s6 undone_s1
+exclude_s3	chains/38	2	not include	not_s1 include_s1
+sense_of_touch_s1	chains/188	20	the faculty of perceiving objects or forces through contact with the body	faculty_s1 perceive_s1 object_s1 force_s2 contact_s3 body_s1
+signal_s1	chains/40	11	a nonverbal action that encodes a message	nonverbal_s1 action_s1 encode_s1 message_s2
+spoken_s1	chains/41	9	expressed in speech	express_s4 speech_s2
+express_s11	chains/42	10	stated explicitly in words	state_s9 explicitly_s1 word_s1
+hypothesis_s1	chains/106	19	a proposal intended to explain certain facts	proposal_s1 intend_s1 explain_s1 certain_s1 fact_s1
+obligation_s1	chains/43	25	a social force that compels a person to act in a particular way	social_s2 force_s1 compel_s1 person_s1 act_s6 particular_s4 way_s1
+exact_s3	chains/136	39	completely correct in every detail	completely_s1 correct_s9 detail_s1
+go_s30	editing/112	21	be the right size or shape	be_s2 right_s13 size_s1 shape_s1
+demonstrate_s2	editing/186	7	show by evidence that something is valid	show_s7 evidence_s1 be_s2 valid_s1
+shew_s1	editing/187	7	show by evidence that something is valid	show_s7 evidence_s1 be_s2 valid_s1
+show_s6	editing/188	7	show by evidence that something is valid	show_s7 evidence_s1 be_s2 valid_s1
+essentially_s1	chains/137	6	by the nature of the thing itself	nature_s1 thing_s8
+substitute_s4	chains/138	29	put one person or thing in the place of another	put_s2 person_s1 thing_s8 place_s5
+wealth_s4	chains/107	20	property with monetary value or value in exchange	property_s1 monetary_value_s1 value_s3 exchange_s4
+connectedness_s2	chains/108	5	a relation between things or events, as when one causes another	relation_s1 thing_s8 event_s1 cause_s6
+socialistic_s1	editing/244	80	advocating or following the principles of socialism	advocate_s3 follow_s19 principle_s3 socialism_s1
+wrong_s2	chains/109	50	harm caused by the violation of a legal right	harm_s2 cause_s6 violation_s2 legal_right_s1
+distinction_s2	chains/110	28	high status resulting from marked superiority	high_status_s1 result_s5 marked_s1 superiority_s1
+affirmation_s2	chains/207	33	the act of asserting or stating something	act_s2 assert_s4 state_s9
+hasty_s2	chains/44	20	done quickly and without sufficient deliberation	do_s5 quickly_s1 sufficient_s1 deliberation_s2
+message_s1	chains/45	42	a communication that someone writes, speaks or signals	communication_s2 someone_s1 write_s2 speak_s1 signal_s4
+coordinate_s1	chains/189	47	a number identifying a position relative to an axis	number_s2 identify_s1 position_s1 relative_s4 axis_s1
+forcible_s1	chains/190	26	impelled by physical force	impel_s2 physical_s1 force_s2
+physical_s6	chains/161	26	impelled by physical force	impel_s2 physical_s1 force_s2
+active_s8	chains/163	31	acting or moving energetically	act_s6 move_s6 energetically_s1
+even_s6	chains/164	8	equal in degree, extent or amount	equal_s5 degree_s1 extent_s1 amount_s3
+parent_s1	editing/509	26	a person who begets, gives birth to, or raises a child	person_s1 beget_s1 give_birth_s1 raise_s10 child_s2
+begetter_s1	editing/67	26	a man who begets a child	man_s1 beget_s1 child_s2
+male_parent_s1	editing/68	26	a man who begets a child	man_s1 beget_s1 child_s2
+prevail_s1	chains/202	25	be greater in number, quantity, power, status or importance	be_s2 great_s2 number_s1 quantity_s1 power_s1 status_s1 importance_s1
+irregular_s3	chains/203	20	contrary to a rule or accepted practice	contrary_s4 rule_s1 accepted_s1 practice_s1
+politics_s1	chains/111	46	social relations involving plots to gain authority or power	social_relation_s1 involve_s3 plot_s1 gain_s5 authority_s1 power_s1
+king_s1	chains/69	64	a male monarch	male_s4 monarch_s1
+royal_s3	chains/71	64	relating to or characteristic of a monarch	relate_s2 characteristic_s5 monarch_s1
+sovereignty_s2	chains/72	64	the authority of a monarch	authority_s1 monarch_s1
+subject_s14	chains/73	11	under another's power or authority	power_s1 authority_s1
+harsh_s6	chains/74	19	disagreeable to a high degree	disagreeable_s1 high_s8 degree_s1
+supply_s6	chains/75	16	give what is needed or desired	give_s4 need_s6 desire_s4
+broken_s11	chains/191	4	no longer working	no_longer_s1 working_s5
+change_s3	chains/192	8	the action of making something different	action_s1 make_s4 different_s1
+relieve_s5	editing/179	56	protect from ruin, destruction or harm	protect_s1 ruin_s4 destruction_s1 harm_s2
+salvage_s4	editing/180	56	protect from ruin, destruction or harm	protect_s1 ruin_s4 destruction_s1 harm_s2
+salve_s3	editing/181	56	protect from ruin, destruction or harm	protect_s1 ruin_s4 destruction_s1 harm_s2
+still_s15	chains/139	7	without change or interruption in an action or condition	change_s1 interruption_s1 action_s1 condition_s1
+possibility_s3	chains/193	37	a concept not yet verified that would explain certain facts or natural phenomena if true	concept_s1 not_s1 yet_s1 verify_s1 explain_s3 certain_s1 fact_s1 natural_s4 phenomenon_s1 true_s3
+apart_s4	chains/194	20	excluded from consideration	exclude_s3 consideration_s2
+abstract_s5	chains/195	16	consider something separately from any particular instance	consider_s2 separately_s1 particular_s4 instance_s1
+navigate_s2	chains/77	41	plan and direct the path of a vehicle and determine its position	plan_s5 direct_s11 path_s4 vehicle_s1 determine_s1 position_s1
+upright_s3	chains/80	4	in a vertical position	vertical_s3 position_s1
+stand_still_s1	chains/140	10	remain in the same place without moving	remain_s2 same_s3 place_s1 move_s8
+stationary_s1	chains/141	10	remaining in the same position	remain_s2 same_s3 position_s1
+circulate_s4	chains/142	21	move through a space or system and return to the starting point	move_s6 space_s1 system_s2 return_s14 starting_point_s1
+actinometric_s1	editing/4576	17	of actinometry	actinometry_s1
+actinometrical_s1	editing/4577	17	of actinometry	actinometry_s1
+register_s8	chains/196	41	record in writing	record_s9 writing_s2
+absolutely_s1	chains/83	21	completely and without restriction	completely_s1 restriction_s1
+acquaint_s2	chains/84	3	make someone familiar with something	make_s4 someone_s1 familiar_s6
+governing_s2	chains/85	43	responsible for enacting and enforcing rules and laws	responsible_s1 enact_s1 enforce_s1 rule_s1 law_s1
+governmental_s1	chains/112	30	relating to the affairs or structure of government	relate_s2 affairs_s2 structure_s2 government_s3
+employer_s1	chains/86	27	a person or business that employs workers	person_s1 business_s1 employ_s3 worker_s1
+compound_s1	chains/87	16	a whole formed by joining multiple parts	whole_s2 form_s17 join_s4 multiple_s2 part_s1
+standing_s4	chains/144	12	having a base for support	have_s2 base_s2 support_s7
+stand_s13	chains/145	5	be in an upright position	be_s2 upright_s3 position_s1
+demonstrate_s3	chains/146	17	show something by providing evidence for it	show_s8 provide_s1 evidence_s1
+superficial_s1	chains/147	8	concerned only with what is apparent or obvious	concern_s6 only_s3 be_s2 apparent_s2 obvious_s1
+resemblance_s1	chains/148	17	similarity in appearance or visible details	similarity_s1 appearance_s1 visible_s1 detail_s1
+effective_s1	chains/88	15	producing or capable of producing the intended result	produce_s4 capable_s1 intended_s1 result_s1
+efficient_s2	chains/89	9	capable of accomplishing a purpose	capable_s1 accomplish_s1 purpose_s1
+competent_s1	chains/90	17	having the qualifications or ability required for a task	have_s2 qualification_s1 ability_s1 require_s1 task_s1
+rounded_s1	chains/166	22	curved and somewhat round in shape	curved_s1 somewhat_s1 round_s22 shape_s1
+reverence_s3	chains/167	57	an act expressing respect	act_s2 express_s4 respect_s3
+incline_s5	chains/168	7	lower the head or bend the upper body	lower_s2 head_s1 bend_s10 upper_s4 body_s1
+flat_s8	chains/169	4	having a horizontal surface	have_s2 horizontal_s2 surface_s2
+northern_s3	chains/49	4	lying in or oriented toward the north	lie_s4 orient_s3 north_s5
+arctic_s3	editing/5092	49	of the Arctic	arctic_s1
+north-polar_s1	editing/5096	49	of the Arctic	arctic_s1
+channel_s3	editing/144	79	a long narrow furrow cut by a natural process or a tool	long_s3 narrow_s6 furrow_s2 cut_s26 natural_process_s1 tool_s1
+clamber_s2	editing/247	70	climb awkwardly	climb_s4 awkwardly_s1
+shin_s5	editing/248	70	climb awkwardly	climb_s4 awkwardly_s1
+shinny_s2	editing/249	70	climb awkwardly	climb_s4 awkwardly_s1
+skin_s7	editing/250	70	climb awkwardly	climb_s4 awkwardly_s1
+sputter_s5	editing/251	70	climb awkwardly	climb_s4 awkwardly_s1
+struggle_s6	editing/252	70	climb awkwardly	climb_s4 awkwardly_s1
+oath_s2	chains/197	78	a solemn commitment to tell the truth	solemn_s2 commitment_s4 tell_s2 truth_s3
+isthmus_s1	chains/46	56	a narrow strip of land joining two larger areas of land, with water on both sides	narrow_s6 strip_s1 land_s4 join_s4 large_s2 area_s1 water_s2 both_s1 side_s1
+asia_s1	chains/51	58	the largest continent, joined to Europe on the west	large_s2 continent_s1 join_s6 europe_s1 west_s4
+atlantic_ocean_s1	chains/52	60	the second largest ocean, separating North and South America from Europe and Africa	second_s13 large_s2 ocean_s1 separate_s3 north_america_s1 south_america_s1 europe_s1 africa_s1
+north_atlantic_s1	chains/53	61	the part of the Atlantic Ocean north of the equator	part_s1 atlantic_ocean_s1 north_s5 equator_s1
+america_s1	editing/353	65	the North American republic of 50 states	north_american_s2 republic_s2 state_s1
+the_states_s1	editing/354	65	the North American republic of 50 states	north_american_s2 republic_s2 state_s1
+u.s._s2	editing/355	65	the North American republic of 50 states	north_american_s2 republic_s2 state_s1
+u.s.a._s1	editing/356	65	the North American republic of 50 states	north_american_s2 republic_s2 state_s1
+united_states_of_america_s1	editing/357	65	the North American republic of 50 states	north_american_s2 republic_s2 state_s1
+us_s1	editing/358	65	the North American republic of 50 states	north_american_s2 republic_s2 state_s1
+usa_s1	editing/359	65	the North American republic of 50 states	north_american_s2 republic_s2 state_s1
+western_s5	chains/48	19	lying in or toward the west	lie_s4 west_s4
+ancient_s3	chains/50	11	belonging to a time long past	belong_to_s1 time_s3 long_s11 past_s4
+mean_s1	chains/59	55	an average computed by adding a function of each number and dividing by a function of the count	average_s1 compute_s1 add_s6 function_s1 number_s2 divide_s4 count_s1
+accent_s4	editing/232	71	the relative prominence of a syllable or musical note	relative_s3 prominence_s1 syllable_s1 musical_note_s1
+emphasis_s4	editing/233	71	the relative prominence of a syllable or musical note	relative_s3 prominence_s1 syllable_s1 musical_note_s1
+bird_s2	editing/275	62	the flesh of a wild or domestic bird used as food	flesh_s1 wild_s4 domestic_s5 bird_s1 use_s8 food_s2
+linguistic_communication_s1	editing/394	28	a systematic means of communication through sounds or conventional symbols	systematic_s1 means_s2 communication_s1 sound_s1 conventional_s6 symbol_s1
+instrument_s6	chains/60	28	a device used to produce musical sounds	device_s1 use_s8 produce_s4 musical_s4 sound_s1
+west_s4	chains/47	18	the direction opposite east	direction_s2 opposite_s5 east_s4
+white_s2	chains/149	60	the achromatic color of greatest lightness	achromatic_color_s1 great_s2 lightness_s4
+achromatic_colour_s1	editing/332	59	a color without hue	color_s1 hue_s1
+great_britain_s2	chains/55	60	the island comprising England, Scotland and Wales	island_s1 comprise_s1 england_s1 scotland_s1 wales_s1
+scotland_s1	chains/54	59	the country of the United Kingdom north of England on the same island	country_s2 united_kingdom_s1 north_s5 england_s1 same_s3 island_s1
+erose_s1	editing/157	89	with an irregularly notched margin as though gnawed	irregularly_s4 notched_s1 margin_s1 gnaw_s1
+jagged_s2	editing/158	89	with an irregularly notched margin as though gnawed	irregularly_s4 notched_s1 margin_s1 gnaw_s1
+jaggy_s1	editing/159	89	with an irregularly notched margin as though gnawed	irregularly_s4 notched_s1 margin_s1 gnaw_s1
+notched_s2	editing/160	89	with an irregularly notched margin as though gnawed	irregularly_s4 notched_s1 margin_s1 gnaw_s1
+plastic_s1	chains/170	63	a synthetic or semisynthetic material that can be molded or extruded	synthetic_s2 semisynthetic_s1 material_s1 mold_s11 extrude_s1
+acetylic_s1	editing/5935	6	of acetic acid	acetic_acid_s1
+record_s2	chains/171	80	a sound recording on a disk with a continuous groove	sound_recording_s1 disk_s2 continuous_s1 groove_s1
+release_s1	chains/204	65	merchandise issued for sale or public showing	merchandise_s1 issue_s12 sale_s2 public_s3 showing_s2
+open_s12	chains/205	31	have an opening or passage through which something can pass	have_s3 opening_s1 passage_s3 pass_s17
+story_s1	chains/172	56	a message telling the details of an act or series of events	message_s2 tell_s4 detail_s1 act_s2 series_s1 event_s1
+pore_s1	chains/62	32	a tiny hole through which liquid or gas can pass	tiny_s1 hole_s1 liquid_s3 gas_s2 pass_s17
+mammal_s1	chains/113	61	a warm-blooded vertebrate whose females nourish their young with milk	warm-blooded_s1 vertebrate_s1 female_s1 nourish_s1 young_s1 milk_s2
+undisputed_s1	chains/198	7	generally agreed upon	generally_s1 agree_s1
+invert_s3	chains/116	56	turn inside out or upside down	turn_s13 inside_out_s1 upside_down_s1
+greenland_caribou_s1	editing/315	90	an Arctic deer with large antlers in both sexes	arctic_s3 deer_s1 large_s2 antler_s1 both_s1 sex_s2
+rangifer_tarandus_s1	editing/316	90	an Arctic deer with large antlers in both sexes	arctic_s3 deer_s1 large_s2 antler_s1 both_s1 sex_s2
+blithe_s2	editing/465	63	carefree and happy	carefree_s1 happy_s1
+blithesome_s1	editing/466	63	carefree and happy	carefree_s1 happy_s1
+light-hearted_s1	editing/467	63	carefree and happy	carefree_s1 happy_s1
+lightsome_s2	editing/468	63	carefree and happy	carefree_s1 happy_s1
+writer_s1	chains/173	50	a person who writes professionally for pay	person_s1 write_s1 professionally_s1 pay_s1
+doctrine_s1	chains/174	13	a belief or system of beliefs that a group accepts as authoritative	belief_s1 system_s2 group_s1 accept_s1 authoritative_s3
+fatalist_s2	editing/6546	46	of fatalism	fatalism_s2
+fatalistic_s1	editing/6547	46	of fatalism	fatalism_s2
+deference_s1	chains/199	57	a courteous act or statement expressing respect	courteous_s1 act_s2 statement_s1 express_s4 respect_s3
+worst_s5	chains/200	35	most lacking in quality, value or condition	most_s3 lacking_s1 quality_s1 value_s2 condition_s1
+blood-red_s1	editing/380	58	of a color resembling that of blood	color_s1 resemble_s1 blood_s1
+carmine_s3	editing/381	58	of a color resembling that of blood	color_s1 resemble_s1 blood_s1
+cerise_s2	editing/382	58	of a color resembling that of blood	color_s1 resemble_s1 blood_s1
+cherry_s5	editing/383	58	of a color resembling that of blood	color_s1 resemble_s1 blood_s1
+cherry-red_s1	editing/384	58	of a color resembling that of blood	color_s1 resemble_s1 blood_s1
+crimson_s3	editing/385	58	of a color resembling that of blood	color_s1 resemble_s1 blood_s1
+reddish_s1	editing/386	58	of a color resembling that of blood	color_s1 resemble_s1 blood_s1
+ruby_s4	editing/387	58	of a color resembling that of blood	color_s1 resemble_s1 blood_s1
+ruby-red_s1	editing/388	58	of a color resembling that of blood	color_s1 resemble_s1 blood_s1
+ruddy_s2	editing/389	58	of a color resembling that of blood	color_s1 resemble_s1 blood_s1
+scarlet_s2	editing/390	58	of a color resembling that of blood	color_s1 resemble_s1 blood_s1
+year_s3	chains/201	39	the period of time a planet takes to make one revolution around the sun	period_of_time_s1 planet_s3 take_s4 make_s18 revolution_s3 sun_s1
+citric_s1	editing/6707	6	of citric acid	citric_acid_s1
+grecian_s2	editing/26	90	of or characteristic of Greece, its people or their language	characteristic_s5 greece_s1 people_s1 language_s1
+hellenic_s4	editing/27	90	of or characteristic of Greece, its people or their language	characteristic_s5 greece_s1 people_s1 language_s1
+alveolate_s1	editing/278	94	with cell-like cavities	cell-like_s1 cavity_s1
+cavitied_s1	editing/279	94	with cell-like cavities	cell-like_s1 cavity_s1
+faveolate_s1	editing/280	94	with cell-like cavities	cell-like_s1 cavity_s1
+honeycombed_s1	editing/281	94	with cell-like cavities	cell-like_s1 cavity_s1
+blessed_virgin_s1	editing/254	79	the mother of Jesus	mother_s1 jesus_s1
+madonna_s1	editing/255	79	the mother of Jesus	mother_s1 jesus_s1
+mary_s1	editing/256	79	the mother of Jesus	mother_s1 jesus_s1
+financial_institution_s1	chains/175	41	an institution that collects funds from the public or other institutions and invests them in financial assets	institution_s1 collect_s6 funds_s1 public_s1 other_s1 invest_s1 financial_s1 assets_s1
+finger_s1	chains/208	66	a digit of the hand, sometimes excluding the thumb	digit_s3 hand_s1 sometimes_s1 exclude_s3 thumb_s1
+palm_s1	chains/209	67	the inner surface of the hand between the wrist and the base of the fingers	inner_s1 surface_s2 hand_s1 wrist_s1 base_s4 finger_s1
+jaw_s2	chains/210	85	the bones of the skull that frame the mouth and hold the teeth	bone_s1 skull_s1 frame_s12 mouth_s1 hold_s19 tooth_s1
+the_virgin_s1	editing/257	79	the mother of Jesus	mother_s1 jesus_s1
+blood_clotting_s1	chains/63	74	the process by which liquid blood becomes a semisolid mass	process_s6 liquid_s5 blood_s1 become_s1 semisolid_s1 mass_s5
+watching_s1	chains/177	27	the act of observing something with attention	act_s2 observe_s4 attention_s1
+spirit_s4	chains/178	24	an incorporeal supernatural being that can become visible or audible to human beings	incorporeal_s1 supernatural_being_s1 become_s1 visible_s1 audible_s2 human_being_s1
+legume_s3	chains/115	101	the seedpod of a leguminous plant	seedpod_s1 leguminous_plant_s1
+protein_s1	chains/114	58	a nitrogenous organic compound composed of polymers of amino acids	nitrogenous_s1 organic_compound_s1 compose_s1 polymer_s1 amino_acid_s1
+plasma_s1	chains/64	14	the watery fluid of blood and lymph in which blood cells are suspended	watery_s3 fluid_s1 blood_s1 lymph_s1 blood_cell_s1 suspend_s2
+bank_account_s1	chains/66	66	a fund from which a customer can make withdrawals after entrusting it to a bank	fund_s1 customer_s1 make_s18 withdrawal_s2 entrust_s2 bank_s2
+tie_s2	chains/68	27	a social or business relationship	social_s2 business_s2 relationship_s3
+north_sea_s1	chains/57	72	the sea between the British Isles and Scandinavia forming part of the North Atlantic	sea_s1 british_isles_s1 scandinavia_s1 form_s18 part_s1 north_atlantic_s1
+indonesia_s1	chains/58	72	a republic in southeastern Asia comprising an archipelago of more than 13,000 islands	republic_s2 southeastern_s1 asia_s1 comprise_s1 archipelago_s1 more_s3 island_s1
+deutschland_s1	editing/40	65	a central European republic reunited in 1990	central_s3 european_s2 republic_s2 reunite_s2
+federal_republic_of_germany_s2	editing/41	65	a central European republic reunited in 1990	central_s3 european_s2 republic_s2 reunite_s2
+frg_s1	editing/42	65	a central European republic reunited in 1990	central_s3 european_s2 republic_s2 reunite_s2

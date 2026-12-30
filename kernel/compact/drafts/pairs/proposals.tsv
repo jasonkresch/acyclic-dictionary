@@ -1,0 +1,135 @@
+bloat_s3	cause to swell	cause_s6 swell_s7	Uses intransitive expansion as the result.	ready
+cleanable_s1	capable of being cleaned	capable_s1 clean_s2	Selects transitive removal of dirt.	ready
+macadamize_s1	surface a road with compacted layers of crushed stone	surface_s8 road_s1 compact_s7 layer_s1 crush_s8 stone_s3	Specifies the paving material directly.	ready
+march_s13	cause to walk with regular steps	cause_s7 walk_s8 regular_s10 step_s3	Preserves the causative and rhythm.	ready
+prove_s9	establish the legal validity of a will in court	establish_s3 legal_s1 validity_s2 will_s3 court_s1	Identifies probate by its legal purpose.	review
+stillborn_s2	of an infant, dead at birth	infant_s1 dead_s3 birth_s2	States the condition at delivery.	ready
+storm_s7	of the wind, move violently	wind_s1 move_s6 violently_s1	Specifies forceful wind.	review
+accredit_s2	provide an envoy with official credentials	provide_s1 envoy_s2 official_s3 credentials_s1	Uses the general diplomatic representative.	ready
+blighted_s1	damaged in a way that prevents growth or prosperity	damage_s6 way_s1 prevent_s2 growth_s1 prosperity_s2	Spells out the harmful effect.	review
+expectorate_s2	expel mucus from the lungs through the mouth	expel_s4 mucus_s1 lung_s1 mouth_s1	Gives the substance and route.	ready
+replay_s4	perform a melody again	perform_s3 melody_s1 again_s1	Identifies a repeated musical performance.	ready
+ritualistic_s1	marked by strict observance of ritual	mark_s18 strict_s1 observance_s4 ritual_s2	Retains the emphasis on formal rites.	review
+see_s13	pay someone a social visit	pay_s9 someone_s1 social_s7 visit_s1	Retains the social purpose.	ready
+swage_s2	shape metal by hammering it against a die	shape_s11 metal_s1 hammer_s9 die_s2	Identifies the shaping tool and process.	review
+unfathomable_s2	so deep that the depth cannot be measured	so_s2 deep_s6 depth_s1 not_s1 measure_s10	Retains the physical limit of measurement.	ready
+weigh_s5	be burdensome	be_s2 burdensome_s1	Retains the figurative burden.	ready
+demand_s9	assert a legal right to something	assert_s3 legal_s1 right_s1	Identifies the basis of the claim.	ready
+furthest_s2	to the greatest degree or extent	great_s2 degree_s1 extent_s1	Retains the figurative superlative.	ready
+make_up_one's_mind_s1	choose a course of action	choose_s1 course_s4 action_s1	Expresses a settled choice.	review
+owe_s3	be under an obligation to pay money	be_s2 obligation_s2 pay_s2 money_s1	Restates the financial obligation.	review
+prolix_s1	tediously prolonged, especially in speech or writing	tediously_s1 prolonged_s1 especially_s1 speech_s3 writing_s1	Distinguishes excessive length from duration alone.	ready
+tilt_s9	charge an opponent on horseback with a lance	charge_s16 opponent_s1 horseback_s1 lance_s1	Specifies the mounted contest and weapon.	ready
+train_s13	teach and supervise someone, as in sports	teach_s2 supervise_s1 someone_s1 sport_s1	Retains both roles in instruction.	ready
+warmhearted_s1	showing sympathy and generosity	show_s8 sympathy_s2 generosity_s1	Names the characteristic feelings.	ready
+weird_s3	strikingly odd	strikingly_s1 odd_s4	Uses marked deviation from the usual.	ready
+wholeheartedly_s1	completely and without hesitation	completely_s1 hesitation_s2	Expresses unqualified commitment.	review
+braid_s5	interweave three or more strands	interweave_s1 three_s3 more_s3 strand_s2	Describes the structure created by weaving.	ready
+disjoint_s3	separate things that were joined	separate_s4 thing_s8 join_s4	Describes separation as reversal.	ready
+match_s17	set in rivalry with each other	set_s14 rivalry_s1	Keeps the competitive pairing.	ready
+personally_s4	without involving anyone else	involve_s2	Retains the absence of an intermediary.	ready
+propose_s4	suggest someone as a candidate for an office or honor	suggest_s1 someone_s1 candidate_s2 office_s7 honor_s1	Specifies the purpose of nomination.	review
+quantify_s2	express as a number	express_s7 number_s1	Preserves numerical expression.	review
+rosy_s2	having the pinkish color of health	have_s2 pinkish_s1 color_s1 health_s1	Describes a healthy complexion.	ready
+small_s8	of a letter, not a capital letter	letter_s2 not_s1 capital_letter_s1	States the case distinction.	ready
+for_the_most_part_s1	in large part	large_s2 part_s1	Retains the proportion sense.	ready
+mild_s2	humble in spirit or manner, even showing submissiveness	humble_s4 spirit_s3 manner_s2 even_s11 show_s8 submissiveness_s1	Keeps the sense of meekness.	ready
+tenaciously_s1	with persistent determination	persistent_s1 determination_s2	Preserves determined persistence.	ready
+follow_s12	ascertain the course of development of something	ascertain_s4 course_s2 development_s2	Retains the tracing of development.	ready
+undivided_s4	not separated into parts	not_s1 separate_s6 part_s1	States the absence of partition.	ready
+downcast_s3	filled with melancholy	fill_s3 melancholy_s1	Retains the emotional sense.	ready
+inefficient_s1	not producing the desired results	not_s1 produce_s4 desired_s2 result_s1	Retains failure of effectiveness.	review
+arable_s1	of land, capable of being farmed productively	land_s2 capable_s1 farm_s4 productively_s1	Identifies suitability for productive farming.	ready
+verge_s5	come close to	come_s2 close_s21	Keeps the sense of proximity.	review
+mow_s2	cut with a blade	cut_s21 blade_s9	Keeps the cutting instrument.	review
+plug_s8	close tightly with or as if with a plug	close_s18 tightly_s2 plug_s1	Specifies the means of closure.	ready
+go_off_s3	of a gun, propel a projectile	gun_s1 propel_s1 projectile_s1	Describes firing from the weapon's perspective.	review
+look_forward_s1	anticipate with pleasure	anticipate_s1 pleasure_s1	Combines expectation with a favorable attitude.	ready
+semiformal_s1	moderately formal in dress	moderately_s1 formal_s3 dress_s3	Preserves the level of formality in clothing.	review
+smoothly_s2	with ease and tact	ease_s4 tact_s1	Retains social ease and diplomacy.	ready
+hardened_s1	made emotionally insensitive by experience	make_s4 emotionally_s2 insensitive_s2 experience_s1	Explains the acquired emotional quality.	ready
+leak_s8	pass in or out through a hole or crack	pass_s17 hole_s1 crack_s1	Retains both directions and the opening.	ready
+overpowering_s1	too strong to resist	too_s1 strong_s1 resist_s4	Expresses intensity through its effect.	ready
+strew_s1	spread irregularly over a surface	spread_s11 irregularly_s1 surface_s2	Describes scattered distribution.	ready
+sweep_s9	clean a surface with or as if with a long-handled brush	clean_s2 surface_s2 long_s3 handle_s1 brush_s2	Describes the implement by its construction.	review
+articulatory_s1	relating to the production of speech sounds	relate_s2 production_s1 speech_sound_s1	Specifies phonetic production.	ready
+consider_s6	regard someone as something	regard_s8 someone_s1	Keeps the predicative judgment.	ready
+courteous_s2	polite and gracious in manner	polite_s1 gracious_s1 manner_s2	Retains considerate social conduct.	ready
+fall_short_s1	not meet an expectation or standard	not_s1 meet_s7 expectation_s1 standard_s1	Retains the unmet criterion.	ready
+sound_s16	involving little financial risk	involve_s3 little_s3 financial_s1 risk_s1	Identifies financial safety.	review
+disconnect_s3	separate things that are connected	separate_s4 thing_s8 connect_s1	Preserves the undoing of a connection.	ready
+imprisoned_s1	held as a prisoner	hold_s37 prisoner_s1	States confinement as a prisoner.	ready
+indebted_s1	grateful to someone for help	grateful_s1 someone_s1 help_s1	Identifies the obligation of gratitude.	ready
+nonelective_s1	of an office, filled by appointing someone without an election	office_s7 fill_s8 appoint_s1 someone_s1 election_s1	Contrasts assignment with a vote.	ready
+yet_s4	at some later time	later_s1 time_s3	Preserves indefinite futurity.	ready
+close_s18	block an opening	block_s22 opening_s1	Keeps the sense of physical obstruction.	ready
+hopeful_s2	having or showing hope	have_s2 show_s8 hope_s2	Selects the feeling instead of the grounds for it.	ready
+wear_out_s1	become very tired through overuse or great strain	become_s1 very_s3 tired_s1 overuse_s1 great_s2 strain_s10	Describes depletion through exertion.	review
+smear_s5	stain a surface by spreading a dirty substance over it	stain_s8 surface_s2 spread_s20 dirty_s2 substance_s1	Specifies the means of staining.	ready
+sponsor_s3	undertake to support someone or something financially	undertake_s1 support_s13 someone_s1 financially_s1	Identifies the financial undertaking.	review
+entertaining_s1	pleasantly occupying the attention	pleasantly_s2 occupy_s1 attention_s1	Describes the enjoyment of a diversion.	review
+post_s12	affix in a public place	affix_s2 public_s3 place_s2	Retains visible public placement.	ready
+call_forth_s1	cause something to occur	cause_s6 occur_s1	Keeps the causative sense.	ready
+contentious_s2	involving or likely to cause public disagreement	involve_s5 likely_s1 cause_s6 public_s3 disagreement_s1	Identifies potential for dispute.	review
+nourish_s1	provide someone or something with food	provide_s1 someone_s1 food_s1	Specifies what is supplied.	ready
+get_together_s2	cause people to meet	cause_s7 people_s1 meet_s2	Describes the resulting gathering.	ready
+man-made_s1	created by people	create_s2 people_s1	Distinguishes human production from natural origin.	ready
+keep_s6	continue to have possession of something	continue_s1 have_s2 possession_s1	States persistence of possession.	ready
+turbulent_s1	characterized by disorder or insubordination	characterize_s2 disorder_s3 insubordination_s1	Preserves the sense of social disturbance.	ready
+movable_s2	of property, capable of being carried from place to place	property_s1 capable_s1 carry_s2 place_s1	Specifies portability of property.	ready
+plastic_s3	of a soft material, capable of being shaped by pressure	soft_s1 material_s1 capable_s1 shape_s11 pressure_s1	Retains the physical sense of malleability.	ready
+disgusting_s1	arousing strong aversion	arouse_s1 strong_s1 aversion_s1	Names the intense emotional reaction.	ready
+pay_out_s1	distribute money from a fund	distribute_s4 money_s1 fund_s1	Specifies the source and distribution of money.	review
+threaded_s1	having a helical ridge	have_s2 helical_s1 ridge_s2	Retains the physical feature.	ready
+capture_s8	succeed in seizing someone or something, especially after following them	succeed_s1 seize_s1 someone_s1 especially_s1 follow_s1	Preserves successful pursuit.	ready
+sacred_s3	set apart for religious use	set_apart_s1 religious_s2 use_s1	Identifies dedication to worship.	review
+comparable_s1	suitable for comparison	suitable_s1 comparison_s1	Uses the act of comparing.	ready
+hope_s7	expect and desire something	expect_s1 desire_s4	Combines anticipation and desire.	ready
+jointly_s1	together for a common purpose	together_s7 common_s4 purpose_s1	Expresses cooperative action.	ready
+uniform_s3	always the same in form or character	always_s1 same_s3 form_s7 character_s3	Identifies constancy across instances.	ready
+interested_s1	having or showing curiosity or concern	have_s2 show_s8 curiosity_s1 concern_s3	Names the dispositions directly.	review
+threaten_s3	indicate a possible danger	indicate_s1 possible_s3 danger_s3	Retains the sense of warning.	ready
+scholarly_s1	characteristic of careful study and research	characteristic_s5 careful_s1 study_s2 research_s1	Names the characteristic intellectual activities.	ready
+genuine_s1	being what it claims to be	be_s2 claim_s7	Expresses authenticity through identity.	review
+punish_s1	inflict suffering on someone for wrongdoing	inflict_s1 suffering_s4 someone_s1 wrongdoing_s2	States the consequence and its reason.	review
+censure_s3	formally express strong disapproval of someone or something	formally_s2 express_s4 strong_s1 disapproval_s1 someone_s1	Describes the formal act of criticism.	ready
+pursue_s2	follow someone or something to catch them	follow_s1 someone_s1 catch_s14	Identifies the aim of following.	ready
+agree_s2	consent to doing something	consent_s2 do_s4	Retains consent to action.	review
+erupt_s5	spew out lava and rocks	spew_s2 lava_s1 rock_s2	States the visible volcanic activity.	ready
+interrupt_s2	temporarily halt something	temporarily_s1 halt_s4	Expresses the disruption of continuity.	ready
+misleading_s1	likely to give a false impression, deliberately or inadvertently	likely_s1 give_s2 false_s1 impression_s1 deliberately_s1 inadvertently_s1	Retains intentional and unintentional deception.	ready
+pregnant_s1	having offspring growing within the body	have_s2 offspring_s1 grow_s3 body_s1	States the biological condition.	review
+academic_s2	associated with an academy or with university teaching and research	associate_s6 academy_s3 university_s3 teaching_s3 research_s1	Names the institution and activities.	ready
+perfect_s3	without any defect or blemish	defect_s3 blemish_s1	Specifies absence of flaws.	ready
+represent_s4	act or speak for another person	act_s6 speak_s1 person_s1	Describes acting as a proxy.	ready
+wash_s10	clean one's body with soap and water	clean_s2 body_s1 soap_s1 water_s1	Retains the body and cleansing agents.	ready
+ceremonial_s2	marked by ceremony or formality	mark_s18 ceremony_s3 formality_s1	Specifies formal observance.	ready
+cure_s2	make healthy again	make_s4 healthy_s1 again_s1	Defines the result of successful treatment.	ready
+govern_s1	bring into conformity with rules or principles	bring_s2 conformity_s2 rule_s3 principle_s2	Retains regulation by standards.	ready
+cheerful_s1	having or showing a happy mood	have_s2 show_s8 happy_s1 mood_s1	Names the positive disposition.	ready
+weave_s3	interlace strands of thread	interlace_s1 strand_s4 thread_s1	Specifies the textile process.	ready
+acceptable_s1	satisfactory	satisfactory_s1	Uses the criterion of adequacy.	review
+detailed_s1	executed with careful attention to small particulars	execute_s3 careful_s1 attention_s1 small_s3 particular_s2	States the care and scale involved.	ready
+organized_s1	formed into a coherent whole	form_s17 coherent_s1 whole_s2	Keeps the relation of parts to the whole.	ready
+openly_s1	without concealment	concealment_s3	States absence of secrecy.	ready
+represent_s2	express indirectly through an image or model	express_s4 indirectly_s1 image_s3 model_s4	Retains the indirect symbolic function.	review
+require_s2	request something and expect it to be provided	request_s3 expect_s1 provide_s1	Combines asking with expectation.	ready
+abstract_s7	existing only in the mind	exist_s1 only_s3 mind_s1	Specifies mental existence.	ready
+same_s4	closely similar in quality, quantity, or degree	closely_s1 similar_s1 quality_s1 quantity_s1 degree_s1	Keeps similarity distinct from identity.	ready
+relative_s3	estimated by comparison with something else	estimate_s6 comparison_s1	Identifies the reference for estimation.	ready
+adjust_s1	alter something to achieve accuracy or conform to a standard	alter_s1 achieve_s1 accuracy_s1 conform_to_s3 standard_s1	Preserves correction to a standard.	ready
+deliver_s2	bring something to its destination	bring_s1 destination_s1	Retains transport to an endpoint.	ready
+combine_s6	unite to form a whole	unite_s2 form_s17 whole_s2	Keeps the creation of a whole.	ready
+compact_s8	closely and firmly united	closely_s1 firmly_s2 unite_s4	Retains tight physical cohesion.	ready
+adopt_s1	choose and follow a plan, strategy, or idea	choose_s1 follow_s5 plan_s1 strategy_s1 idea_s1	Names deliberate selection and adherence.	ready
+subject_s9	cause someone to experience something or make them vulnerable to it	cause_s6 someone_s1 experience_s4 make_s4 vulnerable_s1	Preserves experience and exposure.	ready
+appropriate_s3	suitable for a particular person or situation	suitable_s1 particular_s4 person_s1 situation_s1	Keeps contextual suitability.	ready
+available_s1	obtainable or accessible for use	obtainable_s1 accessible_s1 use_s1	Specifies availability for use.	ready
+prepare_s1	equip in advance for a particular purpose	equip_s1 in_advance_s2 particular_s4 purpose_s2	Preserves advance preparation.	ready
+kill_s3	cause to die	cause_s6 die_s4	Retains causation without a requirement of intent.	ready
+extinct_s1	of a species, no longer having any living members	species_s1 no_longer_s1 have_s2 living_s8 member_s2	States the loss of all living representatives.	review
+exist_s1	be real	be_s2 real_s4	States actuality.	ready
+good_s5	having desirable qualities	have_s2 desirable_s1 quality_s1	Preserves positive evaluation.	ready
+locate_s1	discover the location of something	discover_s1 location_s1	Retains spatial discovery.	ready
+red_s5	of the color of blood or ripe cherries	color_s1 blood_s1 ripe_s1 cherry_s3	Uses characteristic color examples.	ready
+resemble_s1	be similar to something or someone	be_s2 similar_s1 someone_s1	Retains likeness.	ready

@@ -1,0 +1,56 @@
+happen_s1	become real at some point in time	become_s1 real_s4 point_in_time_s1	Express realization in time without treating passage as movement.	ready
+come_s4	happen in due course	happen_s1 in_due_course_s1	Keep the timing of the event without implying travel to a destination.	ready
+manner_s1	how an action is performed or how something happens	action_s1 perform_s1 happen_s1	Make the action explicit and retain the event reading.	ready
+relatively_s1	when compared with something else	compare_s2	The comparison can concern differences as well as resemblances.	ready
+great_s2	large for its kind	large_s2 kind_s1	The size, count and extent readings belong to large. Keep the comparison class.	ready
+real_s4	existing objectively, not merely imagined	exist_s1 objectively_s1 not_s1 merely_s1 imagine_s1	Express actual existence without relying on statements about events.	review
+actual_s4	existing in fact	exist_s1 in_fact_s1	Remove the unintended reference to a legislative act.	ready
+become_s1	assume a particular state or condition	assume_s3 particular_s4 state_s2 condition_s1	Use acquisition of an attribute instead of entry into a place.	ready
+state_s2	how something is with respect to its main attributes	be_s2 main_s3 attribute_s2	Describe the subject directly without invoking the general condition of things.	ready
+condition_s1	a state at a particular point in time	state_s2 particular_s4 point_in_time_s1	Anchor the state to a time rather than an instance of an event.	ready
+event_s1	something that happens at a particular place and time	happen_s1 particular_s4 place_s1 time_s5	Use temporal location and specificity instead of an instance and a supposition.	ready
+change_s1	an event in which something assumes a different state or phase	event_s1 assume_s3 different_s1 state_s2 phase_s1	Replace physical passage with a transition into a different state.	review
+occurrence_s2	a particular event	particular_s4 event_s1	Make the event explicit without sending instance and occurrence back to each other.	ready
+time_s1	one instance of an event	one_s3 instance_s1 event_s1	Remove the accidental implication of a critical occasion.	ready
+act_s2	something a person does or causes to happen	person_s1 do_s5 cause_s6 happen_s1	Distinguish performing an action from bringing an event about.	ready
+produce_s4	cause something to happen or exist	cause_s6 happen_s1 exist_s1	Retain both events and existence while removing the duplicate occurrence sense.	ready
+give_s2	cause someone or something to have something	cause_s6 someone_s1 have_s2	The recipient can acquire either a tangible object or a quality without being induced to act.	ready
+use_s8	make something work for a particular purpose	make_s6 work_s10 particular_s4 purpose_s1	Use the verb for producing an effect and retain the intended purpose.	ready
+relative_s3	estimated by comparing one thing with another	estimate_s6 compare_s2 thing_s8	Make the comparison explicit without restricting it to resemblances.	ready
+large_s2	beyond the average in size, number, quantity, or extent	beyond_s1 average_s1 size_s1 number_s1 quantity_s1 extent_s1	Use a comparison in degree and a neutral measure of size instead of textual order and large magnitude.	ready
+small_s3	under the average in size, number, quantity, or extent	under_s7 average_s1 size_s1 number_s1 quantity_s1 extent_s1	Compare quantities without requiring a lower spatial location.	ready
+magnitude_s1	how large or small something is	large_s2 small_s3 be_s2	Express relative size or extent by naming both ends of the comparison.	ready
+average_s7	approximating the statistical norm or expected value	approximate_s1 statistical_s1 norm_s2 expected_value_s1	Retain the statistical reference without repeating the adjective itself.	ready
+degree_s1	a point on a scale of amount or quality	point_s5 scale_s1 amount_s3 quality_s1	Use scale position instead of a physical location or radiated energy.	review
+high_s8	greater than normal in degree or amount	great_s2 normal_s2 degree_s1 amount_s3	General degree covers intensity without restricting the comparison to radiation or money.	ready
+low_s6	less than normal in degree or amount	less_s1 normal_s2 degree_s1 amount_s3	Use the general amount and degree senses instead of money and radiation.	ready
+especially_s1	to a noticeably greater degree or extent than usual	noticeably_s1 great_s2 degree_s1 extent_s1 usual_s1	Compare with the usual degree rather than communal ownership.	ready
+share_s6	have something that another also has	have_s2 also_s1	Replace the public land sense of common in the idiom have in common.	ready
+category_s1	a collection of things that share an attribute	collection_s1 thing_s8 share_s6 attribute_s1	The shared attribute need not be public.	ready
+kind_s1	a category of things distinguished by a shared characteristic or quality	category_s1 thing_s8 distinguish_s3 share_s6 characteristic_s1 quality_s3	Use a class of things and a shared feature instead of an ordinary feature.	ready
+group_s1	a number of entities considered as a whole	number_s1 entity_s1 consider_s1 whole_s2	Allow nonhuman entities and avoid a measurement unit.	ready
+include_s1	have as a part	have_s2 part_s1	Express the relation directly without decomposing made up out of.	ready
+contain_s1	have something as a component	have_s2 component_s2	Keep the part relation without restricting components to abstractions.	ready
+resemble_s1	be similar to	be_s2 similar_s1	Use the likeness reading directly without the idiom bear a likeness.	ready
+similar_s1	sharing some characteristics	share_s6 characteristic_s1	Describe common features without relying on the noun resemblance.	ready
+size_s1	the extent of something in space	extent_s2 space_s1	Specify spatial extent directly without treating physical as bodily.	ready
+extent_s2	the distance, area, or volume over which something extends	distance_s1 area_s6 volume_s1 extend_s2	Use measured area instead of a geographical region.	ready
+long_s3	of great or specified length	great_s2 specified_s1 length_s1	Use spatial length and retain the construction with an explicit measurement.	ready
+wide_s1	of great or specified width	great_s2 specified_s1 width_s1	Use side-to-side width and retain the construction with a measurement.	ready
+short_s7	having little length	have_s2 little_s3 length_s1	Make the spatial sense explicit through length.	ready
+high_s9	having great or specified height or elevation	have_s2 great_s2 specified_s1 height_s1 elevation_s5	Keep both location and vertical size without a general extension sense.	ready
+low_s7	having little height or elevation	have_s2 little_s3 height_s1 elevation_s5	Preserve the distinction between low position and short vertical extent.	ready
+long_s2	of great or specified duration	great_s2 specified_s1 duration_s1	Isolate duration from physical passage and an instance of an event.	ready
+short_s6	of limited or seemingly limited duration	limited_s2 seemingly_s1 duration_s1	Retain the possibility of perceived brevity with the period sense of duration.	ready
+old_s2	having lived for a long time or attained a specified age	live_s5 long_time_s1 attain_s2 specified_s1 age_s1	Use being alive instead of inhabiting a place and allow an age other than late life.	ready
+period_s1	an interval of time	interval_s1 time_s5	Express a span without treating time as a resource.	ready
+formerly_s1	at an earlier point in time	earlier_s1 point_in_time_s1	Use temporal precedence without assuming the immediately preceding event.	ready
+once_s1	one time	one_s3 time_s1	Count an instance without invoking a critical occasion.	ready
+sometimes_s1	at some times but not at all times	some_s1 time_s1 not_s1 all_s1	Keep intermittent occurrence without a critical occasion or unspecified case.	ready
+very_s3	to a great degree	great_s2 degree_s1	Express intensification directly without informal examples.	ready
+many_s1	large but indefinite in number	large_s2 indefinite_s1 number_s1	Keep the count reading and remove the list of words that can precede it.	ready
+few_s2	small but indefinite in number	small_s3 indefinite_s1 number_s1	Keep the count reading without the usage note about articles.	ready
+perform_s1	carry out an action	carry_out_s1 action_s1	Keep the execution sense while removing the repeated verb and requirement of success.	ready
+engage_s1	participate in an activity	participate_s2 activity_s1	Use participation instead of the unrelated incriminating sense of involvement.	ready
+ability_s1	a quality that enables someone to accomplish something	quality_s1 enable_s1 someone_s1 accomplish_s1	Express the capacity to achieve without defining ability through able.	review
+capable_s1	having the ability to do something	have_s2 ability_s2 do_s5	Express capacity directly without the usage note about a following preposition.	ready
