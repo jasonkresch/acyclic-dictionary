@@ -27,6 +27,17 @@ const url=pathToFileURL(process.argv[2]).href;
    await clickWord('living');assert.equal(await label(),'alive_s1');
    await clickWord('having');assert.equal(await label(),'have_s2');
    await page.goBack();assert.equal(await label(),'alive_s1');
+   await enter('have_s2');
+   await page.getByRole('button',{name:'Inspect sense links ↗'}).click();
+   assert((await page.locator('#dbody').innerText()).includes('sense_s2'));
+   await page.keyboard.press('Escape');
+   await clickWord('sense');assert.equal(await label(),'sense_s2');
+   await enter('concrete_s4');await clickWord('senses');assert.equal(await label(),'sense_s3');
+   await enter('have_s2');
+   for(const order of ['usage','reach','examples','alpha','typical']){
+     await page.locator('#treeRank').selectOption(order);
+     assert.equal(await page.locator('.pNode.right').count(),4)
+   }
    await enter('bank_s1');
    await picker.selectOption({index:1});assert.equal(await label(),'bank_s2');
    await enter('manner_s1');await clickWord('performed');assert.equal(await label(),'perform_s1');

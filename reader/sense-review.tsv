@@ -1,0 +1,269 @@
+label	old	new	rationale
+disorient_s1	sense_s1	sense_s1	Losing track of one's position means losing awareness of one's orientation.
+equilibrium_s4	sense_s6	sense_s6	The inner ear perceives head position through a bodily sensation.
+farther_s4	sense_s6	sense_s2	The usage note distinguishes the word's distance meaning.
+have_s2	sense_s1	sense_s2	The gloss identifies an abstract interpretation of the verb.
+literally_s1	sense_s1	sense_s2	Literal and figurative readings are meanings of expressions.
+move_s7	sense_s1	sense_s2	The gloss identifies an abstract interpretation of the verb.
+phenomenon_s1	sense_s3	sense_s3	The gloss contrasts bodily perception with thought, feeling or judgment.
+present_s17	sense_s1	sense_s2	The qualifier identifies a particular interpretation of the word.
+concrete_s4	sense_s1	sense_s3	Physical properties are accessible to the perceptual faculties.
+innocent_s8	sense_s1	sense_s1	The gloss pairs sense with awareness and applies it to things.
+obvious_s1	sense_s1	sense_s3	The gloss contrasts bodily perception with thought, feeling or judgment.
+perceptible_s1	sense_s1	sense_s3	The gloss contrasts bodily perception with thought, feeling or judgment.
+perceptibility_s1	sense_s1	sense_s3	The gloss contrasts bodily perception with thought, feeling or judgment.
+perceptible_s2	sense_s1	sense_s3	The gloss contrasts bodily perception with thought, feeling or judgment.
+physical_s3	sense_s1	sense_s3	Physical properties are accessible to the perceptual faculties.
+have_got_s1	sense_s1	sense_s2	The gloss identifies an abstract interpretation of the verb.
+hold_s13	sense_s1	sense_s2	The gloss identifies an abstract interpretation of the verb.
+sensible_s3	sense_s1	sense_s3	Physical properties are accessible to the perceptual faculties.
+discern_s1	sense_s1	sense_s3	The senses are the faculties used to detect or perceive things.
+distinguish_s2	sense_s1	sense_s3	The senses are the faculties used to detect or perceive things.
+make_out_s1	sense_s1	sense_s3	The senses are the faculties used to detect or perceive things.
+perceived_s2	sense_s1	sense_s3	The senses are the faculties used to detect or perceive things.
+pick_out_s2	sense_s1	sense_s3	The senses are the faculties used to detect or perceive things.
+recognise_s3	sense_s1	sense_s3	The senses are the faculties used to detect or perceive things.
+recognize_s3	sense_s1	sense_s3	The senses are the faculties used to detect or perceive things.
+short_s7	sense_s1	sense_s2	The qualifier identifies a particular interpretation of the word.
+spot_s16	sense_s1	sense_s3	The senses are the faculties used to detect or perceive things.
+loathsomeness_s1	sense_s1	sense_s3	The gloss contrasts bodily perception with thought, feeling or judgment.
+lousiness_s2	sense_s1	sense_s3	The gloss contrasts bodily perception with thought, feeling or judgment.
+repulsiveness_s1	sense_s1	sense_s3	The gloss contrasts bodily perception with thought, feeling or judgment.
+sliminess_s2	sense_s1	sense_s3	The gloss contrasts bodily perception with thought, feeling or judgment.
+tell_apart_s1	sense_s1	sense_s3	The senses are the faculties used to detect or perceive things.
+confuse_s4	sense_s1	sense_s2	The resulting jumble lacks an intelligible arrangement or interpretation.
+jumble_s5	sense_s1	sense_s2	The resulting jumble lacks an intelligible arrangement or interpretation.
+mix_up_s1	sense_s1	sense_s2	The resulting jumble lacks an intelligible arrangement or interpretation.
+nitwitted_s1	sense_s1	sense_s4	A person who lacks judgment or discretion lacks common sense.
+senseless_s4	sense_s1	sense_s4	A person who lacks judgment or discretion lacks common sense.
+soft-witted_s1	sense_s1	sense_s4	A person who lacks judgment or discretion lacks common sense.
+agnosia_s1	sense_s1	sense_s3	The senses are the faculties used to detect or perceive things.
+vileness_s2	sense_s1	sense_s3	The gloss contrasts bodily perception with thought, feeling or judgment.
+wickedness_s5	sense_s1	sense_s3	The gloss contrasts bodily perception with thought, feeling or judgment.
+witless_s1	sense_s1	sense_s4	A person who lacks judgment or discretion lacks common sense.
+draw_out_s6	sense_s1	sense_s2	The gloss identifies an abstract interpretation of the verb.
+extract_s3	sense_s1	sense_s2	The gloss identifies an abstract interpretation of the verb.
+interest_s1	sense_s1	sense_s1	Concern and curiosity are experienced states of awareness.
+involvement_s3	sense_s1	sense_s1	Concern and curiosity are experienced states of awareness.
+imagination_s1	sense_s1	sense_s3	The objects fall outside the reach of ordinary perceptual faculties.
+imaginativeness_s1	sense_s1	sense_s3	The objects fall outside the reach of ordinary perceptual faculties.
+pull_s22	sense_s1	sense_s2	The gloss identifies an abstract interpretation of the verb.
+pull_out_s3	sense_s1	sense_s2	The gloss identifies an abstract interpretation of the verb.
+pull_up_s4	sense_s1	sense_s2	The gloss identifies an abstract interpretation of the verb.
+take_out_s11	sense_s1	sense_s2	The gloss identifies an abstract interpretation of the verb.
+vision_s4	sense_s1	sense_s3	The objects fall outside the reach of ordinary perceptual faculties.
+imperceptible_s1	sense_s1	sense_s3	The gloss contrasts bodily perception with thought, feeling or judgment.
+impalpable_s2	sense_s1	sense_s3	The gloss contrasts bodily perception with thought, feeling or judgment.
+imperceptibility_s1	sense_s1	sense_s3	The gloss contrasts bodily perception with thought, feeling or judgment.
+clairvoyant_s2	sense_s1	sense_s3	The objects fall outside the reach of ordinary perceptual faculties.
+apparent_s1	sense_s1	sense_s3	The gloss contrasts bodily perception with thought, feeling or judgment.
+clean-cut_s2	sense_s1	sense_s3	Physical properties are accessible to the perceptual faculties.
+clear_s35	sense_s1	sense_s3	Physical properties are accessible to the perceptual faculties.
+clear-cut_s4	sense_s1	sense_s3	Physical properties are accessible to the perceptual faculties.
+evident_s1	sense_s1	sense_s3	The gloss contrasts bodily perception with thought, feeling or judgment.
+full_s13	sense_s1	sense_s2	The combining-form note concerns a particular meaning of the word.
+fill_s3	sense_s1	sense_s2	Metaphorical use identifies an interpretation of the verb.
+fill_up_s1	sense_s1	sense_s2	Metaphorical use identifies an interpretation of the verb.
+fully_s1	sense_s1	sense_s2	The combining-form note concerns a particular meaning of the word.
+make_full_s1	sense_s1	sense_s2	Metaphorical use identifies an interpretation of the verb.
+manifest_s5	sense_s1	sense_s3	The gloss contrasts bodily perception with thought, feeling or judgment.
+patent_s7	sense_s1	sense_s3	The gloss contrasts bodily perception with thought, feeling or judgment.
+plain_s4	sense_s1	sense_s3	The gloss contrasts bodily perception with thought, feeling or judgment.
+advance_s7	sense_s1	sense_s2	Metaphorical use identifies an interpretation of the verb.
+farther_s3	sense_s1	sense_s2	The usage note identifies the degree or extent reading.
+further_s4	sense_s1	sense_s2	The usage note identifies the degree or extent reading.
+go_on_s3	sense_s1	sense_s2	Metaphorical use identifies an interpretation of the verb.
+march_on_s1	sense_s1	sense_s2	Metaphorical use identifies an interpretation of the verb.
+move_on_s1	sense_s1	sense_s2	Metaphorical use identifies an interpretation of the verb.
+pass_on_s3	sense_s1	sense_s2	Metaphorical use identifies an interpretation of the verb.
+progress_s5	sense_s1	sense_s2	Metaphorical use identifies an interpretation of the verb.
+discernable_s1	sense_s1	sense_s3	The gloss contrasts bodily perception with thought, feeling or judgment.
+discernible_s1	sense_s1	sense_s3	The gloss contrasts bodily perception with thought, feeling or judgment.
+to_the_full_s1	sense_s1	sense_s2	The combining-form note concerns a particular meaning of the word.
+unmistakable_s2	sense_s1	sense_s3	The gloss contrasts bodily perception with thought, feeling or judgment.
+unperceivable_s1	sense_s1	sense_s3	The gloss contrasts bodily perception with thought, feeling or judgment.
+beauty_s1	sense_s1	sense_s3	Pleasure or discomfort is experienced through perceptual faculties.
+harsh_s2	sense_s1	sense_s3	Pleasure or discomfort is experienced through perceptual faculties.
+figuratively_s1	sense_s1	sense_s2	Literal and figurative readings are meanings of expressions.
+unpleasant_s1	sense_s1	sense_s3	The gloss contrasts bodily perception with thought, feeling or judgment.
+offensive_s6	sense_s1	sense_s3	Pleasure or discomfort is experienced through perceptual faculties.
+analgesia_s1	sense_s1	sense_s3	Pain perception is a bodily faculty that can be suppressed while awake.
+draw_s33	sense_s1	sense_s2	The gloss identifies an abstract interpretation of the verb.
+lushness_s1	sense_s1	sense_s3	Pleasure or discomfort is experienced through perceptual faculties.
+luxuriance_s1	sense_s1	sense_s3	Pleasure or discomfort is experienced through perceptual faculties.
+pull_s16	sense_s1	sense_s2	The gloss identifies an abstract interpretation of the verb.
+modality_s3	sense_s3	sense_s3	A modality is an individual faculty of perception.
+sense_modality_s1	sense_s3	sense_s3	A modality is an individual faculty of perception.
+sensorial_s1	sense_s3	sense_s3	A modality is an individual faculty of perception.
+sensory_s2	sense_s3	sense_s3	A modality is an individual faculty of perception.
+sensory_system_s1	sense_s3	sense_s3	A modality is an individual faculty of perception.
+synaesthetic_s1	sense_s1	sense_s3	A modality is an individual faculty of perception.
+synesthetic_s1	sense_s1	sense_s3	A modality is an individual faculty of perception.
+turn_s13	sense_s1	sense_s2	The gloss identifies an abstract interpretation of the verb.
+reach_s7	sense_s1	sense_s2	Metaphorical use identifies an interpretation of the verb.
+reach_out_s1	sense_s1	sense_s2	Metaphorical use identifies an interpretation of the verb.
+voluptuousness_s2	sense_s1	sense_s3	Pleasure or discomfort is experienced through perceptual faculties.
+cease_s3	sense_s1	sense_s2	The qualifier identifies a particular interpretation of the word.
+end_s15	sense_s1	sense_s2	The qualifier identifies a particular interpretation of the word.
+finish_s12	sense_s1	sense_s2	The qualifier identifies a particular interpretation of the word.
+sensitise_s1	sense_s1	sense_s6	The infinitive describes perceiving a stimulus when made sensitive.
+sensitize_s2	sense_s1	sense_s6	The infinitive describes perceiving a stimulus when made sensitive.
+stop_s20	sense_s1	sense_s2	The qualifier identifies a particular interpretation of the word.
+terminate_s2	sense_s1	sense_s2	The qualifier identifies a particular interpretation of the word.
+endlessly_s3	sense_s1	sense_s2	The qualifier identifies a particular interpretation of the word.
+mysterious_s2	sense_s1	sense_s3	The gloss contrasts bodily perception with thought, feeling or judgment.
+mystic_s2	sense_s1	sense_s3	The gloss contrasts bodily perception with thought, feeling or judgment.
+mystical_s3	sense_s1	sense_s3	The gloss contrasts bodily perception with thought, feeling or judgment.
+displace_s4	sense_s1	sense_s2	The gloss identifies an abstract interpretation of the verb.
+occult_s7	sense_s1	sense_s3	The gloss contrasts bodily perception with thought, feeling or judgment.
+orphic_s2	sense_s1	sense_s3	The gloss contrasts bodily perception with thought, feeling or judgment.
+conscience_s2	sense_s1	sense_s1	Uncertain. Personal moral awareness fits, though judgment is also plausible.
+secret_s13	sense_s1	sense_s3	The gloss contrasts bodily perception with thought, feeling or judgment.
+for_all_intents_and_purposes_s1	sense_s1	sense_s2	In every practical respect refers to ways of interpreting a situation.
+for_all_practical_purposes_s1	sense_s1	sense_s2	In every practical respect refers to ways of interpreting a situation.
+literalism_s2	sense_s1	sense_s2	Literal and figurative readings are meanings of expressions.
+clairvoyance_s1	sense_s2	sense_s3	The objects fall outside the reach of ordinary perceptual faculties.
+e.s.p._s1	sense_s2	sense_s3	The objects fall outside the reach of ordinary perceptual faculties.
+esp_s1	sense_s2	sense_s3	The objects fall outside the reach of ordinary perceptual faculties.
+extrasensory_perception_s1	sense_s2	sense_s3	The objects fall outside the reach of ordinary perceptual faculties.
+figure_s10	sense_s2	sense_s2	Literal and figurative readings are meanings of expressions.
+image_s5	sense_s2	sense_s2	Literal and figurative readings are meanings of expressions.
+second_sight_s1	sense_s2	sense_s3	The objects fall outside the reach of ordinary perceptual faculties.
+owe_s2	sense_s1	sense_s2	The gloss identifies an abstract interpretation of the verb.
+superiority_s3	sense_s1	sense_s1	A subjective impression of one's own standing or worth.
+begin_s3	sense_s1	sense_s2	The qualifier identifies a particular interpretation of the word.
+start_s12	sense_s1	sense_s2	The qualifier identifies a particular interpretation of the word.
+tactful_s1	sense_s1	sense_s5	Social tact is an aptitude for appreciating what is appropriate.
+to_all_intents_and_purposes_s1	sense_s1	sense_s2	In every practical respect refers to ways of interpreting a situation.
+trope_s1	sense_s2	sense_s2	Literal and figurative readings are meanings of expressions.
+antiphrasis_s1	sense_s2	sense_s2	First use denotes the intended meaning. Second use denotes the usual meaning.
+tropical_s3	sense_s1	sense_s2	Literal and figurative readings are meanings of expressions.
+alarmed_s1	sense_s1	sense_s1	The person becomes conscious of a threat.
+beholder_s1	sense_s3	sense_s3	The senses are the faculties used to detect or perceive things.
+comprehend_s2	sense_s3	sense_s3	The senses are the faculties used to detect or perceive things.
+differentiate_s2	sense_s1	sense_s2	Positive describes how the characteristic is interpreted.
+observer_s1	sense_s3	sense_s3	The senses are the faculties used to detect or perceive things.
+perceiver_s1	sense_s3	sense_s3	The senses are the faculties used to detect or perceive things.
+perception_s5	sense_s1	sense_s3	The senses are the faculties used to detect or perceive things.
+percipient_s1	sense_s3	sense_s3	The senses are the faculties used to detect or perceive things.
+sense_s8	sense_s1	sense_s3	The excluded channel is physical perception, contrasted with instinct.
+sensing_s2	sense_s1	sense_s3	The senses are the faculties used to detect or perceive things.
+smell_s10	sense_s1	sense_s3	The excluded channel is physical perception, contrasted with instinct.
+smell_out_s2	sense_s1	sense_s3	The excluded channel is physical perception, contrasted with instinct.
+catch_s12	sense_s1	sense_s3	The senses are the faculties used to detect or perceive things.
+lost_s7	sense_s1	sense_s3	The gloss contrasts bodily perception with thought, feeling or judgment.
+missed_s1	sense_s1	sense_s3	The gloss contrasts bodily perception with thought, feeling or judgment.
+pick_up_s14	sense_s1	sense_s3	The senses are the faculties used to detect or perceive things.
+lose_s10	sense_s1	sense_s3	The gloss contrasts bodily perception with thought, feeling or judgment.
+miss_s4	sense_s1	sense_s3	The gloss contrasts bodily perception with thought, feeling or judgment.
+impalpable_s1	sense_s1	sense_s3	First use denotes perceptual faculties. The separate phrase 'sense of touch' names one such faculty.
+intangible_s3	sense_s1	sense_s3	First use denotes perceptual faculties. The separate phrase 'sense of touch' names one such faculty.
+farthest_s2	sense_s6	sense_s2	The usage note distinguishes the word's distance meaning.
+farthest_s3	sense_s1	sense_s2	The usage note identifies the degree or extent reading.
+further_s6	sense_s6	sense_s2	The usage note distinguishes the word's distance meaning.
+furthest_s3	sense_s6	sense_s2	The usage note distinguishes the word's distance meaning.
+kinanesthesia_s1	sense_s6	sense_s6	The verb refers to physically perceiving body position or movement.
+phantom_s3	sense_s6	sense_s6	The phantom appears to be perceived through physical sensation.
+tangible_s1	sense_s1	sense_s3	First use denotes perceptual faculties. The separate phrase 'sense of touch' names one such faculty.
+touch_s14	sense_s1	sense_s3	The gloss names a specific faculty of perception.
+touchable_s1	sense_s1	sense_s3	First use denotes perceptual faculties. The separate phrase 'sense of touch' names one such faculty.
+indirect_s4	sense_s1	sense_s2	Extended senses are nonprimary meanings of the word.
+morale_s1	sense_s1	sense_s1	The phrase describes a felt state or conscious impression.
+beautiful_s1	sense_s1	sense_s3	The gloss contrasts bodily perception with thought, feeling or judgment.
+pleonastic_s1	sense_s1	sense_s2	The wording varies while the meaning stays the same.
+redundant_s2	sense_s1	sense_s2	The wording varies while the meaning stays the same.
+sensible_s4	sense_s8	sense_s8	Uncertain. The gloss allows intuitive perception and intellectual awareness.
+softly_s2	sense_s1	sense_s3	Pleasure or discomfort is experienced through perceptual faculties.
+sweet_s9	sense_s1	sense_s3	Pleasure or discomfort is experienced through perceptual faculties.
+smell_s6	sense_s1	sense_s3	The gloss names a specific faculty of perception.
+tautologic_s1	sense_s1	sense_s2	The wording varies while the meaning stays the same.
+tautological_s1	sense_s1	sense_s2	The wording varies while the meaning stays the same.
+ugliness_s1	sense_s1	sense_s3	Pleasure or discomfort is experienced through perceptual faculties.
+ugly_s1	sense_s1	sense_s3	Pleasure or discomfort is experienced through perceptual faculties.
+unattractive_s3	sense_s1	sense_s3	Pleasure or discomfort is experienced through perceptual faculties.
+untempting_s2	sense_s1	sense_s3	Pleasure or discomfort is experienced through perceptual faculties.
+comfort_food_s1	sense_s1	sense_s1	The phrase describes a felt state or conscious impression.
+commodious_s1	sense_s1	sense_s2	The usage note applies to one meaning of the word.
+convenient_s2	sense_s1	sense_s2	The usage note applies to one meaning of the word.
+guilt-ridden_s1	sense_s1	sense_s1	The phrase describes a felt state or conscious impression.
+guilty_s2	sense_s1	sense_s1	The phrase describes a felt state or conscious impression.
+hangdog_s1	sense_s1	sense_s1	The phrase describes a felt state or conscious impression.
+shamed_s1	sense_s1	sense_s1	The phrase describes a felt state or conscious impression.
+shamefaced_s3	sense_s1	sense_s1	The phrase describes a felt state or conscious impression.
+lexical_disambiguation_s1	sense_s2	sense_s2	The gloss refers to an individual meaning of a word or expression.
+alarm_s6	sense_s1	sense_s1	The person becomes conscious of a threat.
+alert_s4	sense_s1	sense_s1	The person becomes conscious of a threat.
+heighten_s5	sense_s1	sense_s3	The perceptual faculties can be stimulated or made more acute.
+sharpen_s8	sense_s1	sense_s3	The perceptual faculties can be stimulated or made more acute.
+oppressive_s1	sense_s1	sense_s3	The gloss contrasts bodily perception with thought, feeling or judgment.
+spiritualise_s1	sense_s2	sense_s2	The expression receives a spiritual interpretation.
+spiritualize_s1	sense_s2	sense_s2	The expression receives a spiritual interpretation.
+stimulating_s1	sense_s1	sense_s3	The perceptual faculties can be stimulated or made more acute.
+base_s25	sense_s1	sense_s2	The usage note applies to one meaning of the word.
+baseborn_s1	sense_s1	sense_s2	The usage note applies to one meaning of the word.
+humble_s6	sense_s1	sense_s2	The usage note applies to one meaning of the word.
+lowly_s4	sense_s1	sense_s2	The usage note applies to one meaning of the word.
+idle_s8	sense_s1	sense_s1	The phrase refers to awareness of obligations or limits.
+loose_s14	sense_s1	sense_s1	The phrase refers to awareness of obligations or limits.
+harshness_s2	sense_s1	sense_s3	Pleasure or discomfort is experienced through perceptual faculties.
+roughness_s2	sense_s1	sense_s3	Pleasure or discomfort is experienced through perceptual faculties.
+bad_s6	sense_s1	sense_s1	The phrase describes a felt state or conscious impression.
+regretful_s1	sense_s1	sense_s1	The phrase describes a felt state or conscious impression.
+sorry_s1	sense_s1	sense_s1	The phrase describes a felt state or conscious impression.
+nihilism_s2	sense_s1	sense_s1	The person experiences a subjective impression of reality or awareness.
+nihilistic_delusion_s1	sense_s1	sense_s1	The person experiences a subjective impression of reality or awareness.
+uneasy_s1	sense_s1	sense_s1	The phrase describes a felt state or conscious impression.
+proprioception_s1	sense_s6	sense_s6	The verb refers to physically perceiving body position or movement.
+inferiority_complex_s1	sense_s1	sense_s1	A subjective impression of one's own standing or worth.
+rattlebrained_s1	sense_s1	sense_s4	A person who lacks judgment or discretion lacks common sense.
+rattlepated_s1	sense_s1	sense_s4	A person who lacks judgment or discretion lacks common sense.
+scatterbrained_s1	sense_s1	sense_s4	A person who lacks judgment or discretion lacks common sense.
+scatty_s1	sense_s1	sense_s4	A person who lacks judgment or discretion lacks common sense.
+electronic_stylus_s1	sense_s1	sense_s7	The device automatically detects whether the spot is lit.
+light_pen_s1	sense_s1	sense_s7	The device automatically detects whether the spot is lit.
+shrillness_s1	sense_s1	sense_s3	Pleasure or discomfort is experienced through perceptual faculties.
+subtilise_s1	sense_s1	sense_s3	The perceptual faculties can be stimulated or made more acute.
+subtilize_s3	sense_s1	sense_s3	The perceptual faculties can be stimulated or made more acute.
+paregmenon_s1	sense_s2	sense_s2	Uncertain. The example cites a word for its derivation without specifying its meaning.
+swing_s21	sense_s1	sense_s5	An intuitive feel for rhythm is a musical aptitude.
+conceited_s1	sense_s1	sense_s1	A subjective impression of one's own standing or worth.
+egotistic_s2	sense_s1	sense_s1	A subjective impression of one's own standing or worth.
+egotistical_s2	sense_s1	sense_s1	A subjective impression of one's own standing or worth.
+self-conceited_s1	sense_s1	sense_s1	A subjective impression of one's own standing or worth.
+swollen_s1	sense_s1	sense_s1	A subjective impression of one's own standing or worth.
+swollen-headed_s1	sense_s1	sense_s1	A subjective impression of one's own standing or worth.
+mongoloid_s2	sense_s1	sense_s2	The usage note applies to one meaning of the word.
+vain_s1	sense_s1	sense_s1	A subjective impression of one's own standing or worth.
+grace_s3	sense_s1	sense_s5	Social tact is an aptitude for appreciating what is appropriate.
+seemliness_s1	sense_s1	sense_s5	Social tact is an aptitude for appreciating what is appropriate.
+good_ol'_boy_s1	sense_s1	sense_s1	The phrase describes a felt state or conscious impression.
+good_old_boy_s1	sense_s1	sense_s1	The phrase describes a felt state or conscious impression.
+good_ole_boy_s1	sense_s1	sense_s1	The phrase describes a felt state or conscious impression.
+caesura_s2	sense_s2	sense_s2	The pause helps convey the meaning of the verse.
+kafkaesque_s2	sense_s1	sense_s1	The person becomes conscious of a threat.
+sniff_s1	sense_s6	sense_s6	The gerund describes physically perceiving an odor or flavor.
+snuff_s4	sense_s6	sense_s6	The gerund describes physically perceiving an odor or flavor.
+mind-expanding_s1	sense_s1	sense_s1	The person experiences a subjective impression of reality or awareness.
+taste_s7	sense_s6	sense_s6	The gerund describes physically perceiving an odor or flavor.
+tasting_s2	sense_s6	sense_s6	The gerund describes physically perceiving an odor or flavor.
+dead_metaphor_s1	sense_s2	sense_s2	The gloss refers to an individual meaning of a word or expression.
+frozen_metaphor_s1	sense_s2	sense_s2	The gloss refers to an individual meaning of a word or expression.
+depression_s1	sense_s1	sense_s1	A subjective impression of one's own standing or worth.
+gentile_s2	sense_s1	sense_s2	The usage note applies to one meaning of the word.
+extended_s4	sense_s1	sense_s2	Literal and figurative readings are meanings of expressions.
+die_s14	sense_s1	sense_s2	The qualifier identifies a particular interpretation of the word.
+epicurean_s4	sense_s1	sense_s3	Pleasure or discomfort is experienced through perceptual faculties.
+luxuriant_s2	sense_s1	sense_s3	Pleasure or discomfort is experienced through perceptual faculties.
+luxurious_s1	sense_s1	sense_s3	Pleasure or discomfort is experienced through perceptual faculties.
+sybarite_s1	sense_s1	sense_s3	Pleasure or discomfort is experienced through perceptual faculties.
+sybaritic_s1	sense_s1	sense_s3	Pleasure or discomfort is experienced through perceptual faculties.
+metalepsis_s1	sense_s2	sense_s2	The gloss refers to an individual meaning of a word or expression.
+vision_defect_s1	sense_s1	sense_s3	The gloss names a specific faculty of perception.
+visual_defect_s1	sense_s1	sense_s3	The gloss names a specific faculty of perception.
+visual_disorder_s1	sense_s1	sense_s3	The gloss names a specific faculty of perception.
+visual_impairment_s1	sense_s1	sense_s3	The gloss names a specific faculty of perception.
+voluptuary_s1	sense_s1	sense_s3	Pleasure or discomfort is experienced through perceptual faculties.
+voluptuary_s2	sense_s1	sense_s3	Pleasure or discomfort is experienced through perceptual faculties.
+voluptuous_s3	sense_s1	sense_s3	Pleasure or discomfort is experienced through perceptual faculties.
+david_hume_s1	sense_s2	sense_s3	The senses are the faculties used to detect or perceive things.
+hume_s1	sense_s2	sense_s3	The senses are the faculties used to detect or perceive things.

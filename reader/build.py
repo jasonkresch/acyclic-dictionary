@@ -42,7 +42,26 @@ js=assemble([
  (2825,2890),
  (root/'app.js').read_text()
 ])
+js=js[:js.index('function pRanked(x)')]+(root/'ranking.js').read_text()+js[js.index('function pReach(x)'):]
 for a,b in [
+ ("return [...seen].sort(pSort)", "return [...seen].sort(compareUse)"),
+ ("const all=kind==='reach',ends=kind==='ends',out=kind==='out';","const all=kind==='reach',ends=kind==='ends',out=kind==='out'; P.sorted=all||out; P.lastListing=kind; P.lastRoot=x;"),
+ ("Ordered by the number of direct inputs, then by sense ID. A category badge adds no word to this count.","Every entry listed here directly uses the selected sense."),
+ ('<p class="meta">${msg}</p>', '''<p class="meta">${msg}</p>${P.sorted?rankMenu('listRank')+'<p class="meta">'+rankings[priority][1]+(priority==='typical'?' Direct uses count distinct groups of synonyms.':'')+'</p>':''}'''),
+ ('<span>${esc(pSummary(x))}</span>', '<span>${pSnippet(x)}</span>'),
+ ('<strong>${pCount(x)}<small> inputs</small></strong>', '<strong class="pMetric">${pMetric(x)}</strong>'),
+ ('<div class="seg" id="levels">', '''${rankMenu('treeRank')}<div class="seg" id="levels">'''),
+ ('const children=links.slice(0,4).map','const children=(side<0?links.slice(0,4):pPreview(x)).map'),
+ ('links.slice(0,4).forEach((x,j)=>branch','(side<0?links.slice(0,4):pPreview(root.x)).forEach((x,j)=>branch'),
+ ('<small>${esc(tag)}${extra', '<small>${esc(n.side>0&&pWord(x)?rankBadge(x,tag):tag)}${extra'),
+ ('Highest input counts first on the right','Up to four per side'),
+ ("'Up to four per side · most inputs first on the right'","'Up to four per side · '+rankings[priority][0]"),
+ ("being been have has had do","being been have has had having do"),
+ ("function gInit(){",'''for(const w of ['have','has','had','having'])gRules[w]=['','Before a past participle this form can mark the perfect, as in “has been” or “having written”. In “has a book” it expresses possession. Other readings are possible.'];
+function gInit(){'''),
+ ("only the source’s grammar tags","only the recorded grammar tags"),
+ ("Rows use the original Grammar tag, including questionable uses.","Rows include source grammar tags and reviewed auxiliaries. Some tags remain uncertain."),
+
  ("page==='compact'?zGo(i):go(i)", "go(i)"),
  ("pEnglish(id==='grammar-en'||id.startsWith('form-en-'));",""),
  ("P.english?D[x].d:rDeps(x)","rDeps(x)"),

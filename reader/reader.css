@@ -41,3 +41,20 @@
  .pGraph .pAxes button{max-width:47%}
 }
 @media(max-width:360px){#tabs{gap:5px}#tabs button{font-size:11px}#tabs .kSigma{display:none}}
+
+.rankMenu{display:inline-flex;align-items:center;gap:.5rem;color:var(--soft);font-size:.82rem}
+.rankMenu select{font:inherit;color:#184f43;border:1px solid #c2d4c9;border-radius:8px;padding:.43rem .5rem;max-width:100%;background:#f6faf7;cursor:pointer}
+.rankMenu select:focus-visible,.checkLinks button:focus-visible{outline:3px solid #36826780}
+.pListHead .rankMenu{margin:5px 0}
+.pMetric{text-align:right}
+.pMetric small{display:block;color:var(--soft);font-weight:400;font-size:.77rem}
+.checkLinks{line-height:1.5;margin-top:10px;color:var(--soft)}
+.checkLinks button{margin-right:8px;font-weight:600}
+.linkOrigin{color:#446055;font-size:.87rem;margin:16px 0 3px;overflow-wrap:anywhere}
+.linkOrigin b{color:var(--teal)}
+@media(max-width:750px){
+ .pGraph .mapHead .maptools{display:flex;width:100%;gap:8px;justify-content:space-between}
+ .pGraph .mapHead .rankMenu{font-size:0;gap:0}
+ .pGraph .rankMenu select{font-size:.81rem;max-width:145px;padding:.4rem .2rem}
+ .pGraph .mapHead #levels{margin-left:auto}
+}

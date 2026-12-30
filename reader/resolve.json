@@ -1,0 +1,87 @@
+[
+  {
+    "labels": [
+      "sense_s2"
+    ],
+    "text": "a meaning of a word or expression, or a way to understand a situation",
+    "spans": [
+      [
+        "meaning",
+        "meaning_s1"
+      ],
+      [
+        "word",
+        "word_s1"
+      ],
+      [
+        "expression",
+        "expression_s4"
+      ],
+      [
+        "way",
+        "way_s1"
+      ],
+      [
+        "understand",
+        "understand_s1"
+      ],
+      [
+        "situation",
+        "situation_s2"
+      ]
+    ]
+  },
+  {
+    "labels": [
+      "sense_s3"
+    ],
+    "text": "a capacity to perceive the world through sensation",
+    "spans": [
+      [
+        "capacity",
+        "capacity_s1"
+      ],
+      [
+        "perceive",
+        "perceive_s2"
+      ],
+      [
+        "world",
+        "world_s1"
+      ],
+      [
+        "sensation",
+        "sensation_s1"
+      ]
+    ],
+    "example": "Sight and hearing are two of the senses."
+  },
+  {
+    "labels": [
+      "sense_s5"
+    ],
+    "text": "a natural capacity to understand or do something well",
+    "spans": [
+      [
+        "natural",
+        "natural_s4"
+      ],
+      [
+        "capacity",
+        "capacity_s1"
+      ],
+      [
+        "understand",
+        "understand_s1"
+      ],
+      [
+        "do",
+        "do_s5"
+      ],
+      [
+        "well",
+        "well_s10"
+      ]
+    ]
+  }
+]

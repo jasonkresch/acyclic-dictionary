@@ -12,6 +12,8 @@ A research project proposed by Jason K. Resch. The initial aim is an ordered dic
 
 Open the downloaded HTML file in a recent browser. Choose a meaning from the menu beside the headword. Select an underlined word to follow its sense, or use **+** to expand a branch in place. The tree shows prerequisites on the left and words using the selected meaning on the right.
 
+Try *have_s2* and click *sense* to open the meaning of a word or expression. **Inspect sense links** distinguishes project inferences from Princeton tags and reviewed choices. Use the **Dependents** menu for representative examples, direct reuse, downstream reach, example frequency or alphabetical order.
+
 Try *unpaired* to see how two items form a pair, or *water* to trace a physical formula. **Coverage** shows how much of the dictionary each additional starting sense unlocks.
 
 <details>

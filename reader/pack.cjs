@@ -5,7 +5,7 @@ const rows=fs.readFileSync(to('input.jsonl'),'utf8').trimEnd().split('\n').map(s
 const index=new Map(rows.map((r,i)=>[r[0],i])),info=JSON.parse(fs.readFileSync(to('info.json')));
 const id=l=>{assert(index.has(l),l);return index.get(l)};
 const n=rows.length;assert.equal(index.size,n);
-const changes=['pairs.json','self.json'].flatMap(file=>JSON.parse(fs.readFileSync(path.join(__dirname,file))));
+const changes=['pairs.json','self.json','resolve.json'].flatMap(file=>JSON.parse(fs.readFileSync(path.join(__dirname,file))));
 const patches=new Map();info.usage={};
 for(const edit of changes)for(const label of edit.labels){
  const i=id(label),r=rows[i];
@@ -14,8 +14,70 @@ for(const edit of changes)for(const label of edit.labels){
  if(r[7])assert.equal(edit.formula,r[7].formula);
  r[7]=edit.formula?{formula:edit.formula,note:edit.note,modules:edit.modules,anchors:r[7]?.anchors||[],contextual:true}:null;
  if(!r[7]&&edit.note)info.usage[i]=edit.note;
- r[8]=null;r[9]=edit.example||'';
+ r[8]=null;r[9]=edit.example||(label.startsWith('sense_s')?r[9]:'');
 }
+// Retarget only the reviewed sense tokens. A lookup stays a lookup. Change
+// the actual lexical edge whenever a token was a required input.
+const review=new Map(),touched=new Set(),sources={};
+const report={entries:0,changed:0,active:0,lookups:0,uncertain:0,auxiliary_tokens:0,auxiliary_entries:0,auxiliary_edges_removed:0};
+const lines=fs.readFileSync(path.join(__dirname,'sense-review.tsv'),'utf8').trimEnd().split('\n');
+for(const line of lines.slice(1)){
+ const [l,from,to,reason]=line.split('\t'),i=id(l),r=rows[i],a=id(from),b=id(to);
+ assert(!review.has(i)&&!patches.has(i));
+ assert(rows[a][1]==='sense'&&rows[b][1]==='sense'&&reason);
+ const active=r[5].includes(a),spans=(r[8]||[]).filter(s=>s[2].includes(a));
+ assert(spans.length||active,l);
+ const uncertain=reason.startsWith('Uncertain.');
+ review.set(i,{target:b,method:uncertain?14:12});
+ for(const s of spans){
+   assert.equal(s[3],2);
+   s[2]=s[2].map(j=>j===a?b:j);s[3]=review.get(i).method
+ }
+ report.entries++;if(uncertain)report.uncertain++;
+ if(a!==b){
+   touched.add(i);report.changed++;report[active?'active':'lookups']++;
+   if(active)r[5]=[...new Set(r[5].map(j=>j===a?b:j))];
+ }
+}
+assert.equal(review.size,268);
+for(let i=0;i<n;i++){
+ const r=rows[i];
+ if(r[5].some(j=>rows[j][1]==='sense')||(r[8]||[]).some(s=>s[2].some(j=>rows[j][1]==='sense')))assert(review.has(i),r[0]);
+}
+// The opening headword in this supplied gloss repeats the selected meaning.
+const have=rows[id('have_s2')];
+assert(have[6]&&have[4].startsWith('have or possess'));
+have[8]=have[8].filter(([a,b])=>a!==0||b!==4);
+
+// The archived gloss sometimes uses the same have label for a main verb
+// and the perfect auxiliary. Keep any separate lexical use, even in one gloss.
+const auxiliary=new Map(),slots=new Set();
+for(const line of fs.readFileSync(path.join(__dirname,'perfect.tsv'),'utf8').trimEnd().split('\n').slice(1)){
+ const [l,a,phrase]=line.split('\t'),t=rows[id(l)][4];
+ assert.equal(t.slice(+a,+a+phrase.length),phrase);
+ if(!auxiliary.has(t))auxiliary.set(t,new Set());
+ auxiliary.get(t).add(+a);
+}
+for(const [i,r] of rows.entries()){
+ const positions=auxiliary.get(r[4]);if(!positions||!r[8])continue;
+ const tags=[],was=new Set();
+ for(const s of r[8]){
+   const [a,b,refs,k]=s;
+   if(!positions.has(a)||k!==2||refs.length!==1)continue;
+   if(!/^(?:has|have|having|had)$/i.test(r[4].slice(a,b)))continue;
+   const j=refs[0];if(rows[j][1]!=='have'||rows[j][2]!=='verb')continue;
+   slots.add(r[4]+'@'+a);report.auxiliary_tokens++;was.add(j);
+   s[2]=[];s[3]=3;tags.push(s)
+ }
+ if(!tags.length)continue;
+ touched.add(i);report.auxiliary_entries++;
+ for(const j of was)if(r[5].includes(j)&&!r[8].some(s=>s[2].includes(j))){
+   r[5]=r[5].filter(k=>k!==j);report.auxiliary_edges_removed++;
+   assert(r[5].length,r[0]);
+ }
+ r.aux=tags
+}
+assert.equal(slots.size,605);
 const rev=Array.from({length:n},()=>[]),deg=new Uint16Array(n),order=[],terms=[],depth=new Uint16Array(n);
 let edges=0;
 for(let i=0;i<n;i++){
@@ -28,6 +90,27 @@ for(const i of order)for(const j of rev[i]){
  depth[j]=Math.max(depth[j],depth[i]+1);if(!--deg[j])order.push(j)
 }
 assert.equal(order.length,n,'Cycle');
+// Exact reach is computed once at build time for every word in the reader.
+const downstream=JSON.parse(require('node:child_process').execFileSync('python3',[path.join(__dirname,'reach.py')],{
+ input:JSON.stringify([rows.map(r=>r[5]),order]),maxBuffer:8<<20,encoding:'utf8'}));
+const reuse=rev.map(users=>new Set(users.map(i=>rows[i][3])).size);
+const sample=new Set(rows.map(r=>r[9].toLowerCase().trim()).filter(Boolean));
+const names=new Set(rows.map(r=>r[1].toLowerCase())),frequency=new Map();
+const maxWords=Math.max(...[...names].reduce((s,w)=>s.add(w.split(' ').length),new Set()));
+for(const text of sample){
+ const words=text.match(/[a-z0-9]+(?:['-][a-z0-9]+)*/g)||[],seen=new Set();
+ for(let k=0;k<words.length;k++){
+   let phrase='';
+   for(let q=k;q<Math.min(k+maxWords,words.length);q++){
+     phrase+=(q===k?'':' ')+words[q];
+     if(names.has(phrase))seen.add(phrase)
+   }
+ }
+ for(const w of seen)frequency.set(w,(frequency.get(w)||0)+1)
+}
+const familiarity=rows.map(r=>frequency.get(r[1].toLowerCase())||0);
+info.exampleCount=sample.size;
+
 const upstream=i=>{
  const s=new Set(rows[i][5]);for(const j of s)for(const k of rows[j][5])s.add(k);return s
 };
@@ -52,6 +135,7 @@ for(const [mask,count] of freq){
    bits>>=32n;base+=32
  }
 }
+for(const [i,used] of terms)assert.equal(downstream[i],used,rows[i][0]);
 terms.sort((a,b)=>b[1]-a[1]||(rows[a[0]][0]<rows[b[0]][0]?-1:1));
 function cumulative(all){
  const rank=new Uint32Array(n),count=[0];let k=0;
@@ -67,8 +151,8 @@ function cumulative(all){
 info.coverage={terms,lexical:cumulative(false),all:cumulative(true)};
 const audit={senses:n,edges,starts:terms.filter(r=>!r[3]).length,models:terms.filter(r=>r[3]===1).length,unlinked:terms.filter(r=>r[3]===2).length,
  longest:depth.reduce((a,b)=>Math.max(a,b)),mean:depth.reduce((a,b)=>a+b)/n,
- thresholds:[50,90,95,99].map(p=>[p,info.coverage.lexical.findIndex(x=>100*x>=p*n)]),changed:[...patches.keys()].map(i=>rows[i][0]),checks:{}};
-for(const l of ['unpaired_s1','paired_s1','pair_s1','sock_s1','hosiery_s1','gamete_s1','organism_s1','pour_out_s2']){
+ thresholds:[50,90,95,99].map(p=>[p,info.coverage.lexical.findIndex(x=>100*x>=p*n)]),changed:[...patches.keys(),...touched].map(i=>rows[i][0]),review:report,examples:sample.size,sources,checks:{}};
+for(const l of ['have_s2','sense_s1','sense_s2','sense_s3','sense_s4','sense_s5','unpaired_s1','paired_s1','pair_s1','sock_s1','hosiery_s1','gamete_s1','organism_s1','pour_out_s2']){
  const i=id(l),s=new Set(rev[i]);for(const j of s)for(const k of rev[j])s.add(k);
  const up=upstream(i);
  audit.checks[l]={inputs:rows[i][5].map(j=>rows[j][0]),downstream:s.size,depth:depth[i],requires_sock:up.has(id('sock_s1')),requires_hosiery:up.has(id('hosiery_s1'))}
@@ -128,20 +212,30 @@ function align(i){
 function display(i){
  const [l,,,,t,ds,,formula,orig]=rows[i],spans=[],shown=new Set();
  let at=0;const changed=orig&&!formula&&ds.length&&orig.some(s=>s[2].some(j=>!ds.includes(j)));
- const ts=changed?align(i):orig||align(i);
+ let ts=changed?align(i):orig||align(i);
+ if(changed&&rows[i].aux){
+   const tags=rows[i].aux;
+   ts=[...ts.filter(([a,b])=>!tags.some(([x,y])=>a<y&&b>x)),...tags].sort((a,b)=>a[0]-b[0]);
+ }
  for(const [a,b,refs,k] of ts){
    if(a<at||b<=a||b>t.length)continue;
    const targets=[...new Set(refs.filter(j=>rows[j]&&j!==i))];
    if(!targets.length&&k!==3)continue;
    const codes=targets.map(j=>{if(ds.includes(j)){shown.add(j);return j+1}return -(j+1)});
-   spans.push([a,b,codes]);at=b
+   let source=k===3?3:ts===orig?k:9;
+   if(review.get(i)&&targets.includes(review.get(i).target))source=review.get(i).method;
+   if(targets.length){
+     const count=sources[source]??={active:0,lookup:0};
+     for(const code of codes)count[code>0?'active':'lookup']++
+   }
+   spans.push([a,b,codes,source]);at=b
  }
  const missing=ds.filter(j=>!shown.has(j));
  if(patches.has(i))assert(!missing.length,l+' '+missing.map(j=>rows[j][0]));
  return [spans,missing]
 }
 const spellings=[],glosses=[],examples={},annotations={},overrides={},memo=new Map();
-const seq=[],groups=[],reading=[],flags=[],num=[],gap=[],width=[],code=[],many=[],orphans=[];
+const seq=[],groups=[],reading=[],flags=[],num=[],gap=[],width=[],code=[],methods=[],many=[],orphans=[];
 let inline=0,linked=0,refs=0,grammar=0;
 for(let i=0;i<n;i++){
  const [l,name,pos,g,t,ds,s,f,orig,ex]=rows[i];
@@ -158,7 +252,8 @@ for(let i=0;i<n;i++){
    c=glosses.length;memo.set(key,c);glosses.push(t);
    if(ex)examples[c]=ex;
    num.push(spans.length);let at=0;
-   for(const [a,b,targets] of spans){
+   for(const [a,b,targets,method] of spans){
+     methods.push(method);
      gap.push(a-at);width.push(b-a);at=b;
      if(targets.length>1){code.push(1);many.push(targets)}
      else{const x=targets[0]||0;code.push(x<0?1-2*x:2*x)}
@@ -185,7 +280,7 @@ function packed(v){
 }
 function repeat(v){const seen=new Set();return packed(v.map(x=>{if(seen.has(x))return x+1;assert.equal(seen.size,x);seen.add(x);return 0}))}
 const chunks=[];
-for(const col of [info,spellings,packed(seq),repeat(groups),repeat(reading),Buffer.from(flags),glosses,examples,packed(num),packed(gap),packed(width),packed(code),many,overrides,annotations]){
+for(const col of [info,spellings,packed(seq),repeat(groups),repeat(reading),Buffer.from(flags),glosses,examples,packed(num),packed(gap),packed(width),packed(code),many,overrides,annotations,Buffer.from(methods),packed(reuse),packed(familiarity),packed(downstream)]){
  const bytes=Buffer.isBuffer(col)?col:Buffer.from(JSON.stringify(col)),header=Buffer.alloc(4);
  header.writeUInt32LE(bytes.length);chunks.push(header,bytes)
 }

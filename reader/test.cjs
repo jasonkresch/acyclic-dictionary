@@ -32,6 +32,7 @@ async function run(){
  assert.equal(misses,0);
  const id=l=>byLabel.get(l),pageHTML=()=>$('page').innerHTML,world=()=>$('world').innerHTML;
  const enter=l=>{const bar=$('mainFindinput');bar.value=l;bar.oninput();bar.onkeydown({key:'Enter',preventDefault(){}});assert.equal(D[cur].l,l)};
+ const directPreview=()=>graph.nodes.filter(n=>n.side===1&&n.depth===1).map(n=>n.x);
  function click(html,re){
    const action=html.match(re)?.[1];assert(action,String(re));
    assert(/^(go|flip|pOpen|level|pListing|walk)[(]/.test(action),action);eval(action)
@@ -44,7 +45,53 @@ async function run(){
  click(pageHTML(),/onclick="(go[(][0-9]+[)])">living</);
  assert.equal(D[cur].l,'alive_s1');
  click(pageHTML(),/onclick="(go[(][0-9]+[)])">having</);
- assert.equal(D[cur].l,'have_s2');walk(-1);assert.equal(D[cur].l,'alive_s1');
+ assert.equal(D[cur].l,'have_s2');
+ assert(pageHTML().includes('id="treeRank"'));
+ assert(!D[cur].d.length);
+ assert(pageHTML().includes('>sense</button>'));
+ assert(pageHTML().includes('Lookup only · Project review'));
+ assert(!pageHTML().includes('>have</button> or'));
+ for(const l of ['have_s2','organism_s1','water_s1','sensation_s1','electron_s1','sense_s2']){
+   const i=id(l);
+   const sample=pPreview(i);
+   console.log(l, P.reverse[i].length, sample.map(j=>D[j].l).join(', '));
+   assert.equal(new Set(sample.map(j=>D[j].g)).size,sample.length);
+   assert.equal(new Set(sample.map(j=>D[j].key)).size,sample.length);
+   assert(sample.every(j=>D[j].d.includes(i)));
+ }
+ assert.deepEqual(directPreview(),pPreview(cur));
+ for(const key of ['usage','reach','examples','alpha','typical']){
+   setPriority(key);assert.equal(priority,key);
+   const all=pRanked(cur);
+   assert.equal(all.length,P.reverse[cur].length);
+   if(key!=='alpha')for(let k=1;k<all.length;k++){
+     const score=i=>key==='typical'?D[i].typical*(D[i].lead===cur?1.5:1):D[i][key];
+     assert(score(all[k-1])>=score(all[k]));
+   }
+   assert.deepEqual(directPreview(),pPreview(cur));
+ }
+ pListing('out');$('pQuery').value='give_s2';pFilter();
+ assert.equal(P.found[0],id('give_s2'));assert($('pRows').innerHTML.includes('<mark>have</mark>'));
+ setPriority('reach');assert.equal(P.found[0],id('give_s2'));
+ assert($('dbody').innerHTML.includes('listRank'));closeModal();setPriority('typical');
+ details(cur);assert($('dbody').innerHTML.includes('sense_s2')&&$('dbody').innerHTML.includes('Project review'));closeModal();
+ click(pageHTML(),/onclick="(go[(][0-9]+[)])">sense</);
+ assert.equal(D[cur].l,'sense_s2');walk(-1);assert.equal(D[cur].l,'have_s2');walk(-1);assert.equal(D[cur].l,'alive_s1');
+ enter('concrete_s4');click(pageHTML(),/onclick="(go[(][0-9]+[)])">senses</);assert.equal(D[cur].l,'sense_s3');
+ enter('sensible_s4');assert(pageHTML().includes('Reviewed · uncertain'));
+ enter('writer_s2');assert(!D[cur].d.includes(id('have_s2')));
+ assert(pageHTML().includes('>has</button>')&&pageHTML().includes('Grammar annotation · Auxiliaries and copulas'));
+ const cold=def(id('cold_s4'))[2];
+ assert(cold.some(([a,b,ds,k])=>a===0&&ds.includes(id('have_s2'))&&k===1));
+ assert(cold.some(([a,b,ds,k])=>a===77&&k===3));
+ const review=fs.readFileSync(path.join(__dirname,'sense-review.tsv'),'utf8').trimEnd().split('\\n').slice(1);
+ for(const line of review){
+   const [l,from,to,why]=line.split('\\t'),i=id(l);
+   const matches=def(i)[2].filter(([a,b,refs])=>refs.includes(id(to)));
+   assert(matches.length,l);
+   assert(matches.every(s=>s[4]===(why.startsWith('Uncertain.')?14:12)),l);
+   if(from!==to)assert(!def(i)[2].some(([a,b,refs])=>refs.includes(id(from))),l);
+ }
  enter('bank_s1');assert(pageHTML().includes('bank_s2'));
  const select=pageHTML().match(/<select id="sensePicker"[^>]+onchange="([^"]+)"/)[1];
  const opt=pageHTML().match(/<option value="([0-9]+)"[^>]*>bank_s2/)[1];
@@ -88,17 +135,21 @@ async function run(){
  }
  cvLink(CV.rows[0][0]);assert.equal(cur,CV.rows[0][0]);
  for(const [key,val] of Object.entries(check.checks)){
-   const i=id(key);assert.equal(pReach(i).length,val.downstream);
+   const i=id(key);assert.equal(pReach(i).length,val.downstream);assert.equal(D[i].reach,val.downstream);
    assert.deepEqual(rDeps(i).map(j=>D[j].l),val.inputs)
  }
- let edges=0,inline=0,withLookups=0;
+ let edges=0,inline=0,withLookups=0;const linkCounts={};
  for(const [i,d] of D.entries()){
    const [text,example,ts]=def(i);
    const {html:h,missing}=linked(i);const refs=new Set(missing);
    if(h.includes('class="term'))withLookups++;
    else assert(h.includes('gTagged')&&GR.zero.includes(i),d.l);
    assert.equal(h.replace(/<[^>]*>/g,''),esc(text));
-   for(const [a,b,targets,k] of ts){
+   for(const [a,b,targets,k,source] of ts){
+     if(targets.length){
+       const counts=linkCounts[source]??={active:0,lookup:0};
+       for(const j of targets)counts[d.d.includes(j)?'active':'lookup']++;
+     }
      assert(a>=0&&a<b&&b<=text.length);
      for(const j of targets){assert(D[j]);if(!k&&d.d.includes(j))refs.add(j);if(k===1)assert(!d.d.includes(j))}
    }
@@ -106,10 +157,10 @@ async function run(){
    for(const j of d.d){assert(D[j].h<d.h);assert(refs.has(j));edges++}
    inline+=d.d.length-missing.length
  }
- assert.equal(edges,check.edges);assert.equal(inline,check.inline_edges);assert.equal(withLookups,check.inline_any);
+ assert.deepEqual(linkCounts,check.sources);assert.equal(edges,check.edges);assert.equal(inline,check.inline_edges);assert.equal(withLookups,check.inline_any);
  return {senses:D.length,edges,inline,withLookups,grammar:GR.zero.length,tree:'ok',navigation:'ok'}
  `;
- const test=new (Object.getPrototypeOf(async()=>{}).constructor)('document','window','location','history','localStorage','URL','setTimeout','assert','check','fs','path','work',body);
- console.log(await test(doc,win,{hash:''},{replaceState:noop,pushState:noop},{getItem:()=>null,setItem:noop},URL,fn=>fn(),assert,check,fs,path,work))
+ const test=new (Object.getPrototypeOf(async()=>{}).constructor)('document','window','location','history','localStorage','URL','setTimeout','assert','check','fs','path','work','__dirname',body);
+ console.log(await test(doc,win,{hash:''},{replaceState:noop,pushState:noop},{getItem:()=>null,setItem:noop},URL,fn=>fn(),assert,check,fs,path,work,__dirname))
 }
 run().catch(e=>{console.error(e);process.exitCode=1});
