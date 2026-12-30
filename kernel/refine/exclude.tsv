@@ -1,0 +1,619 @@
+mods/1	grow_s1 means entering a condition rather than cultivating. Other heaths share these flowers.
+mods/100	Another river at the border is insufficient to fix the named tributary.
+mods/104	A showy erect herb from the Middle East does not isolate this genus.
+mods/106	The herb description overlaps other genera with pinnate leaves and racemes.
+mods/110	hard_s1 indicates difficulty rather than physical hardness of a skin.
+mods/112	Losing the family may leave several similar American herb genera.
+mods/113	modify_s1 means make less severe, not change biological structure.
+mods/12	Multiple major ports lie on this peninsula.
+mods/120	quest_s1 needs the sense of a search for a treasure, not an alternative solution.
+mods/129	mark_s16 means to attach a label.
+mods/13	china_s1 means a modern communist state rather than the state conquered in the seventeenth century.
+mods/130	hard_s1 refers to difficulty rather than material hardness.
+mods/134	core_s1 refers to a small group of individuals, not a botanical core.
+mods/138	rise_s11 means upward motion, not a river originating.
+mods/141	scent_s2 is a trail odor, rather than the characteristic secretion odor.
+mods/144	lack_s1 is a state of need rather than absence.
+mods/151	firmness_s1 concerns muscle tone rather than the general property examined.
+mods/153	goal_s3 denotes physical scoring equipment rather than an end zone.
+mods/162	The list now omits the entire sporozoan group.
+mods/164	associate_s6 means make a logical connection, not political affiliation.
+mods/166	contract_s6 is squeezing together, not muscular contraction.
+mods/170	great_s2 means large, not a generation removed.
+mods/174	practice_s1 denotes a way of operating rather than the verb for practicing sorcery.
+mods/18	Authority over a soldier need not be an officer.
+mods/188	Near two constellations lacks the ordering identifying Taurus.
+mods/193	Anatomy missing host group. General tubular suckers may be broader.
+mods/197	form_s2 refers to a group of things, not verse structure.
+mods/200	free_s22 and silver_s2 do not express the monetary policy.
+mods/201	suggest_s1 means propose a plan, not evoke similar flavors.
+mods/202	An earlier expression can be insufficient to specify co-reference.
+mods/203	expose_s3 means make public.
+mods/205	Many constellations of the Milky Way are near Cygnus.
+mods/21	flat_s8 describes horizontal orientation, not thickness. Protective function omitted.
+mods/215	discharge_s10 means complete an obligation.
+mods/222	no_s4 is a degree reading. Taxonomic ranks and groups need a scope check.
+mods/223	take_s3 means carry out, not convey into heaven.
+mods/227	extinction_s5 is a conditioning process.
+mods/233	body_s5 means torso. enclose_s2 describes darkness closing in.
+mods/239	bear_s3 is possession rather than being born.
+mods/24	begin_s2 is an agent taking the first step, not the source of a river.
+mods/247	cone_s2 is a geometric shape.
+mods/249	lobe_s2 is a part of a leaf rather than a corolla.
+mods/252	close_s22 is not taxonomic kinship.
+mods/256	Flowering plant status and supposed link may be a historical convention only.
+mods/27	main_s3 and verb_s2 need grammatical readings. This could include an entire sentence.
+mods/270	The material shared by claws and nails is not retained.
+mods/275	common_s2 denotes shared ownership or use, not frequency.
+mods/278	Several nicknames of Confederate soldiers fit.
+mods/282	rank_s3 means the ordinary members of a group.
+mods/291	expression_s4 denotes a word or phrase rather than a mathematical expression.
+mods/294	rise_s11 and empty_s2 do not express river origin and discharge.
+mods/30	bind_s6 is physical securing, not variable binding.
+mods/301	anxious_s2 can describe a situation causing worry rather than the feeling itself.
+mods/306	reflect_s1 means manifest or bring back rather than redirecting waves.
+mods/314	such_s2 is a degree adverb and does not mark an example.
+mods/316	connection_s9 is the act rather than an electrical connection.
+mods/317	The remaining biographical clues could also fit another English rock musician born in 1942.
+mods/323	body_s5 refers to the torso, not the central part of gymnastic apparatus.
+mods/324	differentiation_s1 denotes discrimination, not biological differentiation.
+mods/326	line_s9 means a conductor and grind_s9 reduces to pieces.
+mods/327	creator_s2 means a person who grows something, not a deity.
+mods/334	Fishing value and weight do not separate skipjack from other schooling tuna.
+mods/335	develop_s1 means make something new, not elaborating a musical theme.
+mods/341	hard_s1 concerns difficulty, not properties of wood.
+mods/344	Sword-shaped fronds and tropical range may include other ferns.
+mods/348	rich_s2 is possession of material wealth.
+mods/351	Other 1970s network protocol suites also transferred data across networks.
+mods/353	school_s4 denotes a creative group rather than a doctrinal tradition.
+mods/358	ton_s1 is a unit of weight rather than ship capacity.
+mods/36	native_s1 means an indigenous person rather than a plant in its indigenous range.
+mods/364	mass_s11 describes separate units rather than a simultaneous large-group wedding.
+mods/366	hearth_s2 is symbolic home, not the physical hearth.
+mods/37	support_s1 denotes an activity, not a physical support.
+mods/376	stimulate_s4 refers to mental alertness rather than physiological excitation.
+mods/382	work_s2 is the product of work, not the verb for working.
+mods/383	interest_s2 is a motive rather than someone's advantage.
+mods/384	grow_s1 is entering a condition rather than cultivating plants.
+mods/386	animal_s2 is an adjective describing animal-like appearance or behavior.
+mods/394	vary_s4 denotes diversifying rather than changing an experimental variable.
+mods/405	take_s3 means carry out rather than convey.
+mods/418	grow_s1 is entering a condition rather than cultivating plants.
+mods/425	The North American generalization does not isolate cranesbills.
+mods/430	Other tropical root crops yield nutritious starch.
+mods/436	Odd-pinnate leaves and showy flowers are shared by many woody genera.
+mods/438	grow_s1 is entering a condition rather than cultivating plants.
+mods/445	dense_s2 means difficult to pass through, not closely packed.
+mods/447	The description of gymnosperms as flowering plants needs a historical classification check.
+mods/448	The description of gymnosperms as flowering plants needs a historical classification check.
+mods/451	radio_s5 denotes radiation rather than communication.
+mods/453	enclose_s2 refers to darkness closing in.
+mods/455	loose_s6 is about a ball in sports, not flower arrangement.
+mods/458	proceed_s1 means continue talking.
+mods/459	flat_s8 concerns horizontal orientation, not flattened pods.
+mods/46	startle_s2 is stimulation to action rather than being frightened.
+mods/463	iranian_s2 identifies modern Persian rather than the Iranian language group.
+mods/464	babylonian_s2 is a writing or language sense.
+mods/466	pick_s10 denotes selection, not lifting objects.
+mods/470	english_s5 is an adjective but the referent here is the English people.
+mods/477	accord_s5 means go together, not attribution to a source.
+mods/480	real_s5 and such_s2 are unrelated degree readings.
+mods/487	love_s7 attributes affection to grasses instead of indicating a moisture requirement.
+mods/49	chord_s4 is a verb, and tone_s6 is a notation.
+mods/493	solid_s4 needs a physical solidity reading.
+mods/495	inferior_s3 may denote rank rather than lower scoring value.
+mods/497	dense_s2 means difficult to pass through rather than compact.
+mods/50	alcoholic_s2 and high_s9 need process and temperature senses.
+mods/502	pulp_s3 is a cellulosic mixture, not edible flesh.
+mods/51	flow_s8 is progress, not specifically liquid flow.
+mods/514	offensive_s7 is substitution of a harsher term, not causing offense.
+mods/526	Other pale lagers may have strong hop flavor.
+mods/527	grow_s1 concerns entering a condition rather than growing in a habitat.
+mods/531	try_s3 means test, not adjudicate.
+mods/536	Removing Hindu affiliation narrows the original religious scope.
+mods/541	clam_s3 is edible flesh rather than the animal.
+mods/545	locate_s1 means discovering the position rather than being situated.
+mods/548	yielding_s3 is an inclination rather than producing fruit.
+mods/556	sequence_s4 is an activity, not an ordered set of cards.
+mods/559	raise_s5 refers to increasing a level, not lifting a visor.
+mods/564	wing_s1 denotes a flying organ rather than an organizational branch.
+mods/569	Low cellular specialization alone is insufficient without the sponge reference.
+mods/57	disturbance_s6 may exclude physical withdrawal signs.
+mods/570	so_s2 is an intensifier rather than a connective.
+mods/574	memory_s2 is a mental process rather than commemoration.
+mods/578	raise_s5 increases a level rather than bringing up a child.
+mods/583	character_s7 denotes a formal recommendation, not a written symbol.
+mods/587	accord_s5 and leave_s4 do not convey attribution and resulting state.
+mods/592	Tudor-period style without the timber detail may encompass other English Gothic designs.
+mods/594	Sea turtle broadens the normal source beyond green turtles.
+mods/596	Body lice, rash and fever may also characterize other diseases.
+mods/60	chain_s2 denotes a chemical chain.
+mods/602	immediately_s1 is temporal, not a degree of separation in a hierarchy.
+mods/603	metal_s2 is a mixture rather than the general metallic substance.
+mods/606	russia_s1 is a former communist country rather than the 1821 imperial state.
+mods/607	Bathroom context no longer distinguishes the sink from other permanent sinks.
+mods/611	finish_s10 means bringing to an end, not applying a coating.
+mods/613	top_s12 means surpass, and set_s4 is an unrelated representation.
+mods/617	hard_s1 is difficulty rather than hardness, and a species restriction is lost.
+mods/618	Fragrant flowers and twining habit may not isolate the honeysuckle species.
+mods/623	tooth_s1 is a biological tooth and engage_s1 is participation.
+mods/625	school_s4 is a creative group rather than a philosophical school.
+mods/627	make_s3 means engage in rather than create the material.
+mods/628	The remaining migration description could also describe the Jutes.
+mods/63	This coast description leaves the western extent unresolved.
+mods/633	compose_s1 concerns the substance of a thing rather than literary authorship.
+mods/634	measure_s3 refers to a draft statute, not a numerical index.
+mods/643	wing_s1 is an anatomical wing, not an ice hockey player.
+mods/65	game_s2 denotes one play, and the target description could include other games.
+mods/650	Tight Indian trousers include garments other than churidars.
+mods/651	cover_s11 means covering a surface, not judicial jurisdiction.
+mods/658	The mountain range and floral traits might describe several species rather than this species and cultivars.
+mods/679	Showy Old World clusters may occur in multiple related genera.
+mods/68	flow_s8 needs the liquid sense.
+mods/687	rosette_s1 denotes decoration rather than leaf arrangement.
+mods/690	sound_s1 is a noun but a verb of resemblance is needed.
+mods/692	lip_s1 refers to the mouth, not a shell.
+mods/697	native_s1 refers to a person, not the geographic distribution of a plant.
+mods/70	interest_s2 indicates a motive rather than national welfare.
+mods/702	Removing the hearing leaves a general agency investigator.
+mods/704	female_s2 denotes a person rather than a female plant gametophyte.
+mods/71	past_s4 is temporal. empty_s2 means to make empty.
+mods/712	japan_s2 is the modern state, not the islands in mythology.
+mods/715	cone_s2 is a geometric shape, not a botanical cone.
+mods/72	A source genus is omitted. The resulting set need not include the omitted species.
+mods/720	accord_s5 is agreement, not attribution to legend.
+mods/723	united_states_s2 is the federal government rather than the country.
+mods/724	immediately_s1 is temporal, not adjacency in rank.
+mods/727	vowel_s2 is an alphabetic letter, not a speech sound.
+mods/728	overthrow_s2 concerns disturbing rather than deposing the monarchy.
+mods/73	enclose_s2 refers to darkness closing in.
+mods/736	Several widely grown annual legumes also fit this description.
+mods/742	clear_s27 means apparent to the mind rather than visually clear.
+mods/750	spring_s8 needs the sense of arising suddenly from a source.
+mods/751	decay_s6 refers to stored charge, not rotting food.
+mods/755	unit_s1 is a quantity measurement. Adverbs and prepositions may not cover all particles.
+mods/768	introduce_s9 means add a preface, not introduce a clause.
+mods/770	conventional_s4 means unimaginative rather than traditional.
+mods/772	flax_s2 means the plant rather than the fiber.
+mods/774	fix_s6 means repair rather than attach.
+mods/777	pope_s2 denotes the English poet instead of the head of the church.
+mods/780	land_s1 is a physical estate rather than a fictional country.
+mods/792	develop_s1 is creating a product rather than biological development.
+mods/797	party_s3 means a band of people rather than a participant.
+mods/802	pasture_s2 denotes fodder rather than grazing land.
+mods/805	judaism_s1 denotes the people rather than the religion.
+mods/808	individual_s1 is a human being, restricting the scope of the theory.
+mods/82	cup_s9 is a verb. The group may include too many sac fungi.
+mods/822	breakdown_s1 is disruption of an established order, not chemical decomposition.
+mods/823	grow_s1 means entering a condition rather than organic development.
+mods/825	human_s4 denotes having human form rather than human conduct.
+mods/827	volcano_s1 means a fissure rather than the named mountain.
+mods/842	Plans at risk of disruption are broader than the idiomatic sense.
+mods/849	Historical land tenure should retain the manor record or title distinction.
+mods/851	sound_s4 denotes a sudden occurrence rather than a sustained harsh noise.
+mods/854	lexicon_s2 means a reference book rather than the language vocabulary.
+mods/855	lobster_s1 refers to edible flesh rather than the animal bearing the tail.
+mods/862	together_s2 is physical contact instead of considering as a whole.
+mods/99	volume_s2 denotes physical volume, not amount of business.
+nouns/1	convention denotes an assembly and assign means allocating a task.
+nouns/100	feed means to take in food rather than provide it to young.
+nouns/101	flexible concerns adaptability rather than bending.
+nouns/102	alcohol names the broad chemical class, not the intoxicating ingredient.
+nouns/103	developing describes societies, and whorl is geometrical only.
+nouns/104	numerous remains as an input without text.
+nouns/107	advantage describes superiority rather than an opportunity.
+nouns/113	rule and processing are generic, check deterministic computer operation.
+nouns/115	raise means cultivation rather than gathering money.
+nouns/120	spike means a transient variation rather than a botanical spike.
+nouns/124	foot denotes a human foot in a hoofed mammal.
+nouns/126	power denotes controlling influence rather than ability.
+nouns/127	rich denotes wealth and living is restricted to persons.
+nouns/129	time denotes an occasion rather than a duration.
+nouns/131	deal means verbal action rather than a branch concerned with treatment.
+nouns/137	living is restricted to persons.
+nouns/139	predicate has the logical rather than grammatical reading.
+nouns/14	The event of selecting a winner is weakened to trying to be chosen.
+nouns/141	offer uses the noun where the visitor is offered hospitality.
+nouns/142	plunder denotes booty rather than the act of plundering.
+nouns/144	secretion denotes a secreting structure and passage denotes a bodily reaction.
+nouns/146	service is generic work, not religious observance.
+nouns/147	The wording loses production of specific defensive agents.
+nouns/148	independent denotes freedom from external control, check factual independence.
+nouns/15	closely is relational proximity rather than careful scrutiny.
+nouns/151	dispute is a disagreement noun in the position of the disputed predicate.
+nouns/152	make is composition rather than preparation of food.
+nouns/154	set_up means founding an establishment and the shooting criterion is lost.
+nouns/160	call means a telephone connection.
+nouns/161	spin denotes rotation rather than production of a cocoon.
+nouns/163	soviet means a governing council rather than a constituent republic.
+nouns/165	A piece of work with a purpose also includes minor tasks without the initiative of an enterprise.
+nouns/167	immediately is temporal, not spatial.
+nouns/170	better denotes something superior rather than improved circumstances.
+nouns/173	art denotes products rather than the practice or skill.
+nouns/182	power_s1 is controlling influence rather than physical destructive capacity.
+nouns/186	space is the unbounded expanse, not premises made available.
+nouns/189	wall is the action of surrounding with a wall.
+nouns/19	active is a disposition to act and life denotes a mode of living.
+nouns/190	republic is the form of government rather than a country.
+nouns/194	display is an electronic device rather than the visible output of the tube.
+nouns/204	back denotes the posterior body part, not return direction, and lymphatic transit is lost.
+nouns/207	study is a detailed critical inspection rather than an academic discipline.
+nouns/209	ceremony denotes proper observance rather than a formal rite.
+nouns/219	Catholic Church is not limited to the Roman institution here.
+nouns/222	bearer denotes an occupation rather than the holder of identification.
+nouns/226	The pit is a shell around a seed, not the seed alone.
+nouns/227	performance means entertainment rather than achievement in a contest.
+nouns/228	marriage refers to a couple rather than the kinship relationship.
+nouns/231	live_s1 means reside, whereas the dates give the lifespan.
+nouns/232	intensity measures energy rather than symptom severity.
+nouns/233	ride has the vehicle journey sense.
+nouns/236	Loss of the blade and knife expands this to general cutting tools.
+nouns/238	first is a rank noun and not the initial shot.
+nouns/24	due names an entitlement instead of an outstanding amount.
+nouns/243	sedentary describes a lifestyle rather than an attached aquatic form.
+nouns/245	overthrow denotes judicial reversal, and the original capital characterization needs checking.
+nouns/246	crown denotes a reigning monarch.
+nouns/247	Georgia denotes a US state, and soviet a governing council.
+nouns/248	determine means ascertain by calculation rather than cause or govern.
+nouns/25	thought_s1 denotes cognitive content rather than the process of reasoning.
+nouns/250	dish denotes a vessel rather than prepared food.
+nouns/257	movable has the legal property sense.
+nouns/260	source denotes an original location and support is specifically immaterial.
+nouns/263	passage denotes a transition rather than a physical smoke channel.
+nouns/265	rich denotes material wealth.
+nouns/267	following means about to be mentioned rather than next in position.
+nouns/270	act is generic performance of an action rather than portraying a character.
+nouns/276	last means immediately past rather than final.
+nouns/279	discharge means completing a duty, not releasing spores.
+nouns/281	deep_s6 is spatial rather than an emotional degree. The broad subjective experience should be preserved.
+nouns/285	reserves denotes military personnel.
+nouns/287	body has the general physical object sense, check cell body.
+nouns/289	tract input remains without corresponding text.
+nouns/292	source denotes an originating place rather than a productive raw material.
+nouns/293	ray is a shaft of light rather than an outer floret.
+nouns/294	The residence lacks its geographic qualifier, and the church input is broader than Roman Catholic.
+nouns/295	Could include constructed areas that do not constitute a path or road.
+nouns/296	element_s2 is an artifact rather than a linguistic unit.
+nouns/298	table denotes tabular data.
+nouns/299	A flat marked surface also admits games with no board.
+nouns/3	make_s3 means engaging in an activity, whereas making fences is construction.
+nouns/30	supposed denotes obligation instead of a belief about a wrong.
+nouns/310	twin describes identical things rather than siblings from the same birth.
+nouns/312	deeply has psychological sense and follow denotes travel behind.
+nouns/314	view means a perspective rather than visible exhibition.
+nouns/315	unit_s3 denotes an organization, which need not apply to inanimate things acting together.
+nouns/316	friendly denotes allied troops.
+nouns/319	testament denotes a profession rather than the specified scriptural division.
+nouns/323	limit is a noun where restricting the meaning requires a verb.
+nouns/326	burn denotes hot pain and capture is a noun.
+nouns/329	distribution is statistical rather than allocation.
+nouns/331	value is specifically numerical and may miss a qualitative grade.
+nouns/335	Similar mud-running birds may fit without the family restriction.
+nouns/336	side denotes a physical surface rather than the east of a region.
+nouns/340	projection means prediction rather than a spore-bearing protrusion.
+nouns/342	respect is the sense used in the phrase in this respect.
+nouns/346	confidence means trust and belief denotes a vague impression.
+nouns/347	direct means command with authority rather than focus attention.
+nouns/350	plus denotes a useful quality and direction is spatial.
+nouns/352	family means a social household rather than a taxonomic group.
+nouns/353	split denotes a leg exercise rather than a pod opening.
+nouns/355	The three named divisions are replaced by general literary kinds and prophetic_s1 is limited to foretelling.
+nouns/359	circulation means dissemination rather than blood flow.
+nouns/366	Shrubs with yellow racemes and thin branches occur outside these genera.
+nouns/368	gap denotes disparity instead of interruption in continuity.
+nouns/37	Choosing the next possessor need not imply the power to transfer title.
+nouns/371	presentation_s5 denotes a visual presentation rather than an idea in the mind.
+nouns/373	The description may admit other small toothed cetaceans.
+nouns/377	division means an army formation and speed means moving rapidly.
+nouns/38	together suggests physical contact, and emotional describes surplus emotion.
+nouns/381	home_s3 denotes a country or state rather than a childhood residence.
+nouns/383	ox specifies a castrated male, and horned Asian bovines are broader than the target.
+nouns/387	flaring refers to streaming rather than widening anatomically.
+nouns/396	resist means evading rather than withstanding.
+nouns/402	tough denotes bodily endurance rather than resistant material.
+nouns/404	outgrowth_s2 denotes a gradual beginning rather than a physical bud.
+nouns/41	unit means a division of quantity, not the combined agricultural establishment.
+nouns/411	possible is a noun where an intensifying adjective is required.
+nouns/413	land denotes top-layer material rather than an expanse of land.
+nouns/414	cattle are defined as domesticated, conflicting with wild cattle.
+nouns/419	live_s1 means reside, whereas the dates give the lifespan.
+nouns/42	club denotes an ordinary heavy stick and open means observable.
+nouns/420	Large fragrant panicles also occur outside the named genus.
+nouns/422	art denotes the products of creative work instead of a specific discipline.
+nouns/423	light is an illuminating device rather than image brightness.
+nouns/424	direct denotes commanding rather than focusing attention.
+nouns/425	East Indian denotes a person and other pungent berries remain possible.
+nouns/43	trial means testing, and the formulation limits the role to trials.
+nouns/430	Hebrew refers to a person rather than the language.
+nouns/435	The vein description conflates veins of the whole head with the precise internal jugular and subclavian pair.
+nouns/439	Old Testament is broken into an adjective and a profession of belief.
+nouns/440	suggest means proposing an idea rather than resembling in form.
+nouns/444	rest denotes a remainder rather than depending upon something.
+nouns/451	final means conclusive rather than anatomically terminal.
+nouns/454	mass means physical mass rather than a dense collection of threads.
+nouns/460	responsible concerns accountability rather than causal responsibility.
+nouns/464	inquisition means severe questioning rather than the historical institution.
+nouns/468	arm denotes the human arm rather than an animal appendage.
+nouns/469	core denotes an influential group of people.
+nouns/474	Australian denotes a person rather than botanical origin.
+nouns/476	flight denotes a staircase.
+nouns/48	guide denotes someone who conducts tours.
+nouns/480	various implies deliberate arrangement.
+nouns/482	blackberry is a plant rather than its edible fruit.
+nouns/492	bear means have within, obscuring spores borne on an external surface.
+nouns/496	straight means consecutive rather than uncurved.
+nouns/5	sitting denotes assuming a posture rather than one consumption occasion.
+nouns/500	draw means cause to move and write means literary production.
+nouns/501	parliamentarian is any elected legislator rather than the historical faction.
+nouns/505	Asiatic is a person rather than an adjective of geographical provenance.
+nouns/508	black-and-white means lacking hue rather than the animal's two-tone pattern.
+nouns/510	north denotes a region of the US rather than northern India.
+nouns/511	support means moral support, not carrying a net.
+nouns/515	ground refers to land or soil rather than milled seeds.
+nouns/517	New Brunswick denotes a university town rather than a Canadian province.
+nouns/522	television denotes a device rather than a broadcast medium.
+nouns/53	grow is a change of condition, not cultivation.
+nouns/531	Norse denotes an inhabitant rather than an adjective.
+nouns/537	think is a noun instead of the verb.
+nouns/540	pleasure denotes an enjoyable object rather than the sexual sensation.
+nouns/542	lip denotes human mouth anatomy rather than an orchid petal.
+nouns/545	mark denotes ceremonial observance.
+nouns/547	work denotes mental activity and polish a polishing substance.
+nouns/549	Roman denotes a resident of modern Rome.
+nouns/558	fortified means secured with military defenses.
+nouns/559	fix means repair rather than attach to a wall.
+nouns/56	fracture means breaking hard tissue, and piece is limited to natural objects.
+nouns/561	stand denotes upright posture rather than grammatical independence.
+nouns/563	rise denotes growth in strength instead of a river origin.
+nouns/564	above is spatial rather than rank.
+nouns/568	cause denotes a series of actions and support is only endorsement.
+nouns/582	native means an indigenous person.
+nouns/589	foot_s1 denotes the human foot in a rodent entry.
+nouns/590	descendant is directional, not a descendant organism.
+nouns/596	friction denotes effort rather than mechanical resistance.
+nouns/60	Kuwait is the port, and republic denotes a form of government.
+nouns/604	counter denotes a table rather than acting against a depression.
+nouns/605	locate denotes determining a location rather than occupying it.
+nouns/609	The reference specifically requires silver bromide. Other silver salts broaden the coating definition.
+nouns/61	Sperm delivery alone does not capture the copulatory function.
+nouns/611	undertaking denotes a piece of work rather than a binding promise.
+nouns/613	develop means making a new product rather than an artistic movement arising.
+nouns/615	bear means have rather than birth.
+nouns/618	command denotes an authoritative instruction rather than leading troops.
+nouns/620	section is generic, losing the movement requirement and instrumental scope.
+nouns/623	plate denotes the baseball base.
+nouns/633	taken means understood rather than combined.
+nouns/637	project denotes a piece of work instead of protruding.
+nouns/644	Maryland and Virginia are the colonial rather than post-independence entities and out denotes away from home.
+nouns/649	distribute concerns administering or giving rather than geographic spread.
+nouns/65	Any food container includes jars and other vessels beyond table dishes.
+nouns/660	The leaf stalks of an unspecified banana plant could include other fibers.
+nouns/662	small-grained_s1 denotes physical particle size rather than cereal grain size.
+nouns/667	compound denotes a whole made of parts rather than a grammatical tense.
+nouns/671	hammer denotes an ordinary hand tool, not a mallet.
+nouns/678	fertility may denote a property of land rather than human reproduction.
+nouns/684	assign_s1 means giving a task to someone rather than allocating a storage unit.
+nouns/686	close denotes a temporal end.
+nouns/69	structure concerns the composition of knowledge specifically.
+nouns/699	sound denotes subjective sensation rather than transmitted audio.
+nouns/70	grow is transition into a condition, not cultivation of crops.
+nouns/701	complaint denotes an expression of dissatisfaction rather than a pleading.
+nouns/703	core denotes a small group rather than a basic vocabulary.
+nouns/706	Southwestern Italy south of Rome also includes other regions on that sea.
+nouns/712	register means record in writing.
+nouns/715	An order and one constituent genus may not determine the intended family under differing classifications.
+nouns/724	throughout denotes duration rather than geographical extent.
+nouns/726	draw denotes causing movement rather than making a drawing.
+nouns/728	british_s1 denotes the people instead of qualifying language usage.
+nouns/729	shaft denotes a vertical passage and pass a baseball event.
+nouns/73	constitutional has the health or exercise sense.
+nouns/730	knot denotes a tight cluster rather than a unit of speed.
+nouns/736	rank denotes ordinary members rather than an officer grade.
+nouns/744	wormlike means submissive.
+nouns/748	train denotes undergoing training rather than instructing an employee.
+nouns/749	appearing denotes formal attendance and spirit a vital principle.
+nouns/750	The specific lymphocyte lineage is missing.
+nouns/756	strand denotes an abstract pattern, and cell needs the biological sense.
+nouns/758	live_s1 means reside, whereas the dates give the lifespan.
+nouns/76	Looking and seeing imply vision and could exclude conceptual comparison.
+nouns/760	shipwreck denotes ruin generally rather than a ship being lost.
+nouns/768	Norse denotes a resident rather than mythological origin.
+nouns/77	sugar_s2 denotes a structural carbohydrate, check the metabolic role.
+nouns/773	state_s1 denotes a US state rather than a Mexican state, and the homonymous naming clue risks circularity.
+nouns/777	locate means discover a location rather than occupy a region.
+nouns/778	unrelated concerns logical relations rather than kinship.
+nouns/780	follow denotes walking behind, not adhering to a religious rule.
+nouns/787	plus is an advantage and direction is spatial.
+nouns/788	Cylindrical green fruit alone admits several other cultivated vines.
+nouns/789	live_s1 denotes habitation, not lifespan, and the only other identifier is kingship.
+nouns/792	filament denotes the stalk of a stamen.
+nouns/795	theater denotes the dramatic art instead of the building.
+nouns/799	double is twice as great rather than having two roof slopes.
+nouns/808	imperfect is a general quality and branched_chain is a chemical chain.
+nouns/809	potato denotes the tuber rather than the plant.
+nouns/84	short describes spatial length, not sound duration.
+nouns/85	solid_s4 denotes substantial quality and spikelet_s1 is a pointed projection.
+nouns/86	foot explicitly names the human foot.
+nouns/89	clear refers to evidentness, and drop denotes an indefinite small amount.
+nouns/92	study is critical inspection instead of a program of education.
+nouns/94	figure denotes a diagram rather than an icon on a card, and card shape is lost.
+nouns/96	specify is making an express demand rather than describing an operation.
+nouns/99	leg is human anatomy and the spinner and prey traits omit distinguishing fangs.
+verbs/104	Poison production alone fails to distinguish poisonous organisms from venomous ones and omits figurative extreme injuriousness.
+verbs/11	belong_to_s1 means to be a part or adjunct. A unique trait or use need not be a component.
+verbs/110	take_s10 restricts acceptance to taking possession. One can refuse an offer of help or a proposal.
+verbs/111	extend_s1 concerns scope or range instead of spatial projection of branches.
+verbs/112	being_s2 entails a living organism. This is not the required sense of supernatural being.
+verbs/113	physical_s1 means bodily as opposed to mental. It cannot classify contact between arbitrary objects, and mere contact need not convey anything.
+verbs/116	An accidental false belief caused in someone else meets this wording without deception or dishonesty.
+verbs/127	Receipt of money through a business transaction includes loans and transfers that are not earnings.
+verbs/129	Successfully stopping something does not require making its occurrence impossible.
+verbs/13	Sharing any feature is too weak. Dissimilar objects share features without being similar.
+verbs/130	move_s8 denotes a nontranslational motion instead of moving an object into one's grasp.
+verbs/136	satisfy_s2 means making someone happy, not meeting aesthetic standards.
+verbs/139	move_s8 is explicitly nontranslational motion, incompatible with leaving a dangerous place.
+verbs/147	The condition input is a state at a time, whereas a condition to be met is a requirement.
+verbs/151	developing_s2 concerns societies, not unborn offspring.
+verbs/155	particular_s4 concerns uniqueness to an entity. Doing the work of a function recycles the target without explaining that function.
+verbs/165	rule_s13 means exercising authority, whereas a principle ordering elements is required.
+verbs/168	Detailed expression can leave crucial points implicit. Explicitness requires the meaning to be conveyed directly.
+verbs/172	accept_s1 concerns taking a proposition as true rather than agreeing to a condition.
+verbs/176	The directing link concerns a travel course.
+verbs/192	ceremony_s3 is conventional etiquette rather than a commemorative event.
+verbs/194	Doing an activity merely changes the grammatical form of active.
+verbs/2	average_s7 is the adjective approximating the norm. The proposed use of the average requires a nominal standard of comparison.
+verbs/20	move_s8 explicitly denotes nontranslational motion. Progress along a stream requires a change of location.
+verbs/212	Being believed holy need not mean belonging to a god. belong_to_s1 describes being a part or adjunct.
+verbs/213	practice_s1 describes customary behavior instead of repeated exercise to learn a skill.
+verbs/215	Minerals restrict what can be excavated. earth_s1 denotes the planet rather than soil or rock.
+verbs/22	able_s3 restricts ability to inherent physical or mental endowment, excluding social or legal freedom from restraint.
+verbs/221	effective_s3 is instrumental efficacy, not validity or enforceability under law.
+verbs/222	differentiation_s2 is a mathematical operation. favorable_s1 denotes encouragement or approval rather than conducive conditions.
+verbs/227	move_s8 is intransitive. This construction requires someone to move a specified body part.
+verbs/228	remove_s2 requires a concrete object and does not cover removing distress or obligations.
+verbs/229	The selected reply input denotes a statement rather than the act of answering. allow_s1 expresses enabling rather than permission.
+verbs/231	high_s8 specifies degree instead of acoustic pitch, and continuity can exclude brief whistles.
+verbs/238	The condition of submersion is omitted. The wording allows accidental aspiration of a small amount of drinking water.
+verbs/240	Someone with a home that is unsafe is not thereby homeless. Spiritual homelessness is also lost.
+verbs/246	Attention is not confined to sight and hearing. The wording excludes attending to thought, touch or an activity.
+verbs/247	involve_s1 means to connect closely and potentially incriminatingly. The proposed wording also unnecessarily makes disagreement public.
+verbs/256	move_s8 denotes nontranslational motion, not moving or separating the parts of an object.
+verbs/258	Restricting crops to food omits cotton, timber and other agricultural products.
+verbs/260	An orderly departure after service need not involve desertion. The unmet allegiance or duty is missing.
+verbs/264	The salt link denotes a general chemical compound rather than edible salt in brine.
+verbs/266	stimulate_s2 already means causing an action. The added words merely repeat that link.
+verbs/267	move_s8 excludes the change of location required to sweep across an area.
+verbs/273	The dispute input denotes a disagreement rather than the action of contesting a claim.
+verbs/278	Willing receipt is not toleration. An unwanted person can be endured without being welcomed.
+verbs/285	attach_s2 denotes contact. Mere cessation of contact need not separate something previously joined.
+verbs/287	network_s1 explicitly presupposes interconnection, making the alleged reduction circular in meaning.
+verbs/296	A clock can ring, chime or buzz. The brisk percussive quality of a click is unspecified.
+verbs/297	fall_s13 describes free fall instead of loss of an upright posture.
+verbs/30	Likely for a type does not necessarily conform to a social or prescriptive norm.
+verbs/302	grain_s7 denotes the dry seed, not a crop in a field. The wording also excludes other plants that can be mown.
+verbs/304	title_s7 is an established right or claim rather than the title a person assumes with an office.
+verbs/305	betray_s6 means causing someone to believe an untruth. A breach of loyalty or trust can occur without any deceit.
+verbs/309	The care input denotes provision of treatment rather than divine providence.
+verbs/310	tooth_s1 is an anatomical structure in a vertebrate jaw, not the projections of a serrated edge.
+verbs/317	appear_s1 denotes giving an impression instead of coming into existence. A narrow opening can also be a deliberate slit.
+verbs/318	Drawing lines on a surface need not bend or crease it.
+verbs/320	The branch input denotes a forked part rather than a plant shoot, and simple enlargement is broader than germination.
+verbs/321	A process that fails to produce the desired result without excess time or work is omitted.
+verbs/324	pinch_s11 means cutting the top off rather than pinching material between fingers. Scissors need not be small.
+verbs/330	The refusal input is refusing to accept a thing, not declining to act. The focus on a position excludes other kinds of persistence.
+verbs/332	irregular_s3 denotes violation of a rule instead of uneven movement.
+verbs/339	appear_s1 gives an impression instead of coming into existence.
+verbs/345	The request input is a noun denoting the verbal act, whereas the definition requires the verb.
+verbs/346	irritation denotes a psychological state rather than an itch of the skin.
+verbs/353	place_s18 requires a person as the object. The object here is an organ.
+verbs/36	The noun arrangement carries almost the entire action and its implied order, risking a morphological restatement.
+verbs/361	earth_s1 denotes the planet instead of dirt or soil.
+verbs/364	The directing link concerns a travel course.
+verbs/369	accept_s2 means willingly receiving something given or offered, not assuming responsibility for a warranty.
+verbs/38	religion_s2 denotes an institution. Sacred matters outside established practice or institutions are omitted.
+verbs/387	move_s8 does not denote causing loose material to change location.
+verbs/39	particular_s4 denotes uniqueness to someone or something, not a given mental state.
+verbs/393	split_s12 requires separation into parts, so this misses partial fractures.
+verbs/395	rank_s3 denotes ordinary members of an organization rather than the level held by an officer.
+verbs/399	character_s1 is a fictional person rather than the intrinsic nature or distinctive qualities of something.
+verbs/406	The piece link is a fragment of a whole instead of a game piece.
+verbs/409	Reasoning from stated premises need not be a formal mathematical demonstration. The proposal omits the formal requirement.
+verbs/410	remove_s2 requires a concrete object, not an error.
+verbs/427	The source includes escaping unpleasant consequences in general. The wording limits this to forbidden acts.
+verbs/43	belong_to_s1 denotes being part of or an adjunct. Exclusivity of a trait need not imply that relation.
+verbs/442	The perhaps input denotes chance instead of uncertainty, and give_s2 does not explain directing attention.
+verbs/449	The selected motion is non-translational. This use involves a change in location or moving an object.
+verbs/450	An unwavering action or aim need not be a position held. refuse_s3 means declining to accept, not declining to act.
+verbs/452	The ceramics input is an art rather than the objects that receive a glaze. fuse_s3 means mixing elements, not bonding glaze to a surface with heat.
+verbs/453	commitment_s4 denotes a message making a pledge, and hesitation concerns indecision in speech. Neither captures a lack of inner reservation.
+verbs/454	blow_s1 requires a powerful stroke of a fist or weapon. Tapping a rhythm can be gentle.
+verbs/462	line_s2 denotes a long narrow mark, not the alignment of paper edges.
+verbs/466	pursue means carrying out an activity, and ghost is a mental representation. Neither denotes spectral pursuit.
+verbs/48	approval_s4 is a message expressing approval, not institutional authorization.
+verbs/485	Provoking strong feelings does not require any attempt to influence public opinion.
+verbs/486	The proposal requires a sieve and excludes other filtering devices explicitly covered in the source.
+verbs/487	metal_s2 denotes an alloy. A shaped tool is not specific enough to identify swaging.
+verbs/492	favor_s9 means bestowing a privilege rather than creating conditions conducive to growth.
+verbs/497	move_s8 does not permit the transitive displacement of an organ.
+verbs/499	The archaic input describes extreme antiquity, not a word whose usage is archaic.
+verbs/5	The crucial time relation before lacks a link.
+verbs/501	separate_s4 describes pulling objects apart rather than notes being played discretely.
+verbs/507	The iron input denotes a household iron, not a goffering iron. The ridged or shaped tool is omitted.
+verbs/509	The link for Egypt denotes its modern republic rather than the ancient civilization or historical territory.
+verbs/511	The sure input denotes feeling certain, not ensuring performance. Someone can act intentionally without checking completion.
+verbs/516	The capture link is the noun denoting seizure rather than the verb acting on a town.
+verbs/523	The profile input denotes an analysis rather than a side view of the head.
+verbs/524	The count link denotes a total number, not the referee's verbal count.
+verbs/53	A smooth matte surface reflects light too. Gloss requires a specular sheen.
+verbs/531	Any prearranged musical sequence can satisfy this wording. The controlling use of a series must distinguish serial technique.
+verbs/536	move_s8 rules out the translational motion of blowing wind.
+verbs/54	requirement_s1 denotes a required activity, not the customary standard to which clothing or behavior conforms.
+verbs/541	Musical dissonance is not the absence of harmony, and an unresolved passage or chord need not end a piece.
+verbs/559	The artwork input is restricted to photographs or other visual material for publication, and noticing contradictions is not sufficient to distinguish the interpretive method.
+verbs/561	The metal input is an alloy and hammer_s2 is a hand tool. These do not describe the power hammer or dies used in drop forging.
+verbs/562	take_away_s2 requires a concrete object. Removing a legal right is abstract.
+verbs/563	pace_s2 is the length of a step rather than a gait or rate of motion.
+verbs/569	A cut for recordkeeping could be a written inscription. The characteristic indentation is missing.
+verbs/57	occupy_s1 keeps someone busy instead of locating an inhabitant.
+verbs/574	Ordinary refueling satisfies this wording. It does not distinguish priming a mechanism with its initial charge.
+verbs/580	carry_s2 involves movement. An animal can be saddled at rest, and someone moving a saddle may simply be transporting it as cargo.
+verbs/590	The articulate link concerns speech and the note link refers to a written symbol. Neither fits sounding a note on a wind instrument.
+verbs/591	The selected motion is non-translational. This use involves a change in location or moving an object.
+verbs/601	A region must be large in the chosen sense. An area can be quite small, and use_s1 fails to specify a purpose.
+verbs/602	The west input denotes Western countries rather than a compass direction.
+verbs/605	The directing sense refers to a travel course.
+verbs/609	The transfer and comprehension of a message are lost. A received object can be understood without being a communication.
+verbs/612	intensity_s1 concerns the amount of energy transmitted rather than the strength of an influence.
+verbs/617	The reproduce input is making a copy or equivalent rather than producing offspring by spores.
+verbs/618	The republic input refers to a form of government, not a sovereign country.
+verbs/620	Any district of a nation fits, even a school district. The constitutive role of a state in the nation is missing.
+verbs/621	The work sense needs review for the function of a system.
+verbs/625	assign_s1 allocates a post or task to a person rather than a numerical value to an object.
+verbs/627	The organize link means creating an entity rather than determining how political authority is exercised.
+verbs/638	The parent input denotes a person who begets a child, not an invertebrate, fish or amphibian.
+verbs/642	A stage play need not be fictional. The work must be dramatic and intended for actors, not merely for people on stage.
+verbs/650	A sheet woven from plant fibers satisfies the wording. Pulp or a comparable differentiating material or process is missing.
+verbs/660	A practice can be an individual's established habit without being common among a group.
+verbs/661	The length input is a dimension rather than a piece of material. The twisting input concerns moving in a twisting manner.
+verbs/662	Repetition can occur without training.
+verbs/668	The republic input denotes a form of government, not the country described. More than one republic lies on the Italian Peninsula.
+verbs/67	point_s8 denotes a V shape. Sharp instruments need not have that shape.
+verbs/670	Evidence-based explanation is not necessarily well substantiated. A tentative hypothesis also fits the wording.
+verbs/673	Any location of professional work qualifies, including an operating theater. The business workplace or clerical role is omitted.
+verbs/675	law_s1 concerns rules imposed by authority rather than a general law accepted as a principle.
+verbs/676	The composition input means a mixture of ingredients, not chemical constitution. Changes limited to combination exclude other reactions.
+verbs/682	Missing sole and heel permit other kinds of footwear such as heavy slippers. The original material requirements are also lost.
+verbs/688	constitutional_s2 means beneficial to physical health, not limited by a political constitution.
+verbs/689	The host input denotes an animal or plant and excludes other hosts such as bacteria.
+verbs/693	An official written policy need not have legal status. No legal or enforceable criterion remains.
+verbs/697	The discharge input denotes completing an action, not firing a projectile. The metal input denotes an alloy.
+verbs/698	The grammar link refers to a branch of linguistics rather than a set of grammatical rules.
+verbs/699	The republic input denotes a form of government rather than the polity situated in western Asia.
+verbs/705	The republic input denotes a form of government, not the particular country.
+verbs/707	The involve input describes a close potentially incriminating connection rather than a physiological function.
+verbs/710	Recognition as a legal person is broader than state approval of a corporation's constitutive documents.
+verbs/715	The grammar input denotes the branch of linguistics. A complete unit can also be a phrase, leaving the sentence boundary unclear.
+verbs/721	The admit input means declaring something true, not allowing light or air through. The metal input denotes an alloy.
+verbs/728	Clustered green or purple fruit on other vines also qualifies. The genus or other reliable distinguishing character is absent.
+verbs/73	possession_s1 denotes an act, not the owned object. A right of control alone also applies to custodians.
+verbs/730	Exposing a material to light also covers camera-free processes. The camera and the form of print or slide are both lost.
+verbs/731	The distribution link denotes a statistical arrangement. A published work is not the same as an individual copy.
+verbs/732	The fiber input denotes a leatherlike material, the length input a dimension, and the twist input movement rather than intertwined strands.
+verbs/735	The directing link concerns a travel course.
+verbs/739	The republic input is a form of government. The India link denotes the modern republic rather than the former territory.
+verbs/743	Any thin rigid fragment of the outer covering could qualify. The characteristic plate shape is absent.
+verbs/745	The crown input means investing a monarch with power, not the shaped part of a hat.
+verbs/746	The inclination link denotes a mental attitude. The target includes nonmental tendencies toward an effect or condition.
+verbs/749	Receipt during a period includes borrowed principal and returned deposits, which need not represent financial gain.
+verbs/76	widely_s1 indicates great degree, not distribution among people. The wording makes high esteem obligatory.
+verbs/82	Having a similar shape or function does not establish that a second thing is a copy or equivalent of the first.
+verbs/86	Anew can describe any repetition, including a third attempt.
+verbs/88	Choosing can be an unwanted selection. want_s5 requires strong desire.
+verbs/91	distribution_s1 is a statistical distribution, not the circulation of copies.
+verbs/95	once_s1 is a count of occasions, not the temporal condition in this construction. The wording also excludes steadfast intentions before a decision.
+verbs/14	Withhold after a return through another label for this concept in the unscreened joint trial.
+nouns/66	Withhold after a return through another label for this concept in the unscreened joint trial.
+mods/234	Withhold after a return through another label for this concept in the unscreened joint trial.
+verbs/415	Withhold after a return through another label for this concept in the unscreened joint trial.
+nouns/47	Returns through a different label for the same concept under the reviewed choices.
+nouns/64	Returns through the same tree concept via acorn and oak tree.

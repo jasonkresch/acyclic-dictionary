@@ -1,0 +1,751 @@
+have_s2			Control misses attributes and experiences, while ownership misses temporary holdings.	held
+large_s2	above the average in dimension, number, magnitude or extent	average_s7 dimension_s1 number_s1 magnitude_s1 extent_s1	Comparative above functions as a preposition. Magnitude covers amounts.	ready
+not_s1			Contradiction requires opposed assertions. Reversing truth values alone misses negation inside a phrase.	held
+yellow_s3	of a color resembling that of a ripe lemon	color_s1 resemble_s1 ripe_s1 lemon_s1	A visual exemplar alone is less exact than both original tests. Returns through lemon_s1.	review
+become_s1	be in a state one was not in before	state_s2 not_s1	Contrasts the earlier and later state.	ready
+form_s18	be the parts that together compose a whole	part_s1 together_s3 compose_s1 whole_s2	May understate representation by a single item. Returns through together_s3, compose_s1.	review
+characteristic_s5	common in a group and useful for identifying it	common_s5 group_s1 useful_s2 identify_s1	Individual features can also be characteristic.	review
+live_s1	occupy a place as one's usual location	occupy_s1 place_s1 usual_s1 location_s1	A regular presence alone may describe a workplace. Returns through usual_s1.	review
+involve_s1	connect closely, often as evidence of responsibility	connect_s3 closely_s1 often_s1 evidence_s1 responsibility_s1	A finding of responsibility need not be incriminating.	review
+certain_s1	definite but not identified	definite_s1 not_s1 identify_s1	Keeps the distinction between definiteness and naming.	ready
+particular_s4	belonging to this person, thing or category alone	belong_to_s1 person_s1 thing_s8 category_s1 alone_s5	Replaces unique_s2 with a description using belong_to_s1, person_s1, thing_s8.	ready
+hard_s1	requiring much physical or mental work to do, understand or endure	require_s1 much_s3 physical_s1 mental_s1 work_s1 do_s5 understand_s1 endure_s5	Work must include effort without visible activity.	review
+similar_s1	having features another also has	feature_s1 also_s1 have_s3	The features coincide without requiring identity.	ready
+mark_s18	be a feature by which someone can identify a person or thing	feature_s1 identify_s1 person_s1 thing_s8	Uses the identifying role of the feature.	ready
+important_s1	having great influence on what happens	great_s2 influence_s1 happen_s1	Does not fully cover inherent value.	review
+develop_s1	make something new through thought or work	make_s5 new_s1 thought_s1 work_s1	Covers both products and ideas.	ready
+dark_s7	of a color with little brightness	color_s1 little_s3 brightness_s1	The color remains perceptually low in brightness.	ready
+indicate_s1	be a signal or evidence of something	signal_s1 evidence_s1	Replaces symptom_s2 with a description using signal_s1, evidence_s1.	ready
+associate_s6	think of two things as connected by reasoning or by cause and effect	think_s12 two_s3 thing_s8 connect_s3 reasoning_s1 cause_s1 effect_s1	Replaces make_s9, causal_s1 with a description using think_s12, two_s3, thing_s8. Returns through think_s12, reasoning_s1, cause_s1.	review
+flow_s8	move freely in a continuous succession like water	move_s8 freely_s1 continuous_s1 succession_s1 water_s1	Replaces stream_s1 with a description using move_s8, freely_s1, continuous_s1.	ready
+determine_s1	establish by a judgment based on evidence	establish_s3 judgment_s1 base_s21 evidence_s1	Calculation may involve no evaluative judgment.	review
+free_s13	able to act at will without being forced or prevented	able_s3 act_s6 at_will_s1 force_s11 prevent_s1	The two constraints cover compulsion and restraint.	ready
+own_s2	of the person indicated by the preceding word of possession	person_s1 indicate_s1 precede_s2 word_s1 possession_s1	Usage can also indicate acting on behalf of someone.	review
+deep_s4	having a strong effect on feelings	strong_s1 effect_s1 feeling_s1	Retains the subjective force of the experience.	ready
+specific_s3	distinguishing a particular person, thing or case	distinguish_s1 particular_s4 person_s1 thing_s8 case_s1	The distinguishing function restricts application.	ready
+protect_s1	prevent or reduce danger, injury, destruction or damage to	prevent_s1 reduce_s1 danger_s3 injury_s1 destruction_s1 damage_s1	Replaces shield_s4 with a description using prevent_s1, reduce_s1, danger_s3.	ready
+basic_s3	forming or relating to what something is built on	form_s18 relate_s2 build_s3	Needs confirmation for abstract as well as structural foundations.	review
+connect_s1	put pieces together so they stay joined	put_s2 piece_s1 together_s2 stay_s6 join_s4	Replaces connect_s1, fasten_s1 with a description using put_s2, piece_s1, together_s2.	ready
+add_s2	make something greater by including something more	make_s5 great_s2 include_s1	Replaces make_s18, addition_s2 with a description using make_s5, great_s2, include_s1. Returns through great_s2.	review
+normal_s2	conforming to what is expected for a type	conform_s1 expect_s1 type_s1	Replaces norm_s2, standard_s1 with a description using conform_s1, expect_s1, type_s1.	ready
+found_s2	cause an organization to exist	cause_s6 organization_s1 exist_s1	An organization is brought into being.	ready
+easily_s1	without much physical or mental effort	much_s3 physical_s1 mental_s1 effort_s2	Contrasts physical and mental demands.	ready
+given_s2	accepted as true for a particular purpose	accept_s1 true_s3 particular_s4 purpose_s1	Replaces acknowledge_s1, supposition_s2 with a description using accept_s1, true_s3, particular_s4.	ready
+engage_s1	perform an activity or part of it	perform_s1 activity_s1 part_s1	Replaces carry_out_s2, participate_s2 with a description using perform_s1, activity_s1, part_s1. Returns through perform_s1.	review
+remember_s1	have in mind again what one knew or experienced	have_s2 mind_s1 again_s1 know_s2 experience_s4	The content was previously known or experienced.	ready
+arrange_s1	put into a systematic arrangement	put_s2 systematic_s1 arrangement_s3	Specifies the resulting order.	ready
+require_s1	treat as necessary for a useful or proper purpose	treat_s10 necessary_s2 useful_s2 proper_s1 purpose_s1	The normative reading may require justice independent of utility. Returns through proper_s1.	review
+religious_s2	concerned with religion or its practices and institutions	concern_s6 religion_s2 practice_s1 institution_s1	Replaces sacred_s1, church_s1 with a description using concern_s6, religion_s2, practice_s1.	ready
+feel_s5	undergo a particular state of emotion or mind	undergo_s1 particular_s4 state_s2 emotion_s1 mind_s1	Names the lived state, including emotion.	ready
+speak_s1	express words aloud	express_s4 word_s1 aloud_s1	Audible verbal expression distinguishes the medium.	ready
+responsible_s1	worthy of trust or accountable for one's actions	worthy_s2 trust_s5 accountable_s1 action_s1	Retains both reliance and accountability.	ready
+human_s4	having the shape or attributes of a person	shape_s1 attribute_s1 person_s1	Replaces form_s5, divine_s7 with a description using shape_s1, attribute_s1, person_s1.	ready
+special_s4	belonging to this person, thing or category alone	belong_to_s1 person_s1 thing_s8 category_s1 alone_s5	Replaces unique_s2 with a description using belong_to_s1, person_s1, thing_s8.	ready
+print_s8	reproduce text on paper by machine	reproduce_s1 text_s1 paper_s1 machine_s1	Paper and machinery exclude some historical and modern methods.	review
+specified_s1	stated explicitly in words	state_s9 explicitly_s1 word_s1	Explicit expression excludes an inferred reference.	ready
+written_s1	expressed in visible symbols for words	express_s4 visible_s1 symbol_s1 word_s1	The marks stand for words, not merely ideas.	ready
+begin_s2	pass from planning an action to doing it	pass_s35 plan_s5 action_s1 do_s5	Spontaneous beginnings may not involve planning.	review
+official_s3	having authority through a position or the approval of someone in authority	authority_s1 position_s6 approval_s4	Replaces official_s5, sanction_s3 with a description using authority_s1, position_s6, approval_s4.	ready
+about_s2	close to the true quantity but imprecise	close_s36 true_s3 quantity_s1 imprecise_s1	Replaces fairly_s1, correct_s11 with a description using close_s36, true_s3, quantity_s1.	ready
+independent_s3	free from limits imposed by others	free_s13 limit_s1 impose_s2 other_s1	Replaces control_s2, constraint_s1 with a description using free_s13, limit_s1, impose_s2.	ready
+wild_s4	not domesticated or cultivated by people	not_s1 domesticated_s1 cultivate_s3 people_s1	Tamed individuals can be exceptions.	review
+commercial_s2	concerned with or used in buying and selling	concern_s6 use_s8 buy_s2 sell_s2	Sponsorship may be less direct than use in trade.	review
+glossy_s3	having a smooth surface that reflects light	smooth_s5 surface_s1 reflect_s3 light_s1	Replaces glossy_s3 with a description using smooth_s5, surface_s1, reflect_s3.	ready
+formal_s3	conforming to established requirements of custom	conform_s1 established_s1 requirement_s1 custom_s1	Grounded in conventional requirements.	ready
+complex_s5	consisting of many interconnected parts	consist_s4 many_s1 interconnected_s1 part_s1	Replaces complicate_s2 with a description using consist_s4, many_s1, interconnected_s1.	ready
+release_s13	stop holding something in one's grip	stop_s13 hold_s11 grip_s1	Replaces release_s13 with a description using stop_s13, hold_s11, grip_s1.	ready
+inhabit_s1	occupy a place as one's home	occupy_s1 place_s1 home_s1	The place has a residential function.	ready
+change_s12	become different in nature	become_s1 different_s1 nature_s1	Replaces in_essence_s1, lose_s1 with a description using become_s1, different_s1, nature_s1.	ready
+understand_s1	comprehend the nature or meaning of something	comprehend_s2 nature_s1 meaning_s1	A near synonym still carries much of the intended meaning. Returns through comprehend_s2.	review
+force_s11	cause someone to act through necessity or threat	cause_s7 act_s6 necessity_s1 threat_s2	Threat may be narrower than pressure.	review
+well_s10	in a good or satisfactory manner	good_s5 satisfactory_s1 manner_s1	Replaces proper_s1, standard_s1 with a description using good_s5, satisfactory_s1, manner_s1.	ready
+essential_s2	such that without it something can not happen or exist	not_s1 happen_s1 exist_s1	Removal makes the relevant event or existence impossible.	ready
+assign_s1	select a person for specified work or duties	select_s1 person_s1 specified_s1 work_s1 duty_s2	Duties include those of an assigned post. Returns through duty_s2.	review
+cause_s7	bring it about that someone acts in a specified manner	bring_s3 act_s7 specified_s1 manner_s1	Replaces cause_s7 with a description using bring_s3, act_s7, specified_s1.	ready
+describe_s2	express in words what something is like	express_s4 word_s1	Verbal expression conveys the nature of the subject.	ready
+carnivorous_s1	characteristic of animals that eat flesh	characteristic_s5 animal_s1 eat_s1 flesh_s1	Check whether this concerns the order Carnivora or diet alone.	review
+sharp_s11	having a thin edge or point suitable for cutting or making a hole	thin_s5 edge_s1 point_s8 suitable_s1 cut_s24 make_s5 hole_s2	The edge or point permits penetration.	ready
+be_born_s1	begin to live outside the mother's body	begin_s2 live_s5 mother_s1 body_s1	Replaces birth_s2 with a description using begin_s2, live_s5, mother_s1.	review
+distinguish_s3	make it possible to identify a person or thing	make_s4 possible_s3 identify_s1 person_s1 thing_s8	Causation alone may omit the distinctive feature.	review
+physically_s1	as permitted by how matter and energy interact	permit_s5 matter_s3 energy_s1 interact_s1	Specifies physical possibility.	ready
+perceive_s2	begin to be aware of something	start_s12 aware_s1	Replaces conscious_s3 with a description using start_s12, aware_s1. Returns through start_s12, aware_s1.	review
+delicate_s1	very subtle and pleasing but easily injured	very_s3 subtle_s1 pleasing_s2 easily_s1 injure_s1	Fineness may not follow from subtlety.	review
+own_s1	have the right to control something as one's possession	have_s2 right_s1 control_s12 possession_s1	Replaces ownership_s3 with a description using have_s2, right_s1, control_s12.	ready
+win_s3	be first in a competition	first_s11 competition_s2	Replaces winner_s1, contest_s1 with a description using first_s11, competition_s2.	ready
+less_s1	not as great in amount or degree	not_s1 great_s2 amount_s3 degree_s1	Replaces little_s3, mass_s2 with a description using not_s1, great_s2, amount_s3.	ready
+rare_s1	not widely known and valued for being unusual	not_s1 widely_s1 know_s2 value_s9 unusual_s1	Replaces uncommonness_s2 with a description using not_s1, widely_s1, know_s2.	ready
+incline_s3	be likely by disposition to be or do something	likely_s1 disposition_s3 do_s4	Replaces tendency_s2, incline_s3 with a description using likely_s1, disposition_s3, do_s4.	ready
+accepted_s1	generally regarded as right or true	generally_s1 regard_s8 right_s18 true_s3	Replaces approved_s1, compelling_s1 with a description using generally_s1, regard_s8, right_s18.	ready
+real_s4	having a place in actuality without being illusory	place_s1 actuality_s1 illusory_s1	The actuality sense remains close to the target.	review
+behave_s1	act in a certain manner	act_s6 certain_s1 manner_s1	General conduct with no evaluation.	ready
+worthy_s2	deserving praise or respect for good qualities	deserve_s1 praise_s1 respect_s3 good_s5 quality_s1	Replaces worth_s2, merit_s1 with a description using deserve_s1, praise_s1, respect_s3. Returns through deserve_s1, respect_s3.	review
+reproduce_s1	make another thing like the first in form or function	make_s5 thing_s8 first_s7 form_s4 function_s2	Replaces copy_s1 with a description using make_s5, thing_s8, first_s7.	ready
+grind_s9	reduce to small pieces or particles by repeated blows or rubbing	reduce_s1 small_s3 piece_s1 particle_s1 repeated_s1 blow_s1 rub_s3	Distinguishes impact and abrasion.	ready
+settle_s2	come to rest in a position, usually on a surface	come_s5 rest_s4 position_s1 usually_s1 surface_s2	Replaces settle_s2 with a description using come_s5, rest_s4, position_s1.	ready
+catch_s18	capture as if by hunting	capture_s8 hunt_s9	Replaces snare_s6, trap_s10 with a description using capture_s8, hunt_s9.	ready
+anew_s1	a second time in a different way	second_s13 time_s1 different_s1 way_s1	Replaces again_s1 with a description using second_s13, time_s1, different_s1.	ready
+carefully_s1	with attention to what one does	attention_s1 do_s5	Replaces take_care_s1 with a description using attention_s1, do_s5.	ready
+choose_s1	decide which of two or more things one wants	decide_s1 two_s3 thing_s8 want_s5	Replaces alternative_s1 with a description using decide_s1, two_s3, thing_s8.	ready
+whole_s3	including all components or the full amount, extent or duration	include_s1 component_s1 full_s6 amount_s3 extent_s1 duration_s1	Replaces exception_s1 with a description using include_s1, component_s1, full_s6.	ready
+average_s7	close to the expected numerical value	close_s36 expect_s1 numerical_s1 value_s1	Replaces norm_s2, average_s7 with a description using close_s36, expect_s1, numerical_s1.	ready
+issue_s12	prepare and make available for public distribution or sale	prepare_s1 make_s4 available_s1 public_s3 distribution_s1 sale_s2	Replaces issue_s12 with a description using prepare_s1, make_s4, available_s1.	ready
+slight_s3	small in quantity or degree	small_s3 quantity_s1 degree_s1	Replaces small_s6 with a description using small_s3, quantity_s1, degree_s1.	ready
+careful_s1	showing attention to possible outcomes of one's actions	show_s10 attention_s1 possible_s3 outcome_s2 action_s1	Anticipating effects expresses caution.	ready
+domestic_s5	adapted for use by people in their homes or farms	adapt_s1 use_s1 people_s1 home_s1 farm_s1	Replaces domestic_s5 with a description using adapt_s1, use_s1, people_s1.	ready
+firm_s4	unwilling to change a decision once made	unwilling_s1 change_s11 decision_s2 once_s1 make_s5	Captures resistance to changes of mind.	ready
+unite_s1	act with others for a shared purpose or belief	act_s6 other_s1 share_s6 purpose_s1 belief_s1	Replaces unite_s5 with a description using act_s6, other_s1, share_s6.	ready
+identify_s1	establish which person or thing something is	establish_s3 person_s1 thing_s8	Replaces recognize_s2, identity_s2 with a description using establish_s3, person_s1, thing_s8.	ready
+dispose_s3	make someone more likely to act or believe a certain way	make_s4 likely_s1 act_s6 believe_s1 certain_s1 way_s1	Replaces receptive_s2, willing_s2 with a description using make_s4, likely_s1, act_s6.	ready
+open_s7	change from closed to allowing passage or access	change_s13 closed_s1 allow_s1 passage_s1 access_s3	Replaces open_s7 with a description using change_s13, closed_s1, allow_s1.	ready
+represent_s2	express indirectly by an image, form or model	express_s4 indirectly_s1 image_s3 form_s4 model_s7	Replaces symbol_s2 with a description using express_s4, indirectly_s1, image_s3.	ready
+bind_s2	stay attached so the parts are hard to separate	stay_s6 attach_s2 part_s1 hard_s1 separate_s4	Replaces stick_s23, firmly_s1 with a description using stay_s6, attach_s2, part_s1.	ready
+contribute_s2	give something toward a common purpose	give_s4 common_s4 purpose_s1	Donation in aid of a shared cause.	ready
+perceive_s1	acquire awareness of something through sensation	acquire_s1 awareness_s1 sensation_s1	Retains a subjective rather than merely physical result.	ready
+venomous_s1	producing a poison that can injure severely	produce_s4 poison_s1 injure_s1 severely_s1	Replaces venom_s1 with a description using produce_s4, poison_s1, injure_s1.	ready
+hire_s3	arrange for someone to receive money for work	arrange_s2 receive_s2 money_s1 work_s1	Check that the arrangement establishes employment. Returns through receive_s2.	review
+score_s12	increase one's score by successful play	increase_s7 score_s3 successful_s1 play_s18	The nominal score may still carry most of the semantic burden.	review
+administrative_s1	relating to the work of managing an organization	relate_s2 work_s1 manage_s4 organization_s1	Replaces administration_s2 with a description using relate_s2, work_s1, manage_s4.	ready
+hear_s1	experience the sensation caused by vibrations reaching the ears	experience_s6 sensation_s1 cause_s6 vibration_s1 reach_s5 ear_s1	Some such vibrations are felt through touch. The auditory distinction needs checking.	review
+hold_s14	keep in mind or express as a belief	keep_s4 mind_s1 express_s4 belief_s1	Replaces conviction_s1, view_s6 with a description using keep_s4, mind_s1, express_s4. Returns through belief_s1.	review
+refuse_s3	choose not to take what is offered	choose_s1 not_s1 take_s10 offer_s4	Replaces refuse_s3, accept_s2 with a description using choose_s1, not_s1, take_s10.	ready
+branch_s7	grow parts extending from a main stem or axis	grow_s2 part_s1 extend_s1 main_s3 stem_s2 axis_s1	Replaces branch_s3, branch_s8 with a description using grow_s2, part_s1, extend_s1.	ready
+worship_s4	show religious respect to a supernatural being	show_s10 religious_s2 respect_s3 supernatural_s2 being_s2	The object of reverence is essential.	ready
+apply_s6	put something in physical contact with something else	put_s2 physical_s1 contact_s2	Replaces convey_s7 with a description using put_s2, physical_s1, contact_s2.	ready
+best_s5	having good qualities to a greater degree than any other	good_s5 quality_s1 great_s2 degree_s1	Replaces superlative_s1 with a description using good_s5, quality_s1, great_s2.	ready
+moderately_s1	to a degree sufficient but not excessive	degree_s1 sufficient_s1 not_s1 excessive_s1	Replaces moderately_s1 with a description using degree_s1, sufficient_s1, not_s1.	ready
+deceive_s1	cause someone to believe what is not true	cause_s6 believe_s1 not_s1 true_s3	Replaces false_s7, dishonest_s1 with a description using cause_s6, believe_s1, not_s1.	ready
+healthy_s1	having or indicating normal functioning of body or mind without illness	indicate_s1 normal_s2 function_s8 body_s1 mind_s1 illness_s1	Replaces good_health_s1, infirmity_s1 with a description using indicate_s1, normal_s2, function_s8.	ready
+estimate_s6	form a judgment of the likely quantity or time	form_s17 judgment_s1 likely_s1 quantity_s1 time_s5	A provisional numerical judgment.	review
+social_s3	living together in groups or communities	live_s1 together_s2 group_s1 community_s1	Replaces live_s2, enjoy_s1 with a description using live_s1, together_s2, group_s1.	ready
+hostile_s2	feeling or showing a wish to harm another	feel_s5 show_s10 wish_s1 harm_s4	Replaces enmity_s2, ill_will_s1 with a description using feel_s5, show_s10, wish_s1.	ready
+smoke_s9	breathe in and out products of burning tobacco	breathe_s1 product_s2 burn_s6 tobacco_s1	Replaces smoke_s5, cigarette_s1 with a description using breathe_s1, product_s2, burn_s6. Returns through tobacco_s1.	review
+solve_s1	find what makes a proposed answer to a question true	find_s3 make_s5 propose_s1 answer_s1 question_s1 true_s3	May miss finding the answer itself. Returns through propose_s1, answer_s1.	review
+acceptable_s1	good enough to satisfy a requirement or expectation	good_s5 enough_s3 satisfy_s1 requirement_s1 expectation_s1	Replaces acceptance_s3 with a description using good_s5, enough_s3, satisfy_s1.	ready
+deliver_s1	express an idea to others in spoken words	express_s4 idea_s1 other_s1 spoken_s1 word_s1	Replaces deliver_s1, speech_s1 with a description using express_s4, idea_s1, other_s1.	review
+valid_s1	based on reasoning or truth or having legal force	base_s21 reasoning_s1 truth_s1 legal_s3 force_s9	Reasoning quality needs review.	review
+declare_s4	state openly that someone or something is a certain way	state_s9 openly_s1 certain_s1 way_s1	Replaces declare_s4 with a description using state_s9, openly_s1, certain_s1.	ready
+earn_s1	receive money in exchange for work or through business transactions	receive_s1 money_s1 exchange_s4 work_s1 business_s1 transaction_s1	Replaces earn_s1, commercial_s1 with a description using receive_s1, money_s1, exchange_s4.	ready
+put_on_s1	place clothing so it covers one's body	place_s17 clothing_s1 cover_s12 body_s1	Replaces put_on_s1 with a description using place_s17, clothing_s1, cover_s12.	ready
+stop_s14	make it impossible for something to happen or develop	make_s5 impossible_s2 happen_s1 develop_s10	Replaces stop_s14 with a description using make_s5, impossible_s2, happen_s1.	ready
+take_s6	move something into one's hands	move_s8 hand_s1	Replaces get_s7, take_s6 with a description using move_s8, hand_s1.	ready
+issue_s14	prepare and make an official document available	prepare_s1 make_s4 official_s3 document_s1 available_s1	Replaces warrant_s1 with a description using prepare_s1, make_s4, official_s3.	ready
+mix_s4	put different elements together so each part contains some of each	put_s2 different_s1 element_s1 together_s2 part_s1 contain_s1	Uniform mixing is a stronger condition than some uses require.	review
+volcanic_s1	relating to or produced by openings in the earth that emit molten rock	relate_s2 produce_s4 opening_s1 earth_s1 emit_s2 molten_s1 rock_s1	Uses the source of the material and its activity.	ready
+transmit_s4	cause something to pass from one person or place to another	cause_s6 pass_s17 person_s1 place_s1	Replaces send_s2 with a description using cause_s6, pass_s17, person_s1.	ready
+favorable_s1	showing satisfaction or giving pleasure	show_s10 satisfaction_s1 give_s2 pleasure_s1	Encouragement may not indicate satisfaction.	review
+artistic_s2	satisfying standards of beauty and taste	satisfy_s2 standard_s1 beauty_s1 taste_s3	Replaces sensibility_s2 with a description using satisfy_s2, standard_s1, beauty_s1.	ready
+come_s4	happen in the course of time	happen_s1 course_s5 time_s5	Replaces come_s5, pass_s24 with a description using happen_s1, course_s5, time_s5. Returns through course_s5.	review
+imperfect_s2	lacking a required feature or quality	lack_s2 require_s1 feature_s1 quality_s1	Replaces perfect_s3, defective_s1 with a description using lack_s2, require_s1, feature_s1.	ready
+flee_s1	move away quickly from danger	move_s8 away_s4 quickly_s1 danger_s3	Replaces run_away_s1 with a description using move_s8, away_s4, quickly_s1.	ready
+logical_s1	capable of or showing valid inference	capable_s1 show_s10 valid_s1 inference_s1	Inference supplies the reasoning relation.	review
+set_up_s1	cause an organization to exist	cause_s6 organization_s1 exist_s1	An organization is brought into being.	ready
+severe_s4	strict in discipline or judgment without exceptions	strict_s1 discipline_s5 judgment_s1 exception_s2	No concession is allowed.	ready
+unfortunate_s2	experiencing, accompanied by or causing bad luck	experience_s4 accompany_s1 cause_s6 bad_s2 luck_s3	Replaces ill_s3 with a description using experience_s4, accompany_s1, cause_s6.	ready
+apparent_s2	seeming to be so but not necessarily so	seem_s1 not_s1 necessarily_s2	Replaces appear_s4 with a description using seem_s1, not_s1, necessarily_s2.	ready
+desirable_s1	such that it would be good to have or achieve it	good_s5 have_s2 achieve_s1	Replaces worth_s4, seek_s3 with a description using good_s5, have_s2, achieve_s1. Returns through good_s5.	review
+indefinite_s1	lacking a precise description or limits	lack_s2 precise_s1 description_s2 limit_s1	Replaces clearly_s1, define_s2 with a description using lack_s2, precise_s1, description_s2.	ready
+meet_s6	have what a condition or restriction requires	have_s2 condition_s1 restriction_s1 require_s1	Replaces satisfy_s1 with a description using have_s2, condition_s1, restriction_s1.	ready
+introduce_s3	put a new person or thing in contact with others	put_s2 new_s1 person_s1 thing_s8 contact_s2 other_s1	The gloss leaves the kind of introduction unspecified.	review
+happy_s1	experiencing or showing delight or pleasure	experience_s6 show_s10 delight_s1 pleasure_s1	Includes the emotion and its expression.	ready
+surrender_s5	let another take control of what one had	let_s3 take_s10 control_s1 have_s2	Replaces give_up_s1, forgo_s3 with a description using let_s3, take_s10, control_s1.	ready
+pregnant_s1	having developing offspring within the body	developing_s2 offspring_s1 body_s1	Replaces carry_s41 with a description using developing_s2, offspring_s1, body_s1.	ready
+use_up_s1	use a supply of material or resources until nothing is left	use_s8 supply_s1 material_s1 resource_s1 leave_s6	Replaces use_up_s1 with a description using use_s8, supply_s1, material_s1.	ready
+issue_s16	prepare and give out a document	prepare_s1 give_s4 document_s1	Replaces issue_s16 with a description using prepare_s1, give_s4, document_s1.	ready
+open_s19	visible to the public	visible_s1 public_s1	Replaces open_s19 with a description using visible_s1, public_s1.	ready
+perform_s2	do the work of a particular function	do_s5 work_s1 particular_s4 function_s2	Replaces perform_s2 with a description using do_s5, work_s1, particular_s4.	ready
+put_together_s1	create by joining parts or members	create_s1 join_s4 part_s1 member_s1	Replaces put_together_s1 with a description using create_s1, join_s4, part_s1.	ready
+relevant_s1	useful for understanding a particular subject	useful_s2 understand_s1 particular_s4 subject_s4	Usefulness alone can be broader than relevance.	review
+starchy_s1	containing or consisting of the carbohydrate stored in grains and potatoes	contain_s1 consist_s4 carbohydrate_s1 store_s5 grain_s7 potato_s1	Replaces starch_s1 with a description using contain_s1, consist_s4, carbohydrate_s1.	ready
+prepare_s2	make food ready to eat by applying heat	make_s5 food_s1 ready_s4 eat_s1 apply_s6 heat_s2	Replaces prepare_s2 with a description using make_s5, food_s1, ready_s4.	ready
+recover_s1	get again something lost or its use	get_s2 again_s1 lose_s1 use_s1	Replaces get_back_s1, recover_s1 with a description using get_s2, again_s1, lose_s1.	ready
+separate_s9	cause parts to be apart from each other	cause_s6 part_s1 apart_s3	Replaces division_s12, separation_s6 with a description using cause_s6, part_s1, apart_s3.	ready
+take_on_s1	come to have a certain appearance or quality	come_s5 have_s3 certain_s1 appearance_s1 quality_s1	Replaces take_on_s1 with a description using come_s5, have_s3, certain_s1.	ready
+bend_s12	make the angle at a joint smaller	make_s5 angle_s1 joint_s1 small_s3	Replaces bend_s12 with a description using make_s5, angle_s1, joint_s1.	ready
+arrange_s2	plan how something will be done and provide what is needed	plan_s5 do_s5 provide_s1 need_s6	Replaces arrangement_s1 with a description using plan_s5, do_s5, provide_s1.	ready
+ordered_s1	having a systematic arrangement, especially according to a rule	systematic_s1 arrangement_s3 especially_s1 according_s1 rule_s13	Replaces element_s2, order_s4 with a description using systematic_s1, arrangement_s3, especially_s1.	ready
+portray_s1	describe in words what someone or something is like	describe_s2 word_s1	Replaces portray_s1 with a description using describe_s2, word_s1.	ready
+unknown_s5	from a source that has not been identified	source_s1 not_s1 identify_s1	Replaces unknown_s5 with a description using source_s1, not_s1, identify_s1.	ready
+explicit_s1	expressed in detail or readily visible	express_s4 detail_s1 readily_s1 visible_s1	Covers direct expression and direct observation.	ready
+copy_s5	reproduce the same words in the same order	reproduce_s1 same_s3 word_s1 order_s4	Preserves wording and sequence.	ready
+protestant_s3	relating to Christians whose churches arose from the Reformation	relate_s2 christian_s1 church_s1 arise_s1 reformation_s2	Replaces protestant_s1, protestantism_s1 with a description using relate_s2, christian_s1, church_s1. Returns through reformation_s2.	review
+social_s4	relating to people of high social rank	relate_s2 people_s1 high_s8 social_s2 rank_s2	Replaces high_society_s1 with a description using relate_s2, people_s1, high_s8.	ready
+agree_s2	indicate that one is willing to do something or accept a condition	indicate_s1 willing_s2 do_s5 accept_s1 condition_s1	Replaces assent_s2, agree_s1 with a description using indicate_s1, willing_s2, do_s5.	ready
+consume_s2	eat or drink something for oneself or regularly	eat_s1 drink_s3 regularly_s1	Replaces consume_s2 with a description using eat_s1, drink_s3, regularly_s1. Returns through eat_s1, drink_s3.	review
+generous_s1	willing to give or share much	willing_s2 give_s2 share_s8 much_s3	Replaces unstintingly_s1 with a description using willing_s2, give_s2, share_s8.	ready
+discover_s3	find something not previously known	find_s3 not_s1 previously_s1 know_s2	The element of novelty is retained. Returns through know_s2.	review
+think_about_s1	direct one's attention to something in the mind	direct_s11 attention_s1 mind_s1	The object is actively in thought.	ready
+trade_s8	buy and sell a kind of commodity	buy_s2 sell_s2 kind_s1 commodity_s1	Replaces trade_s8 with a description using buy_s2, sell_s2, kind_s1.	ready
+coil_s9	arrange in successive loops around something	arrange_s1 successive_s1 loop_s2	Replaces wind_s11, coil_s2 with a description using arrange_s1, successive_s1, loop_s2.	ready
+musical_s5	having a pleasing sequence of sounds	pleasing_s2 sequence_s1 sound_s1	The sounds must also constitute a melody.	review
+abandon_s3	leave someone or something without further care or protection	leave_s4 further_s4 care_s1 protection_s1	Physical departure can be incidental.	review
+identify_s5	determine the species or other biological group of an organism	determine_s1 species_s1 biological_s1 group_s1 organism_s1	Replaces identify_s5 with a description using determine_s1, species_s1, biological_s1.	ready
+lay_s6	produce reproductive bodies as birds do	produce_s2 reproductive_s1 body_s1 bird_s1 do_s5	Does not pin down the mode of reproduction in other animals.	review
+midwestern_s1	of the region of the united states around and west of the southern great lakes	region_s1 united_states_s1 west_s9 southern_s3 great_lakes_s1	Replaces ohio_s1, indiana_s1 with a description using region_s1, united_states_s1, west_s9.	review
+seize_s1	take something quickly into one's grip	take_s6 quickly_s1 grip_s1	Replaces take_hold_of_s1, grab_s3 with a description using take_s6, quickly_s1, grip_s1.	ready
+direct_s13	plan a complex undertaking and control how it is done	plan_s5 complex_s5 undertaking_s1 control_s12 do_s5	Replaces direct_s13 with a description using plan_s5, complex_s5, undertaking_s1.	ready
+punish_s1	deliberately cause someone to suffer a loss for a wrong action	deliberately_s1 cause_s6 suffer_s1 loss_s1 wrong_s4 action_s1	Replaces penalty_s1, punishment_s1 with a description using deliberately_s1, cause_s6, suffer_s1.	ready
+deem_s1	regard a person or thing as being a certain way	regard_s8 person_s1 thing_s8 certain_s1 way_s1	The remaining judgment verb may be too close. Returns through regard_s8.	review
+genuine_s1	actually being what it appears to be	actually_s1 appear_s1	Replaces fake_s8, counterfeit_s3 with a description using actually_s1, appear_s1.	ready
+precise_s1	accurate in small details or within narrow limits	accurate_s2 small_s3 detail_s1 narrow_s6 limit_s1	Replaces sharply_s2, exact_s4 with a description using accurate_s2, small_s3, detail_s1.	ready
+engrave_s1	make a design or words in a surface by removing material	make_s5 design_s4 word_s1 surface_s2 remove_s2 material_s1	Replaces carve_s2, cut_s42 with a description using make_s5, design_s4, word_s1.	ready
+literally_s1	according to the ordinary meaning of the words	according_s1 ordinary_s6 meaning_s1 word_s1	The distinction from figurative use is implicit.	review
+mark_s19	perform a ceremony or public act for an occasion	perform_s1 ceremony_s3 public_s3 act_s2 occasion_s1	Specifies commemoration by an act.	ready
+soil_s5	cause dirt to cover something	cause_s6 dirt_s1 cover_s12	Replaces filthy_s1, dirty_s2 with a description using cause_s6, dirt_s1, cover_s12.	review
+be_active_s1	be doing an activity	do_s5 activity_s1	Requires current action.	ready
+center_s19	make something the main subject of attention	make_s5 main_s3 subject_s4 attention_s1	Replaces center_s19 with a description using make_s5, main_s3, subject_s4.	ready
+corrupt_s1	cause someone to become morally worse	cause_s6 become_s1 morally_s1 worse_s2	Replaces corrupt_s1 with a description using cause_s6, become_s1, morally_s1.	ready
+efficient_s1	effective without using unnecessary time, work or money	effective_s1 use_s8 unnecessary_s1 time_s5 work_s1 money_s1	Replaces wasting_s1, expense_s1 with a description using effective_s1, use_s8, unnecessary_s1.	ready
+extract_s6	obtain a substance from a mixture by distillation	obtain_s1 substance_s1 mixture_s1 distillation_s1	Replaces extract_s6 with a description using obtain_s1, substance_s1, mixture_s1.	ready
+hang_s6	kill by suspending someone from a rope around the neck	kill_s3 suspend_s1 rope_s1 neck_s1	Replaces hang_s6 with a description using kill_s3, suspend_s1, rope_s1.	ready
+impose_s3	require and collect a payment	require_s1 collect_s2 payment_s1	Replaces impose_s3 with a description using require_s1, collect_s2, payment_s1.	ready
+consistent_s1	in agreement with something else or remaining the same over time	agreement_s2 remain_s1 same_s6 time_s5	Replaces sometimes_s1, agreement_s2 with a description using agreement_s2, remain_s1, same_s6. Returns through agreement_s2.	review
+portuguese_s3	of the country west of Spain on the Atlantic coast, its people or their language	country_s2 west_s9 spain_s1 atlantic_s1 coast_s1 people_s1 language_s1	Geography identifies the country and retains the derivative scopes.	ready
+recall_s6	bring to mind again what one knew or experienced	bring_s2 mind_s1 again_s1 know_s2 experience_s6	Replaces recall_s6, recollection_s3 with a description using bring_s2, mind_s1, again_s1.	ready
+throw_away_s1	throw something away to be rid of it	throw_s6 away_s4 rid_s1	Replaces throw_away_s1 with a description using throw_s6, away_s4, rid_s1.	review
+asleep_s4	into the state of sleep	state_s2 sleep_s1	Replaces sleeping_s4 with a description using state_s2, sleep_s1.	ready
+brew_s2	make a drink by soaking ingredients in water	make_s5 drink_s3 soak_s3 ingredient_s3 water_s1	Replaces brew_s2 with a description using make_s5, drink_s3, soak_s3.	review
+define_s4	show the outline of a thing	show_s8 outline_s1 thing_s8	An outline gives the visible limits.	ready
+satisfy_s3	provide what someone needs or desires	provide_s1 need_s6 desire_s1	Includes both need and wish. Returns through desire_s1.	review
+bewilder_s1	make someone unable to understand what is happening	make_s5 unable_s1 understand_s1 happen_s1	Replaces bewilder_s1 with a description using make_s5, unable_s1, understand_s1.	ready
+ethical_s3	acting according to moral principles	act_s6 according_s1 moral_s2 principle_s2	Replaces adhere_s4 with a description using act_s6, according_s1, moral_s2.	ready
+pronounce_s2	state a judgment about someone or something in one's authority	state_s9 judgment_s2 authority_s1	Replaces pronounce_s2 with a description using state_s9, judgment_s2, authority_s1.	ready
+sacred_s3	devoted to a god or religious use or believed to belong to a god	devote_s1 god_s2 religious_s2 use_s1 believe_s1 belong_to_s1	Replaces holy_s1 with a description using devote_s1, god_s2, religious_s2.	ready
+train_s7	create a skill or habit by teaching and repeated practice	create_s1 skill_s1 habit_s1 teach_s2 repeated_s1 practice_s1	Replaces train_s7 with a description using create_s1, skill_s1, habit_s1.	ready
+buddhist_s2	relating to or supporting the religion of the Buddha	relate_s2 support_s14 religion_s2 buddha_s1	Replaces buddhism_s1 with a description using relate_s2, support_s14, religion_s2.	ready
+mine_s3	get minerals from the earth by digging	get_s2 mineral_s1 earth_s1 dig_s6	Replaces excavation_s4 with a description using get_s2, mineral_s1, earth_s1.	ready
+restore_s4	make something usable again by replacing a part or joining broken pieces	make_s5 usable_s1 again_s1 replace_s1 part_s1 join_s4 break_s18 piece_s1	Replaces restore_s4 with a description using make_s5, usable_s1, again_s1.	ready
+unload_s1	remove what a vehicle or container holds	remove_s2 vehicle_s1 container_s1 hold_s20	Replaces unload_s1 with a description using remove_s2, vehicle_s1, container_s1.	ready
+bestow_s3	give a quality to someone or something	give_s2 quality_s1	Replaces bestow_s3 with a description using give_s2, quality_s1.	ready
+force_s12	cause someone to act by pressure or a strong motive	cause_s7 act_s6 pressure_s2 strong_s1 motive_s1	Replaces force_s12 with a description using cause_s7, act_s6, pressure_s2.	ready
+material_s6	concerned with possessions or interests in this world	concern_s6 possession_s1 interest_s1 world_s4	Spiritual contrast remains implicit.	review
+binding_s6	made effective by proper legal authority	make_s5 effective_s3 proper_s1 legal_s1 authority_s1	Authority grounds enforceability.	ready
+develop_s10	change gradually through natural growth or differentiation or favorable conditions	change_s13 gradually_s1 natural_s4 growth_s5 differentiation_s2 favorable_s1 condition_s1	Replaces progress_s4, unfold_s1 with a description using change_s13, gradually_s1, natural_s4.	ready
+mid-atlantic_s1	of the region of the united states on the atlantic coast between new england and the south	region_s1 united_states_s1 atlantic_s1 coast_s1 new_england_s1 south_s6	Replaces delaware_s4, maryland_s1 with a description using region_s1, united_states_s1, atlantic_s1.	review
+pay_out_s1	make a payment from a fund	make_s5 payment_s1 fund_s1	Replaces expend_s2 with a description using make_s5, payment_s1, fund_s1.	ready
+ripen_s2	become ready to eat by growing to maturity	become_s1 ready_s4 eat_s1 grow_s5 maturity_s2	Replaces ripe_s1 with a description using become_s1, ready_s4, eat_s1.	ready
+semitic_s2	relating to the language group that includes hebrew and arabic	relate_s2 language_s1 group_s1 include_s1 hebrew_s1 arabic_s1	Replaces semitic_s2 with a description using relate_s2, language_s1, group_s1. Returns through hebrew_s1, arabic_s1.	review
+bend_s10	move one's upper body forward from the waist	move_s8 upper_s4 body_s1 forward_s8 waist_s1	Replaces bend_s10 with a description using move_s8, upper_s4, body_s1.	ready
+relieve_s8	remove a burden or cause of distress from someone	remove_s2 burden_s1 cause_s1 distress_s1	Replaces free_s3 with a description using remove_s2, burden_s1, cause_s1.	ready
+consent_s2	reply that one is willing to do or allow something	reply_s1 willing_s2 do_s5 allow_s1	Replaces affirmative_s2 with a description using reply_s1, willing_s2, do_s5.	ready
+trade_s10	be bought or sold at a certain price or under certain conditions	buy_s2 sell_s2 certain_s1 price_s2 condition_s1	Replaces trade_s10 with a description using buy_s2, sell_s2, certain_s1.	ready
+whistle_s10	produce a high continuous sound as of air passing through a narrow opening	produce_s4 high_s8 continuous_s1 sound_s1 air_s1 pass_s17 narrow_s6 opening_s1	Replaces whistle_s8 with a description using produce_s4, high_s8, continuous_s1.	ready
+earnest_s3			No differentiator in gloss between sincerity, seriousness and sustained effort.	held
+love_s9	feel strong romantic affection for someone	feel_s5 strong_s1 romantic_s4 affection_s1	Replaces love_s9 with a description using feel_s5, strong_s1, romantic_s4.	ready
+scandinavian_s3	of or relating to norway, sweden and denmark, their peoples or cultures	relate_s2 norway_s1 sweden_s1 denmark_s1 people_s2 culture_s3	Replaces scandinavia_s2 with a description using relate_s2, norway_s1, sweden_s1. Returns through sweden_s1, denmark_s1.	review
+stab_s5	drive a pointed instrument into something	drive_s16 pointed_s1 instrument_s1	Replaces stab_s5 with a description using drive_s16, pointed_s1, instrument_s1.	ready
+surprising_s1	causing a sudden emotion because something was not expected	cause_s6 sudden_s1 emotion_s1 not_s1 expect_s1	Unexpectedness alone may not capture amazement.	review
+take_in_s13	receive something into oneself or one's mind	receive_s1 mind_s1	Replaces take_in_s13 with a description using receive_s1, mind_s1.	review
+drown_s3	die when water enters the lungs and prevents breathing	die_s4 water_s1 enter_s1 lung_s1 prevent_s1 breathe_s1	Replaces asphyxiate_s3 with a description using die_s4, water_s1, enter_s1.	ready
+escape_s11	avoid unpleasant consequences after doing something forbidden	avoid_s2 unpleasant_s1 consequence_s1 do_s5 forbid_s1	Replaces escape_s11 with a description using avoid_s2, unpleasant_s1, consequence_s1.	ready
+homeless_s4	without a safe home or a sense of security	safe_s4 home_s1 sense_s1 security_s3	Replaces homeless_s4 with a description using safe_s4, home_s1, sense_s1.	ready
+inquire_s1	put a question to someone to obtain information	put_s4 question_s1 obtain_s1 information_s1	Check intended force and the sense of put. Returns through put_s4.	review
+knit_s4	make a material by drawing loops of thread through other loops	make_s8 material_s1 draw_s10 loop_s2 thread_s1	Interlocking loops distinguish the technique.	ready
+linked_s1	connected by an intervening piece	connect_s1 intervening_s1 piece_s1	Replaces link_s2, trailer_truck_s1 with a description using connect_s1, intervening_s1, piece_s1.	ready
+march_s8	walk in regular steps as part of a procession	walk_s8 regular_s5 step_s3 part_s1 procession_s2	Replaces march_s8 with a description using walk_s8, regular_s5, step_s3.	ready
+unclean_s1	covered with dirt or likely to transfer dirt to something	cover_s11 dirt_s1 likely_s1 transfer_s8	Replaces dirt_s2, grime_s1 with a description using cover_s11, dirt_s1, likely_s1.	review
+attentively_s1	with attention directed to what one sees or hears	attention_s1 direct_s11 see_s2 hear_s1	Replaces attentive_s1 with a description using attention_s1, direct_s11, see_s2.	ready
+contentious_s2	involving or likely to cause a public disagreement	involve_s1 likely_s1 cause_s6 public_s3 disagreement_s3	Replaces controversy_s1 with a description using involve_s1, likely_s1, cause_s6.	ready
+developmental_s1	relating to or constituting gradual change toward maturity	relate_s2 constitute_s1 gradual_s2 change_s1 maturity_s2	Replaces development_s3 with a description using relate_s2, constitute_s1, gradual_s2.	ready
+eastern_s4	characteristic of parts of the world in the east	characteristic_s5 part_s1 world_s4 east_s7	Retains the regional, rather than directional, application.	ready
+mild_s3	pleasantly moderate in degree	pleasantly_s2 moderate_s8 degree_s1	Replaces mild_s3 with a description using pleasantly_s2, moderate_s8, degree_s1.	ready
+pluck_s6	pull lightly with a sudden short movement	pull_s8 lightly_s3 sudden_s1 short_s6 movement_s1	Replaces pluck_s6 with a description using pull_s8, lightly_s3, sudden_s1.	ready
+set_apart_s2	separate something from the rest	separate_s4 rest_s1	Replaces set_apart_s2 with a description using separate_s4, rest_s1.	ready
+by_word_of_mouth_s2	by saying the words aloud	say_s2 word_s1 aloud_s1	Replaces spoken_s1 with a description using say_s2, word_s1, aloud_s1. Returns through say_s2, aloud_s1.	review
+cut_down_s1	cause an amount or degree to become smaller	cause_s6 amount_s3 degree_s1 become_s1 small_s3	Replaces cut_down_s1 with a description using cause_s6, amount_s3, degree_s1.	ready
+intentional_s1	done with awareness and purpose	do_s5 awareness_s1 purpose_s1	Replaces conscious_s1, design_s1 with a description using do_s5, awareness_s1, purpose_s1.	ready
+open_s9	move parts apart from a closed or folded state	move_s8 part_s1 apart_s3 closed_s1 fold_s8 state_s2	Replaces open_s9 with a description using move_s8, part_s1, apart_s3.	ready
+representative_s5	showing the features usual in a group	show_s10 feature_s1 usual_s1 group_s1	Replaces represent_s3, typify_s2 with a description using show_s10, feature_s1, usual_s1.	ready
+agricultural_s1	relating to or promoting the production of food plants and livestock on farms	relate_s2 promote_s1 production_s1 food_s1 plant_s2 livestock_s1 farm_s1	Plant and animal production are both covered.	ready
+deal_s16	take action about something one is responsible for	take_s3 action_s1 responsible_s1	Replaces dispose_of_s1 with a description using take_s3, action_s1, responsible_s1.	ready
+desert_s3	leave a cause, country or army one has served, often to join its opponents	leave_s5 cause_s3 country_s2 army_s1 serve_s3 often_s1 join_s3 opponent_s1	Replaces desert_s3 with a description using leave_s5, cause_s3, country_s2.	ready
+entertaining_s1	giving pleasure by attracting and keeping attention	give_s2 pleasure_s1 attract_s1 keep_s6 attention_s1	Replaces diverting_s1 with a description using give_s2, pleasure_s1, attract_s1.	ready
+familiar_s6	having thorough knowledge of something	thorough_s1 knowledge_s1	Replaces well_s11, knowing_s4 with a description using thorough_s1, knowledge_s1.	ready
+found_s4	use something as the basis of something else	use_s8 basis_s2	Abstract support rather than the creation of an institution.	ready
+pickle_s3	preserve food in vinegar or salt water	preserve_s7 food_s1 vinegar_s1 salt_s1 water_s1	Replaces pickle_s3 with a description using preserve_s7, food_s1, vinegar_s1.	ready
+present_s5	bring an idea to someone's attention	bring_s2 idea_s1 attention_s1	Replaces present_s5 with a description using bring_s2, idea_s1, attention_s1.	ready
+spur_s6	stimulate someone to act	stimulate_s2 act_s6	Specifies the effect on activity.	ready
+sweep_s7	move rapidly over a wide area	move_s8 rapidly_s1 wide_s1 area_s1	Captures the broad path of motion.	ready
+sweetly_s1	in a manner showing affection or love	manner_s1 show_s10 affection_s1 love_s1	Replaces sweetly_s1 with a description using manner_s1, show_s10, affection_s1.	ready
+x-ray_s3	examine the inside of something using images made by x rays	examine_s2 inside_s1 use_s8 image_s3 make_s5 x_ray_s1	Replaces x-ray_s3 with a description using examine_s2, inside_s1, use_s8.	ready
+absolutely_s2	to the full degree and without doubt	full_s6 degree_s1 doubt_s2	Replaces totally_s1, definitely_s1 with a description using full_s6, degree_s1, doubt_s2. Returns through full_s6.	review
+cast_away_s1	throw something away to be rid of it	throw_s6 away_s4 rid_s1	Replaces cast_away_s1 with a description using throw_s6, away_s4, rid_s1.	review
+clap_s7	strike one's hands together to make a sound	strike_s7 hand_s1 together_s2 make_s5 sound_s1	Replaces clap_s7 with a description using strike_s7, hand_s1, together_s2.	ready
+concede_s2	be willing to admit a disputed claim	willing_s2 admit_s1 dispute_s1 claim_s2	Replaces concede_s2 with a description using willing_s2, admit_s1, dispute_s1.	ready
+driving_s3	having the power to cause motion or action	power_s1 cause_s6 motion_s2 action_s1	Replaces driving_s3 with a description using power_s1, cause_s6, motion_s2.	ready
+expose_s8	let light reach photographic film	let_s3 light_s1 reach_s5 photographic_s1 film_s3	Replaces expose_s8 with a description using let_s3, light_s1, reach_s5.	ready
+keep_s17	prevent something from exceeding a limit	prevent_s1 exceed_s1 limit_s1	Replaces keep_s17 with a description using prevent_s1, exceed_s1, limit_s1.	ready
+original_s5	new and unusual or unchanged since first made or imagined	new_s1 unusual_s1 unchanged_s1 first_s7 make_s5 imagine_s1	Replaces fresh_s4 with a description using new_s1, unusual_s1, unchanged_s1.	ready
+put_up_s4	accept the presence of someone or something unpleasant	accept_s2 presence_s1 unpleasant_s1	Replaces put_up_s4 with a description using accept_s2, presence_s1, unpleasant_s1.	ready
+seat_s10	guide someone to a chair or assign a chair	guide_s8 chair_s1 assign_s1	Benches and other seats would be excluded. Returns through chair_s1.	review
+spiderlike_s1	relating to or resembling an arthropod with eight legs and no antennae	relate_s2 resemble_s1 arthropod_s1 eight_s4 leg_s2 antenna_s3	Uses the adult arachnid body plan.	ready
+sponsor_s3	assume responsibility for supporting a person or undertaking	assume_s2 responsibility_s1 support_s13 person_s1 undertaking_s1	Replaces sponsorship_s1 with a description using assume_s2, responsibility_s1, support_s13.	ready
+take_s9	cause someone or something to move with oneself to another place	cause_s6 move_s6 place_s1	Replaces take_s5 with a description using cause_s6, move_s6, place_s1.	ready
+accurate_s2	matching the facts or truth without error	match_s10 fact_s1 truth_s1 error_s1	Replaces conformity_s5, strictly_s3 with a description using match_s10, fact_s1, truth_s1.	ready
+come_upon_s1	see someone or something by chance	see_s2 chance_s1	Nonvisual encounters are broader.	review
+detach_s3	cease to be attached	cease_s2 attach_s2	Replaces detach_s3 with a description using cease_s2, attach_s2.	ready
+editorial_s3	relating to someone who selects and revises texts for publication	relate_s2 select_s1 revise_s2 text_s1 publication_s1	Replaces editor_s1 with a description using relate_s2, select_s1, revise_s2.	ready
+interconnect_s1	be connected to each other in a network	connect_s1 network_s1	Replaces interconnect_s1 with a description using connect_s1, network_s1.	ready
+lifelike_s1	causing mental images that seem real	cause_s6 mental_s1 image_s3 seem_s1 real_s4	Replaces lifelike_s1 with a description using cause_s6, mental_s1, image_s3.	ready
+pretend_s6	behave as if one were someone else or as if something false were true	behave_s1 false_s1 true_s3	Replaces represent_s10, pretend_s6 with a description using behave_s1, false_s1, true_s3.	ready
+soiled_s1	covered with dirt or likely to transfer dirt to something	cover_s11 dirt_s1 likely_s1 transfer_s8	Replaces soiled_s1 with a description using cover_s11, dirt_s1, likely_s1.	review
+tear_down_s1	destroy a structure so that nothing stands above the ground	destroy_s1 structure_s1 stand_s13 above_s4 ground_s1	Replaces tear_down_s1 with a description using destroy_s1, structure_s1, stand_s13.	ready
+urgently_s1	as if action were needed as soon as possible	action_s1 need_s6 soon_s1 possible_s3	Early action is demanded.	ready
+zodiacal_s1	relating to or within the band of constellations along the ecliptic	relate_s2 band_s3 constellation_s2 ecliptic_s1	Identifies the sky region by its path.	ready
+buff_s8	of a pale yellowish beige color	pale_s3 yellowish_s1 beige_s1 color_s1	Replaces buff_s8 with a description using pale_s3, yellowish_s1, beige_s1.	ready
+catch_s11	suddenly discover someone doing something or in a certain state	suddenly_s1 discover_s5 do_s4 certain_s1 state_s2	Replaces catch_s11 with a description using suddenly_s1, discover_s5, do_s4.	ready
+click_s6	make a brief sound like that of a clock	make_s5 brief_s4 sound_s1 clock_s1	Replaces click_s6 with a description using make_s5, brief_s4, sound_s1.	ready
+collapse_s6	suddenly fall from weakness caused by fatigue or illness or an attack	suddenly_s1 fall_s13 weakness_s3 cause_s6 fatigue_s1 illness_s1 attack_s7	Replaces collapse_s6 with a description using suddenly_s1, fall_s13, weakness_s3.	ready
+forceful_s2	strong and definite in expression or action	strong_s1 definite_s1 expression_s3 action_s1	Replaces forceful_s2 with a description using strong_s1, definite_s1, expression_s3.	ready
+germanic_s3	relating to the ancient peoples of northern Europe whose languages include the ancestors of english and german	relate_s2 ancient_s3 people_s2 northern_s2 europe_s1 language_s1 include_s1 ancestor_s1 english_s5 german_s3	Replaces teuton_s2 with a description using relate_s2, ancient_s3, people_s2.	review
+go_through_s1	undergo events in one's life	undergo_s1 event_s1 life_s2	The experiential component must remain personal. Returns through life_s2.	review
+grave_s6	dignified and serious in manner and committed to doing what one promises	dignified_s1 serious_s2 manner_s2 commit_s2 do_s5 promise_s1	The sense of serious may concern consequence instead of solemnity.	review
+mow_s2	cut grass or grain with a blade	cut_s21 grass_s1 grain_s7 blade_s9	Replaces mower_s1 with a description using cut_s21, grass_s1, grain_s7.	ready
+semiprecious_s1	of a gemstone having less commercial value than diamonds and similar gems	gemstone_s1 less_s1 commercial_s2 value_s3 diamond_s1 similar_s1 gem_s2	Replaces precious_stone_s1 with a description using gemstone_s1, less_s1, commercial_s2. Returns through diamond_s1.	review
+take_on_s2	accept a title, office, duty or responsibility	accept_s2 title_s7 office_s7 duty_s2 responsibility_s1	Replaces take_on_s2 with a description using accept_s2, title_s7, office_s7.	ready
+treacherous_s2	likely to betray someone who has confidence in one	likely_s1 betray_s6 have_s2 confidence_s2	Replaces treacherous_s2 with a description using likely_s1, betray_s6, have_s2.	ready
+watch_s9	see something with attention as it happens	see_s2 attention_s1 happen_s1	Replaces watch_s9 with a description using see_s2, attention_s1, happen_s1.	ready
+aesthetically_s1	in a way showing judgment of beauty	way_s1 show_s10 judgment_s1 beauty_s1	Replaces tasteful_s2 with a description using way_s1, show_s10, judgment_s1.	review
+come_into_s1	receive something, especially by chance	receive_s1 especially_s1 chance_s1	The source of acquisition may not be another person. Returns through receive_s1.	review
+divine_s6	resulting from the care of a god	result_s7 care_s1 god_s2	Replaces divine_s6 with a description using result_s7, care_s1, god_s2.	ready
+jag_s5	cut a series of teeth along an edge	cut_s21 series_s1 tooth_s1 edge_s1	Replaces jag_s5 with a description using cut_s21, series_s1, tooth_s1.	ready
+look_on_s2	regard someone or something as being a certain way	regard_s8 certain_s1 way_s1	Check whether the predication gives a sufficient reduction.	review
+mark_off_s1	indicate where the boundaries of something are	indicate_s1 boundary_s1	Replaces delimit_s3 with a description using indicate_s1, boundary_s1.	ready
+recharge_s2	supply a device with electrical energy again	supply_s4 device_s1 electrical_s1 energy_s1 again_s1	Storage rather than mere supply needs emphasis.	review
+recite_s1	speak a passage from memory with attention to pronunciation and rhythm	speak_s1 passage_s2 memory_s2 attention_s1 pronunciation_s2 rhythm_s1	Replaces recite_s1 with a description using speak_s1, passage_s2, memory_s2.	ready
+verge_s5	come very close to being something	come_s5 very_s3 close_s36	Replaces border_on_s1 with a description using come_s5, very_s3, close_s36.	ready
+continue_s3	cause something to last in the same condition	cause_s6 last_s9 same_s6 condition_s1	Replaces keep_s4, maintain_s1 with a description using cause_s6, last_s9, same_s6.	ready
+crack_s21	cause narrow openings to appear in a surface	cause_s6 narrow_s6 opening_s1 appear_s1 surface_s2	Replaces crack_s21 with a description using cause_s6, narrow_s6, opening_s1.	ready
+crease_s5	make folds or lines in a surface	make_s4 fold_s1 line_s2 surface_s2	Replaces wrinkle_s5, crease_s4 with a description using make_s4, fold_s1, line_s2.	ready
+geometric_s1	having a design of simple shapes such as circles or triangles	design_s4 simple_s3 shape_s1 circle_s1 triangle_s1	Replaces geometric_s1 with a description using design_s4, simple_s3, shape_s1.	ready
+germinate_s1	begin to grow or produce buds or branches	start_s12 grow_s2 produce_s2 bud_s2 branch_s3	Replaces germinate_s1 with a description using start_s12, grow_s2, produce_s2.	ready
+inefficient_s1	using more time or work than needed for the result	use_s8 time_s5 work_s1 need_s6 result_s3	Replaces wasteful_s1 with a description using use_s8, time_s5, work_s1.	ready
+propagate_s7	cause a plant to produce new plants, as by grafting	cause_s6 plant_s2 produce_s2 new_s1 graft_s4	Replaces propagate_s7 with a description using cause_s6, plant_s2, produce_s2.	ready
+romany_s3	relating to the Roma or their language or culture	relate_s2 roma_s1 language_s1 culture_s3	Replaces gypsy_s2 with a description using relate_s2, roma_s1, language_s1. Returns through roma_s1.	review
+snip_s3	remove by pinching or cutting with small scissors	remove_s2 pinch_s11 cut_s21 small_s3 scissors_s1	Replaces snip_s3 with a description using remove_s2, pinch_s11, cut_s21.	ready
+sprain_s2	injure a joint by suddenly twisting it	injure_s1 joint_s1 suddenly_s1 twist_s14	Replaces sprain_s2 with a description using injure_s1, joint_s1, suddenly_s1.	ready
+stir_s6	cause someone to experience an emotion	cause_s6 experience_s6 emotion_s1	Replaces stir_s6 with a description using cause_s6, experience_s6, emotion_s1.	ready
+sumerian_s2	of the ancient region of southern Mesopotamia associated with Ur or its people	ancient_s3 region_s3 southern_s3 mesopotamia_s1 associate_s6 ur_s1 people_s1	Replaces sumer_s1 with a description using ancient_s3, region_s3, southern_s3. Returns through ur_s1.	review
+take_up_s1	start an activity or do it again after a pause	start_s17 activity_s1 do_s5 again_s1 pause_s1	Replaces resume_s3 with a description using start_s17, activity_s1, do_s5.	ready
+transfer_s7	assign a worker to a different job or location	assign_s1 worker_s1 different_s1 job_s1 location_s1	Replaces transfer_s7 with a description using assign_s1, worker_s1, different_s1.	ready
+unyielding_s1	refusing to change one's position despite pressure	refuse_s3 change_s11 position_s3 pressure_s2	Specifies what remains unchanged.	ready
+bring_up_s2			Bare phrasal gloss fails to distinguish raising children, mentioning and physical lifting.	held
+bubble_s6	flow in an irregular current with the sound of air passing through liquid	flow_s8 irregular_s3 current_s2 sound_s1 air_s1 pass_s17 liquid_s1	Replaces bubble_s6 with a description using flow_s8, irregular_s3, current_s2.	ready
+civilize_s2	cause a society to acquire organized institutions and culture	cause_s6 society_s1 acquire_s1 organize_s1 institution_s1 culture_s3	Replaces barbaric_s1 with a description using cause_s6, society_s1, acquire_s1.	review
+continue_s2	talk further without stopping	talk_s6 further_s4 stop_s13	Replaces continue_s2 with a description using talk_s6, further_s4, stop_s13.	ready
+derange_s1	cause someone to lose mental balance	cause_s6 lose_s1 mental_s1 balance_s1	Replaces derange_s1 with a description using cause_s6, lose_s1, mental_s1.	ready
+follow_s12	ascertain how something has changed over time	ascertain_s4 change_s13 time_s5	Replaces follow_s13, course_s2 with a description using ascertain_s4, change_s13, time_s5.	ready
+get_on_s3	climb onto the back of something	climb_s4 back_s1	Replaces get_on_s3 with a description using climb_s4, back_s1.	ready
+glorify_s1	praise someone or something as worthy of high honor	praise_s3 worthy_s2 high_s8 honor_s2	Replaces glorify_s1 with a description using praise_s3, worthy_s2, high_s8.	ready
+mark_s23	cause a scar to appear on something	cause_s6 scar_s1 appear_s1	Replaces mark_s23 with a description using cause_s6, scar_s1, appear_s1.	ready
+overcome_s3	affect someone so strongly that they lose control or awareness	affect_s2 strongly_s1 lose_s1 control_s1 awareness_s1	Replaces overcome_s3 with a description using affect_s2, strongly_s1, lose_s1.	ready
+patronize_s3	treat someone as if they were inferior to oneself	treat_s3 inferior_s4	Replaces condescendingly_s1 with a description using treat_s3, inferior_s4.	ready
+pay_off_s2	end a debt by giving what is owed	end_s16 debt_s2 give_s4 owe_s3	Replaces pay_off_s2 with a description using end_s16, debt_s2, give_s4.	ready
+plainly_s1	in a way that allows no doubt	way_s1 allow_s1 doubt_s2	Replaces plainly_s1 with a description using way_s1, allow_s1, doubt_s2.	ready
+priestly_s1	associated with priests or their office	associate_s6 priest_s1 office_s3	Replaces priesthood_s1 with a description using associate_s6, priest_s1, office_s3.	ready
+question_s8	request information from someone in a series of inquiries	request_s2 information_s1 series_s1 inquiry_s1	Replaces question_s1 with a description using request_s2, information_s1, series_s1.	ready
+scratch_s13	scrape the skin with nails as if to relieve irritation	scrape_s5 skin_s1 nail_s1 relieve_s4 irritation_s1	Replaces itching_s1 with a description using scrape_s5, skin_s1, nail_s1.	ready
+sound_s16	financially able to meet obligations with little risk of loss	financially_s1 able_s1 meet_s6 obligation_s1 little_s3 risk_s1 loss_s1	Replaces secure_s11, safe_s7 with a description using financially_s1, able_s1, meet_s6.	ready
+splash_s10	cover in patches of contrasting color or texture	cover_s12 patch_s1 contrast_s6 color_s1 texture_s1	Replaces splash_s10 with a description using cover_s12, patch_s1, contrast_s6.	ready
+surely_s1	with certainty or strong confidence	certainty_s1 strong_s1 confidence_s2	Replaces surely_s1 with a description using certainty_s1, strong_s1, confidence_s2.	ready
+swallow_s6	surround so completely that nothing remains visible	surround_s2 completely_s1 remain_s1 visible_s1	Replaces swallow_s6 with a description using surround_s2, completely_s1, remain_s1.	ready
+take_back_s5	declare that one no longer supports a statement one made	declare_s4 longer_s2 support_s14 statement_s1 make_s5	Replaces take_back_s5 with a description using declare_s4, longer_s2, support_s14.	ready
+take_over_s5	acquire ownership of another company	acquire_s1 ownership_s1 company_s1	Replaces take_over_s5 with a description using acquire_s1, ownership_s1, company_s1.	ready
+transplant_s6	place an organ from one body into another	place_s18 organ_s1 body_s1	Replaces donor_s2 with a description using place_s18, organ_s1, body_s1.	ready
+unsure_s2	lacking or indicating a lack of certainty	lack_s2 indicate_s1 certainty_s1	Replaces confidence_s1, assurance_s1 with a description using lack_s2, indicate_s1, certainty_s1.	ready
+worldwide_s3	extending or applying throughout the world	extend_s1 apply_s2 world_s4	Replaces worldwide_s3 with a description using extend_s1, apply_s2, world_s4.	ready
+blend_s5	combine so that the parts suit each other	combine_s6 part_s1 suit_s7	Replaces blend_s5 with a description using combine_s6, part_s1, suit_s7.	ready
+bowl_s12	play the game of rolling a ball to knock down pins	play_s18 game_s1 roll_s16 ball_s1 knock_s6 down_s21 pin_s9	Replaces bowl_s12 with a description using play_s18, game_s1, roll_s16.	review
+bring_forward_s2	offer something for consideration	offer_s4 consideration_s3	Replaces bring_forward_s2 with a description using offer_s4, consideration_s3.	ready
+cut_off_s4	interrupt something and prevent its continuation	interrupt_s2 prevent_s1 continuation_s1	Replaces cut_off_s4 with a description using interrupt_s2, prevent_s1, continuation_s1.	ready
+dainty_s2	showing exaggerated refinement in manner	show_s10 exaggerated_s1 refinement_s5 manner_s1	Replaces dainty_s2 with a description using show_s10, exaggerated_s1, refinement_s5.	ready
+dig_out_s2	uncover by removing earth or snow from above	uncover_s2 remove_s2 earth_s1 snow_s2 above_s4	Replaces dig_out_s2 with a description using uncover_s2, remove_s2, earth_s1.	ready
+disorient_s1	cause someone to lose their sense of position or direction	cause_s6 lose_s1 sense_s1 position_s1 direction_s1	Replaces disorient_s1 with a description using cause_s6, lose_s1, sense_s1.	ready
+drivel_s3	let saliva flow from the mouth	let_s3 saliva_s1 flow_s8 mouth_s1	Replaces drivel_s3 with a description using let_s3, saliva_s1, flow_s8.	ready
+earnest_s4	directing attention only to the goal	direct_s11 attention_s1 only_s4 goal_s1	Replaces distract_s2 with a description using direct_s11, attention_s1, only_s4.	ready
+escort_s6	accompany someone as a guide or for protection	accompany_s2 guide_s2 protection_s1	Replaces escort_s5 with a description using accompany_s2, guide_s2, protection_s1.	ready
+fall_s37	hang or flow in a certain way	hang_s4 flow_s8 certain_s1 way_s1	Replaces fall_s37 with a description using hang_s4, flow_s8, certain_s1.	review
+foreordain_s1	decide beforehand by divine authority or decree	decide_s1 beforehand_s2 divine_s5 authority_s1 decree_s1	Replaces foreordain_s1 with a description using decide_s1, beforehand_s2, divine_s5.	ready
+grunt_s4	make a short low noise like that of an animal	make_s5 short_s6 low_s6 noise_s1 animal_s1	Replaces grunt_s4 with a description using make_s5, short_s6, low_s6.	ready
+guarantee_s7	accept responsibility for the quality, accuracy or condition of something	accept_s2 responsibility_s1 quality_s1 accuracy_s1 condition_s1	Replaces guarantee_s7 with a description using accept_s2, responsibility_s1, quality_s1.	ready
+influence_s7	affect how something develops or what someone does	affect_s2 develop_s10 do_s5	Replaces influence_s7 with a description using affect_s2, develop_s10, do_s5.	ready
+intelligible_s2	spoken distinctly and loudly enough for the words to be heard	speak_s1 distinctly_s2 loudly_s1 enough_s3 word_s1 hear_s1	Replaces articulate_s5 with a description using speak_s1, distinctly_s2, loudly_s1.	ready
+investigate_s1	examine with scientific methods to establish facts	examine_s1 scientific_s2 method_s1 establish_s3 fact_s1	Replaces investigate_s1 with a description using examine_s1, scientific_s2, method_s1.	ready
+low-cut_s1	having a neckline that shows much of the upper chest	neckline_s1 show_s8 much_s3 upper_s4 chest_s1	Replaces low-cut_s1 with a description using neckline_s1, show_s8, much_s3.	ready
+malayo-polynesian_s2	relating to the branch of austronesian including malay and the polynesian languages	relate_s2 branch_s1 austronesian_s2 include_s1 malay_s2 polynesian_s3 language_s1	Replaces malayo-polynesian_s2 with a description using relate_s2, branch_s1, austronesian_s2. Returns through malay_s2.	review
+meddling_s2	intruding offensively into the affairs of others	intrude_s1 offensively_s2 affair_s1 other_s1	Replaces meddling_s2 with a description using intrude_s1, offensively_s2, affair_s1.	ready
+mix_s9	change the order of things to a random arrangement	change_s11 order_s4 thing_s8 random_s1 arrangement_s2	Replaces mix_s9 with a description using change_s11, order_s4, thing_s8.	ready
+open_s31	observable without concealment or secrecy	observable_s1 concealment_s1 secrecy_s2	Replaces open_s31 with a description using observable_s1, concealment_s1, secrecy_s2.	ready
+overflow_s4	have more of a feeling than one can contain	have_s2 feeling_s1 contain_s6	Replaces overflow_s4 with a description using have_s2, feeling_s1, contain_s6.	ready
+pastoral_s6	presenting an ideal picture of life in the country	present_s4 ideal_s3 picture_s1 life_s2 country_s4	Replaces idyllically_s1 with a description using present_s4, ideal_s3, picture_s1.	ready
+pert_s1	lively and slightly bold in manner	lively_s1 slightly_s1 bold_s2 manner_s1	Replaces pert_s1 with a description using lively_s1, slightly_s1, bold_s2.	ready
+physical_s4	following laws of matter and energy that apply to things without life	follow_s5 law_s4 matter_s3 energy_s1 apply_s2 thing_s8 life_s4	Replaces living_s10 with a description using follow_s5, law_s4, matter_s3.	review
+pour_forth_s1	flow in drops or small quantities	flow_s8 drop_s2 small_s3 quantity_s1	Replaces pour_s4 with a description using flow_s8, drop_s2, small_s3.	ready
+save_s8	free someone from the consequences of sin	free_s3 consequence_s1 sin_s2	Replaces save_s8 with a description using free_s3, consequence_s1, sin_s2.	ready
+screech_s3	make a harsh high-pitched noise	make_s5 harsh_s2 high-pitched_s1 noise_s1	Replaces screech_s3 with a description using make_s5, harsh_s2, high-pitched_s1.	ready
+smudge_s3	make a dirty mark by rubbing something	make_s5 dirty_s2 mark_s4 rub_s3	Replaces smudge_s3 with a description using make_s5, dirty_s2, mark_s4.	ready
+splash_s11	make the sound of liquid striking a surface in scattered drops	make_s5 sound_s1 liquid_s1 strike_s7 surface_s2 scatter_s8 drop_s2	Replaces splash_s11 with a description using make_s5, sound_s1, liquid_s1.	ready
+sweep_s9	move loose material by passing a brush across a surface	move_s8 loose_s5 material_s1 pass_s17 brush_s2 surface_s2	Replaces sweep_s12, broom_s1 with a description using move_s8, loose_s5, material_s1.	ready
+tap_s13	secretly listen to or record messages on a telephone or telegraph wire	secretly_s1 listen_s1 record_s9 message_s1 telephone_s1 telegraph_s1 wire_s1	Replaces tap_s13 with a description using secretly_s1, listen_s1, record_s9.	ready
+thread_s9	arrange objects along a string passed through them	arrange_s1 object_s1 string_s1 pass_s17	Replaces thread_s9 with a description using arrange_s1, object_s1, string_s1.	ready
+thrust_s9	force someone to take something by continuous pressure	force_s11 take_s10 continuous_s1 pressure_s2	Urgency or imposition can occur without physical possession. Returns through continuous_s1.	review
+wither_s1	lose moisture and become dry and weak	lose_s1 moisture_s1 become_s1 dry_s4 weak_s1	Replaces wither_s1 with a description using lose_s1, moisture_s1, become_s1.	ready
+braid_s3	make by passing strands alternately over and under one another	make_s5 pass_s17 strand_s4 alternately_s1	Replaces braid_s3 with a description using make_s5, pass_s17, strand_s4.	ready
+break_s73	cause a bone to split	cause_s6 bone_s1 split_s12	A fracture can be partial.	ready
+bring_forth_s3	produce something as a result of one's activity	produce_s4 result_s3 activity_s1	Replaces bring_forth_s3 with a description using produce_s4, result_s3, activity_s1.	review
+commissioned_s1	of a military officer holding by commission a rank at or above second lieutenant or its naval equivalent	military_s3 officer_s1 hold_s18 commission_s7 rank_s3 above_s4 second_lieutenant_s1 naval_s1 equivalent_s1	Replaces ensign_s1 with a description using military_s3, officer_s1, hold_s18.	ready
+destine_s2	intend someone or something for a certain purpose or future	intend_s1 certain_s1 purpose_s1 future_s1	Replaces destine_s2 with a description using intend_s1, certain_s1, purpose_s1.	ready
+felt_s2	press fibers together into a dense mass	press_s10 fiber_s1 together_s2 dense_s2 mass_s5	Replaces mat_s9 with a description using press_s10, fiber_s1, together_s2.	ready
+fluctuate_s1	cause repeated movement in a wave pattern	cause_s6 repeated_s1 movement_s1 wave_s1 pattern_s1	Replaces fluctuate_s1 with a description using cause_s6, repeated_s1, movement_s1.	ready
+genuine_s3	showing the essential character of something	show_s10 essential_s2 character_s1	Replaces genuine_s3 with a description using show_s10, essential_s2, character_s1.	ready
+go_off_s3	send out a projectile or explode	send_s1 projectile_s1 explode_s9	Replaces discharge_s18 with a description using send_s1, projectile_s1, explode_s9.	review
+hanoverian_s3	of the British royal family from George I through Victoria or their supporters	british_s2 royal_s4 family_s4 george_i_s1 victoria_s1 supporter_s1	Replaces house_of_hanover_s1 with a description using british_s2, royal_s4, family_s4. Returns through victoria_s1.	review
+iberian_s3	of the peninsula containing spain and portugal or its people	peninsula_s1 contain_s1 spain_s1 portugal_s1 people_s1	Replaces iberian_s3 with a description using peninsula_s1, contain_s1, spain_s1.	ready
+indo-european_s4	relating to the ancient speakers of the common source of languages including Sanskrit, Latin and Greek	relate_s2 ancient_s3 speaker_s1 common_s4 source_s1 language_s1 include_s1 sanskrit_s1 latin_s1 greek_s1	The ancestral language distinguishes the population.	ready
+invite_s3	ask someone to visit one's house	ask_s2 visit_s6 house_s1	Replaces invite_s3 with a description using ask_s2, visit_s6, house_s1.	ready
+persevering_s1	working steadily without giving up, especially on details	work_s8 steadily_s2 give_up_s3 especially_s1 detail_s2	Replaces persevering_s1 with a description using work_s8, steadily_s2, give_up_s3.	ready
+play_s32	put a card or piece into action in a game or act with similar strategy	put_s2 card_s1 piece_s1 action_s1 game_s2 act_s7 similar_s1 strategy_s1	Replaces play_s16 with a description using put_s2, card_s1, piece_s1.	ready
+print_s10	produce a photographic image on paper	produce_s4 photographic_s1 image_s3 paper_s1	Replaces print_s7 with a description using produce_s4, photographic_s1, image_s3.	review
+propose_s4	suggest someone for appointment to a position or honor	suggest_s1 appointment_s1 position_s6 honor_s2	Replaces put_forward_s4, nominate_s1 with a description using suggest_s1, appointment_s1, position_s6.	ready
+prove_s4	demonstrate mathematically by reasoning from stated premises	demonstrate_s2 mathematically_s1 reasoning_s1 state_s9 premise_s1	Replaces prove_s4 with a description using demonstrate_s2, mathematically_s1, reasoning_s1.	ready
+put_right_s1	remove an error or resolve a problem	remove_s2 error_s1 resolve_s3 problem_s2	Replaces put_right_s1 with a description using remove_s2, error_s1, resolve_s3.	ready
+quantify_s2	state how much of something there is using a number	state_s9 much_s3 use_s8 number_s1	Replaces express_s6, measure_s2 with a description using state_s9, much_s3, use_s8.	ready
+reddened_s1	flushed with blood from emotion or exertion, especially in the face	flush_s8 blood_s1 emotion_s1 exertion_s1 especially_s1 face_s1	Replaces reddened_s1 with a description using flush_s8, blood_s1, emotion_s1.	ready
+repetitive_s1	occurring again and again over time	occur_s1 again_s1 time_s5	Replaces repetitive_s1 with a description using occur_s1, again_s1, time_s5.	ready
+resist_s5	react against foreign tissue or an organ through an immune response	react_s1 foreign_s2 tissue_s1 organ_s1 immune_s4 response_s2	Replaces resist_s5, immunologically_s1 with a description using react_s1, foreign_s2, tissue_s1. Returns through immune_s4.	review
+rub_s5	scrape the skin as if to relieve an itch	scrape_s5 skin_s1 relieve_s4 itch_s3	Replaces rub_s5 with a description using scrape_s5, skin_s1, relieve_s4.	ready
+semiformal_s1	of clothing requiring a tuxedo or equivalent dress	clothing_s1 require_s1 tuxedo_s1 equivalent_s1 dress_s1	Replaces dinner_jacket_s1 with a description using clothing_s1, require_s1, tuxedo_s1. Returns through tuxedo_s1.	review
+slain_s2	killed, in formal or literary language	kill_s3 formal_s3 literary_s1 language_s1	Replaces slain_s2 with a description using kill_s3, formal_s3, literary_s1.	ready
+tailor_s3	make clothing to fit a particular person or style	make_s5 clothing_s1 fit_s6 particular_s4 person_s1 style_s1	Replaces tailor_s3 with a description using make_s5, clothing_s1, fit_s6.	review
+tetramerous_s1	consisting of four similar parts	consist_s4 four_s1 similar_s1 part_s1	Replaces tetramerous_s1 with a description using consist_s4, four_s1, similar_s1.	ready
+tidy_s4	of hair arranged neatly	hair_s1 arrange_s1 neatly_s1	Replaces tidy_s4 with a description using hair_s1, arrange_s1, neatly_s1.	ready
+aramaic_s3	relating to the ancient languages of the Arameans	relate_s2 ancient_s3 language_s1 aramean_s1	The people identify the language group.	ready
+blur_s4	make outlines difficult to see distinctly	make_s4 outline_s1 difficult_s1 see_s2 distinctly_s2	Replaces blur_s4 with a description using make_s4, outline_s1, difficult_s1.	ready
+bray_s2	make the loud sound characteristic of a donkey	make_s5 loud_s1 sound_s1 characteristic_s5 donkey_s2	Replaces bray_s2 with a description using make_s5, loud_s1, sound_s1.	ready
+canine_s4	of or characteristic of dogs, wolves and their relatives	characteristic_s5 dog_s1 wolf_s1 relative_s2	Replaces family_canidae_s1 with a description using characteristic_s5, dog_s1, wolf_s1. Returns through dog_s1, wolf_s1.	review
+dart_s4	move rapidly and lightly for a short time	move_s6 rapidly_s1 lightly_s3 short_s6 time_s5	Replaces dart_s4 with a description using move_s6, rapidly_s1, lightly_s3.	ready
+fail_s9	stop operating because one cannot pay one's debts	stop_s13 operate_s2 pay_s2 debt_s2	Replaces fail_s9 with a description using stop_s13, operate_s2, pay_s2.	ready
+get_away_s2	avoid unpleasant consequences after doing something forbidden	avoid_s2 unpleasant_s1 consequence_s1 do_s5 forbid_s1	Replaces get_away_s2 with a description using avoid_s2, unpleasant_s1, consequence_s1.	ready
+go_under_s1			Going below a surface and business failure both fit this truncated gloss.	held
+have_in_mind_s1	use words with a particular person or thing as their intended meaning	use_s8 word_s1 particular_s4 person_s1 thing_s8 intend_s1 meaning_s1	Replaces intend_s1, refer_s1 with a description using use_s8, word_s1, particular_s4. Returns through use_s8, intend_s1.	review
+intransitivize_s1	make a verb usable without a direct object	make_s5 verb_s1 usable_s1 direct_object_s1	Replaces intransitivize_s1 with a description using make_s5, verb_s1, usable_s1.	ready
+joyously_s1	in a manner showing great joy	manner_s1 show_s10 great_s2 joy_s1	Replaces gleeful_s1 with a description using manner_s1, show_s10, great_s2.	ready
+launch_s5	send a ship on its first voyage	send_s1 ship_s1 first_s7 voyage_s1	Replaces launch_s5 with a description using send_s1, ship_s1, first_s7.	ready
+leastways_s1	even if nothing else is true	even_s11 true_s3	Replaces leastways_s1 with a description using even_s11, true_s3.	review
+light_s26	without sadness or trouble in one's mind	sadness_s1 trouble_s1 mind_s1	Replaces light_s26 with a description using sadness_s1, trouble_s1, mind_s1.	ready
+make_up_one's_mind_s1	choose what to do or believe	choose_s1 do_s5 believe_s1	Covers practical and intellectual decisions.	ready
+manipulate_s4	control or alter something by fraud	control_s12 alter_s1 fraud_s1	Replaces manipulate_s4 with a description using control_s12, alter_s1, fraud_s1.	ready
+mesial_s1	in or toward the plane dividing the body into equal left and right halves	plane_s2 divide_s3 body_s1 equal_s5 left_s6 right_s13 half_s1	Replaces mesial_s1 with a description using plane_s2, divide_s3, body_s1.	ready
+namibian_s2	of the country on the Atlantic coast of Africa between Angola and South Africa or its people	country_s2 atlantic_s1 coast_s1 africa_s1 angola_s1 south_africa_s1 people_s1	Neighboring countries delimit the coastal state.	ready
+owe_s3	be under an obligation to repay someone	obligation_s1 repay_s1	Replaces debt_s1 with a description using obligation_s1, repay_s1.	ready
+pour_out_s2	let liquid flow from a container	let_s3 liquid_s1 flow_s8 container_s1	Replaces pour_out_s2 with a description using let_s3, liquid_s1, flow_s8.	review
+prn_s1	when needed, especially of medicine	need_s6 especially_s1 medicine_s2	Replaces prn_s1 with a description using need_s6, especially_s1, medicine_s2.	ready
+put_aside_s2	stop giving attention to something, perhaps temporarily	stop_s13 give_s2 attention_s1 perhaps_s1 temporarily_s1	Replaces put_aside_s2 with a description using stop_s13, give_s2, attention_s1.	ready
+put_down_s7	put words or music into writing	put_s2 word_s1 music_s1 writing_s4	Replaces put_down_s7 with a description using put_s2, word_s1, music_s1.	ready
+put_up_s2	place something in a raised position for display or use	place_s17 raise_s6 position_s1 display_s5 use_s1	Replaces mount_s9, put_up_s2 with a description using place_s17, raise_s6, position_s1.	ready
+quechuan_s2	relating to the Andean people whose language was used by the Incas or to that language	relate_s2 andean_s1 people_s1 language_s1 use_s8 inca_s3	Replaces quechua_s3 with a description using relate_s2, andean_s1, people_s1.	review
+snuff_s7	of a brown color between greyish and yellowish	brown_s7 color_s1 greyish_s1 yellowish_s1	Replaces snuff_s7 with a description using brown_s7, color_s1, greyish_s1.	ready
+spread_s19	cover a surface by moving material over it	cover_s11 surface_s2 move_s7 material_s1	Replaces spread_s19 with a description using cover_s11, surface_s2, move_s7.	ready
+take_up_s6	adopt a practice as one's own	adopt_s1 practice_s1 own_s2	Replaces take_up_s6 with a description using adopt_s1, practice_s1, own_s2.	ready
+teem_s1	be full of activity or moving things	full_s5 activity_s1 move_s8 thing_s8	Replaces teem_s1 with a description using full_s5, activity_s1, move_s8.	ready
+tenacious_s2	refusing to change one's position despite pressure	refuse_s3 change_s11 position_s3 pressure_s2	Refusal persists under pressure.	ready
+violate_s4	treat a religious place or language with disrespect	treat_s3 religious_s2 place_s1 language_s1 disrespect_s1	Keeps the sacred context and the treatment.	ready
+vitreous_s3	of ceramics having a shiny nonporous surface made by fusing a glassy solution to it	ceramics_s1 shiny_s1 nonporous_s1 surface_s1 make_s4 fuse_s3 glassy_s1 solution_s1	Replaces vitreous_s3 with a description using ceramics_s1, shiny_s1, nonporous_s1.	ready
+wholeheartedly_s1	with full commitment and no hesitation	full_s7 commitment_s4 hesitation_s1	Replaces reservation_s3 with a description using full_s7, commitment_s4, hesitation_s1.	ready
+beat_out_s2	produce a rhythm by repeated blows	produce_s4 rhythm_s1 repeated_s1 blow_s1	Replaces beat_out_s2 with a description using produce_s4, rhythm_s1, repeated_s1.	ready
+blighted_s1	affected by something that harms growth or prosperity	affect_s2 harm_s4 growth_s3 prosperity_s2	Replaces blight_s1 with a description using affect_s2, harm_s4, growth_s3.	ready
+boundless_s1	seeming to have no limit in amount, number, degree or extent	seem_s1 have_s2 limit_s1 amount_s3 number_s1 degree_s1 extent_s1	Replaces boundless_s1 with a description using seem_s1, have_s2, limit_s1.	ready
+bring_in_s1	introduce a new person or object into a familiar environment	introduce_s3 new_s1 person_s1 object_s1 familiar_s4 environment_s1	Replaces bring_in_s1 with a description using introduce_s3, new_s1, person_s1.	ready
+chunk_s4	group in a certain order or place side by side	group_s4 certain_s1 order_s4 place_s17 side_by_side_s1	Replaces chunk_s4 with a description using group_s4, certain_s1, order_s4.	ready
+clamatorial_s1			Clamatores is the sole class identifier. Bare resemblance to noisy birds cannot identify membership.	held
+cut_s30	remove unwanted sections and assemble the remaining components	remove_s2 unwanted_s1 section_s4 assemble_s1 remain_s1 component_s1	Replaces cut_s30 with a description using remove_s2, unwanted_s1, section_s4.	review
+duplicate_s4	match something in its features	match_s10 feature_s1	Replaces duplicate_s4 with a description using match_s10, feature_s1.	ready
+even_up_s2	put the edges of a stack of paper in line for printing	put_s2 edge_s1 stack_s1 paper_s1 line_s2 printing_s3	Replaces even_up_s2 with a description using put_s2, edge_s1, stack_s1.	ready
+fall_apart_s3	break into several small pieces	break_s18 several_s1 small_s3 piece_s1	Replaces fall_apart_s3 with a description using break_s18, several_s1, small_s3.	ready
+gum-like_s1	like the elastic substance chewed for its flavor	elastic_s3 substance_s1 chew_s3 flavor_s1	Replaces chewing_gum_s1 with a description using elastic_s3, substance_s1, chew_s3.	review
+halting_s2	repeatedly interrupted by emotional strain	repeatedly_s1 interrupt_s2 emotional_s3 strain_s4	Replaces halting_s2 with a description using repeatedly_s1, interrupt_s2, emotional_s3.	ready
+haunt_s3	pursue someone repeatedly like a ghost	pursue_s1 repeatedly_s1 ghost_s1	Replaces haunt_s3 with a description using pursue_s1, repeatedly_s1, ghost_s1.	ready
+iconic_s1	relating to or characteristic of a religious image	relate_s2 characteristic_s5 religious_s2 image_s3	Replaces icon_s3 with a description using relate_s2, characteristic_s5, religious_s2. Returns through image_s3.	review
+ignobly_s1	in a mean and contemptible manner	mean_s10 contemptible_s1 manner_s1	Replaces currish_s1 with a description using mean_s10, contemptible_s1, manner_s1.	ready
+lobeliaceous_s1	belonging to the plant family containing the genus Lobelia	belong_to_s1 plant_s2 family_s6 contain_s1 genus_s2 lobelia_s1	Replaces family_lobeliaceae_s1 with a description using belong_to_s1, plant_s2, family_s6. Returns through lobelia_s1.	review
+look_back_s2	remember a period of time or sequence of events	remember_s1 period_s1 time_s5 sequence_s2 event_s1	Replaces look_back_s2 with a description using remember_s1, period_s1, time_s5.	ready
+march_out_s1	walk in formation from a confined space into open ground	walk_s8 formation_s1 confine_s1 space_s1 open_s34 ground_s1	Replaces march_out_s1 with a description using walk_s8, formation_s1, confine_s1.	ready
+martyr_s4	inflict suffering on someone as if for their beliefs	inflict_s1 suffering_s1 belief_s1	Replaces martyr_s4 with a description using inflict_s1, suffering_s1, belief_s1.	ready
+parch_s1	cause to become dry and wither from heat	cause_s6 become_s1 dry_s4 wither_s1 heat_s2	Replaces parch_s1 with a description using cause_s6, become_s1, dry_s4.	ready
+pay_off_s3	repay the full amount of a loan or note	repay_s1 full_s6 amount_s1 loan_s1 note_s9	Replaces pay_off_s3 with a description using repay_s1, full_s6, amount_s1.	ready
+pluck_at_s1	pull briefly at something with the fingers	pull_s11 briefly_s1 finger_s1	Replaces pluck_at_s1 with a description using pull_s11, briefly_s1, finger_s1.	ready
+promote_s5	replace a piece in chess or checkers with a more valuable kind on reaching the last row	replace_s1 piece_s1 chess_s2 checkers_s1 valuable_s2 kind_s1 reach_s5 last_s12 row_s1	Replaces pawn_s3 with a description using replace_s1, piece_s1, chess_s2.	review
+reborn_s1	experiencing a new spiritual life through conversion	experience_s6 new_s1 spiritual_s3 life_s2 conversion_s1	Replaces reborn_s1 with a description using experience_s6, new_s1, spiritual_s3.	ready
+ritualistic_s1	characterized by strict attention to religious ceremonies	characterize_s1 strict_s1 attention_s1 religious_s2 ceremony_s3	Replaces ritualism_s2 with a description using characterize_s1, strict_s1, attention_s1.	review
+scatter_s6	sow by throwing seed over an area	sow_s2 throw_s6 seed_s2 area_s1	Replaces scatter_s6 with a description using sow_s2, throw_s6, seed_s2.	ready
+shoo_s1	drive someone away with a short hissing cry	drive_s16 away_s4 short_s6 hiss_s1 cry_s2	Replaces shoo_s1 with a description using drive_s16, away_s4, short_s6.	review
+short_s12	of a speech sound or syllable whose duration is less than usual	speech_s2 sound_s6 syllable_s1 duration_s3 less_s1 usual_s1	Replaces short_s12 with a description using speech_s2, sound_s6, syllable_s1.	ready
+single_s8	characteristic of or intended for one person or thing alone	characteristic_s5 intend_s1 person_s1 thing_s8 alone_s5	Replaces mean_s8, single_s4 with a description using characteristic_s5, intend_s1, person_s1.	ready
+slashing_s1	like forceful sweeping blows with a blade	forceful_s2 sweep_s7 blow_s1 blade_s9	Replaces slashing_s1 with a description using forceful_s2, sweep_s7, blow_s1.	review
+slick_s7	made slippery by a coating such as ice or grease	make_s4 slippery_s1 coating_s1 ice_s1 grease_s1	Replaces slick_s7 with a description using make_s4, slippery_s1, coating_s1.	ready
+stir_up_s1	try to cause strong feelings in the public	try_s2 cause_s6 strong_s1 feeling_s1 public_s1	Replaces stir_up_s1 with a description using try_s2, cause_s6, strong_s1.	ready
+strain_s15	separate coarse particles by passing a mixture through a sieve	separate_s7 coarse_s1 particle_s1 pass_s17 mixture_s1 sieve_s1	Replaces strain_s15 with a description using separate_s7, coarse_s1, particle_s1.	ready
+swage_s2	shape metal by pressure against a shaped tool	shape_s11 metal_s2 pressure_s1 tool_s1	Replaces swage_s1 with a description using shape_s11, metal_s2, pressure_s1.	ready
+take_out_s13	select a passage from a literary work to cite or copy	select_s1 passage_s2 literary_s1 work_s2 cite_s5 copy_s5	Replaces take_out_s13 with a description using select_s1, passage_s2, literary_s1.	ready
+unnamed_s1	from a source whose name is not known or given	source_s1 name_s1 not_s1 know_s2 give_s5	Replaces unnamed_s1 with a description using source_s1, name_s1, not_s1.	ready
+unsound_s5	in bad physical health or condition	bad_s2 physical_s1 health_s1 condition_s1	Replaces unsound_s5 with a description using bad_s2, physical_s1, health_s1.	ready
+wedged_s1	pressed tightly together	press_s10 tightly_s2 together_s2	Replaces wedged_s1 with a description using press_s10, tightly_s2, together_s2.	ready
+aerate_s2	introduce air into sewage to favor growth of organisms that decompose organic matter	introduce_s3 air_s1 sewage_s1 favor_s9 growth_s1 organism_s1 decompose_s1 organic_s2 matter_s3	Replaces aerate_s2 with a description using introduce_s3, air_s1, sewage_s1.	ready
+arabian_s4	of the breed of horses from Arabia	breed_s1 horse_s1 arabia_s1	The relation is to the breed.	ready
+bite_off_s1	separate with a quick closing of the teeth	separate_s4 quick_s2 close_s4 tooth_s1	Replaces bite_off_s1 with a description using separate_s4, quick_s2, close_s4.	ready
+bound_off_s1	jump from one point to another in succession	jump_s7 point_s2 succession_s1	Replaces bound_off_s1 with a description using jump_s7, point_s2, succession_s1.	ready
+bring_out_s2	cause someone or something to change from a specific state	cause_s6 change_s13 specific_s3 state_s2	Replaces bring_out_s2 with a description using cause_s6, change_s13, specific_s3.	ready
+bring_outside_s1	move an organ outside the body for surgery	move_s8 organ_s1 body_s1 surgery_s4	Replaces bring_outside_s1 with a description using move_s8, organ_s1, body_s1.	ready
+cackle_s4	talk in short repeated sounds like a hen	talk_s7 short_s6 repeated_s1 sound_s1 hen_s1	Replaces cackle_s4 with a description using talk_s7, short_s6, repeated_s1.	ready
+carven_s1	formed by cutting away material, in literary or archaic use	form_s20 cut_s21 away_s4 material_s1 literary_s1 archaic_s1 use_s1	Replaces carven_s1 with a description using form_s20, cut_s21, away_s4.	ready
+clean_s17	without impurity according to religious rules	impurity_s1 according_s1 religious_s2 rule_s1	Replaces clean_s17 with a description using impurity_s1, according_s1, religious_s2.	review
+disconnected_s1	of music with short clearly separated sounds	music_s1 short_s6 clearly_s4 separate_s4 sound_s1	Replaces disconnected_s1 with a description using music_s1, short_s6, clearly_s4.	ready
+double_stitch_s2	make with two rows of stitches	make_s5 two_s3 row_s1 stitch_s1	Replaces double_stitch_s2 with a description using make_s5, two_s3, row_s1.	review
+escape_s12	be impossible for someone to understand	impossible_s2 understand_s1	Replaces escape_s12 with a description using impossible_s2, understand_s1.	ready
+fitting_s6	exactly right for a purpose or occasion	exactly_s1 right_s18 purpose_s1 occasion_s1	Replaces fitting_s6 with a description using exactly_s1, right_s18, purpose_s1.	ready
+go_by_s3	be known by a certain name	know_s2 certain_s1 name_s1	Replaces go_by_s3 with a description using know_s2, certain_s1, name_s1.	ready
+goad_s6	provoke someone to act by repeated criticism or pressure	provoke_s4 act_s6 repeated_s1 criticism_s1 pressure_s2	Replaces goad_s6 with a description using provoke_s4, act_s6, repeated_s1.	ready
+goffer_s4	make wavy by pressing with a hot iron	make_s4 wavy_s2 press_s10 hot_s1 iron_s4	Replaces goffer_s4 with a description using make_s4, wavy_s2, press_s10.	ready
+hack_s9	cut with repeated rough blows of a tool	cut_s21 repeated_s1 rough_s3 blow_s1 tool_s1	Replaces hack_s9 with a description using cut_s21, repeated_s1, rough_s3.	ready
+hieroglyphic_s3	resembling the picture writing of ancient egypt	resemble_s1 picture_s1 writing_s4 ancient_s3 egypt_s1	Replaces hieroglyphic_s3 with a description using resemble_s1, picture_s1, writing_s4.	ready
+leak_s7	become known through unauthorized disclosure	become_s1 know_s2 unauthorized_s1 disclosure_s1	Replaces leak_s7 with a description using become_s1, know_s2, unauthorized_s1.	ready
+make_a_point_s1	deliberately make sure something is done	deliberately_s1 make_s5 sure_s1 do_s5	Replaces make_a_point_s1 with a description using deliberately_s1, make_s5, sure_s1.	ready
+make_up_s4	do work later that one missed through absence	do_s5 work_s1 later_s3 miss_s6 absence_s2	Replaces make_up_s4 with a description using do_s5, work_s1, later_s3.	ready
+mandaean_s3	of the religious group in Iraq and Iran that honors John the Baptist or their language or culture	religious_s2 group_s1 iraq_s1 iran_s1 honor_s6 john_the_baptist_s1 language_s1 culture_s3	Replaces mandaean_s3 with a description using religious_s2, group_s1, iraq_s1.	review
+naive_s2	of art in a simple style made without formal training	art_s1 simple_s4 style_s1 make_s5 formal_s3 training_s1	Replaces naive_s2 with a description using art_s1, simple_s4, style_s1.	ready
+peel_off_s5	separate in small thin pieces like scales	separate_s6 small_s3 thin_s5 piece_s1 scale_s10	Replaces peel_off_s5 with a description using separate_s6, small_s3, thin_s5.	ready
+plunder_s3	steal property from a town after capturing it	steal_s3 property_s1 town_s1 capture_s1	Replaces plunder_s3 with a description using steal_s3, property_s1, town_s1.	ready
+prove_s9	establish the legal validity of a will in court	establish_s3 legal_s3 validity_s1 will_s3 court_s1	Replaces probate_s2 with a description using establish_s3, legal_s3, validity_s1.	ready
+puddle_s5			The gloss does not resolve iron refining, clay sealing and soil working.	held
+purr_s3	indicate pleasure by a low continuous vibrating sound like a cat	indicate_s1 pleasure_s1 low_s6 continuous_s1 vibrate_s1 sound_s1 cat_s1	Replaces purr_s3 with a description using indicate_s1, pleasure_s1, low_s6.	ready
+pythagorean_s1	of the Greek philosopher associated with the theorem on triangles with a right angle or his geometry	greek_s3 philosopher_s1 associate_s6 theorem_s1 triangle_s1 right_angle_s1 geometry_s1	The theorem identifies the person and field.	ready
+quip_s3	say something brief and amusing	say_s2 brief_s4 amusing_s1	Replaces quip_s3 with a description using say_s2, brief_s4, amusing_s1.	ready
+re-equip_s1	provide a factory with new machinery or tools	provide_s1 factory_s1 new_s1 machinery_s1 tool_s1	Replaces re-equip_s1 with a description using provide_s1, factory_s1, new_s1.	ready
+rearing_s3	standing on the left hind leg with front legs raised and head usually in profile	stand_s13 left_s6 hind_s3 leg_s2 front_s1 raise_s6 head_s1 usually_s1 profile_s1	Replaces rearing_s3 with a description using stand_s13, left_s6, hind_s3.	ready
+remain_down_s1	stay down until the referee counts to ten	stay_s7 down_s21 referee_s1 count_s1 ten_s1	Replaces remain_down_s1 with a description using stay_s7, down_s21, referee_s1.	ready
+romansh_s2			The relevant canton has no clear local label. Language family and Swiss location alone risk confusion with other Romance varieties.	held
+rousing_s3	causing greater activity or effort	cause_s6 great_s2 activity_s2 effort_s2	Replaces rousing_s3 with a description using cause_s6, great_s2, activity_s2.	ready
+run_off_s5	flow away as waste	flow_s8 away_s4 waste_s1	Replaces run_off_s5 with a description using flow_s8, away_s4, waste_s1.	ready
+run_over_s1	injure or kill by driving a vehicle over someone	injure_s1 kill_s3 drive_s13 vehicle_s1	Replaces run_over_s1 with a description using injure_s1, kill_s3, drive_s13.	ready
+samoyedic-speaking_s1	able to communicate in a language of the uralic branch including nenets	able_s1 communicate_s1 language_s1 uralic_s1 branch_s1 include_s1 nenets_s1	Replaces samoyedic_s1 with a description using able_s1, communicate_s1, language_s1. Returns through nenets_s1.	review
+sellotape_s2	attach with transparent adhesive tape	attach_s2 transparent_s1 adhesive_s1 tape_s1	Check whether the named product must be preserved.	review
+serial_s4	using an ordered sequence of musical elements as a basis for composition	use_s8 ordered_s1 sequence_s1 musical_s4 element_s1 basis_s2 composition_s4	Replaces serial_s4 with a description using use_s8, ordered_s1, sequence_s1.	ready
+single_stitch_s2	make with one row of stitches	make_s5 row_s1 stitch_s1	Replaces single_stitch_s2 with a description using make_s5, row_s1, stitch_s1.	review
+snarl_s5	make a low angry noise like a dog or move with that noise	make_s5 low_s6 angry_s1 noise_s1 dog_s1 move_s6	Replaces snarl_s5 with a description using make_s5, low_s6, angry_s1.	ready
+sotho_s3	relating to the group of Bantu languages including Sesotho and Tswana	relate_s2 group_s1 bantu_s3 language_s1 include_s1 sesotho_s1 tswana_s2	Replaces sotho_s3 with a description using relate_s2, group_s1, bantu_s3. Returns through sesotho_s1, tswana_s2.	review
+spike_s15	produce one or more spikes	produce_s2 spike_s3	Replaces spike_s15 with a description using produce_s2, spike_s3.	ready
+storm_s7	move with great force, of wind	move_s8 great_s2 force_s3 wind_s1	Replaces blow_s9 with a description using move_s8, great_s2, force_s3.	ready
+surfeit_s4	supply or feed more than someone can comfortably receive	supply_s4 feed_s3 comfortably_s2 receive_s1	Replaces surfeit_s4 with a description using supply_s4, feed_s3, comfortably_s2.	ready
+tolerant_s2	forgiving others despite provocation	forgive_s1 other_s1 provocation_s2	Replaces tolerant_s2 with a description using forgive_s1, other_s1, provocation_s2.	ready
+trample_s3	injure by repeatedly stepping on something or as if by doing so	injure_s1 repeatedly_s1 step_s12 do_s5	Replaces trample_s3 with a description using injure_s1, repeatedly_s1, step_s12.	ready
+twist_s20	dance by turning the hips and feet from side to side	dance_s6 turn_s16 hip_s1 foot_s1 side_s1	Replaces twist_s11 with a description using dance_s6, turn_s16, hip_s1.	ready
+unresolved_s3	of music ending in dissonance instead of harmony	music_s1 end_s15 dissonance_s2 instead_s1 harmony_s2	Replaces unresolved_s3 with a description using music_s1, end_s15, dissonance_s2.	ready
+untoughened_s1	not made stronger by physical treatment or use	not_s1 make_s4 strong_s1 physical_s1 treatment_s1 use_s1	Replaces untoughened_s1 with a description using not_s1, make_s4, strong_s1.	review
+walk_around_s2	travel on foot in a path around something	travel_s4 foot_s1 path_s4	Replaces walk_around_s2 with a description using travel_s4, foot_s1, path_s4.	ready
+wheel_s9	move someone or something on wheels	move_s7 wheel_s1	Replaces wheel_s9 with a description using move_s7, wheel_s1.	ready
+whine_s2	move with a high continuous sound like a complaint	move_s6 high_s8 continuous_s1 sound_s1 complaint_s3	Replaces whine_s2 with a description using move_s6, high_s8, continuous_s1.	ready
+wipe_out_s6	make the effect of something disappear	make_s5 effect_s1 disappear_s1	Replaces wipe_out_s6 with a description using make_s5, effect_s1, disappear_s1.	ready
+aah_s1	express admiration and pleasure with a prolonged vowel sound	express_s5 admiration_s1 pleasure_s1 prolong_s1 vowel_s1 sound_s6	Replaces aah_s1 with a description using express_s5, admiration_s1, pleasure_s1.	review
+agglutinate_s1	join morphemes in sequence without losing their separate forms	join_s4 morpheme_s1 sequence_s1 lose_s1 separate_s16 form_s1	Replaces agglutinate_s1 with a description using join_s4, morpheme_s1, sequence_s1.	ready
+barricade_s4	prevent access by putting up a barrier	prevent_s1 access_s6 put_s2 up_s10 barrier_s1	Replaces barricade_s4 with a description using prevent_s1, access_s6, put_s2.	ready
+batch_s4	assemble or process several things as one group	assemble_s1 process_s7 several_s1 thing_s8 group_s1	Replaces batch_s4 with a description using assemble_s1, process_s7, several_s1.	ready
+break_s65			The reflexive gloss leaves fracture, voice change and waves indistinguishable.	held
+burn_off_s2	clear vegetation from land by burning it	clear_s7 vegetation_s1 land_s4 burn_s6	Replaces burn_off_s2 with a description using clear_s7, vegetation_s1, land_s4.	ready
+camouflage_s5	conceal something by making it resemble its natural surroundings	conceal_s1 make_s5 resemble_s1 natural_s4 surroundings_s2	Replaces camouflage_s5 with a description using conceal_s1, make_s5, resemble_s1.	ready
+carmelite_s2	of the friars of the religious order founded on Mount Carmel	friar_s1 religious_s2 order_s11 found_s2 mount_carmel_s1	Distinguishes the order by its origin.	ready
+checkrow_s1	plant in rows in two directions at right angles	plant_s5 row_s1 two_s3 direction_s1 right_angle_s1	Replaces checkrow_s1 with a description using plant_s5, row_s1, two_s3.	ready
+claw_s5	move by seizing or digging as with claws	move_s6 seize_s1 dig_s6 claw_s1	Replaces claw_s5 with a description using move_s6, seize_s1, dig_s6.	ready
+co-author_s1	write a book or paper together with another person	write_s1 book_s1 paper_s2 together_s6 person_s1	Replaces co-author_s1 with a description using write_s1, book_s1, paper_s2.	ready
+cornish_s3	relating to the county at the southwestern tip of England, its people or their Celtic language	relate_s2 county_s1 southwestern_s2 tip_s1 england_s1 people_s1 celtic_s2 language_s1	Location distinguishes the county and preserves derivative senses.	ready
+deconstruct_s1	interpret a text or artwork by examining contradictions in its apparent meaning	interpret_s1 text_s4 artwork_s1 examine_s1 contradiction_s1 apparent_s2 meaning_s1	Replaces deconstruct_s1 with a description using interpret_s1, text_s4, artwork_s1.	ready
+divine_s4	search for something hidden by observing the movement of a rod or similar signs	search_s6 hidden_s1 observe_s1 movement_s1 rod_s1 similar_s1 sign_s1	Replaces divine_s4 with a description using search_s6, hidden_s1, observe_s1.	ready
+dropforge_s1	forge metal with a heavy hammer dropped on it	forge_s3 metal_s2 heavy_s3 hammer_s2 drop_s10	Replaces dropforge_s1 with a description using forge_s3, metal_s2, heavy_s3.	ready
+foreclose_s2	take away a mortgagor's right to redeem a mortgage	take_away_s2 mortgagor_s1 right_s1 redeem_s5 mortgage_s1	Replaces foreclose_s2 with a description using take_away_s2, mortgagor_s1, right_s1.	ready
+gallop_s2	ride a horse at its fastest natural pace	ride_s3 horse_s1 fastest_s1 natural_s4 pace_s2	Replaces gallop_s2 with a description using ride_s3, horse_s1, fastest_s1.	ready
+gargle_s3	utter with sounds like liquid bubbling in the throat	utter_s2 sound_s1 liquid_s1 bubble_s6 throat_s1	Replaces gargle_s3 with a description using utter_s2, sound_s1, liquid_s1.	ready
+joust_s2	fight someone on horseback in a tournament	fight_s6 horseback_s1 tournament_s1	Replaces joust_s2 with a description using fight_s6, horseback_s1, tournament_s1.	ready
+knock_out_s5	empty a container by striking it against something	empty_s2 container_s1 strike_s7	Replaces knock_out_s5 with a description using empty_s2, container_s1, strike_s7.	ready
+low-cut_s2	having a back that shows much of the wearer's back	back_s7 show_s8 much_s3 wearer_s1 back_s1	Replaces low-cut_s2 with a description using back_s7, show_s8, much_s3.	ready
+nilotic_s3	of the group of African languages including Luo and Masai	group_s1 african_s2 language_s1 include_s1 luo_s1 masai_s1	Replaces nilotic_s3 with a description using group_s1, african_s2, language_s1.	review
+notch_s6	cut a surface to record something	cut_s24 surface_s2 record_s9	Replaces notch_s6 with a description using cut_s24, surface_s2, record_s9.	ready
+ooh_s1	express admiration and pleasure with a prolonged vowel sound	express_s5 admiration_s1 pleasure_s1 prolong_s1 vowel_s1 sound_s6	Replaces ooh_s1 with a description using express_s5, admiration_s1, pleasure_s1.	review
+peel_off_s1	remove an outer layer by pulling it away	remove_s2 outer_s1 layer_s2 pull_s8 away_s4	Replaces peel_off_s1 with a description using remove_s2, outer_s1, layer_s2.	ready
+pink_s6	cut fabric in a zigzag pattern with toothed shears in sewing	cut_s42 fabric_s1 zigzag_s3 pattern_s1 toothed_s3 shears_s1 sew_s2	Replaces pink_s6 with a description using cut_s42, fabric_s1, zigzag_s3.	ready
+pipe-clay_s1	whiten or clean with fine white clay	whiten_s1 clean_s2 fine_s5 white_s14 clay_s1	Replaces pipe-clay_s1 with a description using whiten_s1, clean_s2, fine_s5.	review
+prime_s7	fill with liquid to enable operation	fill_s3 liquid_s1 enable_s1 operation_s8	Replaces prime_s7 with a description using fill_s3, liquid_s1, enable_s1.	ready
+put_out_s2	make a considerable effort	make_s18 considerable_s1 effort_s2	Replaces put_out_s2 with a description using make_s18, considerable_s1, effort_s2.	ready
+quack_s3	utter sounds like those of a duck	utter_s2 sound_s1 duck_s1	Replaces quack_s3 with a description using utter_s2, sound_s1, duck_s1.	ready
+recline_s2	cause someone or something to lean backward	cause_s6 lean_s2 backward_s5	Replaces recline_s2 with a description using cause_s6, lean_s2, backward_s5.	ready
+rerun_s3	present a performance again	present_s4 performance_s1 again_s1	Replaces rerun_s3 with a description using present_s4, performance_s1, again_s1.	ready
+retouch_s1	make small changes to improve the appearance of hair	make_s5 small_s3 change_s3 improve_s1 appearance_s1 hair_s1	Replaces retouch_s1 with a description using make_s5, small_s3, change_s3.	ready
+saddled_s1	carrying a saddle or riding an animal that carries one	carry_s2 saddle_s1 ride_s4 animal_s1	Replaces saddled_s1 with a description using carry_s2, saddle_s1, ride_s4.	ready
+scurrilously_s1	in a manner using vulgar insults	manner_s1 use_s8 vulgar_s1 insult_s1	Replaces scurrilously_s1 with a description using manner_s1, use_s8, vulgar_s1.	ready
+shell_stitch_s2	make by placing several stitches into one place in a fan pattern	make_s5 place_s17 several_s1 stitch_s1 place_s1 fan_s1 pattern_s1	Replaces shell_stitch_s2 with a description using make_s5, place_s17, several_s1.	review
+shush_s1	silence someone with a prolonged hissing sound	silence_s5 prolong_s1 hiss_s1 sound_s1	Replaces shush_s1 with a description using silence_s5, prolong_s1, hiss_s1.	review
+smut_s8	become infected with a fungus that produces black spores in grain	become_s1 infect_s2 fungus_s1 produce_s4 black_s9 spore_s1 grain_s7	Replaces smut_s8 with a description using become_s1, infect_s2, fungus_s1.	ready
+soft-solder_s1	repair with an alloy that melts at a low temperature	repair_s4 alloy_s1 melt_s2 low_s6 temperature_s1	Replaces soft-solder_s1 with a description using repair_s4, alloy_s1, melt_s2.	ready
+squeeze_for_s1	use pressure on someone to obtain money or information	use_s8 pressure_s2 obtain_s1 money_s1 information_s1	Replaces squeeze_for_s1 with a description using use_s8, pressure_s2, obtain_s1.	ready
+string_s15	tie or fasten things together with a string	tie_s10 fasten_s1 thing_s8 together_s2 string_s1	Replaces string_s15 with a description using tie_s10, fasten_s1, thing_s8.	ready
+swipe_s2	strike with a wide sweeping movement	strike_s7 wide_s1 sweep_s7 movement_s1	Replaces swipe_s2 with a description using strike_s7, wide_s1, sweep_s7.	ready
+take_back_s3	resume a relationship with someone after an interruption	resume_s3 relationship_s2 interruption_s3	Replaces take_back_s3 with a description using resume_s3, relationship_s2, interruption_s3.	ready
+tongue_s9	articulate notes on a wind instrument by moving the tongue	articulate_s3 note_s3 wind_instrument_s1 move_s7 tongue_s1	Replaces tongue_s9 with a description using articulate_s3, note_s3, wind_instrument_s1.	ready
+trot_s7	cause an animal to move with diagonal pairs of legs moving together	cause_s6 animal_s1 move_s8 diagonal_s7 pair_s1 leg_s2 together_s5	Replaces trot_s7 with a description using cause_s6, animal_s1, move_s8.	ready
+tsk_s1	utter a short click with the tongue, as in disapproval	utter_s2 short_s6 click_s2 tongue_s1 disapproval_s2	Replaces tsk_s1 with a description using utter_s2, short_s6, click_s2.	ready
+tut-tut_s1	utter a short click with the tongue, as in disapproval	utter_s2 short_s6 click_s2 tongue_s1 disapproval_s2	Replaces tut-tut_s1 with a description using utter_s2, short_s6, click_s2.	ready
+tut_s1	utter a short click with the tongue, as in disapproval	utter_s2 short_s6 click_s2 tongue_s1 disapproval_s2	Replaces tut_s1 with a description using utter_s2, short_s6, click_s2.	ready
+unscrew_s1	loosen by turning against the direction of tightening a screw	loosen_s1 turn_s16 direction_s1 tighten_s1 screw_s2	Replaces unscrew_s1 with a description using loosen_s1, turn_s16, direction_s1.	ready
+weatherstrip_s2	put strips along the edges of a door or window to prevent air and rain from entering	put_s2 strip_s1 edge_s1 door_s1 window_s1 prevent_s1 air_s1 rain_s1 enter_s1	Replaces weatherstrip_s2 with a description using put_s2, strip_s1, edge_s1.	ready
+act_s1	a written official statement of what an assembly or group has agreed to	written_s1 official_s3 statement_s1 assembly_s4 group_s1 agree_s2	Check the distinction between legal enactments and minutes.	review
+part_s1	something regarded as belonging within a larger whole	regard_s8 belong_to_s1 large_s2 whole_s1	Replaces include_s1 with a description using regard_s8, belong_to_s1, large_s2. Returns through belong_to_s1.	review
+state_s2	how something is in its most important attributes	important_s1 attribute_s2	Focuses on the prevailing properties.	ready
+wood_s1	the hard fibrous material inside a tree's branches and stem	hard_s3 fibrous_s1 material_s1 inside_s1 tree_s1 branch_s3 stem_s2	Locates the substance by texture and position.	ready
+area_s1	a region without precise limits, often distinguished by its people or use	region_s3 precise_s1 limit_s1 often_s1 distinguish_s3 people_s1 use_s1	Replaces geographical_region_s1, boundary_s1 with a description using region_s3, precise_s1, limit_s1.	ready
+africa_s1	the second largest continent, south of Europe and west of Asia	second_s13 large_s2 continent_s1 south_s7 europe_s1 west_s1 asia_s1	Replaces south_atlantic_s1, indian_ocean_s1 with a description using second_s13, large_s2, continent_s1.	ready
+thing_s8	an entity without a particular name given for it	entity_s1 particular_s4 name_s1 give_s5	Replaces name_s8, specifically_s1 with a description using entity_s1, particular_s4, name_s1. Returns through name_s1, give_s5.	review
+word_s1	a separate unit recognized in a language by those who grew up speaking it	separate_s16 unit_s4 recognize_s4 language_s1 grow_up_s1 speak_s1	Replaces language_s1, native_speaker_s1 with a description using separate_s16, unit_s4, recognize_s4. Returns through language_s1, grow_up_s1.	review
+power_s1	the ability to direct what someone or something does	ability_s2 direct_s11 do_s5	Control concerns the course of action.	ready
+number_s1	the result of counting units or individuals	result_s3 count_s4 unit_s1 individual_s1	Replaces property_s2, possess_s1 with a description using result_s3, count_s4, unit_s1. Returns through result_s3, count_s4.	review
+feeling_s1	one's subjective experience of a mental state	subjective_s1 experience_s2 mental_s1 state_s2	The affective restriction is broader than intended.	review
+fungus_s1	an organism such as a yeast or mushroom that absorbs nutrients from organic matter	organism_s1 yeast_s1 mushroom_s1 absorb_s4 nutrient_s1 organic_s2 matter_s3	Replaces kingdom_fungi_s1, chlorophyll_s1 with a description using organism_s1, yeast_s1, mushroom_s1.	review
+information_s1	what someone receives and understands from another	receive_s1 understand_s1	Both receipt and comprehension are necessary.	ready
+head_s1	the part at the upper or front end of an animal's body containing the face and main organs of perception	part_s1 upper_s4 front_s13 end_s1 animal_s1 body_s1 contain_s2 face_s1 main_s3 organ_s1 perception_s3	The location of the brain remains implicit.	review
+species_s1	a taxonomic group whose members can produce offspring with one another	taxonomic_s1 group_s1 member_s2 produce_s2 offspring_s1	Replaces interbreed_s1 with a description using taxonomic_s1, group_s1, member_s2.	ready
+force_s1	an effect or influence of great intensity	effect_s1 influence_s1 great_s2 intensity_s1	Replaces powerful_s1 with a description using effect_s1, influence_s1, great_s2.	ready
+action_s1	something someone does, usually other than speaking	do_s4 usually_s1 speak_s1	The action and speech distinction is customary.	review
+object_s1	a visible entity that can be touched and can cast a shadow	visible_s1 entity_s1 touch_s13 cast_s10 shadow_s2	Replaces tangible_s1 with a description using visible_s1, entity_s1, touch_s13.	ready
+money_s1	what people generally accept in exchange for products and services	people_s1 generally_s1 accept_s2 exchange_s4 product_s2 service_s1	Legal tender may require an additional condition.	review
+drug_s1	a substance used as medicine or to induce sleep or stupor	substance_s7 use_s8 medicine_s2 induce_s1 sleep_s1 stupor_s2	Replaces narcotic_s1 with a description using substance_s7, use_s8, medicine_s2.	ready
+fern_s1	a seedless vascular plant with roots from a rhizome and leaves that uncurl upward, reproducing by spores	seedless_s1 vascular_s1 plant_s2 root_s1 rhizome_s1 leaf_s1 uncurl_s1 upward_s3 reproduce_s1 spore_s1	Replaces vascular_plant_s1, frond_s1 with a description using seedless_s1, vascular_s1, plant_s2.	ready
+india_s1	the largest republic in southern Asia, independent from the United Kingdom since the same year as Pakistan	large_s2 republic_s2 southern_s3 asia_s1 independent_s3 united_kingdom_s1 same_s3 year_s1 pakistan_s1	Replaces subcontinent_s1 with a description using large_s2, republic_s2, southern_s3.	ready
+grass_s1	plants with narrow leaves grown to cover the ground or for animals to eat	plant_s2 narrow_s6 leaf_s1 grow_s7 cover_s12 ground_s1 animal_s1 eat_s1	Replaces green_s10, lawn_s1 with a description using plant_s2, narrow_s6, leaf_s1.	review
+state_s1	the territory of one of the administrative districts of a nation	territory_s3 administrative_s1 district_s1 nation_s1	Replaces constituent_s2 with a description using territory_s3, administrative_s1, district_s1.	ready
+system_s1	a set of interacting artifacts designed to work as one entity	set_s1 interact_s1 artifact_s1 design_s9 work_s11 entity_s1	Replaces instrumentality_s3 with a description using set_s1, interact_s1, artifact_s1.	ready
+building_s1	a structure with walls and a covering at the top, built to stand permanently in one place	structure_s1 wall_s1 covering_s2 top_s1 build_s3 stand_s13 permanently_s1 place_s1	The permanent enclosure distinguishes it from a temporary shelter.	ready
+degree_s1	a position in a series of increasing intensity, amount or quality	position_s5 series_s1 increase_s6 intensity_s1 amount_s2 quality_s1	Replaces scale_s1, amount_s2 with a description using position_s5, series_s1, increase_s6. Returns through position_s5, increase_s6, amount_s2.	review
+hair_s1	a dense growth of threadlike structures covering the body or head and reducing heat loss	dense_s2 growth_s7 threadlike_s1 structure_s4 cover_s12 body_s1 head_s1 reduce_s1 heat_s2 loss_s1	Replaces part_s10 with a description using dense_s2, growth_s7, threadlike_s1.	ready
+value_s1	a numerical quantity obtained by measurement or calculation or assigned to something	numerical_s1 quantity_s1 obtain_s1 measurement_s1 calculation_s2 assign_s1	Includes measured and assigned values.	ready
+series_s1	similar things arranged or happening one after another	similar_s1 thing_s8 arrange_s1 happen_s1	Replaces place_s19, order_s4 with a description using similar_s1, thing_s8, arrange_s1.	ready
+government_s3	the way a community organizes political authority	way_s1 community_s1 organize_s1 political_s1 authority_s1	Replaces government_s1, system_s4 with a description using way_s1, community_s1, organize_s1.	ready
+south_america_s1	the continent containing Brazil, Argentina and Peru	continent_s1 contain_s1 brazil_s1 argentina_s1 peru_s1	Replaces western_hemisphere_s1, north_america_s1 with a description using continent_s1, contain_s1, brazil_s1. Returns through brazil_s1, argentina_s1, peru_s1.	review
+purpose_s1	the outcome for which someone undertakes an action	outcome_s2 undertake_s1 action_s1	The result motivates the act.	ready
+order_s1	a command from someone in authority that must be obeyed	command_s1 authority_s1 obey_s1	Replaces plural_s1, superior_s1 with a description using command_s1, authority_s1, obey_s1.	ready
+behavior_s1	the way someone performs actions	way_s1 perform_s1 action_s1	Replaces manner_s1, act_s7 with a description using way_s1, perform_s1, action_s1. Returns through way_s1, perform_s1.	review
+science_s1	a branch of knowledge based on systematic observation and evidence	branch_s1 knowledge_s1 base_s21 systematic_s1 observation_s2 evidence_s1	Replaces scientific_knowledge_s1 with a description using branch_s1, knowledge_s1, base_s21.	ready
+right_s1	what a person or public body may claim by law, tradition or nature	person_s1 public_s3 body_s2 claim_s8 law_s1 tradition_s2 nature_s1	Replaces governmental_s1, law_s1 with a description using person_s1, public_s3, body_s2. Returns through claim_s8, law_s1.	review
+southwestern_united_states_s1	the region of the United States toward both south and west, including California	region_s1 united_states_s1 south_s6 west_s9 include_s1 california_s1	Replaces southwestern_s3, new_mexico_s1 with a description using region_s1, united_states_s1, south_s6.	review
+southeastern_united_states_s1	the region of the United States toward both south and east	region_s1 united_states_s1 south_s6 east_s7	Replaces southeastern_s2 with a description using region_s1, united_states_s1, south_s6.	ready
+knowledge_s1	the mental result of observing, learning or reasoning	mental_s1 result_s3 observe_s1 learn_s1 reason_s9	Replaces psychological_s1, perception_s1 with a description using mental_s1, result_s3, observe_s1. Returns through result_s3, learn_s1, reason_s9.	review
+arm_s1	the human limb from shoulder to hand, especially its upper part	human_s4 limb_s1 shoulder_s3 hand_s1 especially_s1 upper_s4 part_s1	Gives common and narrower anatomical use.	ready
+larva_s1	a young free-living animal unlike its parent that must change form to become an adult	young_s10 free-living_s1 animal_s1 unlike_s1 parent_s1 change_s11 form_s4 become_s1 adult_s2	Keeps the contrast with the adult and transformation.	ready
+character_s1	an imaginary person represented in a work of fiction	imaginary_s2 person_s1 represent_s12 work_s2 fiction_s1	Replaces film_s1 with a description using imaginary_s2, person_s1, represent_s12.	ready
+wall_s1	a tall thin upright structure used to divide or enclose space or support a structure	tall_s2 thin_s5 upright_s3 structure_s1 use_s8 divide_s3 enclose_s3 space_s2 support_s15	Replaces partition_s1 with a description using tall_s2, thin_s5, upright_s3.	ready
+seed_s2	a mature plant part containing a young plant and food in a protective coat	mature_s9 plant_s2 part_s1 contain_s1 young_s10 food_s1 protective_s1 coat_s2	Replaces ovule_s1, embryo_s1 with a description using mature_s9, plant_s2, part_s1.	review
+play_s1	a work of fiction written for people to perform on stage	work_s2 fiction_s1 write_s1 people_s1 perform_s1 stage_s3	The work is meant for stage presentation.	ready
+mind_s1	that in a person by which they reason and experience feelings	person_s1 reason_s9 experience_s6 feeling_s2	Replaces responsible_for_s1, thought_s1 with a description using person_s1, reason_s9, experience_s6. Returns through reason_s9, experience_s6, feeling_s2.	review
+development_s1	improvement by expansion or by making details more precise	improvement_s2 expansion_s1 make_s5 detail_s1 precise_s1	Replaces refine_s1 with a description using improvement_s2, expansion_s1, make_s5.	ready
+attention_s1	directing one's mind to some things around one	direct_s11 mind_s1 thing_s8	Relative exclusion remains implicit.	review
+face_s1	the front of the human head containing the eyes, nose and mouth	front_s4 human_s4 head_s1 contain_s1 eye_s1 nose_s1 mouth_s1	Replaces forehead_s1, chin_s1 with a description using front_s4, human_s4, head_s1. Returns through nose_s1, mouth_s1.	review
+land_s1	the ground considered as property	ground_s1 consider_s1 property_s1	Replaces land_s1, real_estate_s1 with a description using ground_s1, consider_s1, property_s1.	ready
+room_s1	a space enclosed within a building by walls and horizontal surfaces	space_s2 enclose_s3 building_s1 wall_s1 horizontal_s2 surface_s2	Replaces floor_s1, ceiling_s1 with a description using space_s2, enclose_s3, building_s1.	ready
+tooth_s1	a hard bonelike structure in the mouth of a vertebrate used to cut or crush food or for attack or defense	hard_s3 bonelike_s1 structure_s4 mouth_s1 vertebrate_s1 use_s8 cut_s21 crush_s8 food_s1 attack_s5 defense_s2	Replaces jaw_s1, bite_s10 with a description using hard_s3, bonelike_s1, structure_s4.	ready
+paper_s1	a sheet material made from plant fibers, mainly from wood, cloth or grass	sheet_s6 material_s1 make_s19 plant_s2 fiber_s1 mainly_s1 wood_s1 cloth_s1 grass_s1	Replaces cellulose_s1, pulp_s3 with a description using sheet_s6, material_s1, make_s19.	ready
+meaning_s1	what someone expresses or wishes to communicate	express_s4 wish_s5 communicate_s1	Includes intended and expressed content.	review
+service_s1	work done by one person or group for the benefit of another	work_s1 do_s5 person_s1 group_s1 benefit_s2	Replaces benefit_s5 with a description using work_s1, do_s5, person_s1.	ready
+structure_s4	a complex part of the body of an organism	complex_s5 part_s3 body_s1 organism_s1	Replaces anatomical_s2 with a description using complex_s5, part_s3, body_s1.	ready
+extent_s1	the degree or limit reached by something	degree_s1 limit_s1 reach_s5	The spatial endpoint may need separate expression.	review
+human_s1	a member of the family Hominidae distinguished by intelligence and upright posture	member_s2 family_s6 hominidae_s1 distinguish_s1 intelligence_s1 upright_s3 posture_s1	Replaces speech_s1, erect_s3 with a description using member_s2, family_s6, hominidae_s1. Returns through family_s6, hominidae_s1, posture_s1.	review
+pain_s3	an intensely unpleasant bodily sensation	intensely_s1 unpleasant_s1 bodily_s1 sensation_s1	Preserves felt experience and its bodily character.	ready
+war_s1	organized military conflict against an enemy	organize_s1 military_s3 conflict_s1 enemy_s1	Distinguishes collective armed fighting.	ready
+fact_s1	a piece of knowledge about what exists or has happened	piece_s1 knowledge_s1 exist_s1 happen_s1	Replaces information_s2 with a description using piece_s1, knowledge_s1, exist_s1.	ready
+central_america_s1	the narrow connection of land between the southern border of Mexico and the northern border of Colombia	narrow_s6 connection_s1 land_s4 southern_s3 border_s1 mexico_s1 northern_s2 colombia_s1	Replaces north_america_s1, mexico_s1 with a description using narrow_s6, connection_s1, land_s4. Returns through mexico_s1, northern_s2, colombia_s1.	review
+practice_s1	a way of acting or operating that is common in a group	way_s1 act_s6 operate_s2 common_s5 group_s1	Common use marks a custom.	ready
+rope_s1	a strong length of twisted or braided fibers	strong_s1 length_s1 twist_s14 braid_s3 fiber_s1	Replaces line_s18 with a description using strong_s1, length_s1, twist_s14.	ready
+skill_s1	an ability gained through repetition	ability_s2 gain_s6 repetition_s2	Repeated performance builds an ability.	ready
+statement_s1	a communication in words that sets forth what someone asserts	communication_s2 word_s1 set_forth_s1 assert_s4	Replaces declare_s1, oral_s2 with a description using communication_s2, word_s1, set_forth_s1.	ready
+world_war_ii_s1	the global war in which Germany, Italy and Japan fought Britain, the Soviet Union and the United States	global_s1 war_s1 germany_s1 italy_s1 japan_s2 fight_s6 britain_s1 soviet_union_s1 united_states_s1	Identifies the conflict by belligerents without treating the list as exhaustive.	ready
+rule_s1	a principle that usually directs how people behave	principle_s3 usually_s1 direct_s11 people_s1 behave_s1	May exclude conditions that direct behavior without being principles.	review
+sense_s1	general awareness of what one perceives	general_s9 awareness_s1 perceive_s1	Replaces conscious_s2 with a description using general_s9, awareness_s1, perceive_s1.	review
+influence_s1	the power to affect people or events	power_s1 affect_s2 people_s1 event_s1	Covers personal and situational influence.	ready
+italy_s1	the republic in southern Europe on the Italian Peninsula	republic_s2 southern_s3 europe_s1 italian_peninsula_s1	Replaces roman_republic_s1 with a description using republic_s2, southern_s3, europe_s1.	ready
+soldier_s1	a person enlisted in a country's land forces	person_s1 enlist_s1 country_s2 land_s4 force_s5	The enlisted status distinguishes this reading.	review
+theory_s1	an explanation based on evidence for a set of natural phenomena in different circumstances	explanation_s2 base_s21 evidence_s1 set_s1 natural_s4 phenomenon_s1 different_s1 circumstance_s2	Replaces substantiate_s1, organized_s2 with a description using explanation_s2, base_s21, evidence_s1.	ready
+cattle_s1	domesticated animals of the kind that includes cows and bulls of all ages	domesticated_s1 animal_s1 kind_s1 include_s1 cow_s1 bull_s1 age_s1	Replaces bovine_s2 with a description using domesticated_s1, animal_s1, kind_s1. Returns through cow_s1, bull_s1.	review
+baseball_s1	a game between two teams of nine players taking turns hitting a ball with a bat and running around bases	game_s1 two_s3 team_s1 nine_s4 player_s1 take_s3 turn_s3 hit_s8 ball_s1 bat_s5 run_s17 base_s21	Replaces ballgame_s2, at-bat_s1 with a description using game_s1, two_s3, team_s1.	review
+office_s1	a place where professional or administrative work is done	place_s2 professional_s4 administrative_s1 work_s1 do_s5	Replaces place_of_business_s1, clerical_s3 with a description using place_s2, professional_s4, administrative_s1.	ready
+form_s1	the sounds or letters by which a word can be recognized	sound_s6 letter_s2 word_s1 recognize_s4	Replaces phonological_s1, orthographic_s1 with a description using sound_s6, letter_s2, word_s1. Returns through sound_s6, letter_s2.	review
+principle_s3	a basic truth, law or idea accepted as true	basic_s3 truth_s1 law_s1 idea_s1 accept_s1 true_s3	Includes propositions assumed for a line of thought.	ready
+chemistry_s1	the science of the composition and properties of substances and how they change when combined	science_s1 composition_s3 property_s2 substance_s7 change_s13 combine_s6	Replaces reaction_s1 with a description using science_s1, composition_s3, property_s2.	ready
+stock_s1	capital a corporation raises by offering shares of ownership	capital_s1 corporation_s1 raise_s8 offer_s4 share_s2 ownership_s1	Replaces equity_s2 with a description using capital_s1, corporation_s1, raise_s8.	ready
+human_being_s1	a member of the family Hominidae distinguished by intelligence and upright posture	member_s2 family_s6 hominidae_s1 distinguish_s1 intelligence_s1 upright_s3 posture_s1	Replaces living_s5, member_s1 with a description using member_s2, family_s6, hominidae_s1. Returns through member_s2, family_s6, hominidae_s1, distinguish_s1, intelligence_s1, posture_s1.	review
+coat_s3	a growth of hair covering an animal's body	growth_s7 hair_s4 cover_s12 animal_s1 body_s5	Replaces wool_s3, fur_s2 with a description using growth_s7, hair_s4, cover_s12.	ready
+ireland_s2	the large island west of Wales	large_s2 island_s1 west_s9 wales_s1	Relative location identifies the island.	ready
+list_s1	an ordered collection such as a sequence of names or topics	ordered_s1 collection_s1 sequence_s1 name_s1 topic_s2	An ordered collection of individual items is required.	ready
+shoe_s1	footwear below the ankle with a flexible upper covering and heavier material under the foot	footwear_s2 below_s1 ankle_s1 flexible_s1 upper_s4 covering_s2 heavy_s3 material_s1 foot_s1	Replaces sole_s1, heel_s1 with a description using footwear_s2, below_s1, ankle_s1.	ready
+tube_s1	a long hollow object, usually cylindrical, used to contain or carry objects, liquids or gases	long_s3 hollow_s6 object_s1 usually_s1 cylindrical_s1 use_s8 contain_s1 carry_s2 liquid_s1 gas_s2	Replaces conduit_s1 with a description using long_s3, hollow_s6, object_s1.	ready
+limb_s1	a body part used for locomotion or grasping	body_s1 part_s1 use_s8 locomotion_s2 grasping_s2	Jointed construction may need an additional condition.	review
+goal_s1	the outcome toward which someone directs their actions	outcome_s2 direct_s11 action_s1	The end of goal-directed activity is implied.	review
+sheep_s1	a woolly usually horned mammal that chews its cud	woolly_s3 usually_s1 horned_s1 mammal_s1 chew_s3 cud_s1	Replaces ruminant_s2, goat_s1 with a description using woolly_s3, usually_s1, horned_s1.	ready
+passenger_s1	a traveler riding in a vehicle without operating it	traveler_s1 ride_s4 vehicle_s1 operate_s3	Replaces bus_s1, train_s1 with a description using traveler_s1, ride_s4, vehicle_s1.	ready
+japan_s2	the constitutional monarchy on the islands east of Korea	constitutional_s2 monarchy_s1 island_s1 east_s7 korea_s1	Replaces japanese_archipelago_s1 with a description using constitutional_s2, monarchy_s1, island_s1.	ready
+virus_s1	an infectious agent of DNA or RNA in a protein coat that replicates only within cells of a host	infectious_s1 agent_s3 dna_s1 rna_s1 protein_s1 coat_s2 replicate_s2 only_s4 cell_s2 host_s3	Replaces virology_s1 with a description using infectious_s1, agent_s3, dna_s1.	ready
+odor_s2	a sensation caused by airborne chemicals stimulating receptors	sensation_s1 cause_s6 airborne_s1 chemical_s1 stimulate_s4 receptor_s1	Sites other than the nose risk inclusion.	review
+leather_s1	animal skin made smooth and flexible after removing the hair and treating the skin to prevent decay	animal_s1 skin_s1 make_s4 smooth_s5 flexible_s1 remove_s2 hair_s1 treat_s4 prevent_s1 decay_s1	Replaces tan_s4 with a description using animal_s1, skin_s1, make_s4.	ready
+blow_s1	a powerful stroke with a closed hand or an instrument used to injure	powerful_s1 stroke_s12 closed_s1 hand_s1 instrument_s1 use_s8 injure_s1	Replaces fist_s1, weapon_s1 with a description using powerful_s1, stroke_s12, closed_s1.	ready
+law_s2	an official written statement of rules for a particular kind of activity	official_s3 written_s1 statement_s1 rule_s3 particular_s4 kind_s1 activity_s1	The document is normative.	ready
+worship_s1	acts expressing religious respect and devotion	act_s2 express_s4 religious_s2 respect_s3 devotion_s1	The divine object remains implicit.	review
+anxiety_s1	a persistent state of fear and tension, often accompanied by repeated behavior or sudden periods of intense fear	persistent_s1 state_s2 fear_s1 tension_s1 often_s1 accompany_s1 repeated_s1 behavior_s2 sudden_s1 period_s1 intense_s1	Replaces worry_s1, nervousness_s2 with a description using persistent_s1, state_s2, fear_s1.	review
+knee_s1	the hinge joint of the human limb between the hip and ankle	hinge_joint_s1 human_s4 limb_s1 hip_s1 ankle_s1	Position and articulation identify the joint.	ready
+gun_s1	a weapon that discharges a missile at high speed, usually through a metal tube	weapon_s1 discharge_s10 missile_s2 high_s8 speed_s1 usually_s1 metal_s2 tube_s1	Replaces barrel_s1 with a description using weapon_s1, discharge_s10, missile_s2.	ready
+phrase_s1	one or more words regarded as a unit in the grammar of a sentence	word_s1 regard_s8 unit_s4 grammar_s1 sentence_s1	Grammatical grouping allows a single word.	ready
+iran_s1	the theocratic republic of western Asia between Iraq and Pakistan	theocratic_s1 republic_s2 western_s5 asia_s1 iraq_s1 pakistan_s1	Neighbors and form of government identify the country.	ready
+old_testament_s1	the collection of sacred books recording the history of the Jewish people before Christ	collection_s1 sacred_s4 book_s10 record_s9 history_s1 jewish_s1 people_s1 christ_s1	Replaces hebrews_s1, christian_bible_s1 with a description using collection_s1, sacred_s4, book_s10.	review
+tax_s1	a required payment on a person, property or activity to support government	require_s1 payment_s1 person_s1 property_s1 activity_s1 support_s13 government_s1	Replaces charge_s8 with a description using require_s1, payment_s1, person_s1.	ready
+phenomenon_s1	a state or event perceived through sensation	state_s2 event_s1 perceive_s1 sensation_s1	Retains experience through the senses.	ready
+gene_s1	a unit of heredity consisting of a segment of nucleic acid involved in producing a polypeptide chain	unit_s1 heredity_s2 consist_s4 segment_s2 nucleic_acid_s1 involve_s1 produce_s4 polypeptide_s1 chain_s2	Replaces genetics_s1, dna_s1 with a description using unit_s1, heredity_s2, consist_s4.	review
+rome_s1	the capital and largest city of Italy	capital_s3 large_s2 city_s1 italy_s1	Replaces tiber_s1, roman_republic_s1 with a description using capital_s3, large_s2, city_s1.	ready
+turkey_s2	the republic in both Asia and the Balkans that succeeded the Ottoman Empire	republic_s2 asia_s1 balkans_s2 succeed_s2 ottoman_empire_s1	Replaces asia_minor_s1, young_turk_s1 with a description using republic_s2, asia_s1, balkans_s2.	ready
+cheese_s1	a solid food made by pressing the coagulated part of milk	solid_s5 food_s1 make_s19 press_s10 coagulate_s1 part_s1 milk_s1	Replaces curd_s2 with a description using solid_s5, food_s1, make_s19.	ready
+liver_s1	a large reddish-brown glandular organ in the upper right abdomen involved in metabolism and removal of toxins from blood	large_s2 reddish-brown_s1 glandular_s1 organ_s1 upper_s4 right_s13 abdomen_s1 involve_s1 metabolism_s2 removal_s1 toxin_s1 blood_s1	Replaces bile_s1 with a description using large_s2, reddish-brown_s1, glandular_s1.	ready
+community_s1	people living in the same area as a group	people_s1 live_s1 same_s3 area_s1 group_s1	Replaces particular_s5, local_s3 with a description using people_s1, live_s1, same_s3.	ready
+sexual_intercourse_s1			The female tract labels either refer back or fail to isolate vaginal intercourse from other sexual acts.	held
+corporation_s1	a business organization recognized by a state as a legal person	business_s1 organization_s1 recognize_s1 state_s1 legal_s1 person_s1	Replaces articles_of_incorporation_s1 with a description using business_s1, organization_s1, recognize_s1.	ready
+fat_s1	a soft greasy substance in organic tissue consisting of a mixture of lipids	soft_s1 greasy_s1 substance_s7 organic_s2 tissue_s1 consist_s4 mixture_s1 lipid_s1	Replaces triglyceride_s1 with a description using soft_s1, greasy_s1, substance_s7.	ready
+reptile_s1	a cold-blooded vertebrate of the class Reptilia	cold-blooded_s2 vertebrate_s1 class_s1 reptilia_s1	Check the extent of the class independently of the cognate.	review
+sensation_s1			Preserved as the elementary starting sense. Describing awareness of stimulation already presupposes this subjective content.	held
+shell_s3	a hard outer covering of an organism	hard_s3 outer_s1 covering_s1 organism_s1	Replaces turtle_s2 with a description using hard_s3, outer_s1, covering_s1.	ready
+sentence_s1	a sequence of words forming a complete unit according to the grammar of a language	sequence_s1 word_s1 form_s17 complete_s6 unit_s4 according_s1 grammar_s1 language_s1	Replaces string_of_words_s1, grammatical_rule_s1 with a description using sequence_s1, word_s1, form_s17.	ready
+cat_s1	a small mammal of the family Felidae usually with thick soft hair and unable to roar	small_s3 mammal_s1 family_s6 felidae_s1 usually_s1 thick_s2 soft_s1 hair_s1 unable_s1 roar_s8	Replaces feline_s2, fur_s2 with a description using small_s3, mammal_s1, family_s6. Returns through felidae_s1.	review
+judgment_s1	a decision about something after thought	decision_s2 thought_s1	An evaluation does not always entail a decision. Returns through decision_s2.	review
+egg_s2	the reproductive body of a fowl used as food	reproductive_s1 body_s1 fowl_s1 use_s8 food_s1	Replaces oval_s2, hen_s1 with a description using reproductive_s1, body_s1, fowl_s1.	ready
+expression_s3	the communication of one's beliefs or opinions in words	communication_s1 belief_s1 opinion_s1 word_s1	Replaces speech_s4, write_s1 with a description using communication_s1, belief_s1, opinion_s1.	ready
+rubber_s1	an elastic material obtained from the latex of trees	elastic_s3 material_s1 obtain_s1 latex_s1 tree_s1	Replaces vulcanize_s2 with a description using elastic_s3, material_s1, obtain_s1.	ready
+window_s1	a framework of wood or metal with glass built into a wall or roof to admit light or air	framework_s3 wood_s1 metal_s2 glass_s1 build_s3 wall_s1 roof_s1 admit_s1 light_s1 air_s1	Replaces windowpane_s1 with a description using framework_s3, wood_s1, metal_s2.	ready
+bank_s2	a financial institution that receives money for safekeeping and lends it to others	financial_s1 institution_s1 receive_s1 money_s1 safekeeping_s1 lend_s2 other_s1	Replaces deposit_s4 with a description using financial_s1, institution_s1, receive_s1.	ready
+truth_s1	a fact established by evidence	fact_s1 establish_s3 evidence_s1	Keeps the verification condition.	ready
+united_kingdom_s1	the monarchy in northwestern Europe that includes Wales	monarchy_s1 northwestern_s1 europe_s1 include_s1 wales_s1	The political entity is identified through its territory.	review
+whole_s2	parts regarded as one entity	part_s1 regard_s8 entity_s1	Collective identity is decisive.	ready
+covering_s2	an artifact put over something else to protect or conceal it	artifact_s1 put_s2 protect_s1 conceal_s1	Replaces cover_s12 with a description using artifact_s1, put_s2, protect_s1.	ready
+difficulty_s1	an effort that causes inconvenience	effort_s2 cause_s6 inconvenience_s2	Replaces inconvenient_s1 with a description using effort_s2, cause_s6, inconvenience_s2.	review
+grape_s1	a juicy fruit with green or purple skin growing in clusters on a vine	juicy_s1 fruit_s1 green_s10 purple_s5 skin_s5 grow_s3 cluster_s1 vine_s1	Replaces genus_vitis_s1 with a description using juicy_s1, fruit_s1, green_s10.	ready
+world_war_i_s1	the global war in which Germany and its allies fought Russia, France and the British Empire before World War II	global_s1 war_s1 germany_s1 allies_s3 fight_s6 russia_s3 france_s1 british_empire_s1 world_war_ii_s1	The opposing countries and relative date identify the conflict.	ready
+photograph_s1	a representation of a person or scene made by exposing light-sensitive material to light	representation_s2 person_s1 scene_s3 make_s19 expose_s8 light-sensitive_s1 material_s1 light_s1	Preserves the recording mechanism and depicted subject.	ready
+publication_s1	a printed work offered for distribution	print_s8 work_s2 offer_s4 distribution_s1	Replaces copy_s3 with a description using print_s8, work_s2, offer_s4.	ready
+cord_s1	a length of twisted fibers or threads	length_s1 twist_s14 fiber_s5 thread_s1	Replaces line_s18 with a description using length_s1, twist_s14, fiber_s5.	ready
+possession_s1	having property under one's control	have_s2 property_s1 control_s1	Replaces have_s5 with a description using have_s2, property_s1, control_s1.	ready
+whole_s1	the full amount of something	full_s6 amount_s3	The entity reading may require all its constituents. Returns through full_s6.	review
+antelope_s1	a graceful old world ruminant with long legs and horns directed upward and backward	graceful_s1 old_world_s1 ruminant_s1 long_s3 leg_s2 horn_s2 direct_s11 upward_s3 backward_s5	Replaces gazelle_s1, springbok_s1 with a description using graceful_s1, old_world_s1, ruminant_s1.	ready
+entity_s1	something perceived as existing in its own right	perceive_s2 exist_s1 own_s2 right_s1	Replaces known_s1, infer_s1 with a description using perceive_s2, exist_s1, own_s2.	review
+islam_s2	the monotheistic religion founded in Arabia on the teachings of Muhammad	monotheistic_s1 religion_s2 found_s2 arabia_s1 teaching_s2 muhammad_s2	Replaces muslim_s1, koran_s1 with a description using monotheistic_s1, religion_s2, found_s2.	ready
+new_testament_s1	the collection of Christian sacred books from the Gospels through Revelation	collection_s1 christian_s2 sacred_s4 book_s10 gospels_s1 revelation_s4	Replaces acts_of_the_apostles_s1, pauline_s1 with a description using collection_s1, christian_s2, sacred_s4. Returns through revelation_s4.	review
+pakistan_s1	the Muslim republic west of India formerly part of India	muslim_s2 republic_s2 west_s9 india_s1 formerly_s1 part_s1	Location distinguishes it from Bangladesh.	ready
+performance_s1	entertainment consisting of a play or music	entertainment_s1 consist_s4 play_s1 music_s1	Replaces dramatic_s3 with a description using entertainment_s1, consist_s4, play_s1.	ready
+resource_s1	an available supply of something useful that can be used when needed	available_s1 supply_s1 useful_s2 use_s8 need_s6	Replaces wealth_s3, reserve_s2 with a description using available_s1, supply_s1, useful_s2.	ready
+responsibility_s1	a social force requiring someone to act in a certain way	social_s2 force_s1 require_s1 act_s6 certain_s1 way_s1	Replaces bind_s7, demand_s7 with a description using social_s2, force_s1, require_s1.	ready
+scale_s10	a thin rigid piece of the outer covering of an animal	thin_s5 rigid_s1 piece_s1 outer_s1 covering_s1 animal_s1	Replaces plate_s9 with a description using thin_s5, rigid_s1, piece_s1.	ready
+christianity_s1	the monotheistic religion based on the Old Testament and New Testament that recognizes Christ as savior	monotheistic_s1 religion_s2 base_s21 old_testament_s1 new_testament_s1 recognize_s1 christ_s1 savior_s2	Replaces jesus_s1 with a description using monotheistic_s1, religion_s2, base_s21.	ready
+hat_s1	a shaped head covering with a crown and usually a projecting edge to protect against weather	shape_s11 head_s1 covering_s2 crown_s13 usually_s1 project_s4 edge_s1 protect_s1 weather_s1	Replaces brim_s2 with a description using shape_s11, head_s1, covering_s2.	ready
+tendency_s3	a natural inclination toward a certain condition, character or effect	natural_s4 inclination_s1 certain_s1 condition_s3 character_s2 effect_s1	Replaces likelihood_s1, disposition_s4 with a description using natural_s4, inclination_s1, certain_s1.	ready
+yiddish_s1	a dialect of High German with Hebrew and other words spoken by many Jews in Europe	dialect_s1 high_german_s1 hebrew_s4 word_s1 speak_s3 many_s1 jew_s1 europe_s1	Replaces hebrew_script_s1 with a description using dialect_s1, high_german_s1, hebrew_s4.	ready
+attack_s1	a military action using force against an enemy	military_s3 action_s1 use_s8 force_s6 enemy_s1	Replaces offensive_s1, weapon_s1 with a description using military_s3, action_s1, use_s8.	ready
+income_s1	money or other gain received during a period of time, whether earned or not	money_s1 gain_s1 receive_s1 period_s1 time_s5 earn_s1 not_s1	Replaces financial_gain_s1 with a description using money_s1, gain_s1, receive_s1.	ready
+problem_s2	a matter requiring thought to determine what to do or believe	matter_s2 require_s1 thought_s1 determine_s1 do_s5 believe_s1	Practical and theoretical problems are covered.	review
+study_s2	the use of the mind to gain knowledge and understanding of a subject	use_s1 mind_s1 gain_s6 knowledge_s1 understanding_s1 subject_s3	Replaces learn_s4, read_s2 with a description using use_s1, mind_s1, gain_s6.	ready

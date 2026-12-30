@@ -1,0 +1,7 @@
+run	ready_rules	eligible_prior_starts_only	starts	removed	added	edges	mean_depth	maximum	walk	alias_flags
+unchanged wording	0	2434	2428	89	83	1128127	156.212631	264	3.724976	-
+before review	1868	695	695	1767	28	1140010	328.877627	486	4.321252	8
+screened · count first · before follow-up	1249	1234	1231	1255	52	1135942	266.848256	408	4.141201	0
+screened · prior terms first · before follow-up	1249	1234	1233	1254	53	1135926	283.020098	431	4.142458	0
+screened · count first	1250	1234	1231	1255	52	1135942	266.891544	408	4.141235	1
+screened · prior terms first	1250	1234	1233	1254	53	1135934	296.525522	445	4.134046	0

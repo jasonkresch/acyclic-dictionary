@@ -1,0 +1,27 @@
+acorn_s1	oak_tree_s1	The fruit is specific to the tree.
+apparent_s2	appear_s4	Use the general relation of seeming before the qualified adjective.
+attentively_s1	attentive_s1	Manner adverb derived from a property. The military sense of attention does not express the property.
+blighted_s1	blight_s1	The affected condition presupposes its cause.
+buddhist_s2	buddhism_s1	Relational adjective about the religion.
+by_word_of_mouth_s2	spoken_s1	A means of transmission presupposes the form of expression.
+canine_s4	family_canidae_s1	Relational adjective about the taxon.
+clamatorial_s1	clamatores_s1	Relational adjective about the taxon.
+commercial_s2	commerce_s1	Relational adjective about the domain.
+editorial_s3	editor_s1	Relational adjective about the role.
+gum-like_s1	chewing_gum_s1	A resemblance needs the comparison object.
+hanoverian_s3	house_of_hanover_s1	Relational adjective about a royal house.
+iconic_s1	icon_s3	Relational adjective about the object.
+lobeliaceous_s1	family_lobeliaceae_s1	Family membership presupposes the taxon.
+namibian_s2	namibia_s1	Relational adjective about a country.
+portuguese_s3	portugal_s1	Relational adjective about a country.
+priestly_s1	priesthood_s1	Relational adjective about the office.
+protestant_s3	protestantism_s1	Relational adjective about the religious tradition.
+pythagorean_s1	pythagoras_s1	Relational adjective about a named person.
+ritualistic_s1	ritualism_s2	Relational adjective about the practice.
+samoyedic-speaking_s1	samoyedic_s1	Ability to use a named language presupposes it.
+scandinavian_s3	scandinavia_s2	Relational adjective about the region.
+starchy_s1	starch_s1	Containing the substance presupposes it.
+sumerian_s2	sumer_s1	Relational adjective about the region.
+venomous_s1	venom_s1	Producing the substance presupposes it.
+volcanic_s1	volcano_s2	Relational adjective about the source.
+zodiacal_s1	zodiac_s1	Relational adjective about the region of sky.

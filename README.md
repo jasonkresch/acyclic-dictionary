@@ -6,6 +6,14 @@
 
 A research project proposed by Jason K. Resch. The initial aim is an ordered dictionary of 20,000 common English headwords, with each occurrence linked to its intended meaning. The project will also ask what an unfamiliar reader can infer from relationships among words alone.
 
+## From general to specific · Study VII
+
+**[Refined dictionary](https://github.com/jasonkresch/acyclic-dictionary/raw/refs/heads/mathematical-kernel/dictionary/Acyclic-Dictionary-Refined.html)** · **[Interactive coverage](https://github.com/jasonkresch/acyclic-dictionary/raw/refs/heads/mathematical-kernel/dictionary/Acyclic-Dictionary-Refined-Coverage.html)** · [Results and examples](results/kernel-7/) · [All starting decisions](results/kernel-7/audit.tsv) · [Methods and tests](kernel/refine/)
+
+Save either HTML file and open it offline. Start with **irritation**, then try **wheat** to see why cereal grass is the starting term. Under **Browse the evidence**, choose **Direction of the break** or **Broader replacements**. The previous editions remain available.
+
+All 2,434 earlier starts were reviewed. The new ordering derives 1,254 of them and adds 53 broader or conceptually prior starts, leaving **1,233**. With the same 84 fixed entries available, the first **498** ranked starts cover 90% of the 206,941 senses. Chain lengths increased. These are experimental readings and the semantic audit remains open.
+
 ## Starting senses and cumulative coverage · Study VI
 
 **[Interactive coverage table](https://github.com/jasonkresch/acyclic-dictionary/raw/refs/heads/mathematical-kernel/dictionary/Acyclic-Dictionary-Coverage.html)** · **[Complete offline dictionary](https://github.com/jasonkresch/acyclic-dictionary/raw/refs/heads/mathematical-kernel/dictionary/Acyclic-Dictionary-Compact.html)** · [Findings and tables](results/kernel-6/) · [Rebuild and test](kernel/compact/)

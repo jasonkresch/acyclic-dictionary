@@ -1,0 +1,173 @@
+sense	direction	active_inputs
+acorn_s1	derived	fruit_s1 oak_tree_s1 smooth_s5 thin_s5 wall_s9 nut_s1 woody_s1 cup_s5 shape_s9 base_s1
+aggregate_s3	derived	sum_total_s1 heterogenous_s1 thing_s8 taken_s1 together_s2
+apparent_s2	derived	appear_s4 not_s1 necessarily_s2 so_s2
+attentively_s1	derived	attention_s1 attentive_s1 manner_s1
+blame_s1	derived	accusation_s1 be_s2 responsible_for_s1 lapse_s1 misdeed_s1
+blighted_s1	derived	affect_s2 blight_s1 mar_s4 prevent_s2 growth_s3 prosperity_s2
+buddhist_s2	derived	relate_s2 support_s14 buddhism_s1
+by_word_of_mouth_s2	derived	spoken_s1 rather_s1 written_s1 means_s1
+cake_s3	derived	baked_goods_s1 make_s17 base_s21 mixture_s1 flour_s1 sugar_s1 eggs_s1 fat_s1
+campaign_s3	derived	several_s1 related_s1 operation_s5 aim_s9 achieve_s1 particular_s4 goal_s1 usually_s1 geographical_s1 temporal_s3 constraint_s3
+canine_s4	derived	relate_s2 characteristic_s5 member_s1 family_canidae_s1
+charm_s1	derived	attractiveness_s2 interest_s8 please_s1 stimulate_s3
+clamatorial_s1	derived	relate_s2 clamatores_s1
+commercial_s2	derived	connect_s1 engage_s1 sponsor_s3 use_s8 commerce_s1 commercial_enterprise_s1
+cord_s1	derived	line_s18 make_s14 twisted_s1 fiber_s5 thread_s1
+cytoplasm_s1	derived	protoplasm_s1 cell_s2 exclude_s3 nucleus_s1 be_s2 full_s5 protein_s1 control_s12 metabolism_s2
+discrimination_s2	derived	cognitive_process_s1 stimulus_s1 distinguish_s1
+dish_s1	derived	piece_s1 dishware_s1 normally_s1 use_s8 container_s1 hold_s20 serve_s7 food_s1
+drink_s1	derived	single_s4 serving_s1 beverage_s1
+editorial_s3	derived	relate_s2 characteristic_s5 editor_s1
+elephant_s1	derived	toed_s1 pachyderm_s1
+engrave_s1	derived	carve_s2 cut_s42 etch_s4 material_s1 surface_s2
+fact_s1	derived	piece_s1 information_s2 circumstance_s1 exist_s1 event_s1 have_s2 occur_s1
+favorable_position_s1	derived	quality_s1 be_s2 competitive_s1 advantage_s1
+flee_s1	derived	run_away_s1 quickly_s1
+flue_s2	derived	organ_pipe_s1 tone_s6 produce_s4 air_s1 pass_across_s1 sharp_s3 edge_s3 fissure_s2 lip_s1
+furtherance_s2	derived	advancement_s3 enterprise_s1
+gorilla_s1	derived	large_s2 anthropoid_ape_s1 terrestrial_s1 vegetarian_s1 forest_s1 central_s3 west_africa_s1
+gum-like_s1	derived	resemble_s1 chewing_gum_s1
+hanoverian_s3	derived	relate_s2 former_s3 english_s5 royal_s4 house_of_hanover_s1 supporter_s1
+heather_s1	derived	common_s5 old_world_s1 heath_s1 represent_s3 variety_s1 low_s6 evergreen_s1 grow_s1 widely_s1 northern_hemisphere_s1
+horn_s1	derived	noisemaker_s1 party_s4 game_s1 make_s18 loud_s1 noise_s1 blow_s20
+iconic_s1	derived	relate_s2 have_s2 characteristic_s1 icon_s3
+income_s1	derived	financial_gain_s1 earn_s1 unearned_s1 accrue_s1 given_s2 period_of_time_s1
+information_s1	derived	message_s2 receive_s1 understand_s1
+jack-in-the-pulpit_s2	derived	common_s2 european_s2 arum_s2 lanceolate_s1 spathe_s1 short_s7 purple_s5 spadix_s1 emerge_s2 early_s1 spring_s1 source_s1 starch_s1 call_s15
+lobeliaceous_s1	derived	belong_to_s1 family_lobeliaceae_s1
+maize_s1	derived	tall_s2 annual_s3 cereal_grass_s1 bear_s9 kernel_s2 large_s2 ear_s5 widely_s1 cultivate_s1 america_s2 variety_s1 principal_s7 cereal_s2 mexico_s1 central_america_s1 south_america_s1 pre-columbian_s1 time_s1
+millet_s1	derived	various_s1 small-grained_s1 annual_s3 cereal_grass_s1 forage_s1 genus_panicum_s1 echinochloa_s1 setaria_s1 sorghum_s2 eleusine_s1
+modern_man_s1	derived	subspecies_s1 homo_sapiens_s1 include_s1 modern_s3 race_s3
+monetary_value_s1	derived	property_s2 have_s2 material_s6 worth_s2 often_s1 indicate_s1 amount_of_money_s1 bring_s1 sold_s1
+namibian_s2	derived	relate_s2 namibia_s1 people_s1
+negative_s2	derived	piece_s1 photographic_film_s1 show_s9 image_s3 light_s2 shade_s1 color_s1 reverse_s7
+note_s7	derived	comment_s2 instruction_s1 usually_s1 add_s2
+nuclear_weapon_s1	derived	weapon_of_mass_destruction_s1 explosive_s2 power_s1 derive_s3 nuclear_reaction_s1
+operation_s4	derived	computer_s1 science_s1 data_processing_s1 result_s1 be_s2 completely_s1 specify_s1 rule_s1 processing_s1 result_s5 single_s4 instruction_s4
+pastry_s2	derived	various_s1 baked_s2 food_s2 make_s14 dough_s1 batter_s2
+permission_s2	derived	act_s1 give_s2 formal_s3 usually_s1 written_s1 authorization_s4
+pledge_s4	derived	bind_s7 commitment_s4 do_s4 give_s2 refrain_s2
+porpoise_s1	derived	several_s1 small_s3 gregarious_s1 cetacean_mammal_s1 have_s2 blunt_s6 snout_s1 tooth_s1
+portuguese_s3	derived	relate_s2 characteristic_s5 portugal_s1 people_s1 language_s1
+priestly_s1	derived	associate_s6 priesthood_s1 priest_s1
+profundity_s2	derived	intellectual_s2 depth_s2 penetrating_s1 knowledge_s1 keen_s3 insight_s1 etc._s1
+progress_s1	derived	gradual_s2 improvement_s2 growth_s3 development_s1
+protestant_s3	derived	relate_s2 protestant_s1 protestantism_s1
+pythagorean_s1	derived	relate_s2 pythagoras_s1 geometry_s1
+recharge_s2	derived	charge_s39 anew_s1
+red_cedar_s1	derived	large_s2 valuable_s2 arborvitae_s1 northwestern_united_states_s1
+relieve_s8	derived	free_s3 burden_s1 evil_s1 distress_s1
+rice_s2	derived	annual_s3 perennial_s2 rhizomatous_s1 marsh_s1 grass_s1 seed_s1 use_s8 food_s1 straw_s1 paper_s1
+ritualistic_s1	derived	characterize_s1 adhere_s1 ritualism_s2
+rope_s1	derived	strong_s1 line_s18
+rotavirus_s1	derived	reovirus_s1 cause_s6 infant_s1 enteritis_s1
+rye_s2	derived	hardy_s3 annual_s3 cereal_grass_s1 widely_s1 cultivate_s1 northern_europe_s1 grain_s8 be_s2 chief_s4 ingredient_s3 black_bread_s1 north_america_s1 forage_s1 soil_s3 improvement_s2
+samoyedic-speaking_s1	derived	able_s1 communicate_s1 samoyedic_s1
+sand_fly_s1	derived	various_s1 small_s3 dipterous_s1 fly_s1 bloodsucking_s1 female_s1 transmit_s1 sandfly_fever_s1 leishmaniasis_s1
+scandinavian_s3	derived	relate_s2 scandinavia_s2 people_s1 culture_s3
+semester_hour_s1	derived	unit_s1 academic_s2 credit_s6 hour_s1 week_s1 semester_s1
+sinus_s2	derived	various_s1 air-filled_s1 cavity_s4 especially_s1 bone_s1 skull_s1
+soul_s5	derived	secular_s2 form_s2 gospel_s3 be_s2 major_s6 black_s5 musical_genre_s1 1960s_s1 1970s_s1
+starchy_s1	derived	consist_s1 contain_s1 starch_s1
+storm_s7	derived	blow_s9 hard_s1
+study_s2	derived	apply_s1 mind_s1 learn_s4 understand_s1 subject_s3 read_s2
+sumerian_s2	derived	relate_s2 ancient_s3 sumer_s1 inhabitant_s1
+system_s1	derived	instrumentality_s3 combine_s7 interrelated_s1 interact_s1 artifact_s1 design_s9 work_s8 coherent_s1 entity_s1
+tax_s1	derived	charge_s8 citizen_s1 person_s1 property_s1 activity_s1 support_s1 government_s3
+tights_s1	derived	skintight_s1 knit_s1 hose_s1 cover_s11 body_s1 waist_s1 foot_s1 wear_s4 acrobat_s1 dancer_s1 stocking_s1 woman_s1 girl_s2
+tube_s1	derived	conduit_s1 consist_s1 long_s3 hollow_s6 object_s1 usually_s1 cylindrical_s1 use_s8 hold_s20 conduct_s6 liquid_s1 gas_s2
+tupelo_s2	derived	several_s1 gum_tree_s1 swampy_s1 area_s1 north_america_s1
+typhus_s1	derived	rickettsial_disease_s1 transmit_s1 body_louse_s1 characterize_s1 skin_rash_s1 high_s8 fever_s1
+venomous_s1	derived	extremely_s1 poisonous_s1 injurious_s1 produce_s4 venom_s1
+volcanic_s1	derived	relate_s2 produce_s4 consist_s1 volcano_s2
+wall_s1	derived	architectural_s1 partition_s1 height_s1 length_s1 great_s2 thickness_s1 use_s8 divide_s3 enclose_s3 area_s5 support_s15 structure_s1
+wasp_s2	derived	social_s6 solitary_s4 hymenopteran_s1 typically_s1 have_s2 slender_s3 body_s5 abdomen_s1 attach_s2 narrow_s6 stalk_s2 formidable_s1 sting_s1
+weil's_disease_s1	derived	severe_s1 form_s2 leptospirosis_s1 human_being_s1
+wheat_s1	derived	annual_s3 biennial_s2 grass_s1 have_s2 erect_s3 flower_s2 spike_s1 light_brown_s1 grain_s8
+wing_s2	derived	horizontal_s2 airfoil_s1 side_s1 fuselage_s1 airplane_s1
+woodbine_s2	derived	european_s2 twine_s2 honeysuckle_s1 fragrant_s1 red_s5 yellow-white_s1 flower_s2
+zodiacal_s1	derived	relate_s2 include_s1 zodiac_s1
+free_s3	supplied	
+communication_s2	supplied	
+organ_pipe_s1	supplied	
+commitment_s4	supplied	
+sum_total_s1	supplied	
+blight_s1	supplied	
+advantage_s1	supplied	
+appear_s4	supplied	
+depth_s2	supplied	
+worth_s2	supplied	
+instrumentality_s3	supplied	
+blow_s9	supplied	
+charge_s8	supplied	
+information_s2	supplied	
+improvement_s2	supplied	
+advancement_s3	supplied	
+partition_s1	supplied	
+cognitive_process_s1	supplied	
+priesthood_s1	supplied	
+cereal_s1	supplied	
+cereal_grass_s1	supplied	
+serving_s1	supplied	
+gain_s4	supplied	
+run_away_s1	supplied	
+cavity_s4	supplied	
+spoken_s1	supplied	
+line_s18	supplied	
+carve_s2	supplied	
+commerce_s1	supplied	
+pythagoras_s1	supplied	
+data_processing_s1	supplied	
+dishware_s1	supplied	
+airfoil_s1	supplied	
+comment_s2	supplied	
+charge_s39	supplied	
+authorization_s4	supplied	
+operation_s5	supplied	
+photographic_film_s1	supplied	
+credit_s6	supplied	
+volcano_s2	supplied	
+arborvitae_s1	supplied	
+homo_sapiens_s1	supplied	
+baked_goods_s1	supplied	
+ritualism_s2	supplied	
+attentive_s1	supplied	
+protoplasm_s1	supplied	
+accusation_s1	supplied	
+sumer_s1	supplied	
+house_of_hanover_s1	supplied	
+editor_s1	supplied	
+attractiveness_s2	supplied	
+chewing_gum_s1	supplied	
+gnat_s1	supplied	
+hose_s1	supplied	
+conduit_s1	supplied	
+honeysuckle_s1	supplied	
+oak_tree_s1	supplied	
+buddhism_s1	supplied	
+icon_s3	supplied	
+gospel_s3	supplied	
+cetacean_mammal_s1	supplied	
+heath_s1	supplied	
+family_canidae_s1	supplied	
+hymenopteran_s1	supplied	
+noisemaker_s1	supplied	
+rickettsial_disease_s1	supplied	
+clamatores_s1	supplied	
+venom_s1	supplied	
+weapon_of_mass_destruction_s1	supplied	
+pachyderm_s1	supplied	
+gum_tree_s1	supplied	
+starch_s1	supplied	
+leptospirosis_s1	supplied	
+reovirus_s1	supplied	
+protestantism_s1	supplied	
+namibia_s1	supplied	
+arum_s2	supplied	
+portugal_s1	supplied	
+scandinavia_s2	supplied	
+samoyedic_s1	supplied	
+anthropoid_ape_s1	supplied	
+family_lobeliaceae_s1	supplied	
+zodiac_s1	supplied	
