@@ -1,0 +1,16 @@
+new_start	old_start	distance	selected_path	active_gloss
+establish_s3	evidence_s3	1	evidence_s3 establish_s3	in law, the means used to establish whether a statement of fact in dispute is true
+establish_s3	identify_s1	1	identify_s1 establish_s3	establish which person or thing something is
+previous_s1	predecessor_s1	7	predecessor_s1 role_s1 require_s2 provide_s1 useful_s1 purpose_s1 outcome_s2 previous_s1	A person who had a role before another person had it.
+previous_s1	purpose_s1	2	purpose_s1 outcome_s2 previous_s1	the outcome for which someone undertakes an action
+previous_s1	comment_s2	5	comment_s2 meaning_s1 intend_s1 purpose_s1 outcome_s2 previous_s1	written words added to a text to give a judgment about it or to make its meaning understood
+effort_s2	factor_s1	7	factor_s1 help_s10 furtherance_s2 advancement_s3 stage_s2 process_s1 achieve_s1 effort_s2	something that helps cause a result
+effort_s2	hard_s1	1	hard_s1 effort_s2	not easy; requiring great physical or mental effort to accomplish or comprehend or endure
+opposed_s1	contrary_s1	1	contrary_s1 opposed_s1	a relation in which two things are opposed in the strongest possible way
+opposed_s1	dislike_s2	3	dislike_s2 negative_s4 opposition_s2 opposed_s1	a negative feeling toward someone or something that makes one want to avoid it
+leg_s1	ankle_s1	1	ankle_s1 leg_s1	the joint connecting the foot to the leg
+leg_s1	knee_s1	2	knee_s1 hip_s1 leg_s1	the hinge joint of the human limb between the hip and ankle
+taste_s3	aesthetically_s1	1	aesthetically_s1 taste_s3	in a way showing good taste in matters of beauty
+taste_s3	delicate_s1	3	delicate_s1 fine_s6 elegance_s1 taste_s3	exceptionally fine, subtle and pleasing but easily injured
+stone_s6	cherry_s3	1	cherry_s3 stone_s6	a small round red fruit with a single hard stone inside
+stone_s6	plum_s2	1	plum_s2 stone_s6	a small to medium-sized round or oval fruit having smooth skin and one large hard stone

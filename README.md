@@ -6,6 +6,14 @@
 
 A research project proposed by Jason K. Resch. The initial aim is an ordered dictionary of 20,000 common English headwords, with each occurrence linked to its intended meaning. The project will also ask what an unfamiliar reader can infer from relationships among words alone.
 
+## Shared foundations · Study VIII
+
+**[Download the dictionary](https://github.com/jasonkresch/acyclic-dictionary/raw/refs/heads/mathematical-kernel/dictionary/Acyclic-Dictionary-Shared.html)** · **[Interactive coverage](https://github.com/jasonkresch/acyclic-dictionary/raw/refs/heads/mathematical-kernel/dictionary/Acyclic-Dictionary-Shared-Coverage.html)** · [Results and caveats](results/kernel-8/) · [All starting decisions](results/kernel-8/audit.tsv) · [Shared inputs](results/kernel-8/payments.tsv) · [Methods and tests](kernel/shared/)
+
+Open either downloaded HTML file offline. The new reader opens on *organism*. Follow *alive* to *have* and *life*, or select **Shared starting senses** to see why one sense of *stone* can stand in for both *cherry* and *plum*. Choose **Refined** to compare with the previous edition.
+
+The 206,941-label graph now uses **600 English starts**, down from 1,233. Seven new inputs replace fifteen older ones beyond the gains from editing definitions. With 52 model stops and 31 unlinked entries also supplied, the first 300 English starts give **97.03%** coverage. Average longest chains grew from 297 to 340. This is a result for the linked definitions. A [single illustrative example](results/kernel-8/example.tsv) shows how a misleading link can inflate a sense’s apparent importance.
+
 ## From general to specific · Study VII
 
 **[Refined dictionary](https://github.com/jasonkresch/acyclic-dictionary/raw/refs/heads/mathematical-kernel/dictionary/Acyclic-Dictionary-Refined.html)** · **[Interactive coverage](https://github.com/jasonkresch/acyclic-dictionary/raw/refs/heads/mathematical-kernel/dictionary/Acyclic-Dictionary-Refined-Coverage.html)** · [Results and examples](results/kernel-7/) · [All starting decisions](results/kernel-7/audit.tsv) · [Methods and tests](kernel/refine/)

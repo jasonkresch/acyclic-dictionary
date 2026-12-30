@@ -1,0 +1,85 @@
+sense	category	source_link_test	source_inputs	witness	selected_inputs	source_gloss
+angle_s1	model	indirect return	space_s2 line_s1 plane_s2 intersect_s1 inclination_s3 measure_s10 degree_s4 radian_s1	angle_s1 inclination_s3 angle_s1		the space between two lines or planes that intersect; the inclination of one line to another; measured in degrees or radians
+antiparticle_s1	model	direct return	particle_s2 have_s2 same_s3 mass_s1 opposite_s5 value_s1 other_s1 property_s1 interaction_s1 antiparticle_s1 result_s5 annihilation_s1 production_s1 radiant_energy_s1	antiparticle_s1 antiparticle_s1		a particle that has the same mass as another particle but has opposite values for its other properties; interaction of a particle and its antiparticle results in annihilation and the production of radiant energy
+area_s6	model	indirect return	extent_s2 2-dimensional_s1 surface_s2 enclose_s3 boundary_s2	area_s6 extent_s2 area_s6		the extent of a 2-dimensional surface enclosed within a boundary
+artifact_s1	model	indirect return	man-made_s1 object_s1 taken_s1 whole_s2	artifact_s1 man-made_s1 create_s2 existence_s1 fact_s1 piece_s1 part_s2 artifact_s1		a man-made object taken as a whole
+augend_s1	model	indirect return	number_s2 addend_s1 add_s5	augend_s1 addend_s1 augend_s1		a number to which another number (the addend) is added
+be_s2	model	direct return	have_s3 quality_s1 be_s2 copula_s1 use_s8 adjective_s1 predicate_s1 noun_s1	be_s2 be_s2		have the quality of being; (copula, used with an adjective or a predicate noun)
+cell_s2	model	indirect return	biology_s1 basic_s4 structural_s6 functional_s1 unit_s6 all_s1 organism_s1 exist_s1 independent_s3 life_s1 monad_s3 form_s17 colony_s2 tissue_s1 high_s8 plant_s2 animal_s1	cell_s2 tissue_s1 cell_s2		(biology) the basic structural and functional unit of all organisms; they may exist as independent units of life (as in monads) or may form colonies or tissues as in higher plants and animals
+contrary_s3	model	direct return	logical_relation_s1 proposition_s1 be_s2 contrary_s3 both_s1 not_s1 true_s3 false_s1	contrary_s3 contrary_s3		a logical relation such that two propositions are contraries if both cannot be true but both can be false
+difference_s5	model	indirect return	number_s2 remain_s1 subtraction_s1 add_s5 subtrahend_s1 give_s2 minuend_s1	difference_s5 subtraction_s1 difference_s5		the number that remains after subtraction; the number that when added to the subtrahend gives the minuend
+differentiation_s2	model	indirect return	mathematical_process_s1 obtain_s1 derivative_s1 function_s1	differentiation_s2 derivative_s1 differentiation_s2		the mathematical process of obtaining the derivative of a function
+division_s11	model	indirect return	arithmetic_operation_s1 be_s2 inverse_s1 multiplication_s3 quotient_s2 number_s1 compute_s1	division_s11 quotient_s2 division_s11		an arithmetic operation that is the inverse of multiplication; the quotient of two numbers is computed
+fixed_s1	model	direct return	number_s1 have_s2 fixed_s1 unchanging_s2 value_s1	fixed_s1 fixed_s1		(of a number) having a fixed and unchanging value
+floating-point_representation_system_s1	model	direct return	radix_s1 numeration_system_s1 location_s1 decimal_point_s1 indicate_s1 exponent_s3 floating-point_representation_system_s1 represent_s1 be_s2	floating-point_representation_system_s1 floating-point_representation_system_s1		a radix numeration system in which the location of the decimal point is indicated by an exponent of the radix; in the floating-point representation system, 0.0012 is represented as 0.12-2 where -2 is the exponent
+fourth_s1	model	indirect return	follow_s1 third_s7 position_s5 number_s1 countable_s1 series_s1	fourth_s1 third_s7 fourth_s1		following the third position; number four in a countable series
+frustum_s1	model	indirect return	truncated_cone_s1 truncated_pyramid_s1 part_s1 leave_s4 cone_s2 pyramid_s1 cut_s21 plane_s2 parallel_s7 base_s4 apical_s1 remove_s2	frustum_s1 truncated_cone_s1 frustum_s1		a truncated cone or pyramid; the part that is left when a cone or pyramid is cut by a plane parallel to the base and the apical part is removed
+function_s1	model	indirect return	mathematics_s1 mathematical_relation_s1 element_s2 given_s2 set_s2 domain_s3 function_s4 associate_s6 range_s7	function_s1 domain_s3 function_s1		(mathematics) a mathematical relation such that each element of a given set (the domain of the function) is associated with an element of another set (the range of the function)
+integral_s1	model	direct return	result_s1 mathematical_s1 integration_s3 be_s2 integral_s1	integral_s1 integral_s1		the result of a mathematical integration; F(x) is the integral of f(x) if dF/dx = f(x)
+magnitude_s2	model	direct return	number_s2 assign_s1 ratio_s1 quantity_s2 be_s2 same_s3 order_of_magnitude_s2 less_s1 time_s1 large_s2 other_s1 number_s1 magnitude_s2 differ_s1 specify_s1 power_s6	magnitude_s2 order_of_magnitude_s2		a number assigned to the ratio of two quantities; two quantities are of the same order of magnitude if one is less than 10 times as large as the other; the number of magnitudes that the quantities differ is specified to within a power of 10
+mantissa_s1	model	direct return	positive_s11 fractional_s1 part_s1 representation_s2 logarithm_s1 expression_s6 mantissa_s1 be_s2	mantissa_s1 mantissa_s1		the positive fractional part of the representation of a logarithm; in the expression log 643 = 2.808 the mantissa is .808
+moment_s6	model	direct return	nth_s1 moment_s6 distribution_s1 be_s2 expected_value_s1 power_s1 deviation_s2 fixed_s1 value_s1	moment_s6 moment_s6		the n-th moment of a distribution is the expected value of the n-th power of the deviations from a fixed value
+morse_code_s1	model	indirect return	telegraph_s1 code_s2 letter_s2 number_s3 represent_s1 string_s5 dot_s3 dash_s4 short_s6 long_s2 signal_s1	morse_code_s1 telegraph_s1 morse_code_s1		a telegraph code in which letters and numbers are represented by strings of dots and dashes (short and long signals)
+multiplication_s3	model	indirect return	arithmetic_operation_s1 be_s2 inverse_s1 division_s11 product_s3 number_s1 compute_s1	multiplication_s3 product_s3 multiplication_s3		an arithmetic operation that is the inverse of division; the product of two numbers is computed
+multiplier_s1	model	indirect return	number_s2 multiplicand_s1 multiply_s1	multiplier_s1 multiplicand_s1 multiplier_s1		the number by which a multiplicand is multiplied
+order_of_magnitude_s2	model	direct return	number_s2 assign_s1 ratio_s1 quantity_s2 be_s2 same_s3 order_of_magnitude_s2 less_s1 time_s1 large_s2 other_s1 number_s1 magnitude_s2 differ_s1 specify_s1 power_s6	order_of_magnitude_s2 order_of_magnitude_s2		a number assigned to the ratio of two quantities; two quantities are of the same order of magnitude if one is less than 10 times as large as the other; the number of magnitudes that the quantities differ is specified to within a power of 10
+organism_s1	model	indirect return	living_thing_s1 have_s2 develop_s1 ability_s1 act_s6 function_s8 independently_s1	organism_s1 independently_s1 help_s1 contribute_s2 common_s4 multiple_s2 individual_s2 organism_s1	alive_s1 entity_s1 act_s6 independent_s3 whole_s2 now_s5 develop_s10	a living thing that has (or can develop) the ability to act or function independently
+parallel_s7	model	indirect return	be_s2 everywhere_s1 equidistant_s1 not_s1 intersecting_s1	parallel_s7 intersecting_s1 x_s1 decimal_system_s1 system_of_numeration_s1 notation_s1 represent_s1 parallel_s7		being everywhere equidistant and not intersecting
+parity_s2	model	direct return	mathematics_s1 relation_s1 pair_s2 integer_s1 both_s1 be_s2 odd_s1 even_s5 have_s2 same_s3 parity_s2 different_s1	parity_s2 parity_s2		(mathematics) a relation between a pair of integers: if both integers are odd or both are even they have the same parity; if one is odd and the other is even they have different parity
+point_s1	model	indirect return	geometric_s2 element_s2 have_s2 position_s3 extension_s9	point_s1 geometric_s2 geometry_s1 point_s1		a geometric element that has position but no extension
+point_in_time_s1	model	indirect return	instant_s2 time_s2	point_in_time_s1 instant_s2 point_in_time_s1		an instant of time
+predicate_s1	model	indirect return	logic_s1 be_s2 predicate_s3 subject_s1 proposition_s1 second_s13 term_s5 first_s7 copula_s1	predicate_s1 predicate_s3 predicate_s1		(logic) what is predicated of the subject of a proposition; the second term in a proposition is predicated of the first term by means of the copula
+quantum_theory_s1	model	indirect return	physics_s1 physical_s1 theory_s1 certain_s1 property_s1 occur_s1 only_s3 discrete_s1 amount_s1 quantum_s2	quantum_theory_s1 quantum_s2 quantum_theory_s1		(physics) a physical theory that certain properties occur only in discrete amounts (quanta)
+rational_number_s1	model	indirect return	integer_s1 fraction_s3	rational_number_s1 fraction_s3 rational_number_s1		an integer or a fraction
+real_number_s1	model	indirect return	rational_s4 irrational_number_s1	real_number_s1 irrational_number_s1 real_number_s1		any rational or irrational number
+reciprocal_s2	model	direct return	mathematics_s1 pair_s1 number_s1 product_s3 be_s2 reciprocal_s2 multiplicative_s1 inverse_s1	reciprocal_s2 reciprocal_s2		(mathematics) one of a pair of numbers whose product is 1: the reciprocal of 2/3 is 3/2; the multiplicative inverse of 7 is 1/7
+right_angle_s1	model	indirect return	degree_s4 angle_s1 perpendicular_s5 line_s1	right_angle_s1 perpendicular_s5 right_angle_s1		the 90 degree angle between two perpendicular lines
+same_s3	model	direct return	same_s3 identity_s4	same_s3 same_s3		same in identity
+second_s1	model	indirect return	minute_s1 basic_s3 unit_of_time_s1 adopt_s1 systeme_international_d'unites_s1	second_s1 minute_s1 second_s1		1/60 of a minute; the basic unit of time adopted under the Systeme International d'Unites
+space_s1	model	indirect return	unlimited_s1 expanse_s3 locate_s2	space_s1 locate_s2 place_s1 location_s1 space_s1		the unlimited expanse in which everything is located
+stimulus_s1	model	indirect return	stimulating_s1 information_s2 event_s1 act_s6 arouse_s1 action_s2	stimulus_s1 arouse_s1 response_s2 stimulus_s1		any stimulating information or event; acts to arouse action
+subtrahend_s1	model	indirect return	number_s2 subtract_s1 minuend_s1	subtrahend_s1 minuend_s1 subtrahend_s1		the number to be subtracted from the minuend
+toroidal_s1	model	indirect return	relate_s2 shape_s11 like_s8 toroid_s1 doughnut_s1	toroidal_s1 doughnut_s1 toroidal_s1		of or relating to or shaped like a toroid; doughnut shaped
+unit_s1	model	indirect return	division_s2 quantity_s1 accept_s4 standard_of_measurement_s1 exchange_s1	unit_s1 standard_of_measurement_s1 example_s2 form_s3 structure_s2 arrangement_s2 grouping_s1 unit_s1		any division of quantity accepted as a standard of measurement or exchange
+unsymmetrical_s2	model	direct return	have_s2 unsymmetrical_s2 part_s1 unequal_s1 dimension_s1 measurement_s1	unsymmetrical_s2 unsymmetrical_s2		having unsymmetrical parts or unequal dimensions or measurements
+wave_s7	model	indirect return	undulate_s3 curve_s1	wave_s7 undulate_s3 wavy_s2 wave_s7		an undulating curve
+100_s1	other	incomplete				ten 10s
+144_s1	other	incomplete				twelve dozen
+accordingly_s2	other	incomplete				in accordance with
+alone_s6	other	incomplete				without anybody else or anything else
+apart_s7	other	incomplete				one from the other
+c_s7	other	incomplete				ten 10s
+century_s2	other	incomplete				ten 10s
+first_s13	other	incomplete				before anything else
+first_of_all_s1	other	incomplete				before anything else
+first_off_s1	other	incomplete				before anything else
+firstly_s1	other	incomplete				before anything else
+foremost_s5	other	incomplete				before anything else
+gross_s1	other	incomplete				twelve dozen
+hereof_s1	other	incomplete				of or concerning this
+hundred_s1	other	incomplete				ten 10s
+in_tandem_s1	other	incomplete				one behind the other
+milliard_s1	other	incomplete				a billion
+on_it_s1	other	incomplete				on that
+on_that_s1	other	incomplete				on that
+one_c_s1	other	incomplete				ten 10s
+only_s7	other	incomplete				except that
+personally_s1	other	incomplete				as yourself
+solo_s7	other	incomplete				without anybody else or anything else
+tandem_s3	other	incomplete				one behind the other
+thereof_s1	other	incomplete				of or concerning this or that
+thereon_s1	other	incomplete				on that
+thereto_s1	other	incomplete				to that
+therewith_s1	other	incomplete				with that or this or it
+to_it_s1	other	incomplete				to that
+to_that_s1	other	incomplete				to that
+unaccompanied_s4	other	incomplete				without anybody else or anything else
+electron_s1	model	indirect return	elementary_particle_s1 negative_charge_s1	electron_s1 elementary_particle_s1 atom_s1 electron_s1		an elementary particle with negative charge
+gluon_s1	model	indirect return	gauge_boson_s1 mediate_s1 strong_interaction_s1 quark_s1	gluon_s1 strong_interaction_s1 gluon_s1		a gauge boson that mediates strong interaction among quarks
+entropy_s2	model	indirect return	thermodynamics_s1 thermodynamic_s1 quantity_s2 represent_s5 amount_s1 energy_s1 system_s1 be_s2 no_longer_s1 available_s1 do_s4 mechanical_s3 work_s1	entropy_s2 mechanical_s3 mechanics_s1 frame_of_reference_s1 coordinate_s1 axis_s1 figure_s6 plane_s2 shape_s1 outline_s1 bind_s2 separate_s4 pull_s8 pull_s11 apply_s6 heat_s1 temperature_s1 entropy_s2		(thermodynamics) a thermodynamic quantity representing the amount of energy in a system that is no longer available for doing mechanical work
+mole_s1	model	indirect return	molecular_weight_s1 substance_s1 express_s4 gram_s1 basic_s3 unit_s1 amount_s1 adopt_s1 systeme_international_d'unites_s1	mole_s1 systeme_international_d'unites_s1 mole_s1		the molecular weight of a substance expressed in grams; the basic unit of amount of substance adopted under the Systeme International d'Unites
+down_quark_s1	model	indirect return	stable_s6 quark_s1 electric_charge_s1 mass_s1 time_s1 electron_s1	down_quark_s1 electric_charge_s1 proton_s1 down_quark_s1		a stable quark with an electric charge of -1/3 and a mass 607 times that of an electron
+up_quark_s1	model	indirect return	stable_s3 quark_s1 electric_charge_s1 mass_s1 time_s1 electron_s1	up_quark_s1 electric_charge_s1 proton_s1 up_quark_s1		a stable quark with an electric charge of +2/3 and a mass 607 times that of an electron
+orbit_s1	model	indirect return	usually_s1 elliptical_s1 path_s3 describe_s3 celestial_body_s1 revolution_s1	orbit_s1 celestial_body_s1 sky_s1 earth_s1 orbit_s1		the (usually elliptical) path described by one celestial body in its revolution about another
+signal_s3	model	indirect return	electric_s2 quantity_s1 voltage_s1 current_s1 field_strength_s1 modulation_s2 represent_s1 code_s4 information_s1 source_s2 come_s2	signal_s3 electric_s2 transmit_s3 airwave_s1 radio_signal_s1 signal_s3		an electric quantity (voltage or current or field strength) whose modulation represents coded information about the source from which it comes
+thread_s4	model	no return	raised_s1 helical_s1 rib_s1 go_s11 screw_s4			the raised helical rib going around a screw

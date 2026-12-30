@@ -1,0 +1,7 @@
+test	proposed_inputs	return_path	meaning
+stored compound	living_thing_s1	organism_s1 living_thing_s1 living_s5 alive_s1 possess_s1 attribute_s1 individual_s2 organism_s1	Includes formerly living entities. The inherited adjective is specific to persons.
+living thing	alive_s1 entity_s1	organism_s1 alive_s1 possess_s1 attribute_s1 individual_s2 organism_s1	Includes living parts of larger organisms.
+living thing after relinking alive	alive_s1 entity_s1		Short reading, without the independent whole qualification.
+individual as noun	individual_s2 alive_s1	organism_s1 individual_s2 organism_s1	The noun already presupposes the target.
+individual as adjective	individual_s3 alive_s1 entity_s1		A single entity. No requirement about functioning as a whole.
+selected	alive_s1 entity_s1 act_s6 independent_s3 whole_s2 now_s5 develop_s10		Active English reading. Original model note retained for comparison.

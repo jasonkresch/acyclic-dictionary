@@ -1,0 +1,42 @@
+previous_s1	allow	The immediately preceding position in an order can distinguish a predecessor without assuming a role.
+effort_s2	allow	Expenditure of energy helps define difficulty.
+piece_s1	allow	Part of a whole applies to many different kinds of objects.
+proof_s1	allow	Evidence for truth is a general concept in reasoning.
+point_s2	allow	A spatial location can be prior to particular processes of change.
+name_s1	allow	An identifying expression is a general device for reference.
+grow_s7	allow	Cultivation can explain both an agricultural workplace and one kind of economic production.
+leg_s1	allow	The entire limb is prior to the positions of particular joints in it.
+true_s3	reject	An inherited path uses a temporal occurrence and a logical reading of given. This would be weak evidence for defining reality.
+commercial_s2	reject	Would reverse the earlier commerce and commercial decision.
+violence_s1	reject	The path reaches the legislative reading of act.
+resist_s6	reject	The association relies on ambiguous readings between statements and noncompliance.
+orderly_s3	reject	This reading already presupposes the absence of violence and disruption.
+opposed_s1	allow	Being opposed can describe both the strongest opposition and a negative reaction.
+taste_s3	allow	Discrimination of aesthetic qualities can be used to express refinement or appreciation.
+stone_s6	allow	A kind of fruit structure can identify different kinds of fruit.
+economic_s1	reject	The long path from quantity mistakes a field of science for an administrative division.
+society_s1	reject	The link to a mathematical quantity uses an administrative division.
+show_s5	reject	The audience path goes by way of a stimulant and an energetic display.
+access_s2	reject	The path for services relies on an ambiguous expression of comparison.
+death_s1	reject	The path from mixing goes via tension, worry, unhappiness and grief.
+opinion_s1	reject	The definition invokes proof. Prefer the alternative using proof.
+separate_s4	reject	The path from limbs passes through copying and ordering.
+establish_s3	allow	Showing that a claim is valid applies to both a proposed identification and disputed legal facts.
+concrete_s4	reject	The modifier comparison passes through a change in the meaning of access.
+effect_s1	reject	The relation to commentary passes through purpose and previous. Prefer the more general temporal relation.
+distribution_s1	reject	The inherited reading of a branch of knowledge is administrative.
+economy_s1	reject	The quantity path goes through an administrative unit.
+taste_s1	reject	The mixing path relies on a figurative use of unpleasant taste.
+distasteful_s1	reject	The mixing path relies on a figurative use of unpleasant taste.
+euphemistic_s1	reject	The connection to mixing runs through worry and a euphemism about death.
+strain_s2	reject	The relation to mixing uses ambiguous readings of relaxation.
+relaxed_s1	reject	The relation to mixing uses ambiguous readings of relaxation.
+acquisition_s1	reject	Taking on a duty leads through an unrelated sense of task or fee.
+purchase_s1	reject	Taking on a duty leads through an unrelated sense of task or fee.
+purchasable_s2	reject	Taking on a duty leads through an unrelated sense of task or fee.
+sale_s4	reject	Taking on a duty leads through an unrelated sense of task or fee.
+arrangement_s2	reject	The proposed path for statements goes by way of an ambiguous term for order.
+structure_s2	reject	The proposed path for statements goes by way of an ambiguous term for order.
+motion_s3	reject	No clear sense-preserving link from ordered to a particular kind of movement.
+pull_s11	reject	No clear sense-preserving link from ordered to physically pulling something.
+pull_s8	reject	No clear sense-preserving link from ordered to physically pulling something.

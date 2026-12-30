@@ -1,0 +1,7 @@
+start	downstream_before	downstream_after	difference	sole_edge_ignored	test_label	prior_path	still_reaches
+hosiery_s1	79275	189	79086	unpaired_s1 sock_s1	gamete_s1	gamete_s1 unpaired_s1 sock_s1 hosiery_s1	0
+hosiery_s1	79275	189	79086	unpaired_s1 sock_s1	flower_s2	flower_s2 reproductive_organ_s1 sexual_reproduction_s1 reproduction_s5 conceive_s3 conception_s2 fertilization_s1 union_s3 male_s1 gamete_s1 unpaired_s1 sock_s1 hosiery_s1	0
+hosiery_s1	79275	189	79086	unpaired_s1 sock_s1	herb_s1	herb_s1 flower_s4 flower_s2 reproductive_organ_s1 sexual_reproduction_s1 reproduction_s5 conceive_s3 conception_s2 fertilization_s1 union_s3 male_s1 gamete_s1 unpaired_s1 sock_s1 hosiery_s1	0
+sock_s1	79259	161	79098	unpaired_s1 sock_s1	gamete_s1	gamete_s1 unpaired_s1 sock_s1	0
+sock_s1	79259	161	79098	unpaired_s1 sock_s1	flower_s2	flower_s2 reproductive_organ_s1 sexual_reproduction_s1 reproduction_s5 conceive_s3 conception_s2 fertilization_s1 union_s3 male_s1 gamete_s1 unpaired_s1 sock_s1	0
+sock_s1	79259	161	79098	unpaired_s1 sock_s1	herb_s1	herb_s1 flower_s4 flower_s2 reproductive_organ_s1 sexual_reproduction_s1 reproduction_s5 conceive_s3 conception_s2 fertilization_s1 union_s3 male_s1 gamete_s1 unpaired_s1 sock_s1	0

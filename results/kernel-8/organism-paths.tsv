@@ -1,0 +1,11 @@
+input	depth	reading	direct_prerequisites
+organism_s1	29	a living entity that can act as an independent whole either now or as it develops	alive_s1 entity_s1 act_s6 independent_s3 whole_s2 now_s5 develop_s10
+alive_s1	1	having life	have_s2 life_s4
+entity_s1	0	that which is perceived or known or inferred to have its own distinct existence (living or nonliving)	
+act_s6	28	perform an action, or work out or perform (an action)	perform_s1 action_s1 work_out_s1
+independent_s3	0	free from external control and constraint	
+whole_s2	2	parts regarded as one entity	part_s1 regard_s8 entity_s1
+now_s5	2	at the present moment	present_moment_s1
+develop_s10	0	grow, progress, unfold, or evolve through a process of evolution, natural growth, differentiation, or a conducive environment	
+have_s2	0	have or possess, either in a concrete or an abstract sense	
+life_s4	0	the condition of living or the state of being alive	
