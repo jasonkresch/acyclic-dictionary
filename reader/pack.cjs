@@ -78,6 +78,16 @@ for(const [i,r] of rows.entries()){
  r.aux=tags
 }
 assert.equal(slots.size,605);
+// Apply the reviewed reading to the graph before computing any rankings.
+const overlay=JSON.parse(fs.readFileSync(to('plan.json')));
+for(const [sid,[text,inputs,spans]] of Object.entries(overlay)){
+ const i=Number(sid),r=rows[i];
+ assert.equal(Boolean(r[5].length),Boolean(inputs.length),r[0]);
+ r[4]=text;r[5]=inputs;r.plan=spans;touched.add(i);
+ if(r[0]==='electric_potential_s1'){
+   r[7].note='For an electrostatic field, choose zero at the reference point. The integral gives the change in potential from a to b in volts.'
+ }
+}
 const rev=Array.from({length:n},()=>[]),deg=new Uint16Array(n),order=[],terms=[],depth=new Uint16Array(n);
 let edges=0;
 for(let i=0;i<n;i++){
@@ -151,8 +161,8 @@ function cumulative(all){
 info.coverage={terms,lexical:cumulative(false),all:cumulative(true)};
 const audit={senses:n,edges,starts:terms.filter(r=>!r[3]).length,models:terms.filter(r=>r[3]===1).length,unlinked:terms.filter(r=>r[3]===2).length,
  longest:depth.reduce((a,b)=>Math.max(a,b)),mean:depth.reduce((a,b)=>a+b)/n,
- thresholds:[50,90,95,99].map(p=>[p,info.coverage.lexical.findIndex(x=>100*x>=p*n)]),changed:[...patches.keys(),...touched].map(i=>rows[i][0]),review:report,examples:sample.size,sources,checks:{}};
-for(const l of ['have_s2','sense_s1','sense_s2','sense_s3','sense_s4','sense_s5','unpaired_s1','paired_s1','pair_s1','sock_s1','hosiery_s1','gamete_s1','organism_s1','pour_out_s2']){
+ thresholds:[50,90,95,99].map(p=>[p,info.coverage.lexical.findIndex(x=>100*x>=p*n)]),changed:[...new Set([...patches.keys(),...touched])].map(i=>rows[i][0]),review:report,examples:sample.size,sources,checks:{}};
+for(const l of ['act_s1','act_s2','consist_s1','consist_s4','sexual_s2','involve_s5','have_s2','sense_s1','sense_s2','sense_s3','sense_s4','sense_s5','unpaired_s1','paired_s1','pair_s1','sock_s1','hosiery_s1','gamete_s1','organism_s1','pour_out_s2']){
  const i=id(l),s=new Set(rev[i]);for(const j of s)for(const k of rev[j])s.add(k);
  const up=upstream(i);
  audit.checks[l]={inputs:rows[i][5].map(j=>rows[j][0]),downstream:s.size,depth:depth[i],requires_sock:up.has(id('sock_s1')),requires_hosiery:up.has(id('hosiery_s1'))}
@@ -211,6 +221,14 @@ function align(i){
 // Multiple links on one surface span are kept together in a chooser.
 function display(i){
  const [l,,,,t,ds,,formula,orig]=rows[i],spans=[],shown=new Set();
+ if(rows[i].plan){
+   for(const [a,b,refs,k,method] of rows[i].plan){
+     const codes=refs.map(j=>{if(ds.includes(j)){shown.add(j);return j+1}return -(j+1)});
+     assert.equal(k,codes.length?codes.some(x=>x>0)?0:1:3,l);
+     spans.push([a,b,codes,method])
+   }
+   return [spans,ds.filter(j=>!shown.has(j))]
+ }
  let at=0;const changed=orig&&!formula&&ds.length&&orig.some(s=>s[2].some(j=>!ds.includes(j)));
  let ts=changed?align(i):orig||align(i);
  if(changed&&rows[i].aux){
@@ -224,10 +242,6 @@ function display(i){
    const codes=targets.map(j=>{if(ds.includes(j)){shown.add(j);return j+1}return -(j+1)});
    let source=k===3?3:ts===orig?k:9;
    if(review.get(i)&&targets.includes(review.get(i).target))source=review.get(i).method;
-   if(targets.length){
-     const count=sources[source]??={active:0,lookup:0};
-     for(const code of codes)count[code>0?'active':'lookup']++
-   }
    spans.push([a,b,codes,source]);at=b
  }
  const missing=ds.filter(j=>!shown.has(j));
@@ -237,9 +251,29 @@ function display(i){
 const spellings=[],glosses=[],examples={},annotations={},overrides={},memo=new Map();
 const seq=[],groups=[],reading=[],flags=[],num=[],gap=[],width=[],code=[],methods=[],many=[],orphans=[];
 let inline=0,linked=0,refs=0,grammar=0;
+audit.grammar_added=0;audit.grammar_forms={};
+const grammarEntries=new Set;
+// A replacement gloss may have lost its original function-word annotations.
+// Only fill gaps. Never split a multiword expression or change a word edge.
+const functionWord=/(?<![\w'-])(?:a|an|the|and|or|of|in|on|as|to|at|by|from|with|without|that|which|who|whom|whose|what|it|its|their|they|them|this|these|how|when|where|is|are|was|were|be|been|if|than|either|whether|so|into|for|between|each|one another|per|can(?= (?:act|be|have|do|make|move|use)\b))(?![\w'-])/gi;
 for(let i=0;i<n;i++){
  const [l,name,pos,g,t,ds,s,f,orig,ex]=rows[i];
  const [spans,missing]=display(i);
+ {
+   for(const {0:word,index:a} of t.matchAll(functionWord)){
+     const b=a+word.length;
+     if(word!==word.toLowerCase()&&!['to','of'].includes(word.toLowerCase())&&
+         (a!==0||word==='A'&&/^(?:A [A-Z0-9]|A [+-])/.test(t)||word.length>1&&word.toUpperCase()===word))continue;
+     if(spans.some(([x,y])=>a<y&&b>x))continue;
+     spans.push([a,b,[],3]);audit.grammar_added++;grammarEntries.add(i);
+     const key=word.toLowerCase();audit.grammar_forms[key]=(audit.grammar_forms[key]||0)+1
+   }
+   spans.sort((a,b)=>a[0]-b[0])
+ }
+ for(const [,,codes,source] of spans)if(codes.length){
+   const count=sources[source]??={active:0,lookup:0};
+   for(const code of codes)count[code>0?'active':'lookup']++
+ }
  
  if(missing.length&&!f)orphans.push([l,t,missing.map(j=>rows[j][0])]);
  if(spans.some(s=>s[2].some(m=>m>0)))linked++;
@@ -270,7 +304,7 @@ for(let i=0;i<n;i++){
  assert.equal(name.toLowerCase().replaceAll(' ','_')+'_s'+seq.at(-1),l);
  flags.push(['noun','verb','adjective','adverb'].indexOf(pos)+(s?4:0))
 }
-Object.assign(audit,{inline_edges:inline,inline_active:linked,inline_any:refs,only_grammar_spans:grammar});
+Object.assign(audit,{grammar_entries:grammarEntries.size,inline_edges:inline,inline_active:linked,inline_any:refs,only_grammar_spans:grammar});
 console.log(audit);
 fs.writeFileSync(to('audit.json'),JSON.stringify(audit,null,2)+'\n');
 fs.writeFileSync(to('unaligned.jsonl'),orphans.map(x=>JSON.stringify(x)).join('\n'));

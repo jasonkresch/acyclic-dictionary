@@ -1,0 +1,17 @@
+{
+  "depth_decreased": 2002,
+  "depth_increased": 199166,
+  "depth_sum_after": 72396362,
+  "depth_sum_before": 70283223,
+  "depth_unchanged": 5773,
+  "edges_added": 11423,
+  "edges_after": 1139140,
+  "edges_before": 1139700,
+  "edges_removed": 11983,
+  "input_sets_changed": 11448,
+  "longest_after": 530,
+  "longest_before": 519,
+  "reach_changed": 9750,
+  "reviewed_wording_or_link_changes": 11980,
+  "wording_changes": 54
+}

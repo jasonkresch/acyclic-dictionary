@@ -57,10 +57,13 @@ for a,b in [
  ('Highest input counts first on the right','Up to four per side'),
  ("'Up to four per side · most inputs first on the right'","'Up to four per side · '+rankings[priority][0]"),
  ("being been have has had do","being been have has had having do"),
- ("function gInit(){",'''for(const w of ['have','has','had','having'])gRules[w]=['','Before a past participle this form can mark the perfect, as in “has been” or “having written”. In “has a book” it expresses possession. Other readings are possible.'];
+ ('<button class="gTagged" title=', '<button type="button" class="gTagged" title='),
+ ("function gInit(){",'''gRules.to=['','In “walk to town” this marks a destination. In “give it to Lee” it marks a recipient. In “to think” it introduces an infinitive.'];
+gRules.of=['R(x,y)','Compare a part of a machine, a cup of tea and a portrait of a person. The relation may be part to whole, container to contents, or image to subject.'];
+for(const w of ['have','has','had','having'])gRules[w]=['','Before a past participle this form can mark the perfect, as in “has been” or “having written”. In “has a book” it expresses possession. Other readings are possible.'];
 function gInit(){'''),
  ("only the source’s grammar tags","only the recorded grammar tags"),
- ("Rows use the original Grammar tag, including questionable uses.","Rows include source grammar tags and reviewed auxiliaries. Some tags remain uncertain."),
+ ("Rows use the original Grammar tag, including questionable uses.","Rows include source tags, reviewed auxiliaries and inferred grammatical forms. Some tags remain uncertain."),
 
  ("page==='compact'?zGo(i):go(i)", "go(i)"),
  ("pEnglish(id==='grammar-en'||id.startsWith('form-en-'));",""),
@@ -101,7 +104,7 @@ with gzip.open(work/'data.gz','rb') as f:
 rows=data['coverage']['terms']
 ids={x[0] for x in rows}
 labels={}
-edits={l:e['text'] for p in ['pairs.json','self.json']
+edits={l:e['text'] for p in ['pairs.json','self.json','resolve.json','clarify.json']
        for e in json.loads((root/p).read_text()) for l in e['labels']}
 with (work/'input.jsonl').open() as f:
     for i,line in enumerate(f):

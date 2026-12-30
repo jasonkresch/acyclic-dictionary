@@ -24,6 +24,15 @@ const url=pathToFileURL(process.argv[2]).href;
    assert(await page.locator('.sensePick').isVisible());
    assert(await page.locator('#graph').isVisible());
    assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+   const press=target=>width===390?target.tap():target.click();
+   for(const [key,word] of [['act_s2','to'],['group_s1','of'],['addition_s2','to'],['addition_s2','of']]){
+     await enter(key);
+     await press(page.locator('.definition button.gTagged').filter({hasText:new RegExp('^'+word+'$')}).first());
+     assert.match(page.url(),/#view-form-/);
+     assert.equal((await page.locator('.pHeading h1').innerText()).toLowerCase(),word);
+     await page.goBack();assert.equal(await label(),key)
+   }
+   await enter('organism_s1');
    await clickWord('living');assert.equal(await label(),'alive_s1');
    await clickWord('having');assert.equal(await label(),'have_s2');
    await page.goBack();assert.equal(await label(),'alive_s1');

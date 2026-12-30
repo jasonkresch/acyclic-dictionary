@@ -51,6 +51,19 @@ for row in rows:
     if remove:
         row[5]=[j for j in row[5] if j not in remove-keep]
 
+plan=json.loads((work/'plan.json').read_text())
+with (work/'live.jsonl').open() as snapshot:
+    for i,line in enumerate(snapshot):
+        old=json.loads(line)
+        assert rows[i][:7]==old[:7],old[0]
+        if str(i) in plan:
+            text,inputs,spans=plan[str(i)]
+            assert bool(inputs)==bool(rows[i][5])
+            assert len(set(inputs))==len(inputs)
+            rows[i][4]=text
+            rows[i][5]=inputs
+assert i+1==len(rows)
+
 def closure(i,adj):
     seen=set()
     todo=[i]

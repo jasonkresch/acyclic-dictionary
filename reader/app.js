@@ -129,7 +129,7 @@ function annotation(i,k){
  const [a,b,refs]=displayTokens(i)[k];
  modal(def(i)[0].slice(a,b),'<p>Choose a reading for this phrase.</p>'+refs.map(j=>'<div class="caption">'+(D[i].d.includes(j)?'Prerequisite':'Lookup only')+'</div>'+row(j)).join(''))
 }
-const linkSources={0:'Princeton manual tag',1:'Princeton automatic tag',2:'Inferred',6:'Mixed sources',9:'Project alignment',10:'Alternate wording',12:'Project review',14:'Reviewed · uncertain'};
+const linkSources={0:'Princeton manual tag',1:'Princeton automatic tag',2:'Inferred',6:'Mixed sources',9:'Project alignment',10:'Alternate wording',12:'Project review',14:'Reviewed · uncertain',15:'Context rule'};
 const sourceLabel=k=>linkSources[k]||'Other annotation';
 function linked(i){
  const [text,,spans]=def(i),ds=D[i].d;
@@ -158,7 +158,7 @@ function details(i){
    return `<div class="linkOrigin"><b>${esc(text.slice(a,b))}</b> · ${role} · ${sourceLabel(method)}</div>${row(j)}`
  }));
  for(const j of missing)rows.push('<div class="linkOrigin">Additional prerequisite</div>'+row(j));
- modal('Sense links in '+d.l,`<p class="meta">Select a meaning to open it. A lookup is optional. Inferred links are estimates from context and may be wrong.</p>
+ modal('Sense links in '+d.l,`<p class="meta">Select a meaning to open it. A lookup is optional. Inferred links and context rules are estimates. A project review can also be mistaken.</p>
  ${rows.join('')||'<p>Only grammar is linked in this entry.</p>'}`)
 }
 function selector(i){
@@ -200,7 +200,7 @@ function entry(){
  initGraph()
 }
 function about(){
- modal('Acyclic Dictionary',`<p>Look up a word or its exact sense label. Use the menu beside the part of speech to switch meanings. Ordinary underlines lead to the senses used here. Dotted underlines are optional lookups. Grammar tags open a guide to that form.</p>
+ modal('Acyclic Dictionary',`<p>Look up a word or its exact sense label. Use the menu beside the part of speech to switch meanings. Ordinary underlines lead to the senses used here. Dotted underlines are optional lookups. Brown dotted words open a grammar guide for that form.</p>
  <p>Each word in the graph depends only on earlier senses. Examples and optional lookups add no requirements. A starting sense can have an English gloss without requiring the reader to derive it from that gloss.</p>
  <p>Only recorded links are counted. Choose Inspect sense links to see how each word was annotated. Inferred senses can be wrong even when the graph has no cycles. Glosses, sense choices and mathematical readings are experimental. Some words have no aligned span. Their inputs are available beside the definition and in the tree.</p>
  <p>Jason K. Resch · Based on Princeton WordNet 3.0 and the Princeton WordNet Gloss Corpus.</p>

@@ -1,0 +1,1021 @@
+label	offset	old	new	reason
+point_in_time_s1	14	time_s2	time_s5	The instant is part of the time continuum.
+space_s1	45	locate_s2	located_s1	The participle expresses spatial situation.
+part_s1	10	determine_s1	determine_s6	The containing whole fixes the scope of the part.
+time_s5	17	experience_s1	experience_s2	Directly experienced content forms the continuum.
+number_s1	67	unit_s1	unit_s4	Units here are individual countable wholes.
+own_s1	0	have_s3	have_s2	Ownership is held or possessed.
+live_s1	20	be_s4	be_s2	The predicate noun is an inhabitant.
+add_s2	74	quality_s1	quality_s2	Quality can be improved in degree.
+phenomenon_s1	46	rather_s1	GRAMMAR	Rather than introduces the contrasting alternative as a conjunction.
+attention_s1	29	concentrate_s4	concentrate_s5	A person directs attention toward features.
+action_s1	10	do_s4	do_s5	An action is performed.
+degree_s1	2	position_s1	position_s14	An ordered scale is a sequence.
+degree_s1	25	intensity_s1	intensity_s2	The scale measures strength in general.
+degree_s1	48	quality_s1	quality_s2	A scale grades how good something is.
+knowledge_s1	28	perception_s1	perception_s3	Perception is a cognitive process alongside learning and reasoning.
+unite_s1	29	common_s2	common_s4	A purpose shared among participants need not belong to a whole community.
+human_s4	35	oppose_s1	oppose_s3	As opposed to contrasts classes.
+human_s4	73	being_s1	being_s2	Beings are entities that can act.
+down_quark_s1	2	stable_s6	stable_s3	Stability concerns resistance to changes in condition.
+down_quark_s1	62	time_s1	times_s2	The plural form times denotes multiplication by 607.
+desirable_s1	16	seek_s3	seek_s2	The object is pursued as desirable.
+normal_s2	34	norm_s2	norm_s1	The norm is a typical pattern.
+normal_s2	71	social_s3	social_s2	A social norm concerns society.
+normal_s2	78	norm_s2	norm_s1	Social norms are accepted models of behavior.
+capability_s1	32	physically_s1	?	The intended meaning concerns bodily capacity. The sole adverb sense specifies conformity with physical laws.
+develop_s10	44	process_s1	process_s6	Development describes gradual changes.
+develop_s10	74	growth_s5	growth_s2	Natural growth here is progressive development.
+develop_s10	82	differentiation_s2	differentiation_s3	Differentiation is developmental specialization.
+relationship_s4	53	marriage_s2	marriage_s1	Kinship arises through the marital union.
+understand_s1	9	comprehend_s2	comprehend_s1	Understanding involves grasping meaning.
+worthy_s2	25	value_s1	value_s2	Value is worth or merit.
+accident_s1	56	injury_s2	injury_s1	Injury is bodily damage caused by the mishap.
+phrase_s1	3	expression_s4	expression_s8	The expression forms a grammatical constituent as a single unit.
+phrase_s1	14	consist_s1	consist_s4	The expression is composed of words.
+phrase_s1	46	form_s17	form_s18	The words constitute a grammatical unit.
+money_s1	9	common_s2	common_s5	Common means frequent or widespread.
+money_s1	36	function_s2	function_s9	Functions as is a verb expressing a role.
+unit_s1	25	accept_s4	accept_s10	The division is accepted for use as a standard.
+unit_s1	66	exchange_s1	exchange_s4	The unit is a standard for reciprocal trade.
+be_born_s1	0	come_s4	come_s5	Coming into existence means entering a state.
+well_s10	1	often_s1	often_s3	Often refers to frequency across instances of usage.
+well_s10	84	high_s9	high_s10	The standard concerns quality.
+well_s10	100	good_s27	good_s26	The quoted adverb means in a satisfactory manner.
+well_s10	111	nonstandard_s2	nonstandard_s1	The qualifier explicitly concerns language usage.
+well_s10	133	variant_s5	variant_s4	Variant is a noun for an alternative form.
+well_s10	146	well_s11	?	The cited word refers to the head sense itself. No exact nonself link.
+satisfy_s3	0	fill_s3	fill_s7	Filling a need is satisfying it.
+formal_s3	33	form_s3	form_s11	Established forms are conventional modes of expression or appearance.
+formal_s3	91	dress_s1	dress_s2	Dress here means attire for an occasion.
+principle_s1	8	generalization_s1	generalization_s2	A principle is the conclusion.
+opposed_s1	9	opposition_s1	opposition_s2	The definition describes a relation between opponents.
+harmony_s3	22	thing_s6	thing_s8	Things are unspecified entities with properties.
+harmony_s3	32	general_s9	general_s5	In general applies to the category broadly.
+harmony_s3	53	property_s1	property_s2	Colors and sounds illustrate attributes.
+solve_s1	0	find_s3	find_s6	Finding an answer entails determining it by inquiry.
+solve_s1	9	solution_s5	solution_s2	The answer is what one finds.
+solve_s1	35	question_s1	question_s2	A question is a matter to be resolved.
+promotion_s2	0	act_s1	act_s2	Act names an action.
+inquire_s1	8	about_s2	GRAMMAR	About introduces the topic of inquiry.
+mental_representation_s1	34	form_s3	form_s11	In the form of introduces a mode of manifestation.
+personality_s1	62	emotional_s2	emotional_s3	These attributes concern emotion.
+personality_s1	89	characterize_s1	characterize_s2	Attributes are characteristic of the person.
+personality_s1	104	unique_s4	unique_s3	The individual is one of a kind.
+consent_s2	0	give_s2	give_s16	A reply is uttered.
+earn_s1	13	commercial_s1	commercial_s2	Commercial modifies transaction.
+earn_s1	27	business_s1	business_s2	Business describes trading activity.
+tie_s1	9	consist_s1	consist_s4	The listed fabric constitutes the tie.
+issue_s12	29	distribution_s1	distribution_s3	Publications are circulated to the public.
+quantifier_s1	16	such_s2	GRAMMAR	Such as introduces examples.
+quantifier_s1	54	bind_s6	?	Logical variable binding has no precise listed bind sense.
+attentive_s1	1	often_s1	often_s3	Often refers to frequency across instances of usage.
+attentive_s1	7	follow_s1	follow_s8	The next item in sequence is the word to.
+attentive_s1	25	give_s2	give_s6	Giving attention means bestowing it.
+attentive_s1	40	attention_s6	attention_s2	Attention here is care or tending.
+production_s7	39	grow_s1	grow_s7	Growing products for sale means cultivating them.
+standing_s1	0	social_s3	social_s2	The status concerns human society.
+standing_s1	23	professional_s4	professional_s7	Status pertains to a profession.
+entropy_s2	33	quantity_s2	quantity_s3	A thermodynamic quantity is a measurable magnitude.
+entropy_s2	59	amount_s1	amount_s3	Energy is being quantified.
+entropy_s2	81	system_s1	system_s2	Interrelated elements form the physical system, which need not be an artifact.
+entropy_s2	137	work_s1	work_s5	Mechanical work is an energy transfer.
+take_s6	0	get_s7	get_s2	Taking here brings an object into possession.
+take_s6	27	physically_s1	?	The intended meaning concerns bodily action. The sole adverb sense specifies conformity with physical laws.
+firm_s4	15	determination_s1	determination_s2	Firm resolution is firmness of purpose.
+valid_s1	42	legal_s2	legal_s1	The force derives from law.
+valid_s1	48	force_s1	force_s9	Legal force is legal validity.
+accusation_s2	50	offence_s1	offence_s5	An offence of which one is guilty is wrongdoing.
+shoe_s1	57	flexible_s1	flexible_s2	The shoe material bends.
+shoe_s1	66	upper_s4	upper_s2	The upper is a part of footwear.
+egg_s2	18	body_s1	body_s4	The egg is an individual physical object.
+right_angle_s1	46	line_s1	line_s4	The perpendiculars are geometric lines.
+publication_s1	2	copy_s3	copy_s1	A copy is an individual reproduction of the written work.
+publication_s1	37	distribution_s1	distribution_s3	A publication is offered for circulation.
+take_on_s2	8	title_s7	title_s6	Titles signify rank or function.
+take_on_s2	16	office_s1	office_s7	An office is a position one can assume.
+inhabit_s1	20	be_s4	be_s2	The predicate noun is an inhabitant.
+central_america_s1	103	northern_s2	northern_s3	Northern describes the border orientation in Colombia.
+stitch_s1	23	make_s5	make_s17	The stitch is made by shaping material.
+arm_s1	2	human_s4	human_s3	The limb belongs to a person.
+arm_s1	14	technically_s1	technically_s3	Technically introduces the exact anatomical meaning.
+arm_s1	30	part_s2	part_s1	An anatomical part belongs to a whole organism.
+arm_s1	42	superior_s7	?	Superior means anatomically upper. No listed adjective expresses that.
+arm_s1	131	superior_s7	?	Superior means anatomically upper. No listed adjective expresses that.
+odor_s2	19	result_s5	result_s7	The sensation follows as a consequence of stimulation.
+odor_s2	136	prominent_s1	prominent_s2	The nose is conspicuous in position.
+odor_s2	192	stimulate_s4	stimulate_s7	Chemicals provide the stimulus for receptors.
+odor_s2	206	particular_s4	particular_s5	The chemicals are specific members of a group.
+anxiety_s1	45	worry_s1	worry_s2	Worry is a feeling.
+anxiety_s1	145	behavior_s2	behavior_s1	Compulsion pertains to human conduct.
+anxiety_s1	157	attack_s1	attack_s7	Attacks of panic are sudden episodes.
+anxiety_s1	168	panic_s2	panic_s1	A panic episode is an overwhelming feeling of fear.
+sharp_s11	25	edge_s1	edge_s3	The edge is the sharp side used in cutting.
+sharp_s11	33	sharp_s10	sharp_s4	Sharp describes the tapering tip.
+sharp_s11	39	point_s8	point_s15	The point is a sharp end.
+sexual_intercourse_s1	4	act_s1	act_s2	Act means an action.
+ovary_s1	4	organ_s1	?	No listed organ sense covers plants. The current target specifies animals.
+united_kingdom_s1	34	occupy_s1	occupy_s3	The state fills a geographic area.
+united_kingdom_s1	153	be_s2	GRAMMAR	Is is the passive auxiliary of used.
+united_kingdom_s1	156	often_s1	often_s3	Often refers to frequency across instances of usage.
+united_kingdom_s1	167	loosely_s1	loosely_s3	Loosely refers to imprecise usage.
+united_kingdom_s1	178	refer_s1	refer_s7	The quoted name designates a country.
+united_kingdom_s1	191	united_s1	?	The full country name would be a self-link. The components miss the proper-name role.
+united_kingdom_s1	198	kingdom_s2	?	The full country name would be a self-link. The components miss the proper-name role.
+new_testament_s1	84	epistle_s1	epistle_s2	The letters are books of the New Testament.
+new_testament_s1	110	compose_s1	compose_s3	The biblical texts were written.
+united_kingdom_of_great_britain_and_northern_ireland_s1	34	occupy_s1	occupy_s3	The state fills a geographic area.
+united_kingdom_of_great_britain_and_northern_ireland_s1	153	be_s2	GRAMMAR	Is is the passive auxiliary of used.
+united_kingdom_of_great_britain_and_northern_ireland_s1	156	often_s1	often_s3	Often refers to frequency across instances of usage.
+united_kingdom_of_great_britain_and_northern_ireland_s1	167	loosely_s1	loosely_s3	Loosely refers to imprecise usage.
+united_kingdom_of_great_britain_and_northern_ireland_s1	178	refer_s1	refer_s7	The quoted name designates a country.
+united_kingdom_of_great_britain_and_northern_ireland_s1	191	united_s1	?	The full country name is a single proper noun, requiring a span decision.
+united_kingdom_of_great_britain_and_northern_ireland_s1	198	kingdom_s2	?	The full country name is a single proper noun, requiring a span decision.
+ukraine_s1	55	soviet_s1	?	The context requires a Soviet republic. Neither a council nor an adjective fits.
+ukraine_s1	110	come_s2	come_s5	Coming into existence means entering a state.
+arab_s1	22	people_s1	peoples_s1	A people is the singular of peoples in the ethnic-group sense.
+arab_s1	130	much_s3	much_s1	Much of a region means a large extent.
+arab_s1	158	northern_s2	northern_s5	Northern locates a geographic region of Africa.
+sunflower_s1	100	ray_s1	?	Rays here are ray florets. The botanical ray sense specifies umbels.
+mallow_s1	7	various_s1	various_s4	The plants exhibit variety without implying deliberate arrangement.
+multiplication_s3	76	number_s1	number_s2	The mathematical operands are abstract numbers.
+toroidal_s1	21	shape_s11	shaped_s2	This describes the object's shape.
+toroidal_s1	52	shape_s11	shaped_s2	This describes the object's shape.
+jewelry_s1	77	set_s1	set_s19	Setting gems is fixing them in a rim.
+concrete_s1	9	hard_s1	hard_s3	Concrete resists pressure.
+lymph_s1	2	thin_s5	thin_s9	A fluid is thin when it has low viscosity.
+abraham_s1	67	accord_s5	GRAMMAR	According to introduces the source of the account.
+abraham_s1	120	family_s1	family_s4	The Hebrews are identified as descendants.
+scandinavia_s2	80	be_s2	GRAMMAR	Are is the passive auxiliary of considered.
+lettuce_s2	7	various_s1	various_s4	The plants exhibit variety without implying deliberate arrangement.
+golf_s1	25	open_s31	open_s34	Open describes an unobstructed expanse.
+golf_s1	71	use_s1	use_s8	Use is the intended verb governing strokes.
+genus_bos_s1	50	place_s24	place_s17	Placement within a taxonomic hierarchy assigns an abstract location.
+photographic_emulsion_s1	44	consist_s1	consist_s4	The emulsion is composed of the specified particles.
+mole_s1	36	express_s4	express_s7	Expressing a quantity in grams uses measurement notation.
+mole_s1	74	amount_s1	amount_s3	The unit measures how much substance there is.
+general_officer_s1	37	marine_s1	marines_s1	The plural Marines names the collective service members.
+general_officer_s1	55	rank_s3	rank_s2	Rank is the relative status of a colonel.
+liliaceae_s1	45	follow_s1	following_s3	Following introduces the families about to be listed.
+pasture_s1	21	grass_s4	grass_s1	Plants cover the grazing field.
+resist_s5	48	foreign_s2	foreign_s4	The transplanted tissue comes from an outside source.
+primate_s2	66	flexible_s1	flexible_s2	The hands and feet can bend.
+grey_matter_s1	39	body_s4	body_s9	The body of a cell is its main mass.
+grey_matter_s1	57	fiber_s1	fiber_s3	The fibers are nerve fibers.
+grey_matter_s1	91	consist_s1	consist_s4	The cortex is composed of neurons.
+large_intestine_s1	0	beginning_s2	begin_s3	Beginning is a participle describing a spatial starting point.
+large_intestine_s1	145	be_s2	GRAMMAR	Are is the passive auxiliary of excreted.
+tea_leaf_s1	39	make_s5	make_s19	The drink is prepared by combining ingredients.
+allergy_s1	31	particular_s4	particular_s5	This identifies a specific allergen among others.
+allergy_s1	81	intensity_s1	intensity_s2	Symptoms vary in strength or severity.
+mackerel_s2	7	various_s1	various_s4	The fish exhibit variety without implying deliberate arrangement.
+division_bryophyta_s1	14	nonflowering_plant_s1	?	The only compound sense requires vascular tissue, contrary to the surrounding gloss.
+division_bryophyta_s1	34	characterize_s1	characterize_s2	Rhizoids characterize these plants by being a distinguishing feature.
+division_bryophyta_s1	60	rather_s1	GRAMMAR	Rather than introduces an alternative.
+division_bryophyta_s1	104	no_s4	no_s3	No quantifies vascular tissue.
+division_bryophyta_s1	137	show_s11	show_s14	The plants exhibit evidence of this alternation.
+division_bryophyta_s1	195	form_s9	form_s11	Forms are manifestations of the life cycle.
+division_bryophyta_s1	219	form_s9	form_s11	Forms are manifestations of the life cycle.
+constantinople_s1	215	now_s2	now_s3	Now refers to the present era of the description.
+tuberculosis_s1	73	manifest_s2	manifest_s4	The infection reveals its presence through symptoms.
+tuberculosis_s1	140	various_s1	various_s4	The locations differ without implying deliberate arrangement.
+montenegro_s1	48	now_s2	now_s3	Now refers to the present era of the description.
+sage_s3	7	various_s1	various_s4	The plants exhibit variety without implying deliberate arrangement.
+enlightenment_s2	43	transcend_s1	?	Going beyond a cycle is neither size comparison nor evaluation against a standard.
+enlightenment_s2	82	characterize_s1	characterize_s2	The stated extinction is characteristic of the condition.
+enlightenment_s2	103	extinction_s5	extinction_s2	The meaning is cessation of existence.
+melon_s2	7	various_s1	various_s4	The fruits exhibit variety without implying deliberate arrangement.
+melon_s2	56	muskmelon_s1	muskmelon_s2	The examples are fruits.
+melon_s2	68	watermelon_s1	watermelon_s2	The examples are fruits.
+melon_s2	81	cantaloupe_s1	cantaloupe_s2	The examples are fruits.
+genus_cassia_s1	26	often_s1	often_s3	Often refers to frequency across classifications.
+genus_cassia_s1	46	member_s1	member_s2	Taxonomic membership is class membership.
+thyme_s1	7	various_s1	various_s4	The plants exhibit variety without implying deliberate arrangement.
+thyme_s1	15	mint_s4	mint_s3	The mints are plants in the family.
+leishmaniasis_s1	6	result_s5	result_s7	The sores follow as a consequence.
+antiparticle_s1	24	same_s3	same_s5	The mass is equal in amount.
+antiparticle_s1	62	opposite_s5	opposite_s10	The values are opposed in sign.
+antiparticle_s1	92	property_s1	property_s2	Physical properties are attributes.
+morse_code_s1	38	number_s3	number_s5	Numerals are encoded as symbols.
+morse_code_s1	85	dash_s4	dash_s5	A dash is the longer telegraphic signal.
+sioux_s1	89	range_s10	range_s13	The people occupied the stated geographic area.
+chivalry_s2	49	knightly_s2	knightly_s1	The general conduct pertains to medieval knighthood.
+ostryopsis_s1	98	place_s24	place_s17	Placement within a taxonomic hierarchy assigns an abstract location.
+veratrum_s1	11	coarse_s3	coarse_s1	Coarseness describes physical texture.
+veratrum_s1	55	place_s24	place_s17	Placement within a taxonomic hierarchy assigns an abstract location.
+tube_foot_s1	19	process_s1	process_s5	The structure is an anatomical projection.
+genus_betula_s1	43	such_s2	GRAMMAR	Such as introduces examples.
+powdery_mildew_s1	7	various_s1	various_s4	The fungi exhibit variety without implying deliberate arrangement.
+sonata_s1	57	form_s2	form_s10	Form is the arrangement of a musical composition.
+little_dipper_s1	74	be_s2	be_s4	The verb locates Polaris.
+plasma_cell_s1	12	develop_s1	develop_s10	The cell develops by natural differentiation.
+plasma_cell_s1	76	find_s3	find_s4	Found in specifies where presence is observed.
+angle_s3	23	people_s1	peoples_s1	A people is the singular of peoples in the ethnic-group sense.
+marigold_s1	7	various_s1	various_s4	The plants exhibit variety without implying deliberate arrangement.
+marigold_s1	61	widely_s1	widely_s2	Cultivation covers a wide geographical range.
+brachiocephalic_vein_s1	6	form_s18	form_s17	The union creates the anatomical structure.
+brachiocephalic_vein_s1	20	union_s1	union_s9	The two veins unite.
+withdrawal_symptom_s1	30	disturbance_s6	disturbance_s1	A disturbance can affect physical or mental functioning.
+discomycetes_s1	110	shape_s9	shape_s11	The structure has a physical shape.
+suggestion_s6	4	act_s1	act_s2	Act means an action.
+reciprocal_s2	31	number_s1	number_s2	The mathematical operands are abstract numbers.
+reciprocal_s2	53	be_s2	be_s7	The product equals one.
+reciprocal_s2	81	be_s2	be_s7	This asserts mathematical equality.
+reciprocal_s2	121	be_s2	be_s7	This asserts mathematical equality.
+juniper_berries_s1	10	cone_s2	cone_s3	The cone is a reproductive structure of the juniper.
+juniper_berries_s1	44	make_s5	make_s8	The beverage is manufactured.
+cocaine_s1	22	extract_s6	extract_s8	The sense is general extraction from a source substance.
+cocaine_s1	82	take_s3	take_s20	A drug is consumed.
+cocaine_s1	92	pleasure_s2	pleasure_s1	The desired pleasure is a feeling.
+integral_s1	4	result_s1	result_s3	A mathematical result is an outcome.
+integral_s1	47	be_s2	be_s7	This identifies equivalent mathematical expressions.
+knight_of_the_round_table_s1	51	court_s1	court_s6	The knight belongs to Arthur's retinue.
+vas_deferens_s1	12	carry_s2	carry_s4	The duct serves as a medium for transmission.
+chrysanthemum_s2	154	widely_s1	widely_s2	Cultivation covers a wide geographical range.
+lilac_s1	7	various_s1	various_s4	The plants exhibit variety without implying deliberate arrangement.
+sun_blocker_s1	8	spread_s11	spread_s20	Cream is applied in a layer.
+sun_blocker_s1	94	so_s2	so_s10	So introduces the resulting protection.
+genus_rhus_s1	187	see_s1	see_s21	This is an instruction to consult the referenced entry.
+yellow-green_algae_s1	58	mask_s5	mask_s7	The pigment obscures chlorophyll.
+scholasticism_s2	26	variety_s2	variety_s5	A variety here is a type.
+arborvitae_s1	15	asian_american_s1	?	Spurious compound. Asian alone needs asian_s2.
+arborvitae_s1	31	asian_american_s1	?	Remove only asian_american_s1 and retain north_american_s2.
+genus_silene_s1	72	various_s1	various_s4	The colors differ without implying deliberate arrangement.
+jehovah's_witnesses_s1	39	united_states_s2	united_states_s1	The country is the location of founding.
+lieutenant_s4	34	rank_s3	rank_s2	Rank means the officer's relative status.
+northern_marianas_s1	17	territory_s3	territory_s1	The territory is an administrative region.
+paul_mccartney_s1	8	rock_bass_s1	?	Remove only rock_bass_s1 and retain rock_star_s1.
+paul_mccartney_s1	22	rock_bass_s1	?	Spurious compound. Bass alone needs bass_s9 for the instrumental range.
+paul_mccartney_s1	73	write_s1	write_s6	The subject composed music.
+paul_mccartney_s1	114	bear_s3	bear_s4	Born is the participle of bear in its birth sense.
+romany_s3	6	relate_s1	relate_s2	The phrase of or relating to means pertaining to.
+romany_s3	51	culture_s1	culture_s3	The culture is the group's shared knowledge and values.
+panic_grass_s1	32	grow_s1	grow_s7	The grass is cultivated for a purpose.
+semiformal_s1	11	formal_s8	formal_s3	The occasion imposes a dress convention.
+form_genus_rhizoctinia_s1	52	be_s2	GRAMMAR	Are is the passive auxiliary of placed.
+form_genus_rhizoctinia_s1	56	now_s2	now_s3	The reference is to current classification in the account.
+form_genus_rhizoctinia_s1	60	place_s24	place_s17	Placement within a taxonomic hierarchy assigns an abstract location.
+form_genus_rhizoctinia_s1	118	perfect_s3	?	No listed adjective has the mycological sense of perfect.
+form_genus_rhizoctinia_s1	143	find_s3	find_s4	The presence of the stages has been established.
+saxifrage_s1	7	various_s1	various_s4	The plants exhibit variety without implying deliberate arrangement.
+genus_gerardia_s1	87	often_s1	often_s3	Often refers to frequency across classifications.
+genus_gerardia_s1	93	assign_s1	assign_s8	Plants are classified within a taxonomic scheme.
+milkwort_s1	7	various_s1	various_s4	The plants exhibit variety without implying deliberate arrangement.
+genus_monilia_s1	9	parasitic_s1	parasitic_s3	The fungi live as parasites.
+genus_monilia_s1	81	branched_chain_s1	?	The chemical compound sense is wrong. Split into branched_s2 and chain_s9.
+genus_monilia_s1	119	place_s24	place_s17	Placement within a taxonomic hierarchy assigns an abstract location.
+knapweed_s1	7	various_s1	various_s4	The plants exhibit variety without implying deliberate arrangement.
+squadron_s2	3	air_s1	?	Parse air force as the military branch air_force_s1.
+squadron_s2	7	force_unit_s1	?	Reattach force to air_force_s1 and use unit_s3 for the remaining word.
+genital_herpes_s1	64	be_s2	GRAMMAR	Is is the passive auxiliary of transmitted.
+genus_elymus_s1	31	such_s2	GRAMMAR	Such as introduces examples.
+genus_verbesina_s1	75	place_s24	place_s17	Placement within a taxonomic hierarchy assigns an abstract location.
+purkinje_network_s1	34	carry_s2	carry_s4	The fibers transmit an impulse.
+purkinje_network_s1	141	contract_s6	contract_s8	Ventricles draw together during contraction.
+streptomyces_erythreus_s1	14	antibiotic_s2	antibiotic_s1	Antibiotic is the noun in apposition to erythromycin.
+lipfern_s1	7	various_s1	various_s4	The ferns exhibit variety without implying deliberate arrangement.
+goosefoot_s1	7	various_s1	various_s4	The weeds exhibit variety without implying deliberate arrangement.
+leyte_s1	30	return_s1	return_s5	The troops went back to an earlier location.
+leyte_s1	80	begin_s2	begin_s7	The return is an event with a temporal beginning.
+leyte_s1	144	mark_s16	mark_s18	The battle identifies when the first use occurred.
+saint_paul_s2	35	locate_s1	located_s1	The participle describes the city's geographic position.
+actomyosin_s1	10	complex_s2	?	The atom-centered chemical sense is too narrow for an assembly of proteins.
+actomyosin_s1	66	shorten_s1	shorten_s4	The complex itself becomes shorter.
+actomyosin_s1	80	stimulate_s4	stimulate_s7	The complex receives a stimulus.
+hawk's-beard_s1	7	various_s1	various_s4	The plants exhibit variety without implying deliberate arrangement.
+hawk's-beard_s1	49	loose_s6	loose_s5	The flowers form an open cluster.
+ishtar_s1	0	babylonian_s2	babylonian_s3	The adjective indicates cultural origin.
+ishtar_s1	15	assyrian_s1	?	The inventory lacks the adjective indicating Assyrian cultural origin.
+ishtar_s1	82	phoenician_s1	phoenician_s3	The adjective indicates cultural origin.
+moon_carrot_s1	85	finely_s3	finely_s1	Finely divided means separated into small parts.
+promote_s5	27	piece_s1	piece_s13	The object is a game piece.
+promote_s5	36	advance_s7	advance_s11	A player causes the pawn to move forward.
+promote_s5	71	change_s11	change_s16	One checker is exchanged for another.
+promote_s5	88	piece_s1	piece_s13	The object is a game piece.
+promote_s5	105	valuable_s2	valuable_s3	The piece has greater strategic worth.
+promote_s5	114	piece_s1	piece_s13	The object is a game piece.
+promote_s5	123	move_s6	move_s7	The player shifts the checker into a new position.
+sonata_form_s1	10	form_s3	form_s10	Form is the arrangement of a musical composition.
+tristan_s1	1	middle_s1	middle_s9	Middle refers to an intermediate historical period, ideally the compound middle_ages_s1.
+tristan_s1	8	age_s1	age_s2	Ages are historical eras, ideally the compound middle_ages_s1.
+tristan_s1	54	accord_s5	GRAMMAR	According to introduces the source of the account.
+tristan_s1	167	leave_s4	leave_s6	The potion caused them to be in a particular state.
+tristan_s1	205	other_s1	GRAMMAR	Each other is a reciprocal pronoun.
+leptospirosis_s1	22	cause_s1	cause_s6	The context requires a passive verb despite the missing final d.
+leptospirosis_s1	91	characterize_s1	characterize_s2	The symptoms are characteristic of the condition.
+frustum_s1	46	leave_s4	leave_s14	The remaining portion is the remainder.
+genus_haemanthus_s1	40	bulbous_s1	?	The plant grows from bulbs. Neither adjective expresses that botanical meaning.
+globe_thistle_s1	7	various_s1	various_s4	The plants exhibit variety without implying deliberate arrangement.
+hearing_examiner_s1	145	power_s4	power_s1	The powers are the agency's authority to act.
+lepidobotrys_s1	13	often_s1	often_s3	Often refers to frequency across classifications.
+sevens_s1	25	play_s18	play_s32	Players use particular cards as moves.
+sevens_s1	61	sequence_s4	sequence_s1	The arrangement of cards follows a specified order.
+statutory_rape_s1	34	girl_s1	girl_s2	The gloss refers to a youthful female person.
+statutory_rape_s1	51	have_s2	GRAMMAR	Has is the perfect auxiliary of reached.
+statutory_rape_s1	100	party_s3	?	Each party is an individual participant. The legal sense assumes proceedings.
+theory_of_preformation_s1	2	theory_s3	theory_s2	This is a once-proposed scientific explanation.
+theory_of_preformation_s1	42	now_s2	now_s3	Now refers to the present era of the description.
+theory_of_preformation_s1	67	individual_s1	individual_s2	Individual denotes a single organism.
+theory_of_preformation_s1	78	develop_s1	develop_s10	Development is a process of natural growth.
+urobilinogen_s1	12	form_s18	form_s17	A distinct substance comes into being.
+urobilinogen_s1	45	breakdown_s1	?	The noun inventory lacks the biochemical decomposition sense.
+urobilinogen_s1	69	yield_s1	yield_s5	Yields is a verb meaning produces.
+wild_bergamot_s1	7	various_s1	various_s4	The herbs exhibit variety without implying deliberate arrangement.
+double_stitch_s2	0	make_s5	make_s19	Stitching creates something by combining materials.
+mantissa_s1	114	be_s2	be_s7	The mantissa is numerically equal to the stated value.
+pegasus_s1	92	be_s2	GRAMMAR	Was is the passive auxiliary of tamed.
+pegasus_s1	96	tamed_s1	tame_s4	A named agent tamed the horse, so the participle is verbal.
+pegasus_s1	171	flying_s2	fly_s6	The horse travels through the air.
+relative_pronoun_s1	47	introduce_s9	introduce_s10	The pronoun precedes the remainder of the clause.
+single_stitch_s2	0	make_s5	make_s19	Stitching creates something by combining materials.
+untoughened_s1	0	physically_s1	?	The sense concerns physical properties. The sole adverb sense specifies conformity with physical laws.
+vx_gas_s1	137	stop_s14	stop_s13	The verb means ending an ongoing activity.
+vx_gas_s1	172	be_s2	GRAMMAR	Is is the passive auxiliary of deployed.
+vx_gas_s1	239	persist_s3	persist_s1	Persist describes continued existence over time.
+vx_gas_s1	266	up_s10	GRAMMAR	Up to introduces an upper bound on duration.
+vx_gas_s1	292	release_s1	release_s3	The noun denotes a discharge.
+kongo_s1	62	forest_s1	forest_s2	The forests are inhabited areas of land.
+kongo_s1	83	congo_s1	congo_s3	Zaire already names the country formerly under Belgian rule. Congo is the distinct neighboring republic.
+order_of_magnitude_s2	9	assign_s1	assign_s5	The number is attributed to a ratio.
+order_of_magnitude_s2	38	quantity_s2	quantity_s3	Quantities here are mathematical magnitudes.
+order_of_magnitude_s2	54	quantity_s2	quantity_s3	Quantities here are mathematical magnitudes.
+order_of_magnitude_s2	123	time_s1	times_s2	Times denotes multiplication by ten.
+order_of_magnitude_s2	186	quantity_s2	quantity_s3	Quantities here are mathematical magnitudes.
+order_of_magnitude_s2	207	specify_s1	specify_s5	The magnitude difference is defined to the stated precision.
+point_s1	12	element_s2	element_s1	A geometric element is abstract.
+point_s1	29	position_s3	position_s7	Spatial property of a point.
+be_s2	64	predicate_s1	predicate_s2	Predicate noun is a grammatical term.
+human_being_s1	22	member_s1	member_s2	Membership in a taxonomic class.
+human_being_s1	53	characterize_s1	characterize_s2	These traits distinguish humans.
+human_being_s1	93	articulate_s1	articulate_s6	Clear expressive language.
+human_being_s1	104	speech_s1	speech_s8	Human capacity for vocal communication.
+human_being_s1	122	carriage_s1	carriage_s3	Upright bodily posture.
+thing_s8	15	be_s2	GRAMMAR	Passive auxiliary in is named.
+entity_s1	81	living_s5	?	Contrast with nonliving covers organisms broadly. living_s5 is limited to people.
+real_s4	0	be_s2	be_s5	Existence in reality.
+real_s4	22	fact_s2	fact_s3	Actual occurrences or existing things.
+involve_s1	0	connect_s3	connect_s2	Transitive association with an act.
+involve_s1	8	closely_s1	closely_s3	Strength of association.
+involve_s1	20	often_s1	often_s3	Frequent across cases of involvement.
+specific_s3	11	follow_s1	follow_s8	Next in word order.
+specific_s3	44	characterize_s1	characterize_s2	Distinctive traits define the subject.
+addition_s1	2	component_s3	component_s2	General component of a whole.
+area_s1	2	particular_s4	particular_s5	One distinct region.
+area_s1	78	special_s4	special_s8	Specific function or purpose.
+mind_s1	49	feeling_s2	feeling_s1	Emotional states.
+mind_s1	63	seat_s1	seat_s6	Figurative location of reason.
+behavior_s1	20	control_s12	control_s13	Restrain oneself.
+previous_s1	0	just_s5	just_s6	Immediately preceding in sequence.
+previous_s1	33	time_s1	time_s5	Temporal continuum.
+previous_s1	41	order_s1	order_s4	Sequential arrangement.
+explicit_s1	14	clearly_s1	clearly_s2	Intelligible expression.
+explicit_s1	55	leave_s4	leave_s9	Allowing nothing to remain implicit.
+large_s2	0	above_s3	GRAMMAR	Comparative preposition introducing a threshold.
+large_s2	6	average_s7	average_s3	Normal level on a scale.
+large_s2	17	size_s5	size_s1	Physical magnitude generally.
+hire_s3	0	engage_s1	engage_s8	Hire someone for work.
+important_s1	25	value_s1	value_s2	Worth or importance.
+word_s1	2	unit_s1	unit_s2	Structural constituent of language.
+expression_s3	32	write_s1	write_s2	Communication through written symbols.
+independent_s3	31	constraint_s1	constraint_s3	Coercive restriction on conduct.
+act_s1	31	result_s2	result_s3	Outcome of deliberation.
+gluon_s1	19	mediate_s1	mediate_s2	Form a connecting link in an interaction.
+up_quark_s1	62	time_s1	times_s2	Multiplicative comparison of masses.
+consistent_s1	11	follow_s1	follow_s8	Next in word order.
+area_s6	16	2-dimensional_s1	?	Literal two-dimensional_s1 exists under a different spelling only.
+cell_s2	14	basic_s4	basic_s3	Fundamental constituent.
+cell_s2	46	unit_s6	unit_s2	Structural and functional constituent of an organism.
+cell_s2	99	unit_s6	unit_s4	Separate self-contained organism.
+cell_s2	108	life_s1	life_s11	Biological phenomenon of life.
+cell_s2	140	colony_s2	colony_s6	Colonies formed from cells.
+cell_s2	166	high_s8	higher_s1	Advanced biological complexity.
+stimulus_s1	16	information_s2	information_s1	Stimulating input received.
+stimulus_s1	38	act_s6	act_s12	Produce an effect.
+symbol_s1	13	sign_s3	sign_s1	Written or printed indication.
+symbol_s1	44	have_s2	GRAMMAR	Perfect auxiliary in has acquired.
+symbol_s1	48	acquire_s7	acquire_s2	Take on an attribute.
+symbol_s1	59	conventional_s4	conventional_s6	Meaning established by common practice.
+discover_s3	18	make_s5	make_s18	Parallel light verb in make a discovery and make a finding.
+principle_s3	17	law_s1	law_s4	General principle about regularities.
+come_upon_s1	0	find_s5	find_s3	Chance discovery.
+clause_s1	13	expression_s4	expression_s8	Group of words forming a constituent.
+clause_s1	48	predicate_s1	predicate_s2	Grammatical constituent paired with a subject.
+cognition_s1	28	perception_s1	perception_s3	Perceiving as a cognitive process.
+arrange_s1	32	order_s1	order_s4	Systematic arrangement.
+value_s1	33	assign_s1	assign_s5	Attribute a numerical value.
+building_s1	42	stand_s13	stand_s15	Occupy a location.
+building_s1	81	place_s2	place_s9	Physical space occupied by the building.
+difficulty_s3	63	deal_s10	deal_s12	Take action to handle a difficulty.
+problem_s2	11	raise_s5	raise_s23	Put forward for consideration.
+physically_s1	3	accord_s1	?	Conformity to physical laws lacks a clear nominal match.
+absolutely_s2	32	question_s1	question_s4	Absence of doubt.
+fixed_s1	6	number_s1	number_s2	Numerical concept.
+agree_s2	23	condition_s1	condition_s7	Requirement or stipulation accepted.
+character_s3	40	determine_s1	determine_s2	Shape or influence conduct.
+law_s2	47	particular_s4	particular_s5	A distinct kind of activity.
+investment_s1	4	act_s1	act_s2	Action of investing.
+investment_s1	22	lay_out_s1	lay_out_s3	Spend or invest money.
+services_s1	15	duty_s1	duty_s2	Work to be performed.
+services_s1	38	space_s1	space_s3	Area set aside for use.
+function_s1	53	element_s2	element_s1	Abstract member of a set.
+function_s1	127	element_s2	element_s1	Abstract member of a set.
+icon_s3	2	conventional_s4	conventional_s6	Established religious practice.
+logical_s1	29	capability_s3	capability_s1	Present capacity for reasoning.
+logical_s1	44	correct_s12	correct_s9	Error-free reasoning.
+aggression_s3	23	hostile_s6	hostile_s2	Aggressive intent to harm.
+attack_s1	1	military_s1	military_s2	Domain of warfare.
+taste_s3	39	aesthetic_s4	aesthetic_s3	Appreciation of beauty.
+taste_s3	49	value_s1	value_s2	Aesthetic worth.
+compensation_s1	11	such_s2	GRAMMAR	Such as introduces examples.
+official_s3	7	official_s5	official_s4	Authority associated with an office.
+ordered_s1	20	arrangement_s3	arrangement_s2	Orderly grouping.
+ordered_s1	51	element_s2	element_s1	Abstract constituents of a sequence.
+ordered_s1	80	accord_s5	GRAMMAR	According to introduces the rule followed.
+ordered_s1	93	rule_s13	rule_s1	Governing principle.
+theory_s1	63	world_s3	world_s1	The natural world considered as physical reality.
+theory_s1	73	organized_s2	organized_s1	Knowledge structured into a coherent whole.
+theory_s1	83	system_s5	system_s2	Interrelated elements forming a coherent whole.
+theory_s1	130	variety_s5	variety_s1	Multiple differing circumstances.
+grade_s2	33	value_s1	value_s2	Comparative worth in a ranked group.
+division_s11	83	number_s1	number_s2	Numbers used in arithmetic.
+material_s6	23	rather_s1	GRAMMAR	Rather than introduces an alternative.
+consumption_s3	40	good_s1	good_s4	Goods as articles of commerce.
+human_s1	22	member_s1	member_s2	Membership in a taxonomic class.
+human_s1	53	characterize_s1	characterize_s2	These traits distinguish humans.
+human_s1	93	articulate_s1	articulate_s6	Clear expressive language.
+human_s1	104	speech_s1	speech_s8	Human capacity for vocal communication.
+human_s1	122	carriage_s1	carriage_s3	Upright bodily posture.
+head_s1	4	upper_s4	upper_s5	Higher anatomical position.
+enterprise_s2	28	business_s1	business_s2	Commercial activity.
+way_s6	13	consist_s1	consist_s4	Composition of the way.
+exhibition_s1	4	act_s1	act_s2	Action of exhibiting.
+continuity_s1	28	union_s1	union_s4	State of being joined.
+predicate_s2	15	main_s4	main_s3	Principal constituents.
+predicate_s2	75	verb_s1	verb_s2	Actual verb within a predicate.
+list_s1	33	array_s2	array_s1	Ordered arrangement of items.
+list_s1	58	topic_s2	topic_s1	Subjects of discussion.
+leg_s1	4	human_s4	human_s3	Relating to a person.
+angle_s1	22	line_s1	line_s4	Geometric length without breadth.
+angle_s1	77	line_s1	line_s4	Geometric length without breadth.
+sympathetic_nervous_system_s1	139	speed_s6	speed_s10	Causative increase in heartbeat rate.
+grasping_s2	4	act_s1	act_s2	Action of gripping.
+grasping_s2	60	tentacle_s1	tentacle_s2	Actual tactile organ.
+musical_s5	30	characterize_s1	characterize_s2	Melody distinguishes this quality.
+orbit_s1	25	path_s3	path_s4	Trajectory of a moving body.
+orbit_s1	69	revolution_s1	revolution_s3	Orbital turn.
+fourth_s1	0	follow_s1	follow_s8	Next in an ordered sequence.
+fourth_s1	20	position_s5	position_s14	Place in a series.
+signal_s3	22	voltage_s1	voltage_s2	Potential difference as signal quantity.
+signal_s3	88	code_s4	code_s5	Encoding information.
+signal_s3	116	source_s2	source_s1	Origin of the signal.
+signal_s3	137	come_s2	come_s19	Signal originates from the source.
+fungus_s1	57	feed_s2	?	Feeding on matter means taking in nutrients. feed_s7 restricts this to animals.
+fungus_s1	76	matter_s1	matter_s3	Material substance.
+adoption_s2	41	child_s1	child_s2	Offspring in a parent-child relationship.
+adoption_s2	76	relate_s1	related_s2	Kinship by blood.
+adoption_s2	106	child_s1	child_s2	Offspring by adoption.
+adoption_s2	142	belong_s3	belong_s1	Privileges held by a child.
+adoption_s2	165	child_s1	child_s2	Biological offspring.
+perianth_s1	0	collective_s2	collective_s3	Term denoting the aggregate.
+perianth_s1	48	consist_s1	consist_s4	Composition of floral parts.
+consume_s2	0	serve_s2	serve_s6	Help oneself to food.
+photograph_s1	83	record_s10	record_s9	Preserve a photographic record on material.
+gene_s1	36	involve_s1	involved_s1	Participation in production.
+gene_s1	116	follow_s1	follow_s8	Sequence after coding DNA.
+gene_s1	198	unit_s1	unit_s2	Functional constituent.
+gene_s1	206	heredity_s2	heredity_s1	Transmission of traits.
+wild_s4	49	cultivate_s3	cultivate_s4	Adapt a wild plant for cultivation.
+semen_s1	4	thick_s2	thick_s4	Fluid consistency.
+semen_s1	50	be_s2	GRAMMAR	Passive auxiliary in is ejaculated.
+portrayal_s2	0	act_s6	act_s8	Playing a role.
+portrayal_s2	11	part_s1	part_s7	Stage role.
+portrayal_s2	21	character_s4	character_s1	Fictional person portrayed.
+portrayal_s2	71	character_s4	character_s1	Fictional person portrayed.
+jacob_s2	1	old_s3	old_s6	Earlier of the Testaments.
+jacob_s2	5	testament_s1	testament_s4	Division of the Bible.
+jacob_s2	118	forced_s1	force_s12	Past-tense verb compelling someone to act.
+jacob_s2	132	bless_s4	bless_s1	Give a benediction.
+jacob_s2	177	israel_s1	?	Personal name of Jacob absent from the two geographic senses.
+old_testament_s1	24	comprise_s1	comprise_s3	Books collectively form the scripture.
+gregorian_calendar_s1	19	now_s2	now_s3	Current usage of the calendar.
+gregorian_calendar_s1	88	error_s1	error_s2	Inaccuracy of the Julian calendar.
+gregorian_calendar_s1	120	suppress_s2	?	Suppress means omit days. No clear omission sense.
+gregorian_calendar_s1	176	provide_s1	provide_s3	Stipulate a rule for leap years.
+gregorian_calendar_s1	300	colony_s1	colony_s3	American colonies under British rule.
+iran_s1	79	core_s1	core_s4	Essential part of the empire.
+iran_s1	115	know_s2	?	Known as indicates a historical name. No exact naming sense.
+iran_s1	124	persia_s2	persia_s1	Ancient empire known as Persia.
+iran_s1	143	rich_s2	rich_s3	Abundance of a resource.
+iran_s1	151	oil_s1	oil_s3	Petroleum.
+japan_s2	2	constitutional_s2	constitutional_s3	Relating to a constitution.
+japan_s2	96	automobile_s2	automobile_s1	Vehicle being manufactured.
+grease_s1	2	thick_s2	thick_s4	Viscous consistency.
+hoof_s1	4	foot_s1	foot_s4	Pedal extremity of a vertebrate.
+grape_s1	7	various_s1	various_s4	Diversity of fruit varieties.
+grape_s1	74	grow_s1	grow_s3	Natural growth of fruit.
+reptile_s1	125	extinct_s3	extinct_s1	No longer existing.
+lay_s6	4	egg_s2	egg_s1	General reproductive body.
+difference_s5	16	remain_s1	remain_s3	Quantity left after subtraction.
+difference_s5	88	give_s2	give_s3	Produce a mathematical result.
+seat_s10	16	assign_s1	assign_s4	Select a seat for someone.
+muhammad_s2	22	accord_s5	GRAMMAR	According to attributes a claim.
+muhammad_s2	69	system_s1	system_s2	Interrelated beliefs and practices.
+muhammad_s2	203	last_s11	last_s12	Final messenger in sequence.
+semiprecious_s1	41	value_s1	value_s3	Commercial worth.
+shell_s10	4	hard_s1	hard_s3	Physically resistant to pressure.
+blueberry_s2	56	high_s8	high_s9	Plant height.
+blueberry_s2	61	grow_s1	grow_s3	Natural growth of plants.
+utah_s1	38	settle_s2	settle_s10	Establish a place as a settlement.
+versification_s2	4	form_s2	form_s10	Arrangement in a composition.
+versification_s2	21	composition_s9	composition_s2	Metrical structure.
+germanic_language_s1	51	member_s1	member_s2	Languages belong to a class.
+coffee_bean_s1	2	seed_s1	seed_s2	Botanical seed.
+coffee_bean_s1	37	make_s5	make_s19	Prepare a beverage from ingredients.
+celluloid_s1	120	have_s2	GRAMMAR	Perfect auxiliary in has decreased.
+immune_response_s1	118	transplant_s4	transplant_s6	Surgical organ transfer.
+immune_response_s1	162	specific_s6	specific_s3	Antibody specificity for an antigen.
+stone_s6	4	hard_s1	hard_s3	Physically resistant to pressure.
+basidium_s1	89	projection_s1	projection_s4	Physical outgrowth.
+basidium_s1	102	unique_s1	unique_s2	Exclusive to a group.
+rat_s1	7	various_s1	various_s4	Diversity of rodent types.
+smoke_s9	18	smoke_s5	smoke_s2	Airborne product of combustion.
+premolar_s1	28	point_s8	point_s15	Sharp end of a tooth.
+premolar_s1	36	locate_s1	located_s1	Situated in a particular place.
+cacao_bean_s1	0	seed_s1	seed_s2	Botanical seed.
+cacao_bean_s1	24	ground_s1	grind_s9	Past participle of grind.
+cacao_bean_s1	31	roasted_s1	roast_s3	Cooking beans by dry heat.
+cacao_bean_s1	49	source_s3	source_s1	Material origin of chocolate.
+predicate_s1	13	be_s2	GRAMMAR	Passive auxiliary in is predicated.
+predicate_s1	16	predicate_s3	predicate_s4	Assert an attribute of a logical subject.
+predicate_s1	34	subject_s1	subject_s8	First term of a logical proposition.
+predicate_s1	93	be_s2	GRAMMAR	Passive auxiliary in is predicated.
+predicate_s1	96	predicate_s3	predicate_s4	Assert an attribute of a logical subject.
+spider_s1	30	leg_s1	leg_s2	Animal appendage.
+spider_s1	47	fang_s2	?	Insect appendage and snake tooth senses both exclude spiders.
+spider_s1	88	spin_s11	spin_s10	Production of silk thread by a spider.
+spider_s1	127	body_s5	body_s1	Body of an organism.
+spider_s1	138	spin_s11	spin_s10	Production of silk thread by a spider.
+quantum_theory_s1	12	physical_s1	physical_s2	Relating to physics.
+quantum_theory_s1	41	property_s1	property_s4	Attributes distinguishing physical systems.
+quantum_theory_s1	75	amount_s1	amount_s3	Quantities without monetary meaning.
+chess_s2	33	move_s6	move_s7	Cause pieces to change positions.
+chess_s2	54	accord_s5	GRAMMAR	According to introduces the governing rules.
+chess_s2	76	rule_s1	rule_s8	Rules defining game play.
+perch_s7	39	various_s1	various_s4	Diversity of families.
+stinkhorn_s1	7	various_s1	various_s4	Diversity of fungi.
+cucumber_s1	2	melon_vine_s1	?	Only melon_vine sense denotes fruit while the gloss describes a plant.
+cucumber_s1	60	time_s1	times_s1	Historical periods.
+charge_s39	68	opposite_s5	opposite_s7	Opposing directions of current flow.
+charge_s39	80	discharge_s10	discharge_s1	Noun for release of energy.
+communist_manifesto_s1	109	accord_s5	GRAMMAR	According to attributes a perspective.
+caraway_seed_s1	42	widely_s1	widely_s2	Broad scope of usage.
+genus_carpinus_s1	66	place_s24	place_s17	Assign an abstract position in a taxonomy.
+family_ulmaceae_s1	71	planera_s1	?	List calls for a genus. Planera only denotes a tree.
+family_ulmaceae_s1	80	trema_s1	?	List calls for a genus. Trema only denotes a tree.
+true_fir_s1	7	various_s1	various_s4	Diversity of evergreen trees.
+genus_chrysanthemum_s1	44	assign_s1	assign_s8	Placement in a classification scheme.
+genus_chrysanthemum_s1	60	genus_s1	genus_s2	Taxonomic rank.
+genus_chrysanthemum_s1	66	chrysanthemum_s2	?	Only flower and herb senses exist for this genus name.
+catecholamine_s1	9	group_s2	group_s1	Collection of multiple chemicals.
+indo-iranian_s1	76	iranian_s2	iranian_s3	Adjectival group designation broader than modern Persian.
+family_colchicaceae_s1	95	widely_s1	widely_s2	Breadth of acceptance.
+white_goods_s1	79	be_s2	GRAMMAR	Passive auxiliary in are finished.
+white_goods_s1	93	finish_s10	finish_s13	Apply a surface finish.
+serbia_s1	44	yugoslavia_s1	yugoslavia_s2	Historical country encompassing Serbia.
+serbia_s1	62	settle_s2	settle_s10	Establish a region as a settlement.
+apollo_s1	110	twin_s9	twin_s1	Offspring of the same birth.
+campania_s1	12	southwestern_s3	southwestern_s2	Geographic orientation within Italy.
+ixodes_scapularis_s1	165	time_s1	time_s3	An indefinite period.
+ixodes_scapularis_s1	170	know_s5	?	Former species name lacks an exact naming sense.
+broom_s2	7	various_s1	various_s4	Diversity of shrubs.
+walnut_tree_s1	7	various_s1	various_s4	Diversity of trees.
+top_fermentation_s1	58	high_s9	high_s8	Degree of temperature.
+top_fermentation_s1	83	yeast_s1	yeast_s2	Cells of the yeast fungus.
+pink_s2	7	various_s1	various_s4	Diversity of flowers.
+quaker_s1	72	friend_s1	friend_s5	Members of the Religious Society of Friends.
+quaker_s1	80	have_s2	GRAMMAR	Perfect auxiliary in have never called.
+magnitude_s2	9	assign_s1	assign_s5	Attribute a numerical value.
+magnitude_s2	38	quantity_s2	quantity_s3	Mathematical quantity.
+magnitude_s2	54	quantity_s2	quantity_s3	Mathematical quantity.
+magnitude_s2	123	time_s1	times_s2	Multiplicative comparison.
+magnitude_s2	186	quantity_s2	quantity_s3	Mathematical quantity.
+magnitude_s2	207	specify_s1	specify_s5	Define the precision clearly.
+genus_dolichos_s1	32	often_s1	often_s3	Frequent across classifications.
+genus_dolichos_s1	38	place_s24	place_s17	Assign an abstract position in a taxonomy.
+manglietia_s1	53	find_s3	find_s4	Detect presence in a geographic area.
+manglietia_s1	64	malay_s3	?	Geographic place absent from Malay senses.
+jeanne_d'arc_s1	102	english_s5	english_s2	People of England.
+jeanne_d'arc_s1	117	have_s2	have_s6	Causative have in arranging a coronation.
+jeanne_d'arc_s1	134	crowned_s1	crown_s13	Participial verb for enthronement.
+jeanne_d'arc_s1	152	be_s2	GRAMMAR	Passive auxiliary in was tried.
+potamogetonaceae_s1	12	grow_s1	grow_s3	Natural plant growth.
+eskimo_s1	151	raw_s2	raw_s4	Uncooked flesh.
+hampton_roads_s1	89	flow_s1	flow_s9	Rivers moving as liquids.
+kauri_pine_s1	7	various_s1	various_s4	Diversity of trees.
+tripleurospermum_s1	30	often_s1	often_s3	Frequent across classifications.
+rh_factor_s1	22	possess_s2	possess_s1	Blood antigen as an attribute.
+wild_pansy_s1	2	common_s2	common_s5	Frequently encountered herb.
+wild_pansy_s1	59	common_s2	common_s5	Frequently encountered pansies.
+wild_pansy_s1	66	garden_s2	garden_s1	Plot where plants are grown.
+supraorbital_vein_s1	0	drain_s3	drain_s7	Carry liquid away from a body region.
+maidenhair_fern_s1	7	various_s1	various_s4	Diversity of ferns.
+puerto_rico_s1	30	associate_s6	associate_s8	Political association.
+flint_river_s1	32	flow_s8	flow_s9	Motion of liquid in a river.
+flint_river_s1	38	generally_s1	generally_s3	Overall direction independent of detail.
+loosestrife_s2	7	various_s1	various_s4	Diversity of herbs.
+pommel_horse_s1	37	body_s5	body_s9	Main mass of an apparatus.
+pommel_horse_s1	140	support_s15	support_s7	Weight-bearing structures.
+genus_frasera_s1	72	place_s24	place_s17	Assign an abstract position in a taxonomy.
+wood_tick_s1	0	common_s2	common_s5	Frequently encountered tick.
+allspice_tree_s2	9	west_indian_s1	?	Geographic adjective required. Only West Indian noun denotes a person.
+allspice_tree_s2	40	allspice_s3	allspice_s1	Berries of the allspice tree.
+orach_s1	7	various_s1	various_s4	Diversity of plants.
+sapodilla_s1	34	yielding_s3	yield_s7	Participial verb meaning supply.
+sapodilla_s1	82	place_s24	place_s17	Assign an abstract position in a taxonomy.
+wood_mint_s1	38	more_or_less_s1	more_or_less_s2	Degree of hairiness.
+floating-point_representation_system_s1	166	represent_s1	represent_s2	Expression as a particular notation.
+lady_fern_s1	5	widely_s1	widely_s2	Extent of cultivation.
+lady_fern_s1	12	grown_s1	grow_s7	Passive participle for cultivation.
+unification_church_s1	87	known_s1	?	Known for means noted for. Only adjective concerns certainty.
+dormition_s1	70	take_s3	take_s5	Convey someone to a destination.
+dormition_s1	84	heaven_s1	heaven_s2	Religious abode of God.
+dormition_s1	183	be_s2	GRAMMAR	Passive auxiliary in is celebrated.
+gladiola_s1	46	native_s1	native_s4	Geographic origin of plants.
+gladiola_s1	181	widely_s1	widely_s2	Extent of cultivation.
+oliver_heaviside_s1	113	independent_s1	independent_s3	Without external direction.
+oliver_heaviside_s1	147	suggest_s1	suggest_s3	Put forward a possibility.
+oliver_heaviside_s1	200	reflect_s1	reflect_s3	Physical reflection of waves.
+oliver_heaviside_s1	229	earth_s8	earth_s1	Planet to which the waves return.
+pack_animal_s1	11	such_s2	GRAMMAR	Such as introduces examples.
+ruth_s2	4	great_s2	?	Kinship prefix lacks a matching sense of great.
+sodom_s2	1	old_s2	old_s6	Earlier of the Testaments.
+sodom_s2	5	testament_s1	testament_s4	Division of the Bible.
+sodom_s2	56	along_s1	along_s4	In addition to Gomorrah.
+cs_gas_s1	66	be_s2	GRAMMAR	Passive auxiliary in be deployed.
+cs_gas_s1	123	burn_s2	burn_s3	Injury from chemical exposure.
+genus_streptocarpus_s1	32	african_s1	african_s2	Geographic adjective modifying herbs.
+genus_telanthera_s1	40	now_s2	now_s3	Present classification.
+horehound_s1	7	various_s1	various_s4	Diversity of herbs.
+jackstraws_s1	88	move_s6	move_s7	Cause other pieces to move.
+lancelot_s1	87	accord_s5	GRAMMAR	According to introduces an attribution.
+melamine_resin_s1	22	form_s18	form_s17	Creation of an entity from ingredients.
+psilotatae_s1	113	differentiation_s1	differentiation_s3	Biological development of leaves.
+spermatocyte_s1	23	develop_s1	develop_s10	Natural growth and differentiation.
+vetchling_s1	7	various_s1	various_s4	Diversity of small plants.
+vetchling_s1	51	climb_s1	climb_s4	Verb for climbing growth.
+elijah_s1	75	be_s2	GRAMMAR	Passive auxiliary in was persecuted.
+elijah_s1	155	take_s3	take_s5	Convey someone to a destination.
+elijah_s1	167	heaven_s1	heaven_s2	Religious abode of God.
+hawkbit_s1	7	various_s1	various_s4	Diversity of species.
+hawkbit_s1	15	common_s2	common_s5	Frequently encountered wildflowers.
+hawkbit_s1	82	mediterranean_s1	mediterranean_s2	Geographic adjective modifying regions.
+lady_godiva_s1	0	accord_s5	GRAMMAR	According to introduces an attribution.
+lady_godiva_s1	186	tom_s1	?	Personal name absent. Current target is an unrelated ethnic slur.
+linguistic_performance_s1	52	real_s5	real_s4	Actual situations.
+linguistic_performance_s1	95	say_s1	say_s2	Verb for expressing in words.
+linguistic_performance_s1	123	error_s1	error_s2	Grammatical incorrectness.
+linguistic_performance_s1	164	such_s2	GRAMMAR	Such as introduces examples.
+samuel_butler_s1	44	land_s1	land_s5	Territory of an imagined nation.
+samuel_butler_s1	59	erewhon_s1	?	Fictional country, while only available sense is the novel.
+spurred_gentian_s1	7	various_s1	various_s4	Diversity of species.
+taj_mahal_s1	89	memory_s2	?	In memory of means in commemoration. No exact nominal sense.
+war_of_greek_independence_s1	4	greek_s1	greek_s2	People of Greece.
+war_of_greek_independence_s1	93	russia_s1	russia_s3	Russian Empire in the 1820s.
+war_of_greek_independence_s1	173	only_s4	only_s3	Numerical restriction.
+war_of_greek_independence_s1	178	half_s6	half_s1	One of two equal portions.
+wicket_s1	18	consist_s1	consist_s4	Composition of the equipment.
+wicket_s1	34	set_s4	set_s1	Group of similar objects.
+wicket_s1	54	top_s12	top_s16	Provide a top for the stumps.
+pamlico_s1	27	people_s2	people_s1	Community of people.
+sellotape_s2	10	attach_s2	attach_s1	Transitive fastening.
+moment_s6	4	nth_s1	?	Mathematical index n has no exact sense under nth.
+moment_s6	63	nth_s1	?	Mathematical index n has no exact sense under nth.
+moment_s6	68	power_s1	power_s6	Arithmetic power or exponent.
+interval_s1	21	time_s3	time_s5	The length delimited by instants is measured along time as a continuum.
+also_s1	3	addition_s1	addition_s2	The connective adds a further item or statement without implying an improvement.
+expression_s2	0	expression_s3	?	The communication here explicitly excludes words, while the available communicative sense specifies speech or writing.
+separate_s16	35	unite_s1	united_s1	The adjective describes whether the things form a single entity.
+precede_s1	3	early_s1	earlier_s1	The comparison concerns temporal priority.
+precede_s1	14	time_s1	time_s5	Earlier refers to ordering in the temporal continuum.
+distance_s5	25	time_s2	?	Birth and death are temporal endpoints. The resource sense fails and clock readings are too narrow.
+action_potential_s1	4	local_s3	local_s5	The change is confined to part of a cell, without municipal context.
+action_potential_s1	10	voltage_s1	voltage_s2	The change is in electric potential across the membrane.
+action_potential_s1	36	cell_wall_s1	?	A nerve cell has a membrane. The only cell wall sense describes plants and prokaryotes.
+action_potential_s1	68	transmit_s2	transmit_s4	The impulse passes along the nerve.
+now_s2	35	point_s6	point_s5	A position in a narration is a stage in a sequence.
+device_s1	34	particular_s4	particular_s5	The device has one specific purpose among possible purposes.
+readily_s1	13	difficulty_s1	difficulty_s4	This is a degree of difficulty in performing a task.
+humanity_s2	6	human_s1	human_s4	Being human predicates the attributes of a human.
+neutron_s1	30	charge_s1	charge_s4	Zero refers to net electric charge.
+neutron_s1	71	enter_s1	enter_s4	A neutron forms part of the nuclear structure.
+curved_s1	31	smoothly_s1	?	The bend is continuous in shape. Neither trouble-free action nor tact describes its geometry.
+circle_s1	125	fixed_s1	fixed_s2	The center stays in one position as the other point travels.
+grip_s1	4	act_s1	act_s2	Grasping is an action.
+furthermore_s1	3	addition_s1	addition_s2	The connective adds a further item or statement without implying an improvement.
+straight_line_s1	49	direction_s1	direction_s2	This denotes a spatial orientation.
+reproductive_cell_s1	34	responsible_s1	responsible_s2	The cell is the agent of transmission.
+reproductive_cell_s1	50	transmitting_s1	transmit_s4	The verb takes DNA as its object and describes passing it on.
+reproductive_cell_s1	79	generation_s1	generation_s2	Descent is genetic, across successive generations.
+horizontal_s2	53	line_s1	line_s4	A baseline is a geometric line.
+implement_s1	19	piece_s1	piece_s2	One item of equipment is a complete implement.
+firmly_s3	5	firmness_s1	firmness_s4	Holding a railing describes a secure grip.
+have_sex_s1	0	have_s2	have_s4	The object is a shared experience. The archaic alternative takes a person as its direct object.
+crosswise_s1	62	direction_s1	direction_s2	This denotes a spatial orientation.
+as_well_s1	3	addition_s1	addition_s2	The connective adds a further item or statement without implying an improvement.
+addition_s2	4	act_s1	act_s2	Adding a thing is an action.
+specify_s4	3	specific_s3	specific_s4	To specify is to give explicit details.
+sit_s1	3	seat_s10	seated_s1	The predicate describes sitting posture.
+valuable_s1	13	value_s1	value_s3	The example concerns stolen possessions of monetary worth.
+slanted_s1	29	direction_s1	direction_s2	This denotes a spatial orientation.
+valueless_s1	6	value_s1	value_s2	Valueless describes a lack of worth.
+love_s10	0	have_s2	have_s4	The object is a shared experience. The archaic alternative takes a person as its direct object.
+echo_s4	41	beam_s1	beam_s3	The reflected beam consists of electromagnetic waves.
+cable_s2	16	transmit_s3	transmit_s2	The cable serves as the medium of transmission.
+cable_s2	51	signal_s1	signal_s3	A cable carries signals encoded in physical quantities.
+fermion_s1	54	subject_s13	subject_s15	The exclusion principle applies to the particle as a rule.
+three-legged_s1	29	leg_s1	leg_s3	The example is a stool with three supports.
+boson_s1	92	nucleus_s5	nucleus_s2	Mass number pertains to atomic nuclei.
+positron_s1	87	result_s1	result_s5	Results in is a verb introducing the outcome.
+know_s8	5	fixed_s1	fixed_s3	Knowledge is securely set in the mind.
+right_to_life_s1	13	live_s1	live_s5	The right is to be alive.
+parity_s4	17	be_s2	GRAMMAR	This is the passive auxiliary in is conserved.
+parity_s4	104	system_s3	system_s5	Coordinates provide an organized scheme for locating points.
+parity_s4	146	system_s3	system_s5	Coordinates provide an organized scheme for locating points.
+limp_s4	4	firm_s4	firm_s5	Wilted lettuce yields to pressure.
+too_s2	3	addition_s1	addition_s2	The connective adds a further item or statement without implying an improvement.
+manifestation_s4	0	expression_s3	?	The communication here explicitly excludes words, while the available communicative sense specifies speech or writing.
+hold_s1	4	act_s1	act_s2	Grasping is an action.
+by_luck_s1	3	accident_s1	accident_s2	Chance does not imply injury.
+entangled_s3	0	involve_s1	involved_s2	Entangled describes being caught up in trouble.
+entangled_s3	12	difficulty_s1	difficulty_s2	The difficulties are obstacles to dealing with a situation.
+grasp_s4	4	act_s1	act_s2	Grasping is an action.
+parallel_s4	3	parallel_s7	?	The example compares roles. Neither the geometric nor the computing adjective captures this correspondence.
+single-minded_s1	0	determine_s1	determined_s1	The example expresses personal resolve.
+clasp_s2	4	act_s1	act_s2	Grasping is an action.
+clutch_s1	4	act_s1	act_s2	Grasping is an action.
+decisively_s1	5	firmness_s1	firmness_s2	Decisive speech expresses resolution.
+genus_calendula_s1	0	marigold_s1	?	The only target describes Tagetes and the headword names Calendula.
+oviparous_s1	0	egg_s2	egg_s1	These are reproductive bodies, including those of insects.
+resolutely_s2	5	firmness_s1	firmness_s2	Decisive speech expresses resolution.
+sleep_together_s1	0	have_s2	have_s4	The object is a shared experience. The archaic alternative takes a person as its direct object.
+bang_s10	0	have_s2	have_s4	The object is a shared experience. The archaic alternative takes a person as its direct object.
+be_intimate_s1	0	have_s2	have_s4	The object is a shared experience. The archaic alternative takes a person as its direct object.
+bed_s12	0	have_s2	have_s4	The object is a shared experience. The archaic alternative takes a person as its direct object.
+besides_s2	3	addition_s1	addition_s2	The connective adds a further item or statement without implying an improvement.
+beyond_s3	3	addition_s1	addition_s4	Beyond denotes something extra in the example about providing essentials.
+blow_s24	4	egg_s2	egg_s1	These are reproductive bodies, including those of insects.
+bonk_s1	0	have_s2	have_s4	The object is a shared experience. The archaic alternative takes a person as its direct object.
+by_chance_s2	3	accident_s1	accident_s2	Chance does not imply injury.
+chaffy_s2	0	value_s1	value_s2	The example of an empty book concerns worth. The short gloss leaves the negative implication unstated.
+clench_s2	4	act_s1	act_s2	Grasping is an action.
+clutches_s1	4	act_s1	act_s2	Grasping is an action.
+dextral_s1	13	right_s1	right_s2	The shell opening is on the right-hand side.
+do_it_s1	0	have_s2	have_s4	The object is a shared experience. The archaic alternative takes a person as its direct object.
+eff_s1	0	have_s2	have_s4	The object is a shared experience. The archaic alternative takes a person as its direct object.
+foist_s1	3	force_s11	force_s14	To foist work on someone is to impose it.
+fuck_s2	0	have_s2	have_s4	The object is a shared experience. The archaic alternative takes a person as its direct object.
+get_it_on_s1	0	have_s2	have_s4	The object is a shared experience. The archaic alternative takes a person as its direct object.
+get_laid_s1	0	have_s2	have_s4	The object is a shared experience. The archaic alternative takes a person as its direct object.
+greet_s4	3	perceive_s2	perceive_s1	The example concerns hearing loud music.
+handily_s2	8	difficulty_s1	difficulty_s4	This expresses how difficult a task is.
+hands_down_s1	8	difficulty_s1	difficulty_s4	This expresses how difficult a task is.
+hang_together_s1	3	connect_s1	connect_s3	The parts are related or linked, without an act of fastening.
+haply_s1	3	accident_s1	accident_s2	Chance does not imply injury.
+hard_s14	5	firmness_s1	firmness_s4	Holding a railing describes a secure grip.
+have_a_go_at_it_s1	0	have_s2	have_s4	The object is a shared experience. The archaic alternative takes a person as its direct object.
+have_intercourse_s1	0	have_s2	have_s4	The object is a shared experience. The archaic alternative takes a person as its direct object.
+have_it_away_s1	0	have_s2	have_s4	The object is a shared experience. The archaic alternative takes a person as its direct object.
+have_it_off_s1	0	have_s2	have_s4	The object is a shared experience. The archaic alternative takes a person as its direct object.
+headless_s1	21	form_s18	form_s20	The figure is given a shape without a head.
+hereby_s1	1	formal_s3	formal_s5	This parenthesis describes language register.
+herewith_s1	1	formal_s3	formal_s5	This parenthesis describes language register.
+hump_s3	0	have_s2	have_s4	The object is a shared experience. The archaic alternative takes a person as its direct object.
+interdepend_s1	3	connect_s1	connect_s3	The parts are related or linked, without an act of fastening.
+jazz_s5	0	have_s2	have_s4	The object is a shared experience. The archaic alternative takes a person as its direct object.
+know_s9	0	have_s2	have_s4	The object is a shared experience. The archaic alternative takes a person as its direct object.
+lie_with_s1	0	have_s2	have_s4	The object is a shared experience. The archaic alternative takes a person as its direct object.
+likewise_s2	3	addition_s1	addition_s2	The connective adds a further item or statement without implying an improvement.
+make_love_s1	0	have_s2	have_s4	The object is a shared experience. The archaic alternative takes a person as its direct object.
+make_out_s6	0	have_s2	have_s4	The object is a shared experience. The archaic alternative takes a person as its direct object.
+matter_s4	2	problem_s2	problem_s1	The question asks whether something is wrong.
+moreover_s1	3	addition_s1	addition_s2	The connective adds a further item or statement without implying an improvement.
+non-zero_s1	4	involve_s1	involve_s5	The intended sense is including zero.
+nugatory_s1	11	value_s1	value_s2	The law lacks practical worth.
+particularise_s1	3	specific_s3	specific_s4	To specify is to give explicit details.
+particularize_s1	3	specific_s3	specific_s4	To specify is to give explicit details.
+reflection_s3	0	expression_s3	?	The communication here explicitly excludes words, while the available communicative sense specifies speech or writing.
+reflexion_s2	0	expression_s3	?	The communication here explicitly excludes words, while the available communicative sense specifies speech or writing.
+resolved_s1	0	determine_s1	determined_s1	The example expresses personal resolve.
+roll_in_the_hay_s2	0	have_s2	have_s4	The object is a shared experience. The archaic alternative takes a person as its direct object.
+screw_s6	0	have_s2	have_s4	The object is a shared experience. The archaic alternative takes a person as its direct object.
+sit_down_s3	3	seat_s10	seated_s1	The predicate describes sitting posture.
+sleep_with_s1	0	have_s2	have_s4	The object is a shared experience. The archaic alternative takes a person as its direct object.
+humanness_s1	6	human_s1	human_s4	Being human predicates the attributes of a human.
+manhood_s2	6	human_s1	human_s4	Being human predicates the attributes of a human.
+specialise_s2	3	specific_s3	specific_s4	To specify is to give explicit details.
+specialize_s2	3	specific_s3	specific_s4	To specify is to give explicit details.
+tender_s16	0	physically_s1	?	This describes bodily toughness. The sole adverb means in accordance with physical laws.
+trouble-shoot_s1	6	problem_s2	problem_s1	Troubleshooting resolves faults or difficulties.
+troubleshoot_s1	6	problem_s2	problem_s1	Troubleshooting resolves faults or difficulties.
+tunnel_s4	0	force_s11	force_s13	The verb expresses forceful movement through something.
+tunnel_s4	8	way_s6	way_s7	The tunnel provides passage through an obstacle.
+uninvolved_s1	4	involve_s1	involved_s1	Objectivity arises from lack of participation.
+uphill_s3	8	difficulty_s1	difficulty_s2	Difficulties here are impediments.
+what_is_more_s1	3	addition_s1	addition_s2	The connective adds a further item or statement without implying an improvement.
+wilted_s1	4	firm_s4	firm_s5	Wilted lettuce yields to pressure.
+place_s1	8	locate_s1	located_s1	This describes where the point is situated.
+direction_s2	69	point_s37	point_s28	The object is oriented along a course.
+alone_s5	37	involve_s1	involved_s1	Others would take part by association or participation.
+control_s1	19	determine_s1	determine_s2	Control shapes or directs the course of things.
+past_s4	0	early_s3	earlier_s1	The comparison concerns temporal priority.
+kilogram_s1	38	mass_s2	mass_s1	A kilogram measures physical mass.
+position_s1	4	particular_s4	particular_s5	The position identifies a specific portion among others.
+position_s1	26	space_s3	space_s1	A position occupies part of the spatial expanse without implying a reservation.
+electric_charge_s1	57	positive_s3	positive_s12	This is electrical polarity.
+electric_charge_s1	69	negative_s8	negative_s11	This is electrical polarity.
+nerve_cell_s1	15	specialize_s1	specialized_s1	The cell has a specialized biological function.
+speed_of_light_s1	102	recognize_s1	recognize_s2	The value acknowledges a physical fact.
+speed_of_light_s1	116	define_s1	define_s5	The definition fixes a numerical value exactly.
+speed_of_light_s1	131	be_s2	be_s7	The verb equates the speed with the specified numerical value.
+present_s17	54	now_s2	now_s5	Present denotes current time outside a historical narrative.
+present_s17	86	consideration_s3	consideration_s1	What is presently being considered is under thought.
+beginning_s1	10	consist_s1	consist_s4	The event consists of the start as its content.
+portion_s1	10	determine_s1	determine_s2	A component depends on its relation to the whole.
+cognitive_s1	30	involve_s1	involve_s5	The subject includes the named element.
+continuing_s1	13	force_s1	force_s9	The example concerns the continuing legal effect of an act.
+machine_s1	73	perform_s3	perform_s1	The machine executes tasks.
+machine_s1	98	performance_s5	performance_s3	The noun denotes the doing of tasks.
+only_s4	37	involve_s1	involved_s1	Others would take part by association or participation.
+component_s2	10	determine_s1	determine_s2	A component depends on its relation to the whole.
+exclusively_s1	37	involve_s1	involved_s1	Others would take part by association or participation.
+stay_s6	9	same_s3	same_s6	The state persists unchanged.
+period_s2	13	take_s3	take_s4	One cycle requires this much time.
+remain_s1	9	same_s3	same_s6	The state persists unchanged.
+entirely_s2	37	involve_s1	involved_s1	Others would take part by association or participation.
+component_part_s1	10	determine_s1	determine_s2	A component depends on its relation to the whole.
+sea_level_s1	67	high_and_low_s1	?	High and low modify tide separately. The idiom meaning everywhere overlaps high tide.
+sea_level_s1	72	high_and_low_s1	?	This is the conjunction between two tides. The idiom meaning everywhere overlaps high tide.
+sea_level_s1	119	land_s2	land_s4	Elevation concerns the terrestrial surface relative to sea level.
+airwave_s1	32	broadcasting_s2	broadcasting_s1	The airwaves carry transmissions.
+further_s5	3	addition_s1	addition_s2	The connective adds a further statement.
+no_longer_s1	4	now_s2	now_s5	This is the current moment.
+coulomb_s1	21	charge_s1	charge_s4	A coulomb measures electric charge.
+coulomb_s1	41	amount_s1	amount_s3	Charge is a measurable physical quantity.
+coulomb_s1	51	charge_s1	charge_s4	A coulomb measures electric charge.
+cylinder_s1	70	basis_s1	base_s11	Bases is the plural of the geometric noun base.
+sphere_s5	70	enclose_s2	enclose_s3	A closed spherical surface surrounds the space completely.
+rhythmic_s1	15	measured_s2	measured_s1	Chiming bells have fixed rhythmic timing, unrelated to syllables.
+cone_s2	14	base_s5	base_s11	The cone has a geometric base.
+cone_s2	41	side_s1	side_s4	The sides are exterior surfaces.
+cone_s2	47	taper_s6	taper_s5	The sides narrow gradually toward the apex.
+cone_s2	61	point_s8	point_s1	The cone ends at a geometric vertex.
+sexual_s2	0	have_sex_s1	?	The examples concern biological reproduction. The link for intercourse spans two words that need distinct targets.
+sexual_s2	10	involve_s1	involve_s5	The trait or reproductive process includes sex.
+sexual_s2	20	have_sex_s1	?	The examples concern biological reproduction. The link for intercourse spans two words that need distinct targets.
+monetary_s1	15	involve_s1	involve_s5	The subject includes the named element.
+measuring_instrument_s1	36	amount_s1	amount_s3	The instrument measures quantities generally.
+arctic_circle_s1	127	northern_s2	northern_s3	The solstices refer to the northern hemisphere.
+arctic_circle_s1	224	northern_s2	northern_s3	The solstices refer to the northern hemisphere.
+lie_s5	43	position_s1	position_s4	The reclining example concerns posture.
+asexual_s1	4	have_sex_s1	?	The examples concern biological reproduction. The link for intercourse spans two words that need distinct targets.
+asexual_s1	14	involve_s1	involve_s5	The trait or reproductive process includes sex.
+asexual_s1	24	have_sex_s1	?	The examples concern biological reproduction. The link for intercourse spans two words that need distinct targets.
+week_s3	35	start_s9	start_s12	The period begins on Sunday.
+list_s4	0	include_s1	include_s3	To list someone is to add them to a set.
+solely_s1	37	involve_s1	involved_s1	Others would take part by association or participation.
+quark_s1	83	suppose_s1	suppose_s2	The number of flavors is reported as believed.
+quark_s1	95	be_s2	be_s5	The clause asserts the existence of six flavors.
+quark_s1	150	come_s2	come_s7	Quarks occur in pairs.
+brake_s1	20	slow_s1	slow_s3	The brake causes the vehicle to slow.
+no_more_s1	4	now_s2	now_s5	This is the current moment.
+zenith_s1	133	project_s3	project_s6	The celestial sphere functions as the apparent projection surface.
+cable_s5	19	transmit_s3	transmit_s4	The signal travels by cable.
+yesterday_s1	8	immediately_s2	immediately_s1	The previous day has no intervening day.
+cable_s6	25	transmit_s3	transmit_s4	The signal travels by cable.
+pecuniary_s1	15	involve_s1	involve_s5	The subject includes the named element.
+rapist_s1	30	have_s2	have_s4	Intercourse describes an experience.
+here_s3	0	be_s2	be_s4	The question is about presence at a location.
+here_s3	11	now_s2	now_s5	Here concerns present location and time.
+care_s11	3	concern_s7	concerned_s1	The person experiences concern. The verb would make the person the cause of worry.
+clean_up_s3	0	dispose_s2	?	Settling bills means dealing with them. The available disposal senses do not fit.
+nonsexual_s1	4	have_sex_s1	?	The examples concern biological reproduction. The link for intercourse spans two words that need distinct targets.
+nonsexual_s1	14	involve_s1	involve_s5	The trait or reproductive process includes sex.
+nonsexual_s1	24	have_sex_s1	?	The examples concern biological reproduction. The link for intercourse spans two words that need distinct targets.
+actual_s5	0	be_s2	be_s5	Being parallels existing at present.
+areal_s1	21	involve_s1	involve_s5	The subject includes the named element.
+mind_s9	3	concern_s7	concerned_s1	The person experiences concern. The verb would make the person the cause of worry.
+raper_s1	30	have_s2	have_s4	Intercourse describes an experience.
+constituent_s3	10	determine_s1	determine_s2	A component depends on its relation to the whole.
+worry_s4	3	concern_s7	concerned_s1	The person experiences concern. The verb would make the person the cause of worry.
+move_s6	0	change_s12	change_s14	The moving subject leaves one location for another.
+move_s6	17	move_s7	move_s12	This is intransitive motion from one point to another.
+distinguish_s3	39	be_s2	GRAMMAR	This is the passive auxiliary in can be identified.
+take_part_s1	0	share_s6	share_s8	Participation means having a share in something.
+together_s2	33	proximity_s3	proximity_s1	This refers to closeness in space.
+go_s5	0	change_s12	change_s14	The moving subject leaves one location for another.
+go_s5	17	move_s7	move_s12	This is intransitive motion from one point to another.
+speed_s1	9	travelled_s1	travel_s7	Travelled is the participle describing the distance traversed.
+speed_s1	28	time_s2	time_s5	Speed uses measured time as a continuum.
+newton_s2	10	force_s1	force_s2	A newton measures physical force.
+newton_s2	29	force_s1	force_s2	A newton measures physical force.
+newton_s2	40	impart_s1	impart_s2	The force gives a body its acceleration.
+newton_s2	51	acceleration_s1	acceleration_s3	The quantity is the physical rate of change of velocity.
+newton_s2	84	mass_s2	mass_s1	Kilograms measure physical mass.
+near_s8	8	time_s1	time_s5	Nearness in time is proximity on a temporal continuum.
+near_s8	25	relationship_s4	relationship_s2	The general connection does not require kinship.
+mark_s18	39	be_s2	GRAMMAR	This is the passive auxiliary in can be identified.
+travel_s4	0	change_s12	change_s14	The moving subject leaves one location for another.
+travel_s4	17	move_s7	move_s12	This is intransitive motion from one point to another.
+apart_s3	51	time_s1	time_s5	Separation in time refers to the temporal continuum.
+early_s1	97	time_s2	time_s1	The expected time is an occasion at which an event would occur.
+close_s21	42	time_s1	time_s5	Separation in time refers to the temporal continuum.
+right_s13	0	be_s2	be_s4	The hand is situated on one side of the body.
+right_s13	9	locate_s1	located_s1	Located describes a spatial position.
+right_s13	43	side_s1	side_s3	The definition explicitly contrasts the two halves of the body.
+dimension_s1	32	particular_s4	particular_s5	A dimension is measured in one specified direction.
+dimension_s1	43	direction_s1	direction_s2	This denotes spatial orientation.
+surface_s2	4	extended_s1	extended_s3	The boundary extends in space.
+oscillation_s2	12	regular_s5	regular_s10	Periodic variation occurs at fixed intervals.
+rest_s8	4	move_s7	move_s6	A body at rest stays in place.
+vertical_s3	54	line_s1	line_s4	The baseline is geometric.
+face_s16	25	direction_s1	direction_s2	This denotes spatial orientation.
+atomic_number_s1	4	order_s1	order_s4	The periodic table arranges elements in a systematic sequence.
+atomic_number_s1	76	number_s2	number_s1	This is a count of actual particles.
+atomic_number_s1	129	neutral_s5	neutral_s8	The atom has no net electric charge.
+atomic_number_s1	137	state_s5	state_s2	Neutral describes a condition distinct from phase of matter.
+farther_s4	31	time_s1	time_s5	Separation in time refers to the temporal continuum.
+farther_s4	47	farther_s3	farther_s4	This is a quotation of the headword itself, in the physical sense.
+farther_s4	56	be_s2	GRAMMAR	The verb is a passive auxiliary in is used.
+farther_s4	86	further_s4	further_s6	The comparison explicitly concerns the physical distance sense.
+farther_s4	103	physical_s1	physical_s3	This describes concrete distance as opposed to abstract degree.
+nervous_system_s1	34	consist_s1	consist_s4	The following items are the constituent parts.
+north_s5	14	corresponding_s1	correspond_s4	The direction matches the compass point.
+rotate_s1	31	center_s1	center_s4	Rotation is about a point.
+wheel_s1	17	consist_s1	consist_s4	The following items are the constituent parts.
+wheel_s1	42	frame_s1	frame_s9	The frame gives the wheel its structure.
+wheel_s1	66	solid_s4	solid_s8	A continuous disc lacks the gaps of a spoked wheel.
+wheel_s1	99	shaft_s9	shaft_s11	The wheel turns on a mechanical shaft.
+electric_current_s1	2	flow_s1	flow_s3	The movement is a continuous stream of electric charge.
+cylindrical_s1	11	form_s3	form_s4	The form of a cylinder is its spatial outline.
+yard_s1	34	define_s1	define_s5	The numerical equivalence is fixed by definition.
+positional_s1	21	determine_s1	determine_s2	Position governs the property.
+heat_engine_s1	40	work_s2	work_s5	Thermal energy is converted into physical work.
+turbine_s1	0	rotary_engine_s1	?	The engine senses both require internal combustion, which is not required for a turbine.
+turbine_s1	54	fluid_s1	fluid_s2	The working fluid can be steam or another fluid under operating conditions.
+turbine_s1	116	rotor_s1	rotor_s3	This is a bladed rotating assembly.
+participate_s1	0	share_s6	share_s8	Participation means having a share in something.
+timepiece_s1	45	time_s1	time_s7	A timepiece tracks a clock reading.
+gram_s1	17	weight_s7	?	The gloss uses weight for mass. A sense for weight as a unit would yield a unit of a unit, while the force sense would conflict with grams.
+receiver_s1	9	receive_s3	receive_s8	The electronic receiver converts transmissions to sounds or images.
+receiver_s1	18	radio_s2	radio_s3	The signals belong to the broadcasting system.
+receiver_s1	27	tv_s2	tv_s1	TV describes the type of broadcast.
+receiver_s1	30	signal_s1	signal_s3	Radio and television use electronic signals.
+radar_s1	34	echo_s1	echo_s4	This is a reflected radar beam.
+radar_s1	44	pulse_s3	pulse_s1	This is a transient electromagnetic wave.
+printer_s3	15	print_s8	print_s11	A printing machine reproduces material by printing.
+target_s3	4	location_s3	location_s1	The target has a spatial position.
+target_s3	32	be_s2	GRAMMAR	This is the passive auxiliary in to be hit.
+interaction_s2	127	mediate_s1	mediate_s2	The boson links particles in an interaction.
+therein_s1	1	formal_s3	formal_s5	The label identifies language register.
+megahertz_s1	12	period_s1	period_s2	A period is one complete oscillation.
+intermediate_vector_boson_s1	19	mediate_s1	mediate_s2	The boson links particles in an interaction.
+keep_in_s1	9	stay_s6	stay_s7	Stay indoors indicates remaining at a location.
+right_ascension_s1	38	specify_s1	specify_s5	The coordinate defines an angle or position precisely.
+right_ascension_s1	220	express_s4	express_s7	Hours and subdivisions give a numerical representation.
+right_ascension_s1	289	specify_s1	specify_s5	The coordinate defines an angle or position precisely.
+take_up_s4	8	time_s1	time_s2	Time occupied by an activity is a resource.
+oldness_s2	30	opposite_s1	opposite_s4	The contrasted qualities have opposite characters.
+carry_s13	0	include_s2	include_s3	The payroll includes entries added to a list.
+invalid_s5	10	valid_s1	valid_s2	The example concerns the continued legal acceptability of a license.
+gigahertz_s1	14	period_s1	period_s2	A period is one complete oscillation.
+undivided_s2	4	share_s6	share_s7	Responsibility would be held jointly.
+bell_s4	57	time_s2	time_s7	The bells mark clock readings.
+bell_s4	62	signal_s4	signal_s5	The audible strokes indicate the time.
+bell_s4	74	stroke_s1	stroke_s12	Each stroke is a single movement striking the bell.
+bell_s4	112	signal_s1	signal_s5	The audible strokes indicate the time.
+slantwise_s1	22	direct_s2	directed_s1	The adjective specifies spatial orientation.
+slantwise_s1	58	direction_s1	direction_s2	This denotes spatial orientation.
+'tween_s1	3	between_s1	between_s2	The example places a tree in the space separating two houses.
+between_s2	3	between_s1	between_s2	The example places a tree in the space separating two houses.
+by_right_of_office_s1	13	position_s1	position_s6	The basis for serving is the office held.
+ex_officio_s2	13	position_s1	position_s6	The basis for serving is the office held.
+in_that_s1	1	formal_s3	formal_s5	The label identifies language register.
+in_this_s1	1	formal_s3	formal_s5	The label identifies language register.
+inclusion_s4	4	act_s1	act_s2	Including is an action.
+inclusion_s4	11	include_s2	include_s3	Inclusion adds something to a set or group.
+nascent_s1	14	beginning_s1	begin_s3	Beginning is a participle parallel to being born.
+keep_out_s2	0	remain_s1	remain_s2	The person continues in a place outside.
+keep_out_s2	7	outside_s13	outside_s14	The relevant boundary need not be a building.
+printing_machine_s1	15	print_s8	print_s11	A printing machine reproduces material by printing.
+gc_s1	14	period_s1	period_s2	A period is one complete oscillation.
+ghz_s1	14	period_s1	period_s2	A period is one complete oscillation.
+gigacycle_s1	14	period_s1	period_s2	A period is one complete oscillation.
+gigacycle_per_second_s1	14	period_s1	period_s2	A period is one complete oscillation.
+mc_s1	12	period_s1	period_s2	A period is one complete oscillation.
+megacycle_s1	12	period_s1	period_s2	A period is one complete oscillation.
+megacycle_per_second_s1	12	period_s1	period_s2	A period is one complete oscillation.
+mhz_s1	12	period_s1	period_s2	A period is one complete oscillation.
+stay_s10	0	remain_s1	remain_s4	Remaining behind means staying when others leave.
+terahertz_s1	13	period_s1	period_s2	A period is one complete oscillation.
+thz_s1	13	period_s1	period_s2	A period is one complete oscillation.
+tod_s2	0	alone_s5	alone_s6	The example means without anyone else present.

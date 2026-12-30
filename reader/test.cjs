@@ -21,6 +21,13 @@ async function run(){
  await boot();
  assert(ready,'Reader failed to initialize');
  const changed=new Set(check.changed);
+ const plan=JSON.parse(fs.readFileSync(path.join(work,'plan.json')));
+ for(const [index,[t,ds,spans]] of Object.entries(plan)){
+   const i=Number(index),[text,,ts]=def(i);
+   assert.equal(text,t,D[i].l);assert.deepEqual(D[i].d,ds,D[i].l);
+   assert.deepEqual(ts.filter(s=>s[2].length),spans.filter(s=>s[2].length),D[i].l);
+   for(const s of spans)if(!s[2].length)assert(ts.some(r=>r[0]===s[0]&&r[1]===s[1]&&r[3]===3),D[i].l)
+ }
  let misses=0;
  for(const [i,line] of fs.readFileSync(path.join(work,'input.jsonl'),'utf8').trimEnd().split('\\n').entries()){
    const [l,n,p,g,t,d]=JSON.parse(line);
@@ -41,6 +48,13 @@ async function run(){
  assert(pageHTML().includes('id="graph"'));assert(pageHTML().includes('id="sensePicker"'));
  assert(world().includes('pNode')&&world().includes(' left')&&world().includes(' right'));
  assert(world().includes('alive_s1'));
+ for(const width of [1440,390]){
+   $('canvas').clientWidth=width-56;render();
+   click(pageHTML(),/class="gTagged"[^>]*onclick="(pOpen[^"]+)">a</);
+   assert.equal(P.id,gId(GR.by.get('a')));walk(-1);
+   assert.equal(D[cur].l,'organism_s1');assert(pageHTML().includes('id="sensePicker"'))
+ }
+ $('canvas').clientWidth=1120;render();
  click(world(),/onclick="(flip[^"]+)"/);assert(graph.nodes.some(n=>n.depth===2));
  click(pageHTML(),/onclick="(go[(][0-9]+[)])">living</);
  assert.equal(D[cur].l,'alive_s1');
@@ -92,6 +106,22 @@ async function run(){
    assert(matches.every(s=>s[4]===(why.startsWith('Uncertain.')?14:12)),l);
    if(from!==to)assert(!def(i)[2].some(([a,b,refs])=>refs.includes(id(from))),l);
  }
+ for(const [label,word,to] of [['addition_s2','act','act_s2'],['unicellular_s1','consisting','consist_s4'],['attitude_s1','act','act_s7'],['statute_s1','act','act_s1'],['paul_mccartney_s1','rock star','rock_star_s1'],['paul_mccartney_s1','bass','bass_s9'],['potential_s2','electric charge','electric_charge_s1'],['separate_s16','not','not_s1']]){
+   enter(label);
+   assert(pageHTML().includes('onclick="go('+id(to)+')">'+word+'</button>'),label+' '+word+' '+to)
+ }
+ for(const width of [1440,390]){
+   $('canvas').clientWidth=width-56;
+   for(const [label,word] of [['act_s2','to'],['group_s1','of'],['addition_s2','of'],['addition_s2','to'],['manner_s1','how']]){
+     enter(label);
+     const handler=new RegExp('class="gTagged"[^>]*onclick="(pOpen[^"]+)">'+word+'<');
+     click(pageHTML(),handler);
+     assert.equal(P.id,gId(GR.by.get(word)));assert(pageHTML().includes('Grammar · tagged form'));
+     assert($('gCases').innerHTML.includes('gCase'));walk(-1);
+     assert.equal(D[cur].l,label);assert(pageHTML().includes('id="sensePicker"'));
+   }
+ }
+ $('canvas').clientWidth=1120;
  enter('bank_s1');assert(pageHTML().includes('bank_s2'));
  const select=pageHTML().match(/<select id="sensePicker"[^>]+onchange="([^"]+)"/)[1];
  const opt=pageHTML().match(/<option value="([0-9]+)"[^>]*>bank_s2/)[1];
@@ -145,7 +175,18 @@ async function run(){
    if(h.includes('class="term'))withLookups++;
    else assert(h.includes('gTagged')&&GR.zero.includes(i),d.l);
    assert.equal(h.replace(/<[^>]*>/g,''),esc(text));
+   for(const match of text.matchAll(/(?<![\\w'-])(?:to|of)(?![\\w'-])/gi)){
+     const a=match.index,b=a+2;
+     const tag=ts.find(([x,y])=>x<=a&&y>=b);
+     assert(tag,d.l+' '+a);
+     if(tag[3]===3&&tag[0]===a&&tag[1]===b){
+       const form=gId(GR.by.get(match[0].toLowerCase()));
+       assert(h.includes("pOpen('"+form+"')\\">"+match[0]+"</button>"),d.l)
+     }
+   }
+   let last=0;
    for(const [a,b,targets,k,source] of ts){
+     assert(a>=last,d.l);last=b;
      if(targets.length){
        const counts=linkCounts[source]??={active:0,lookup:0};
        for(const j of targets)counts[d.d.includes(j)?'active':'lookup']++;

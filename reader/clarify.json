@@ -1,0 +1,644 @@
+[
+  {
+    "labels": [
+      "between_s2"
+    ],
+    "text": "in a position with one thing on each side",
+    "spans": [
+      [
+        "position",
+        "position_s1"
+      ],
+      [
+        "thing",
+        "thing_s8"
+      ],
+      [
+        "side",
+        "side_s1"
+      ]
+    ]
+  },
+  {
+    "labels": [
+      "expression_s2",
+      "manifestation_s4",
+      "reflection_s3",
+      "reflexion_s2"
+    ],
+    "text": "something that makes a feeling or state perceptible without words",
+    "spans": [
+      [
+        "makes",
+        "make_s5"
+      ],
+      [
+        "feeling",
+        "feeling_s1"
+      ],
+      [
+        "state",
+        "state_s2"
+      ],
+      [
+        "perceptible",
+        "perceptible_s1"
+      ],
+      [
+        "words",
+        "word_s1"
+      ]
+    ]
+  },
+  {
+    "labels": [
+      "parallel_s4"
+    ],
+    "text": "run in the same direction as or correspond closely to",
+    "spans": [
+      [
+        "run",
+        "run_s19"
+      ],
+      [
+        "same",
+        "same_s3"
+      ],
+      [
+        "direction",
+        "direction_s2"
+      ],
+      [
+        "correspond",
+        "correspond_s1"
+      ],
+      [
+        "closely",
+        "closely_s3"
+      ]
+    ]
+  },
+  {
+    "labels": [
+      "genus_calendula_s1"
+    ],
+    "text": "the genus of herbs that includes the pot marigold",
+    "spans": [
+      [
+        "genus",
+        "genus_s2"
+      ],
+      [
+        "herbs",
+        "herb_s1"
+      ],
+      [
+        "includes",
+        "include_s1"
+      ],
+      [
+        "pot marigold",
+        "pot_marigold_s1"
+      ]
+    ]
+  },
+  {
+    "labels": [
+      "tender_s16",
+      "untoughened_s1"
+    ],
+    "text": "(of a body part) not hardened by use",
+    "spans": [
+      [
+        "body part",
+        "body_part_s1"
+      ],
+      [
+        "not",
+        "not_s1"
+      ],
+      [
+        "hardened",
+        "harden_s2"
+      ],
+      [
+        "use",
+        "use_s1"
+      ]
+    ]
+  },
+  {
+    "labels": [
+      "clean_up_s3"
+    ],
+    "text": "settle a bill or debt",
+    "spans": [
+      [
+        "settle",
+        "settle_s15"
+      ],
+      [
+        "bill",
+        "bill_s2"
+      ],
+      [
+        "debt",
+        "debt_s2"
+      ]
+    ]
+  },
+  {
+    "labels": [
+      "sexual_s2"
+    ],
+    "text": "involving differences of sex or the fusion of reproductive cells",
+    "spans": [
+      [
+        "involving",
+        "involve_s5"
+      ],
+      [
+        "differences",
+        "difference_s1"
+      ],
+      [
+        "sex",
+        "sex_s4"
+      ],
+      [
+        "fusion",
+        "fusion_s1"
+      ],
+      [
+        "reproductive cells",
+        "reproductive_cell_s1"
+      ]
+    ]
+  },
+  {
+    "labels": [
+      "asexual_s1",
+      "nonsexual_s1"
+    ],
+    "text": "not involving differences of sex or the fusion of reproductive cells",
+    "spans": [
+      [
+        "not",
+        "not_s1"
+      ],
+      [
+        "involving",
+        "involve_s5"
+      ],
+      [
+        "differences",
+        "difference_s1"
+      ],
+      [
+        "sex",
+        "sex_s4"
+      ],
+      [
+        "fusion",
+        "fusion_s1"
+      ],
+      [
+        "reproductive cells",
+        "reproductive_cell_s1"
+      ]
+    ]
+  },
+  {
+    "labels": [
+      "also_s1"
+    ],
+    "text": "so as to add something else",
+    "spans": [
+      [
+        "add",
+        "add_s2"
+      ]
+    ]
+  },
+  {
+    "labels": [
+      "separate_s16"
+    ],
+    "text": "independent of one another and not forming one whole",
+    "spans": [
+      [
+        "independent",
+        "independent_s3"
+      ],
+      [
+        "not",
+        "not_s1"
+      ],
+      [
+        "forming",
+        "form_s18"
+      ],
+      [
+        "whole",
+        "whole_s2"
+      ]
+    ]
+  },
+  {
+    "labels": [
+      "firmly_s3"
+    ],
+    "text": "with a grip that does not slip",
+    "spans": [
+      [
+        "grip",
+        "grip_s1"
+      ],
+      [
+        "not",
+        "not_s1"
+      ],
+      [
+        "slip",
+        "slip_s26"
+      ]
+    ]
+  },
+  {
+    "labels": [
+      "sit_s1"
+    ],
+    "text": "rest on the bottom of one's torso, usually upright",
+    "spans": [
+      [
+        "rest",
+        "rest_s8"
+      ],
+      [
+        "bottom",
+        "bottom_s2"
+      ],
+      [
+        "torso",
+        "torso_s1"
+      ],
+      [
+        "usually",
+        "usually_s1"
+      ],
+      [
+        "upright",
+        "upright_s3"
+      ]
+    ]
+  },
+  {
+    "labels": [
+      "entangled_s3"
+    ],
+    "text": "in difficulties",
+    "spans": [
+      [
+        "difficulties",
+        "difficulty_s3"
+      ]
+    ]
+  },
+  {
+    "labels": [
+      "alone_s5",
+      "only_s4",
+      "exclusively_s1",
+      "entirely_s2"
+    ],
+    "text": "without including anyone or anything else",
+    "spans": [
+      [
+        "including",
+        "include_s1"
+      ]
+    ]
+  },
+  {
+    "labels": [
+      "control_s1"
+    ],
+    "text": "power to direct what happens",
+    "spans": [
+      [
+        "power",
+        "power_s1"
+      ],
+      [
+        "direct",
+        "direct_s4"
+      ],
+      [
+        "happens",
+        "happen_s1"
+      ]
+    ]
+  },
+  {
+    "labels": [
+      "portion_s1",
+      "component_s2"
+    ],
+    "text": "one of the things a whole includes",
+    "spans": [
+      [
+        "things",
+        "thing_s8"
+      ],
+      [
+        "whole",
+        "whole_s2"
+      ],
+      [
+        "includes",
+        "include_s1"
+      ]
+    ]
+  },
+  {
+    "labels": [
+      "take_part_s1"
+    ],
+    "text": "be one of those whose actions form part of an activity",
+    "spans": [
+      [
+        "be",
+        "be_s2"
+      ],
+      [
+        "actions",
+        "action_s1"
+      ],
+      [
+        "form",
+        "form_s18"
+      ],
+      [
+        "part",
+        "part_s1"
+      ],
+      [
+        "activity",
+        "activity_s1"
+      ]
+    ]
+  },
+  {
+    "labels": [
+      "order_s4"
+    ],
+    "text": "a way of arranging things that someone can understand",
+    "spans": [
+      [
+        "way",
+        "way_s1"
+      ],
+      [
+        "arranging",
+        "arrange_s1"
+      ],
+      [
+        "things",
+        "thing_s8"
+      ],
+      [
+        "someone",
+        "someone_s1"
+      ],
+      [
+        "understand",
+        "understand_s1"
+      ]
+    ]
+  },
+  {
+    "labels": [
+      "involved_s1"
+    ],
+    "text": "having a part in an activity, associated with it, or used in it",
+    "spans": [
+      [
+        "having",
+        "have_s2"
+      ],
+      [
+        "part",
+        "part_s1"
+      ],
+      [
+        "activity",
+        "activity_s1"
+      ],
+      [
+        "associated",
+        "associate_s6"
+      ],
+      [
+        "used",
+        "use_s8"
+      ]
+    ]
+  },
+  {
+    "labels": [
+      "common_s4"
+    ],
+    "text": "that one person or group has and that another has",
+    "spans": [
+      [
+        "person",
+        "person_s1"
+      ],
+      [
+        "group",
+        "group_s1"
+      ],
+      [
+        "has",
+        "have_s2"
+      ],
+      [
+        "has",
+        "have_s2"
+      ]
+    ]
+  },
+  {
+    "labels": [
+      "follow_s8"
+    ],
+    "text": "be after someone or something with no person or thing between the two",
+    "spans": [
+      [
+        "be",
+        "be_s2"
+      ],
+      [
+        "someone",
+        "someone_s1"
+      ],
+      [
+        "person",
+        "person_s1"
+      ],
+      [
+        "thing",
+        "thing_s8"
+      ]
+    ]
+  },
+  {
+    "labels": [
+      "involve_s5"
+    ],
+    "text": "have as a part",
+    "spans": [
+      [
+        "have",
+        "have_s2"
+      ],
+      [
+        "part",
+        "part_s1"
+      ]
+    ]
+  },
+  {
+    "labels": [
+      "inquire_s1"
+    ],
+    "text": "seek information by asking a question",
+    "spans": [
+      [
+        "seek",
+        "seek_s2"
+      ],
+      [
+        "information",
+        "information_s2"
+      ],
+      [
+        "asking",
+        "ask_s3"
+      ],
+      [
+        "question",
+        "question_s3"
+      ]
+    ]
+  },
+  {
+    "labels": [
+      "electric_potential_s1",
+      "potential_s2"
+    ],
+    "text": "potential energy per unit of electric charge at a point in an electric field relative to a reference point",
+    "spans": [
+      [
+        "potential energy",
+        "potential_energy_s1"
+      ],
+      [
+        "unit",
+        "unit_s1"
+      ],
+      [
+        "electric charge",
+        "electric_charge_s1"
+      ],
+      [
+        "point",
+        "point_s1"
+      ],
+      [
+        "electric field",
+        "electric_field_s1"
+      ],
+      [
+        "relative",
+        "relative_s3"
+      ],
+      [
+        "reference point",
+        "reference_point_s1"
+      ]
+    ]
+  },
+  {
+    "labels": [
+      "potential_difference_s1",
+      "voltage_s2",
+      "potential_drop_s1"
+    ],
+    "text": "the difference in potential energy per unit of electric charge between two points in an electric field, in volts",
+    "spans": [
+      [
+        "difference",
+        "difference_s5"
+      ],
+      [
+        "potential energy",
+        "potential_energy_s1"
+      ],
+      [
+        "unit",
+        "unit_s1"
+      ],
+      [
+        "electric charge",
+        "electric_charge_s1"
+      ],
+      [
+        "points",
+        "point_s1"
+      ],
+      [
+        "electric field",
+        "electric_field_s1"
+      ],
+      [
+        "volts",
+        "volt_s1"
+      ]
+    ]
+  },
+  {
+    "labels": [
+      "electromotive_force_s1",
+      "emf_s1",
+      "voltage_s1"
+    ],
+    "text": "the energy supplied to a circuit per unit of electric charge, in volts",
+    "spans": [
+      [
+        "energy",
+        "energy_s1"
+      ],
+      [
+        "supplied",
+        "supply_s6"
+      ],
+      [
+        "circuit",
+        "circuit_s1"
+      ],
+      [
+        "unit",
+        "unit_s1"
+      ],
+      [
+        "electric charge",
+        "electric_charge_s1"
+      ],
+      [
+        "volts",
+        "volt_s1"
+      ]
+    ]
+  }
+]

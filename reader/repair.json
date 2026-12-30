@@ -1,0 +1,266 @@
+[
+  {
+    "labels": [
+      "employ_s3"
+    ],
+    "text": "agree to give someone money or something else for doing work",
+    "spans": [
+      [
+        "agree",
+        "agree_s2"
+      ],
+      [
+        "give",
+        "give_s2"
+      ],
+      [
+        "someone",
+        "someone_s1"
+      ],
+      [
+        "money",
+        "money_s1"
+      ],
+      [
+        "doing",
+        "do_s4"
+      ],
+      [
+        "work",
+        "work_s1"
+      ]
+    ]
+  },
+  {
+    "labels": [
+      "close_s36"
+    ],
+    "text": "with no great distance in space, interval in time or difference in feeling",
+    "spans": [
+      [
+        "great",
+        "great_s2"
+      ],
+      [
+        "distance",
+        "distance_s1"
+      ],
+      [
+        "space",
+        "space_s1"
+      ],
+      [
+        "interval",
+        "interval_s1"
+      ],
+      [
+        "time",
+        "time_s5"
+      ],
+      [
+        "difference",
+        "difference_s1"
+      ],
+      [
+        "feeling",
+        "feeling_s1"
+      ]
+    ]
+  },
+  {
+    "labels": [
+      "big_s1"
+    ],
+    "text": "greater than usual in extent, number, quantity or magnitude",
+    "spans": [
+      [
+        "greater",
+        "great_s2"
+      ],
+      [
+        "usual",
+        "usual_s2"
+      ],
+      [
+        "extent",
+        "extent_s1"
+      ],
+      [
+        "number",
+        "number_s1"
+      ],
+      [
+        "quantity",
+        "quantity_s1"
+      ],
+      [
+        "magnitude",
+        "magnitude_s1"
+      ]
+    ]
+  },
+  {
+    "labels": [
+      "conduct_s1"
+    ],
+    "text": "the manner in which someone acts, including how they direct their own actions",
+    "spans": [
+      [
+        "manner",
+        "manner_s1"
+      ],
+      [
+        "someone",
+        "someone_s1"
+      ],
+      [
+        "acts",
+        "act_s7"
+      ],
+      [
+        "including",
+        "include_s1"
+      ],
+      [
+        "direct",
+        "direct_s4"
+      ],
+      [
+        "own",
+        "own_s2"
+      ],
+      [
+        "actions",
+        "action_s1"
+      ]
+    ]
+  },
+  {
+    "labels": [
+      "level_s1"
+    ],
+    "text": "a point on a scale of intensity, amount or quality",
+    "spans": [
+      [
+        "point",
+        "point_s5"
+      ],
+      [
+        "scale",
+        "scale_s1"
+      ],
+      [
+        "intensity",
+        "intensity_s2"
+      ],
+      [
+        "amount",
+        "amount_s3"
+      ],
+      [
+        "quality",
+        "quality_s2"
+      ]
+    ]
+  },
+  {
+    "labels": [
+      "spot_s1"
+    ],
+    "text": "a particular point on the surface of a region",
+    "spans": [
+      [
+        "particular",
+        "particular_s5"
+      ],
+      [
+        "point",
+        "point_s2"
+      ],
+      [
+        "surface",
+        "surface_s2"
+      ],
+      [
+        "region",
+        "region_s1"
+      ]
+    ]
+  },
+  {
+    "labels": [
+      "representation_s1"
+    ],
+    "text": "an idea or image in the mind",
+    "spans": [
+      [
+        "idea",
+        "idea_s1"
+      ],
+      [
+        "image",
+        "image_s1"
+      ],
+      [
+        "mind",
+        "mind_s1"
+      ]
+    ]
+  },
+  {
+    "labels": [
+      "accept_s3"
+    ],
+    "text": "respond favorably, as with an affirmative reply",
+    "spans": [
+      [
+        "respond",
+        "respond_s1"
+      ],
+      [
+        "favorably",
+        "favorably_s1"
+      ],
+      [
+        "affirmative",
+        "affirmative_s2"
+      ],
+      [
+        "reply",
+        "reply_s1"
+      ]
+    ]
+  },
+  {
+    "labels": [
+      "assume_s2"
+    ],
+    "text": "begin to have a rank, office, duty or responsibility",
+    "spans": [
+      [
+        "begin",
+        "begin_s2"
+      ],
+      [
+        "have",
+        "have_s2"
+      ],
+      [
+        "rank",
+        "rank_s2"
+      ],
+      [
+        "office",
+        "office_s7"
+      ],
+      [
+        "duty",
+        "duty_s2"
+      ],
+      [
+        "responsibility",
+        "responsibility_s1"
+      ]
+    ]
+  }
+]

@@ -1,0 +1,303 @@
+label	offset	from	to	rationale
+blowing_s1	16	involve_s1	involve_s5	The description names something included.
+hospital_attendant_s1	66	involve_s1	involve_s5	The description names something included.
+jostling_s1	4	act_s1	act_s2	An action or deed.
+mmpi_s1	36	consist_s1	consist_s4	The clause names components.
+new_look_s1	45	involve_s1	involve_s5	The description names something included.
+reclining_s1	4	act_s1	act_s2	An action or deed.
+sexual_relationship_s1	15	involve_s1	involve_s5	The description names something included.
+shampoo_s2	4	act_s1	act_s2	An action or deed.
+sphalerite_s1	41	consist_s1	consist_s4	The clause names components.
+substance_s1	52	consist_s1	consist_s4	The clause names components.
+tile_s3	15	consist_s1	consist_s4	The clause names components.
+xylem_s1	70	consist_s1	consist_s4	The clause names components.
+actual_s4	12	act_s1	act_s2	An action or deed.
+factual_s1	12	act_s1	act_s2	An action or deed.
+human_process_s1	36	involve_s1	involved_s1	Participation, association or use.
+interposition_s2	4	act_s1	act_s2	An action or deed.
+intervention_s3	4	act_s1	act_s2	An action or deed.
+criminal_s4	0	involve_s1	involve_s5	The description names something included.
+felonious_s1	0	involve_s1	involve_s5	The description names something included.
+hands-on_s1	0	involve_s1	involve_s5	The description names something included.
+parrot_s2	47	act_s1	act_s2	An action or deed.
+carte_blanche_s1	33	act_s1	act_s6	Perform an action.
+ill_fame_s1	46	act_s1	act_s2	An action or deed.
+notoriety_s1	46	act_s1	act_s2	An action or deed.
+reluctant_s2	22	involve_s1	involved_s1	Participation, association or use.
+festival_s2	23	act_s1	act_s4	A performance within a program.
+fete_s2	23	act_s1	act_s4	A performance within a program.
+transeunt_s1	12	act_s1	act_s2	An action or deed.
+transient_s3	12	act_s1	act_s2	An action or deed.
+physical_ability_s1	37	act_s1	act_s2	An action or deed.
+immanent_s1	12	act_s1	act_s2	An action or deed.
+legal_duty_s1	0	act_s1	act_s2	An action or deed.
+subjective_s2	12	act_s1	act_s2	An action or deed.
+caught_up_s1	14	involve_s1	involved_s1	Participation, association or use.
+compliment_s1	13	act_s1	act_s2	An action or deed.
+obscenity_s3	11	act_s1	act_s2	An action or deed.
+neck-deep_s1	7	involve_s1	involved_s2	Entanglement.
+up_to_her_neck_s1	7	involve_s1	involved_s2	Entanglement.
+up_to_his_neck_s1	7	involve_s1	involved_s2	Entanglement.
+up_to_my_neck_s1	7	involve_s1	involved_s2	Entanglement.
+up_to_our_necks_s1	7	involve_s1	involved_s2	Entanglement.
+up_to_their_necks_s1	7	involve_s1	involved_s2	Entanglement.
+up_to_your_neck_s1	7	involve_s1	involved_s2	Entanglement.
+attitude_s1	85	act_s1	act_s7	Behave in a specified way.
+mental_attitude_s1	85	act_s1	act_s7	Behave in a specified way.
+collective_s4	83	involve_s1	involved_s1	Participation, association or use.
+all-metal_s1	0	consist_s1	consist_s4	The clause names components.
+placeholder_s1	23	act_s1	act_s9	Perform duties on behalf of someone.
+procurator_s1	23	act_s1	act_s9	Perform duties on behalf of someone.
+proxy_s1	23	act_s1	act_s9	Perform duties on behalf of someone.
+stratification_s1	4	act_s1	act_s2	An action or deed.
+music_hall_s2	36	act_s1	act_s4	A performance within a program.
+vaudeville_s1	36	act_s1	act_s4	A performance within a program.
+stenography_s2	4	act_s1	act_s2	An action or deed.
+abstinence_s2	0	act_s1	act_s2	An action or deed.
+revocation_s2	4	act_s1	act_s2	An action or deed.
+educated_s2	51	involve_s1	involved_s1	Participation, association or use.
+enlightened_s3	51	involve_s1	involved_s1	Participation, association or use.
+racketeer_s2	37	involve_s1	involve_s5	The description names something included.
+indelicacy_s2	12	act_s1	act_s2	An action or deed.
+elementary_s1	13	involve_s1	involved_s4	Complex or intricate.
+embroiled_s1	7	involve_s1	involved_s2	Entanglement.
+entangled_s1	7	involve_s1	involved_s2	Entanglement.
+simple_s3	48	involve_s1	involved_s4	Complex or intricate.
+simple_s4	13	involve_s1	involved_s4	Complex or intricate.
+gamble_s2	8	act_s1	act_s2	An action or deed.
+uncomplicated_s2	13	involve_s1	involved_s4	Complex or intricate.
+unproblematic_s1	13	involve_s1	involved_s4	Complex or intricate.
+operation_s7	23	act_s1	act_s2	An action or deed.
+mnemonic_s2	21	involve_s1	involved_s1	Participation, association or use.
+mnemotechnic_s1	21	involve_s1	involved_s1	Participation, association or use.
+mnemotechnical_s1	21	involve_s1	involved_s1	Participation, association or use.
+procedure_s2	23	act_s1	act_s2	An action or deed.
+chemical_action_s1	107	involve_s1	involved_s1	Participation, association or use.
+chemical_change_s1	107	involve_s1	involved_s1	Participation, association or use.
+chemical_process_s1	107	involve_s1	involved_s1	Participation, association or use.
+muscle_s2	14	consist_s1	consist_s4	The clause names components.
+muscular_tissue_s1	14	consist_s1	consist_s4	The clause names components.
+confused_s5	51	act_s1	act_s7	Behave in a specified way.
+isolation_s4	68	act_s1	act_s2	An action or deed.
+caution_s2	26	act_s1	act_s2	An action or deed.
+caveat_s1	26	act_s1	act_s2	An action or deed.
+interfere_s2	4	involve_s1	involved_s1	Participation, association or use.
+interpose_s4	4	involve_s1	involved_s1	Participation, association or use.
+intervene_s1	4	involve_s1	involved_s1	Participation, association or use.
+step_in_s1	4	involve_s1	involved_s1	Participation, association or use.
+irreverence_s2	16	act_s1	act_s2	An action or deed.
+rebuff_s1	26	act_s1	act_s2	An action or deed.
+slight_s1	26	act_s1	act_s2	An action or deed.
+violation_s4	16	act_s1	act_s2	An action or deed.
+at_all_costs_s1	23	involve_s1	involved_s1	Participation, association or use.
+at_any_cost_s1	23	involve_s1	involved_s1	Participation, association or use.
+at_any_expense_s1	23	involve_s1	involved_s1	Participation, association or use.
+center_of_gravity_s1	65	act_s1	act_s12	Exert an effect.
+centre_of_gravity_s1	65	act_s1	act_s12	Exert an effect.
+sexual_immorality_s1	28	act_s1	act_s2	An action or deed.
+disinheritance_s1	4	act_s1	act_s2	An action or deed.
+courtesy_s1	41	act_s1	act_s2	An action or deed.
+consideration_s6	29	act_s1	act_s2	An action or deed.
+thoughtfulness_s4	29	act_s1	act_s2	An action or deed.
+sinful_s2	29	act_s1	act_s2	An action or deed.
+unholy_s3	29	act_s1	act_s2	An action or deed.
+wicked_s2	29	act_s1	act_s2	An action or deed.
+impropriety_s3	24	act_s1	act_s2	An action or deed.
+indecency_s2	24	act_s1	act_s2	An action or deed.
+payoff_s4	24	act_s1	act_s2	An action or deed.
+reward_s1	24	act_s1	act_s2	An action or deed.
+wages_s1	24	act_s1	act_s2	An action or deed.
+world_war_s1	50	involve_s1	involved_s1	Participation, association or use.
+malice_aforethought_s1	103	act_s1	act_s2	An action or deed.
+mens_rea_s1	103	act_s1	act_s2	An action or deed.
+misfeasance_s1	15	act_s1	act_s2	An action or deed.
+attention_s4	12	act_s1	act_s2	An action or deed.
+cruelty_s1	8	act_s1	act_s2	An action or deed.
+inhuman_treatment_s1	8	act_s1	act_s2	An action or deed.
+outrage_s2	17	act_s1	act_s2	An action or deed.
+barbarism_s1	26	act_s1	act_s2	An action or deed.
+barbarity_s2	26	act_s1	act_s2	An action or deed.
+brutality_s2	26	act_s1	act_s2	An action or deed.
+savagery_s3	26	act_s1	act_s2	An action or deed.
+bell_the_cat_s1	30	act_s1	act_s2	An action or deed.
+affront_s1	25	act_s1	act_s2	An action or deed.
+insult_s2	25	act_s1	act_s2	An action or deed.
+iniquity_s3	10	act_s1	act_s2	An action or deed.
+shabbiness_s2	10	act_s1	act_s2	An action or deed.
+unfairness_s3	10	act_s1	act_s2	An action or deed.
+makeover_s1	29	involve_s1	involve_s5	The description names something included.
+helplessness_s1	42	act_s1	act_s6	Perform an action.
+impuissance_s1	42	act_s1	act_s6	Perform an action.
+weakness_s2	42	act_s1	act_s6	Perform an action.
+lace_making_s1	4	act_s1	act_s2	An action or deed.
+tatting_s2	4	act_s1	act_s2	An action or deed.
+depravity_s2	36	act_s1	act_s2	An action or deed.
+turpitude_s1	36	act_s1	act_s2	An action or deed.
+breach_s1	35	act_s1	act_s2	An action or deed.
+dashing_hopes_s1	22	act_s1	act_s6	Perform an action.
+disappointment_s2	22	act_s1	act_s6	Perform an action.
+constructive_eviction_s1	159	involve_s1	involved_s1	Participation, association or use.
+eviction_s1	159	involve_s1	involved_s1	Participation, association or use.
+warrant_s1	59	act_s1	act_s2	An action or deed.
+cabal_s2	44	act_s1	act_s2	An action or deed.
+conspiracy_s2	44	act_s1	act_s2	An action or deed.
+automatic_pilot_s1	31	act_s1	act_s7	Behave in a specified way.
+autopilot_s1	31	act_s1	act_s7	Behave in a specified way.
+obsessive-compulsive_personality_s1	61	act_s1	act_s2	An action or deed.
+girl_s4	54	involve_s1	involved_s3	Emotional attachment.
+girlfriend_s2	54	involve_s1	involved_s3	Emotional attachment.
+lady_friend_s1	54	involve_s1	involved_s3	Emotional attachment.
+informed_consent_s1	139	involve_s1	involved_s1	Participation, association or use.
+strategic_warning_s1	57	act_s1	act_s2	An action or deed.
+constructive_fraud_s1	14	act_s1	act_s2	An action or deed.
+legal_fraud_s1	14	act_s1	act_s2	An action or deed.
+scientific_method_s1	26	involve_s1	involve_s5	The description names something included.
+fair_trade_s1	71	involve_s1	involved_s1	Participation, association or use.
+hands-off_s1	4	involve_s1	involve_s5	The description names something included.
+picture_book_s1	7	consist_s1	consist_s4	The clause names components.
+gemara_s1	30	consist_s1	consist_s4	The clause names components.
+interpellation_s1	92	act_s1	act_s2	An action or deed.
+crude_s1	11	consist_s1	consist_s4	The clause names components.
+crude_oil_s1	11	consist_s1	consist_s4	The clause names components.
+fossil_oil_s1	11	consist_s1	consist_s4	The clause names components.
+oil_s3	11	consist_s1	consist_s4	The clause names components.
+petroleum_s1	11	consist_s1	consist_s4	The clause names components.
+rock_oil_s1	11	consist_s1	consist_s4	The clause names components.
+mandamus_s1	70	act_s1	act_s2	An action or deed.
+siderite_s2	12	consist_s1	consist_s4	The clause names components.
+comedian_s1	62	act_s1	act_s4	A performance within a program.
+comic_s1	62	act_s1	act_s4	A performance within a program.
+number_s10	121	involve_s1	involved_s1	Participation, association or use.
+hemodynamics_s1	82	involve_s1	involved_s1	Participation, association or use.
+photographic_film_s1	22	consist_s1	consist_s4	The clause names components.
+acrobat_s1	24	act_s1	act_s4	A performance within a program.
+surveyor's_level_s1	21	consist_s1	consist_s4	The clause names components.
+carbon_black_s1	28	consist_s1	consist_s4	The clause names components.
+crock_s1	28	consist_s1	consist_s4	The clause names components.
+lampblack_s1	28	consist_s1	consist_s4	The clause names components.
+prickleback_s1	66	consist_s1	consist_s4	The clause names components.
+quartzite_s1	22	consist_s1	consist_s4	The clause names components.
+smut_s1	28	consist_s1	consist_s4	The clause names components.
+soot_s1	28	consist_s1	consist_s4	The clause names components.
+mandatory_injunction_s1	54	act_s1	act_s2	An action or deed.
+agent_provocateur_s1	63	act_s1	act_s2	An action or deed.
+provocateur_s1	63	act_s1	act_s2	An action or deed.
+direct_trust_s1	62	involve_s1	involved_s1	Participation, association or use.
+express_trust_s1	62	involve_s1	involved_s1	Participation, association or use.
+fiduciary_duty_s1	33	act_s1	act_s9	Perform duties on behalf of someone.
+elastic_tissue_s1	18	consist_s1	consist_s4	The clause names components.
+veto_s2	64	act_s1	act_s2	An action or deed.
+theater_curtain_s1	134	act_s1	act_s3	A division of a play.
+theatre_curtain_s1	134	act_s1	act_s3	A division of a play.
+casimir_funk_s1	163	involve_s1	involved_s1	Participation, association or use.
+funk_s2	163	involve_s1	involved_s1	Participation, association or use.
+attorney-client_relation_s1	34	act_s1	act_s9	Perform duties on behalf of someone.
+confidential_adviser-advisee_relation_s1	48	act_s1	act_s9	Perform duties on behalf of someone.
+director-stockholder_relation_s1	45	act_s1	act_s9	Perform duties on behalf of someone.
+doctor-patient_relation_s1	37	act_s1	act_s9	Perform duties on behalf of someone.
+lawyer-client_relation_s1	34	act_s1	act_s9	Perform duties on behalf of someone.
+partner_relation_s1	34	act_s1	act_s9	Perform duties on behalf of someone.
+trustee-beneficiary_relation_s1	35	act_s1	act_s9	Perform duties on behalf of someone.
+release_s12	12	act_s1	act_s2	An action or deed.
+tone_ending_s1	12	act_s1	act_s2	An action or deed.
+elizabethan_sonnet_s1	9	consist_s1	consist_s4	The clause names components.
+english_sonnet_s1	9	consist_s1	consist_s4	The clause names components.
+shakespearean_sonnet_s1	9	consist_s1	consist_s4	The clause names components.
+oath_s3	75	act_s1	act_s2	An action or deed.
+faux_pas_s1	31	act_s1	act_s2	An action or deed.
+gaffe_s1	31	act_s1	act_s2	An action or deed.
+gaucherie_s2	31	act_s1	act_s2	An action or deed.
+slip_s1	31	act_s1	act_s2	An action or deed.
+solecism_s1	31	act_s1	act_s2	An action or deed.
+benevolence_s2	40	act_s1	act_s2	An action or deed.
+recognisance_s1	126	act_s1	act_s2	An action or deed.
+recognizance_s1	126	act_s1	act_s2	An action or deed.
+principal_s5	26	involve_s1	involved_s1	Participation, association or use.
+red-handed_s1	56	act_s1	act_s2	An action or deed.
+villainy_s2	22	act_s1	act_s2	An action or deed.
+conservator-ward_relation_s1	39	act_s1	act_s9	Perform duties on behalf of someone.
+common_salt_s1	26	consist_s1	consist_s4	The clause names components.
+sodium_chloride_s1	26	consist_s1	consist_s4	The clause names components.
+receiver-creditor_relation_s1	59	act_s1	act_s9	Perform duties on behalf of someone.
+antic_s1	25	act_s1	act_s2	An action or deed.
+caper_s6	25	act_s1	act_s2	An action or deed.
+joke_s3	25	act_s1	act_s2	An action or deed.
+prank_s2	25	act_s1	act_s2	An action or deed.
+put-on_s3	25	act_s1	act_s2	An action or deed.
+defiance_s3	10	act_s1	act_s2	An action or deed.
+insolence_s2	36	act_s1	act_s2	An action or deed.
+insubordination_s2	17	act_s1	act_s2	An action or deed.
+rebelliousness_s2	17	act_s1	act_s2	An action or deed.
+geek_s1	41	act_s1	act_s2	An action or deed.
+trick_s4	25	act_s1	act_s2	An action or deed.
+lawlessness_s2	40	act_s1	act_s2	An action or deed.
+outlawry_s1	40	act_s1	act_s2	An action or deed.
+macrobiotic_diet_s1	7	consist_s1	consist_s4	The clause names components.
+terminal_emulation_s1	37	act_s1	act_s7	Behave in a specified way.
+compere_s1	51	act_s1	act_s4	A performance within a program.
+watergate_s1	20	involve_s1	involve_s5	The description names something included.
+watergate_scandal_s1	20	involve_s1	involve_s5	The description names something included.
+antisocial_personality_disorder_s1	89	act_s1	act_s2	An action or deed.
+psychopathic_personality_s1	89	act_s1	act_s2	An action or deed.
+writ_of_mandamus_s1	70	act_s1	act_s2	An action or deed.
+relativism_s1	117	involve_s1	involved_s1	Participation, association or use.
+stick_horse_s1	20	consist_s1	consist_s4	The clause names components.
+anne_robert_jacques_turgot_s1	105	involve_s1	involve_s5	The description names something included.
+turgot_s1	105	involve_s1	involve_s5	The description names something included.
+cerulean_blue_s1	28	consist_s1	consist_s4	The clause names components.
+cobalt_blue_s2	22	consist_s1	consist_s4	The clause names components.
+cobalt_ultramarine_s1	22	consist_s1	consist_s4	The clause names components.
+thallophyte_s1	40	consist_s1	consist_s4	The clause names components.
+youth_crusade_s1	62	consist_s1	consist_s4	The clause names components.
+youth_movement_s1	62	consist_s1	consist_s4	The clause names components.
+executor-heir_relation_s1	69	act_s1	act_s9	Perform duties on behalf of someone.
+gospel_s3	11	consist_s1	consist_s4	The clause names components.
+limestone_s1	19	consist_s1	consist_s4	The clause names components.
+marl_s1	37	consist_s1	consist_s4	The clause names components.
+reasoning_backward_s1	14	involve_s1	involved_s1	Participation, association or use.
+regress_s1	14	involve_s1	involved_s1	Participation, association or use.
+demonolatry_s1	4	act_s1	act_s2	An action or deed.
+devil-worship_s1	4	act_s1	act_s2	An action or deed.
+diabolatry_s1	4	act_s1	act_s2	An action or deed.
+innocency_s1	32	act_s1	act_s2	An action or deed.
+asphalt_s2	94	consist_s1	consist_s4	The clause names components.
+mineral_pitch_s1	94	consist_s1	consist_s4	The clause names components.
+polyester_fiber_s1	41	consist_s1	consist_s4	The clause names components.
+libya_s1	65	consist_s1	consist_s4	The clause names components.
+bast_s2	101	consist_s1	consist_s4	The clause names components.
+phloem_s1	101	consist_s1	consist_s4	The clause names components.
+fibrovascular_bundle_s1	74	consist_s1	consist_s4	The clause names components.
+canape_s1	13	consist_s1	consist_s4	The clause names components.
+socialist_people's_libyan_arab_jamahiriya_s1	65	consist_s1	consist_s4	The clause names components.
+vascular_bundle_s1	74	consist_s1	consist_s4	The clause names components.
+vascular_strand_s1	74	consist_s1	consist_s4	The clause names components.
+overlay_s1	20	consist_s1	consist_s4	The clause names components.
+overlayer_s1	20	consist_s1	consist_s4	The clause names components.
+sheathing_s1	20	consist_s1	consist_s4	The clause names components.
+blende_s1	41	consist_s1	consist_s4	The clause names components.
+zinc_blende_s1	41	consist_s1	consist_s4	The clause names components.
+egg_white_s1	97	consist_s1	consist_s4	The clause names components.
+nontricyclic_s1	72	act_s1	act_s12	Exert an effect.
+nontricyclic_antidepressant_s1	72	act_s1	act_s12	Exert an effect.
+nontricyclic_antidepressant_drug_s1	72	act_s1	act_s12	Exert an effect.
+nontricyclic_drug_s1	72	act_s1	act_s12	Exert an effect.
+ovalbumin_s1	97	consist_s1	consist_s4	The clause names components.
+chymosin_s1	83	consist_s1	consist_s4	The clause names components.
+rennin_s1	83	consist_s1	consist_s4	The clause names components.
+gastric_acid_s1	43	consist_s1	consist_s4	The clause names components.
+gastric_juice_s1	43	consist_s1	consist_s4	The clause names components.
+aplite_s1	45	consist_s1	consist_s4	The clause names components.
+peridotite_s1	35	consist_s1	consist_s4	The clause names components.
+amyloid_s1	33	consist_s1	consist_s4	The clause names components.
+corn_gluten_feed_s1	7	consist_s1	consist_s4	The clause names components.
+industrial_disease_s1	154	act_s1	act_s2	An action or deed.
+occupational_disease_s1	154	act_s1	act_s2	An action or deed.
+nurse-patient_relation_s1	33	act_s1	act_s9	Perform duties on behalf of someone.
+penetration_s6	4	act_s1	act_s2	An action or deed.
+lard_oil_s1	4	consist_s1	consist_s4	The clause names components.
+white_s10	97	consist_s1	consist_s4	The clause names components.
+bank-depositor_relation_s1	32	act_s1	act_s9	Perform duties on behalf of someone.
+bombardment_s3	4	act_s1	act_s2	An action or deed.
+cosmic_ray_s1	66	consist_s1	consist_s4	The clause names components.
+wisdom_s5	19	consist_s1	consist_s4	The clause names components.
+wisdom_of_solomon_s1	19	consist_s1	consist_s4	The clause names components.

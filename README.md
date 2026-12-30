@@ -8,9 +8,11 @@ A research project proposed by Jason K. Resch. The initial aim is an ordered dic
 
 ## Read the dictionary
 
-**[Download the offline dictionary](https://github.com/jasonkresch/acyclic-dictionary/raw/refs/heads/mathematical-kernel/dictionary/Acyclic-Dictionary-Shared.html)** · [How the reader works](reader/) · [Ranked starting senses](results/reader/coverage.tsv)
+**[Download the offline dictionary](https://github.com/jasonkresch/acyclic-dictionary/raw/refs/heads/mathematical-kernel/dictionary/Acyclic-Dictionary-Shared.html)** · [How the reader works](reader/) · [Ranked starting senses](results/reader/coverage.tsv) · [Sense-link audit](results/links/)
 
 Open the downloaded HTML file in a recent browser. Choose a meaning from the menu beside the headword. Select an underlined word to follow its sense, or use **+** to expand a branch in place. The tree shows prerequisites on the left and words using the selected meaning on the right.
+
+In `addition_s2`, *act* opens the sense for an action. The brown dotted words *of* and *to* open grammar guides and examples. [See which links changed](results/links/changes.tsv) and [how the rankings shifted](results/links/reach.tsv).
 
 Try *have_s2* and click *sense* to open the meaning of a word or expression. **Inspect sense links** distinguishes project inferences from Princeton tags and reviewed choices. Use the **Dependents** menu for representative examples, direct reuse, downstream reach, example frequency or alphabetical order.
 

@@ -1,0 +1,43 @@
+depth	label	offset	current	proposed	reason	status
+0	capability_s1	32	physically_s1	?	The intended meaning concerns bodily capacity. The sole adverb sense specifies conformity with physical laws.	withheld lookup
+0	physically_s1	3	accord_s1	?	Conformity to physical laws lacks a clear nominal match.	withheld lookup
+0	quantifier_s1	54	bind_s6	?	Logical variable binding has no precise listed bind sense.	withheld lookup
+0	take_s6	27	physically_s1	?	The intended meaning concerns bodily action. The sole adverb sense specifies conformity with physical laws.	withheld lookup
+0	fungus_s1	57	feed_s2	?	Feeding on matter means taking in nutrients. feed_s7 restricts this to animals.	withheld lookup
+0	arm_s1	42	superior_s7	?	Superior means anatomically upper. No listed adjective expresses that.	withheld lookup
+0	arm_s1	131	superior_s7	?	Superior means anatomically upper. No listed adjective expresses that.	withheld lookup
+0	ovary_s1	4	organ_s1	?	No listed organ sense covers plants. The current target specifies animals.	withheld lookup
+0	jacob_s2	177	israel_s1	?	Personal name of Jacob absent from the two geographic senses.	withheld lookup
+0	united_kingdom_s1	191	united_s1	?	The full country name would be a self-link. The components miss the proper-name role.	withheld lookup
+0	united_kingdom_s1	198	kingdom_s2	?	The full country name would be a self-link. The components miss the proper-name role.	withheld lookup
+0	united_kingdom_of_great_britain_and_northern_ireland_s1	191	united_s1	?	The full country name is a single proper noun, requiring a span decision.	withheld lookup
+0	united_kingdom_of_great_britain_and_northern_ireland_s1	198	kingdom_s2	?	The full country name is a single proper noun, requiring a span decision.	withheld lookup
+0	gregorian_calendar_s1	120	suppress_s2	?	Suppress means omit days. No clear omission sense.	withheld lookup
+0	ukraine_s1	55	soviet_s1	?	The context requires a Soviet republic. Neither a council nor an adjective fits.	withheld lookup
+0	iran_s1	115	know_s2	?	Known as indicates a historical name. No exact naming sense.	withheld lookup
+0	sunflower_s1	100	ray_s1	?	Rays here are ray florets. The botanical ray sense specifies umbels.	withheld lookup
+0	spider_s1	47	fang_s2	?	Insect appendage and snake tooth senses both exclude spiders.	withheld lookup
+0	division_bryophyta_s1	14	nonflowering_plant_s1	?	The only compound sense requires vascular tissue, contrary to the surrounding gloss.	withheld lookup
+0	enlightenment_s2	43	transcend_s1	?	Going beyond a cycle is neither size comparison nor evaluation against a standard.	withheld lookup
+0	cucumber_s1	2	melon_vine_s1	?	Only melon_vine sense denotes fruit while the gloss describes a plant.	withheld lookup
+0	family_ulmaceae_s1	71	planera_s1	?	List calls for a genus. Planera only denotes a tree.	withheld lookup
+0	family_ulmaceae_s1	80	trema_s1	?	List calls for a genus. Trema only denotes a tree.	withheld lookup
+0	genus_chrysanthemum_s1	66	chrysanthemum_s2	?	Only flower and herb senses exist for this genus name.	withheld lookup
+0	ixodes_scapularis_s1	170	know_s5	?	Former species name lacks an exact naming sense.	withheld lookup
+0	manglietia_s1	64	malay_s3	?	Geographic place absent from Malay senses.	withheld lookup
+0	form_genus_rhizoctinia_s1	118	perfect_s3	?	No listed adjective has the mycological sense of perfect.	withheld lookup
+0	allspice_tree_s2	9	west_indian_s1	?	Geographic adjective required. Only West Indian noun denotes a person.	withheld lookup
+0	unification_church_s1	87	known_s1	?	Known for means noted for. Only adjective concerns certainty.	withheld lookup
+0	ruth_s2	4	great_s2	?	Kinship prefix lacks a matching sense of great.	withheld lookup
+0	actomyosin_s1	10	complex_s2	?	The atom-centered chemical sense is too narrow for an assembly of proteins.	withheld lookup
+0	ishtar_s1	15	assyrian_s1	?	The inventory lacks the adjective indicating Assyrian cultural origin.	withheld lookup
+0	genus_haemanthus_s1	40	bulbous_s1	?	The plant grows from bulbs. Neither adjective expresses that botanical meaning.	withheld lookup
+0	lady_godiva_s1	186	tom_s1	?	Personal name absent. Current target is an unrelated ethnic slur.	withheld lookup
+0	samuel_butler_s1	59	erewhon_s1	?	Fictional country, while only available sense is the novel.	withheld lookup
+0	statutory_rape_s1	100	party_s3	?	Each party is an individual participant. The legal sense assumes proceedings.	withheld lookup
+0	taj_mahal_s1	89	memory_s2	?	In memory of means in commemoration. No exact nominal sense.	withheld lookup
+0	urobilinogen_s1	45	breakdown_s1	?	The noun inventory lacks the biochemical decomposition sense.	withheld lookup
+0	moment_s6	4	nth_s1	?	Mathematical index n has no exact sense under nth.	withheld lookup
+0	moment_s6	63	nth_s1	?	Mathematical index n has no exact sense under nth.	withheld lookup
+1	curved_s1	31	smoothly_s1	?	The bend is continuous in shape. Neither trouble-free action nor tact describes its geometry.	withheld lookup
+3	turbine_s1	0	rotary_engine_s1	?	The engine senses both require internal combustion, which is not required for a turbine.	withheld lookup
