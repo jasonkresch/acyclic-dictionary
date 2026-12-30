@@ -1,0 +1,88 @@
+{
+  "english_starts": 598,
+  "immediate_pairs": 603,
+  "starts_with_immediate_return": 415,
+  "starts_with_any_return": 545,
+  "starts_without_return": 53,
+  "starts_without_links": 0,
+  "beer": {
+    "lookup_targets": [
+      "general_s5",
+      "name_s1",
+      "alcoholic_beverage_s1",
+      "make_s17",
+      "ferment_s6",
+      "cereal_s2",
+      "mixture_s2",
+      "flavor_s4",
+      "hops_s1"
+    ],
+    "blocked_if_all_promoted": 142,
+    "sole_returning_target": "hops_s1",
+    "trial_without_beer_in_hops": {
+      "ordered": 206941,
+      "remaining_english_starts": 597,
+      "beer_depth": 434,
+      "hops_depth": 433
+    }
+  },
+  "joint_trial_including_beer": {
+    "proposed": 54,
+    "ordered": 16013,
+    "unordered_starts": [
+      "act_s1",
+      "applecart_s1",
+      "armagnac_s1",
+      "attentive_s1",
+      "beer_s1",
+      "carpobrotus_s1",
+      "cast_away_s1",
+      "centrolobium_s1",
+      "cephalotaxaceae_s1",
+      "chamaecyparis_s1",
+      "chianti_s1",
+      "cognac_s1",
+      "corozo_s1",
+      "difficulty_s1",
+      "dorotheanthus_s1",
+      "eskimo_s1",
+      "firmness_s1",
+      "fukien_s1",
+      "involve_s1",
+      "kongo_s1",
+      "lauraceae_s1",
+      "leyte_s1",
+      "make_a_point_s1",
+      "malayo-polynesian_s2",
+      "moselle_s1",
+      "ordered_s1",
+      "pamlico_s1",
+      "pepsi_s1",
+      "pinwheel_s1",
+      "predicate_s2",
+      "psilotatae_s1",
+      "ragwort_s2",
+      "rioja_s1",
+      "rub_s5",
+      "samuel_butler_s1",
+      "seat_s10",
+      "sellotape_s2",
+      "semitic_s2",
+      "sevens_s1",
+      "slashing_s1",
+      "sotho_s3",
+      "take_on_s2",
+      "tatahumara_s1",
+      "throw_away_s1",
+      "veracruz_s1",
+      "vx_gas_s1"
+    ]
+  },
+  "subset_trial": {
+    "kept_as_starts": [
+      "cast_away_s1"
+    ],
+    "remaining_english_starts": 545,
+    "ordered": 206941
+  }
+}
