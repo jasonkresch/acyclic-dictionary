@@ -1,0 +1,65 @@
+{
+  "systems/air_s1": {
+    "level": "hold",
+    "reason": "Alternate model of the same mixture. Use the entry that explicitly supplies the solution model."
+  },
+  "systems/resonance_s2": {
+    "level": "hold",
+    "reason": "Parallel oscillator model. Use the alternative that exposes the physical dependencies on mass and force."
+  },
+  "kinematics/go_s5": {
+    "level": "model",
+    "assumptions": "region context",
+    "reason": "This model describes only literal movement. The source also includes metaphorical uses. Count it only with contextual selection."
+  },
+  "matter/electric_potential_s1": {
+    "level": "model",
+    "reason": "The displayed correction is a valid electrostatic reading. The English gloss incorrectly describes a charge difference.",
+    "correction": true
+  },
+  "matter/negative_charge_s1": {
+    "level": "model",
+    "reason": "The sign is specified. A lower potential relative to another object does not follow without more conditions.",
+    "correction": true
+  },
+  "systems/arctic_circle_s1": {
+    "level": "hold",
+    "reason": "Alternative reading. The selected expression exposes latitude as a prerequisite."
+  },
+  "systems/sea_level_s1": {
+    "level": "hold",
+    "reason": "Alternative reading. The selected expression exposes the distinction between mean tide level and mean sea level."
+  },
+  "systems/vibrate_s1": {
+    "level": "hold",
+    "reason": "Alternative reading. The selected expression exposes the period of an oscillation."
+  },
+  "systems/zenith_s1": {
+    "level": "hold",
+    "reason": "Alternative reading. The selected expression exposes the geometry of the reference sphere."
+  },
+  "kinematics/move_s6": {
+    "level": "model",
+    "assumptions": "region context",
+    "reason": "This model describes only literal movement. The source also includes metaphorical uses. Count it only with contextual selection."
+  },
+  "kinematics/travel_s4": {
+    "level": "model",
+    "assumptions": "region context",
+    "reason": "This model describes only literal movement. The source also includes metaphorical uses. Count it only with contextual selection."
+  },
+  "matter/phot_s1": {
+    "reason": "Retain the scientific definition with the discrepancy in the English wording explicitly marked.",
+    "level": "model",
+    "correction": true
+  },
+  "matter/simple_sugar_s1": {
+    "reason": "Retain the scientific definition with the discrepancy in the English wording explicitly marked.",
+    "level": "model",
+    "correction": true
+  },
+  "systems/planet_s1": {
+    "level": "partial",
+    "reason": "A list of names assumes the identities to be recovered. Keep this historical catalogue outside the modeled readings."
+  }
+}

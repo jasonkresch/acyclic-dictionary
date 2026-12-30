@@ -1,0 +1,606 @@
+rank	label	reading	old_label_supplied	new_terminal	inputs
+482	antiparticle_s1	formula	1	0	
+483	area_s6	formula	1	0	
+484	artifact_s1	formula	1	0	
+485	atomic_number_s1	formula	0	0	proton_s1 nucleus_s2
+486	cell_s2	formula	1	0	
+487	circle_s1	formula	0	0	point_s1
+488	crosswise_s1	formula	1	0	right_angle_s1
+489	curved_s1	formula	1	0	angle_s1
+490	electric_charge_s1	formula	0	0	proton_s1 electron_s1
+491	entropy_s2	formula	0	1	
+492	horizontal_s2	formula	0	0	right_angle_s1
+493	ionization_s2	formula	0	0	atom_s1 electron_s1
+494	latitude_s1	formula	0	0	angle_s1
+495	mole_s1	formula	0	1	
+496	morse_code_s1	formula	1	0	
+497	orbit_s1	formula	0	1	
+498	organism_s1	formula	1	0	
+499	point_in_time_s1	formula	1	0	
+500	quantum_theory_s1	formula	1	0	
+501	second_s1	formula	1	0	
+502	signal_s3	formula	0	1	
+503	slanted_s1	formula	1	0	angle_s1
+504	space_s1	formula	1	0	
+505	sphere_s6	formula	0	0	point_s1
+506	star_s1	formula	0	0	hydrogen_s1 helium_s1
+507	stimulus_s1	formula	1	0	
+508	straight_line_s1	formula	1	0	point_s1
+509	thread_s4	formula	0	1	
+510	toroidal_s1	formula	1	0	
+511	unit_s1	formula	1	0	
+512	unsymmetrical_s2	formula	1	0	
+513	wave_s7	formula	1	0	
+514	action_potential_s1	formula	0	0	cell_s2
+515	ampere_s2	formula	0	0	electron_s1 second_s1
+516	animal_s1	formula	0	0	organism_s1
+517	arctic_circle_s1	formula	1	0	latitude_s1
+518	body_s1	formula	1	0	organism_s1
+519	boson_s1	formula	1	0	quantum_theory_s1
+520	cable_s2	formula	0	0	signal_s3
+521	chemical_element_s1	formula	0	0	atomic_number_s1 atom_s1
+522	circular_s2	formula	1	0	circle_s1
+523	cone_s2	formula	0	0	circle_s1
+524	cylinder_s1	formula	0	0	circle_s1
+525	device_s1	formula	0	0	artifact_s1
+526	distance_s5	formula	0	0	point_in_time_s1
+527	echo_s4	formula	0	0	signal_s3
+528	electric_current_s1	formula	0	0	electric_charge_s1
+529	fermion_s1	formula	0	0	quantum_theory_s1
+530	heredity_s1	formula	1	0	organism_s1
+531	hertz_s1	formula	1	0	second_s1
+532	implement_s1	formula	1	0	artifact_s1
+533	interval_s1	formula	1	0	point_in_time_s1
+534	ion_s1	formula	0	0	electric_charge_s1 atom_s1
+535	lie_s5	formula	1	0	horizontal_s2
+536	location_s1	formula	1	0	space_s1 point_s1
+537	meter_s1	formula	0	0	second_s1
+538	minute_s1	formula	0	0	second_s1
+539	muscle_cell_s1	formula	0	0	cell_s2
+540	negative_charge_s1	formula	1	0	electric_charge_s1
+541	now_s2	formula	1	0	point_in_time_s1
+542	oxidation_number_s1	formula	0	0	atomic_number_s1 electron_s1
+543	parasite_s1	formula	1	0	organism_s1
+544	parity_s4	formula	1	0	quantum_theory_s1
+545	planet_s3	formula	1	0	star_s1 orbit_s1
+546	plant_life_s1	formula	1	0	organism_s1
+547	positron_s1	formula	1	0	antiparticle_s1 electron_s1
+548	precede_s1	formula	1	0	point_in_time_s1
+549	radio_signal_s1	formula	0	0	signal_s3
+550	reproductive_cell_s1	formula	1	0	cell_s2
+551	sphere_s5	formula	0	0	sphere_s6
+552	spore_s1	formula	1	0	cell_s2 organism_s1
+553	steradian_s1	formula	0	0	area_s6
+554	sun_s1	formula	1	0	star_s1
+555	television_s1	formula	1	0	signal_s3
+556	vehicle_s1	formula	1	0	artifact_s1
+557	volume_s1	formula	0	0	area_s6
+558	zenith_s1	formula	1	0	sphere_s6
+559	airwave_s1	formula	1	0	radio_signal_s1
+560	anion_s1	formula	0	0	ion_s1 negative_charge_s1
+561	aquatic_plant_s1	formula	1	0	plant_life_s1 water_s1
+562	beginning_s1	formula	1	0	interval_s1
+563	body_part_s1	formula	1	0	body_s1
+564	brake_s1	formula	0	0	device_s1 vehicle_s1
+565	cable_s5	formula	1	0	television_s1 cable_s2
+566	cable_s6	formula	1	0	television_s1 cable_s2
+567	cation_s1	formula	0	0	ion_s1
+568	cause_s6	formula	1	0	interval_s1
+569	centimeter_s1	formula	0	0	meter_s1
+570	come_up_s10	formula	1	0	angle_s1 interval_s1
+571	cone_s1	formula	1	0	cone_s2
+572	continuing_s1	formula	1	0	interval_s1
+573	coulomb_s1	formula	0	0	ampere_s2 second_s1
+574	cubic_meter_s1	formula	0	0	meter_s1 volume_s1
+575	cylindrical_s1	formula	1	0	cylinder_s1
+576	direction_s2	formula	0	0	location_s1
+577	distance_s1	formula	0	0	location_s1
+578	duration_s1	formula	0	0	interval_s1
+579	earth_s1	formula	0	0	orbit_s1 sun_s1
+580	electronic_device_s1	formula	1	0	device_s1
+581	excretory_product_s1	formula	1	0	body_s1
+582	gauge_boson_s1	formula	0	0	boson_s1
+583	gilbert_s1	formula	1	0	ampere_s2
+584	halogen_s1	formula	1	0	chemical_element_s1
+585	here_s3	formula	1	0	location_s1 point_in_time_s1
+586	hour_s1	formula	0	0	minute_s1
+587	inert_gas_s1	formula	1	0	chemical_element_s1
+588	isotope_s1	formula	0	0	chemical_element_s1 neutron_s1
+589	kilogram_s1	formula	1	0	second_s1 meter_s1
+590	lanthanide_series_s1	formula	1	0	chemical_element_s1
+591	later_s3	formula	1	0	precede_s1
+592	leaf_s1	formula	1	0	plant_life_s1
+593	life_s5	formula	1	0	interval_s1
+594	machine_s1	formula	1	0	device_s1
+595	measuring_instrument_s1	formula	0	0	device_s1
+596	metal_s1	formula	0	0	chemical_element_s1
+597	nerve_cell_s1	formula	0	0	cell_s2 action_potential_s1
+598	ovum_s1	formula	0	0	reproductive_cell_s1
+599	past_s4	formula	1	0	precede_s1 interval_s1
+600	period_s2	formula	0	0	interval_s1
+601	periodic_table_s1	formula	1	0	chemical_element_s1
+602	place_s1	formula	1	0	location_s1
+603	position_s1	formula	1	0	location_s1
+604	present_s17	formula	1	0	interval_s1
+605	quark_s1	formula	1	0	fermion_s1
+606	remain_s1	formula	1	0	interval_s1
+607	rhythmic_s1	formula	1	0	distance_s5
+608	sea_level_s1	formula	1	0	interval_s1
+609	span_s7	formula	1	0	location_s1 interval_s1
+610	speed_of_light_s1	formula	0	0	meter_s1 second_s1
+611	sphere_s2	formula	1	0	sphere_s5
+612	square_meter_s1	formula	0	0	meter_s1 area_s6
+613	stay_put_s1	formula	1	0	interval_s1 location_s1
+614	stay_s6	formula	1	0	interval_s1
+615	surround_s2	formula	1	0	location_s1
+616	tree_s1	formula	1	0	plant_life_s1
+617	turn_away_s4	formula	1	0	angle_s1 interval_s1
+618	vessel_s2	formula	1	0	vehicle_s1 water_s1
+619	week_s3	formula	1	0	interval_s1
+620	yesterday_s1	formula	1	0	interval_s1
+621	yon_s2	formula	1	0	location_s1
+622	abut_s1	formula	1	0	position_s1
+623	antiquark_s1	formula	0	0	antiparticle_s1 quark_s1
+624	apart_s3	formula	1	0	distance_s1 distance_s5
+625	are_s1	formula	1	0	square_meter_s1
+626	bell_s4	formula	1	0	hour_s1
+627	boat_s1	formula	0	0	vessel_s2
+628	body_of_water_s1	formula	0	0	earth_s1 water_s1
+629	center_s1	formula	1	0	location_s1 distance_s1
+630	close_s21	formula	1	0	distance_s1 distance_s5
+631	cubic_centimeter_s1	formula	1	0	centimeter_s1 volume_s1
+632	delay_s3	formula	1	0	cause_s6 precede_s1
+633	desynchronize_s1	formula	1	0	rhythmic_s1 cause_s6
+634	dimension_s1	formula	1	0	position_s1 direction_s2
+635	displacement_s2	formula	0	0	position_s1 interval_s1
+636	distant_s1	formula	1	0	distance_s1
+637	early_s1	formula	1	0	beginning_s1 duration_s1
+638	enclose_s2	formula	1	0	surround_s2 distance_s1
+639	end_s3	formula	1	0	duration_s1
+640	extended_s1	formula	1	0	duration_s1
+641	face_s16	formula	1	0	direction_s2
+642	farther_s4	formula	1	0	distance_s1 distance_s5
+643	female_s3	formula	1	0	ovum_s1 organism_s1
+644	forward_s4	formula	1	0	direction_s2
+645	frequency_s1	formula	0	0	duration_s1
+646	go_s5	formula	1	0	interval_s1 distance_s1
+647	gram_s1	formula	0	0	kilogram_s1
+648	heat_engine_s1	formula	0	0	machine_s1
+649	hydrogen_ion_s1	formula	0	0	cation_s1 hydrogen_s1
+650	interaction_s2	formula	1	0	gauge_boson_s1
+651	intermediate_vector_boson_s1	formula	0	0	gauge_boson_s1
+652	lever_s1	formula	0	0	machine_s1
+653	longitude_s1	formula	1	0	direction_s2
+654	move_s6	formula	1	0	interval_s1 distance_s1
+655	near_s8	formula	1	0	distance_s1 distance_s5
+656	nerve_fiber_s1	formula	0	0	nerve_cell_s1
+657	nervous_system_s1	formula	0	0	nerve_cell_s1
+658	newton_s2	formula	0	0	kilogram_s1 meter_s1 second_s1
+659	north_s5	formula	0	0	direction_s2
+660	oldness_s2	formula	1	0	distance_s5 beginning_s1
+661	orient_s3	formula	1	0	direction_s2
+662	oscillation_s2	formula	0	0	period_s2
+663	prolonged_s1	formula	1	0	duration_s1
+664	propeller_s1	formula	0	0	machine_s1
+665	protracted_s1	formula	1	0	duration_s1
+666	radar_s1	formula	1	0	measuring_instrument_s1 echo_s4
+667	receiver_s1	formula	1	0	electronic_device_s1 radio_signal_s1
+668	rest_s8	formula	1	0	interval_s1 position_s1
+669	right_ascension_s1	formula	1	0	direction_s2
+670	right_s13	formula	1	0	direction_s2
+671	rotate_s1	formula	1	0	position_s1 interval_s1 straight_line_s1
+672	sag_s3	formula	1	0	cause_s6 position_s1
+673	slantwise_s1	formula	1	0	direction_s2 angle_s1
+674	space_s2	formula	1	0	position_s1
+675	speed_s1	formula	0	0	distance_s1 point_in_time_s1
+676	speed_s2	formula	1	0	duration_s1
+677	sperm_s1	formula	0	0	reproductive_cell_s1 ovum_s1
+678	spread_s13	formula	1	0	area_s6 position_s1 interval_s1
+679	surface_s2	formula	1	0	position_s1
+680	take_up_s4	formula	1	0	volume_s1 duration_s1
+681	target_s3	formula	1	0	position_s1
+682	time_s2	formula	1	0	duration_s1
+683	timepiece_s1	formula	0	0	measuring_instrument_s1
+684	tissue_s1	formula	0	0	cell_s2 body_part_s1
+685	together_s2	formula	1	0	distance_s1
+686	travel_s4	formula	1	0	interval_s1 distance_s1
+687	tritium_s1	formula	1	0	isotope_s1 hydrogen_s1 neutron_s1
+688	turbine_s1	formula	0	0	machine_s1
+689	vertical_s3	formula	0	0	direction_s2
+690	wheel_s1	formula	1	0	machine_s1
+691	yard_s1	formula	1	0	centimeter_s1
+692	acceleration_s3	formula	0	0	speed_s1 direction_s2
+693	angular_velocity_s1	formula	0	0	rotate_s1
+694	baryon_number_s1	formula	1	0	quark_s1 antiquark_s1
+695	brake_pad_s1	formula	1	0	brake_s1 wheel_s1
+696	bring_back_s1	formula	1	0	cause_s6 move_s6
+697	bulge_s3	formula	1	0	surface_s2 interval_s1
+698	catch_up_with_s1	formula	1	0	move_s6 direction_s2
+699	channel_s4	formula	1	0	body_of_water_s1 vessel_s2
+700	clock_s1	formula	1	0	timepiece_s1
+701	come_s3	formula	1	0	move_s6
+702	come_together_s1	formula	1	0	together_s2 interval_s1
+703	connective_tissue_s1	formula	1	0	tissue_s1
+704	cross_section_s3	formula	1	0	interaction_s2 area_s6
+705	depth_s1	formula	1	0	dimension_s1
+706	direct_s11	formula	1	0	cause_s6 direction_s2 speed_s1
+707	direct_s14	formula	1	0	distance_s1 speed_s1
+708	duct_s1	formula	1	0	tissue_s1 body_part_s1
+709	east_s4	formula	0	0	north_s5
+710	enfold_s1	formula	1	0	surface_s2 surround_s2 cause_s6
+711	female_s1	formula	1	0	animal_s1 female_s3
+712	follow_s1	formula	1	0	move_s6 direction_s2
+713	foot_s2	formula	1	0	yard_s1
+714	forth_s2	formula	1	0	move_s6
+715	fulcrum_s1	formula	1	0	lever_s1
+716	gear_s1	formula	0	0	wheel_s1
+717	get_going_s1	formula	1	0	rest_s8 move_s6
+718	go_away_s2	formula	1	0	move_s6
+719	height_s1	formula	0	0	dimension_s1
+720	joule_s1	formula	0	0	newton_s2 meter_s1
+721	key_s15	formula	0	0	lever_s1
+722	lag_s4	formula	1	0	move_s6 direction_s2
+723	lake_s1	formula	1	0	body_of_water_s1
+724	length_s1	formula	1	0	dimension_s1
+725	liter_s1	formula	0	0	cubic_centimeter_s1 cubic_meter_s1
+726	male_s4	formula	1	0	sperm_s1 organism_s1
+727	move_s7	formula	1	0	cause_s6 move_s6
+728	move_s8	formula	1	0	displacement_s2 rest_s8
+729	muscle_s2	formula	0	0	muscle_cell_s1 tissue_s1
+730	myelin_s1	formula	1	0	nerve_fiber_s1
+731	nerve_impulse_s1	formula	1	0	nerve_fiber_s1 action_potential_s1
+732	oar_s1	formula	0	0	implement_s1 boat_s1 lever_s1
+733	ocean_s1	formula	1	0	body_of_water_s1
+734	organ_s1	formula	1	0	animal_s1 body_part_s1 tissue_s1
+735	overtake_s1	formula	1	0	move_s6 direction_s2
+736	paddlewheel_s1	formula	1	0	wheel_s1 boat_s1 machine_s1
+737	pascal_s1	formula	0	0	newton_s2 square_meter_s1
+738	place_s18	formula	1	0	cause_s6 move_s6
+739	pound_s1	formula	0	0	gram_s1
+740	project_s4	formula	1	0	dimension_s1
+741	put_back_s1	formula	1	0	cause_s6 move_s6
+742	rail_s3	formula	1	0	wheel_s1 iron_s1
+743	raise_s6	formula	1	0	cause_s6 move_s6
+744	reach_s10	formula	1	0	dimension_s1
+745	reach_s5	formula	1	0	move_s6
+746	remove_s2	formula	1	0	cause_s6 move_s6
+747	river_s1	formula	1	0	body_of_water_s1
+748	runway_s1	formula	1	0	wheel_s1 iron_s1
+749	slowly_s1	formula	1	0	speed_s1
+750	south_s5	formula	0	0	north_s5
+751	strong_interaction_s1	formula	1	0	interaction_s2 quark_s1 gluon_s1
+752	sundial_s1	formula	1	0	timepiece_s1 sun_s1
+753	sunken_s1	formula	1	0	surface_s2
+754	swing_s11	formula	1	0	oscillation_s2 direction_s2
+755	swing_s12	formula	1	0	rotate_s1 angle_s1
+756	swoop_s5	formula	1	0	speed_s1
+757	take_away_s2	formula	1	0	cause_s6 move_s6
+758	take_out_s3	formula	1	0	cause_s6 move_s6
+759	touch_s13	formula	1	0	abut_s1 interval_s1
+760	turn_over_s3	formula	1	0	rotate_s1 move_s6
+761	twist_s14	formula	1	0	rotate_s1
+762	twist_s18	formula	1	0	rotate_s1
+763	vibrate_s1	formula	1	0	oscillation_s2 position_s1 frequency_s1
+764	wave_s1	formula	0	0	body_of_water_s1
+765	weak_interaction_s1	formula	1	0	interaction_s2 intermediate_vector_boson_s1
+766	wheel_s2	formula	1	0	wheel_s1 vehicle_s1
+767	wheelwork_s1	formula	1	0	wheel_s1
+768	width_s1	formula	0	0	dimension_s1
+769	xylem_s1	formula	1	0	plant_life_s1 tissue_s1
+770	atmosphere_s2	formula	0	0	pascal_s1
+771	bearing_s2	formula	0	0	east_s4 north_s5
+772	bone_s1	formula	1	0	connective_tissue_s1
+773	cartilage_s1	formula	1	0	connective_tissue_s1
+774	day_s1	formula	1	0	angular_velocity_s1
+775	gallon_s2	formula	0	0	liter_s1
+776	gear_s2	formula	1	0	wheelwork_s1 gear_s1
+777	grain_s6	formula	1	0	pound_s1
+778	heart_s2	formula	0	0	organ_s1 muscle_s2
+779	inch_s1	formula	0	0	foot_s2
+780	kelvin_s1	formula	0	0	joule_s1
+781	keyboard_s1	formula	1	0	device_s1 key_s15
+782	locomotive_s1	formula	1	0	vehicle_s1 wheel_s1 rail_s3 machine_s1
+783	mass_s1	formula	1	0	kilogram_s1 acceleration_s3
+784	ounce_s2	formula	1	0	pound_s1
+785	rod-shaped_s1	formula	1	0	cylindrical_s1 length_s1 width_s1
+786	rowboat_s1	formula	1	0	boat_s1 oar_s1
+787	sense_organ_s1	formula	1	0	organ_s1 stimulus_s1 nerve_cell_s1
+788	slender_s1	formula	1	0	width_s1 length_s1
+789	sound_s3	formula	0	0	vibrate_s1
+790	southern_s3	formula	1	0	south_s5 direction_s2
+791	spring_s9	formula	1	0	touch_s13 speed_s1 direction_s2
+792	stretch_out_s1	formula	1	0	length_s1 interval_s1
+793	surf_s1	formula	1	0	wave_s1
+794	testis_s1	formula	1	0	organ_s1 sperm_s1
+795	topmost_s1	formula	1	0	height_s1
+796	volt_s1	formula	1	0	joule_s1 coulomb_s1
+797	watt_s1	formula	0	0	joule_s1 second_s1
+798	avoirdupois_s1	formula	1	0	pound_s1 ounce_s2 grain_s6
+799	azimuth_s1	formula	1	0	bearing_s2
+800	bell_s1	formula	0	0	device_s1 vibrate_s1 sound_s3
+801	blood_s1	formula	1	0	heart_s2 cell_s2 water_s1
+802	body_s4	formula	1	0	mass_s1 volume_s1 position_s1
+803	candela_s1	formula	0	0	watt_s1 steradian_s1 hertz_s1
+804	center_of_mass_s1	formula	0	0	mass_s1 position_s1
+805	control_key_s1	formula	1	0	keyboard_s1
+806	cubic_inch_s1	formula	0	0	inch_s1 volume_s1
+807	density_s1	formula	0	0	mass_s1 volume_s1
+808	echo_s8	formula	1	0	sound_s3
+809	epicyclic_train_s1	formula	1	0	gear_s2
+810	gravity_s1	formula	0	0	mass_s1 distance_s1 direction_s2
+811	kinetic_energy_s1	formula	0	0	mass_s1 speed_s1
+812	mass_spectrum_s1	formula	1	0	ion_s1 mass_s1
+813	matter_s3	formula	0	0	mass_s1 volume_s1
+814	momentum_s2	formula	0	0	mass_s1 speed_s1 direction_s2
+815	musical_instrument_s1	formula	0	0	device_s1 sound_s3
+816	north-northeast_s1	formula	1	0	bearing_s2
+817	north-northwest_s1	formula	1	0	bearing_s2
+818	ohm_s1	formula	1	0	volt_s1 ampere_s2
+819	ounce_s1	formula	1	0	grain_s6
+820	pint_s1	formula	1	0	gallon_s2
+821	shift_key_s1	formula	1	0	keyboard_s1
+822	sound_recording_s1	formula	0	0	sound_s3
+823	south_s6	formula	1	0	bearing_s2
+824	steering_gear_s1	formula	1	0	gear_s2 wheel_s2
+825	string_s3	formula	0	0	vibrate_s1 sound_s3
+826	vertebrate_s1	formula	1	0	animal_s1 bone_s1 cartilage_s1
+827	weber_s1	formula	0	0	volt_s1 second_s1
+828	bird_s1	formula	1	0	vertebrate_s1
+829	blood_cell_s1	formula	1	0	blood_s1 cell_s2
+830	blood_vessel_s1	formula	0	0	blood_s1 tissue_s1
+831	fetus_s1	formula	1	0	vertebrate_s1
+832	fluid_ounce_s1	formula	0	0	pint_s1
+833	force_s2	formula	0	0	momentum_s2
+834	gallon_s1	formula	0	0	cubic_inch_s1
+835	gland_s1	formula	0	0	organ_s1 duct_s1 blood_s1
+836	graviton_s1	formula	1	0	boson_s1 gravity_s1
+837	lumen_s1	formula	0	0	candela_s1 steradian_s1
+838	lung_s1	formula	0	0	organ_s1 blood_s1 oxygen_s1 carbon_dioxide_s1
+839	newton's_law_of_motion_s1	formula	1	0	momentum_s2 acceleration_s3
+840	phonograph_record_s1	formula	1	0	sound_recording_s1
+841	quart_s3	formula	0	0	cubic_inch_s1
+842	rarified_s1	formula	1	0	density_s1
+843	ringing_s1	formula	1	0	bell_s1
+844	spinal_cord_s1	formula	1	0	nervous_system_s1 nerve_impulse_s1 vertebrate_s1
+845	stringed_instrument_s1	formula	1	0	musical_instrument_s1 string_s3
+846	substance_s1	formula	1	0	matter_s3
+847	systeme_international_d'unites_s1	formula	1	0	meter_s1 kilogram_s1 second_s1 ampere_s2 kelvin_s1 mole_s1 candela_s1
+848	tesla_s1	formula	0	0	weber_s1 meter_s1
+849	weight_s1	formula	0	0	gravity_s1
+850	artery_s1	formula	0	0	blood_vessel_s1 heart_s2
+851	autonomic_nervous_system_s1	formula	1	0	nervous_system_s1 vertebrate_s1 muscle_s2 gland_s1 heart_s2
+852	drive_back_s1	formula	1	0	cause_s6 force_s2 direction_s2
+853	drive_out_s2	formula	1	0	cause_s6 force_s2 move_s6
+854	electric_field_s1	formula	0	0	electric_charge_s1 force_s2
+855	endocrine_gland_s1	formula	1	0	gland_s1 blood_s1
+856	exocrine_gland_s1	formula	0	0	gland_s1 duct_s1
+857	fall_s13	formula	1	0	acceleration_s3 weight_s1 mass_s1 center_of_mass_s1
+858	flightless_bird_s1	formula	1	0	bird_s1
+859	fluid_dram_s1	formula	1	0	fluid_ounce_s1
+860	gauss_s1	formula	0	0	tesla_s1
+861	hang_s4	formula	1	0	weight_s1 rest_s8 direction_s2 vertical_s3
+862	material_s1	formula	1	0	substance_s1
+863	mixture_s1	formula	0	0	substance_s1
+864	phot_s1	formula	1	0	lumen_s1 meter_s1
+865	piano_s1	formula	1	0	stringed_instrument_s1 keyboard_s1
+866	pint_s2	formula	1	0	quart_s3
+867	pressure_s1	formula	1	0	force_s2 area_s6 pascal_s1
+868	pull_along_s1	formula	1	0	force_s2 speed_s1 direction_s2
+869	quart_s1	formula	1	0	gallon_s1
+870	red_blood_cell_s1	formula	1	0	blood_cell_s1 oxygen_s1 iron_s1
+871	resonance_s2	formula	1	0	oscillation_s2 force_s2 mass_s1
+872	seabird_s1	formula	1	0	bird_s1 ocean_s1
+873	strain_s1	formula	0	0	length_s1 force_s2
+874	stress_s5	formula	1	0	force_s2 area_s6
+875	stylus_s1	formula	1	0	device_s1 phonograph_record_s1
+876	torque_s1	formula	0	0	force_s2
+877	urge_s3	formula	1	0	force_s2 direction_s2
+878	vein_s1	formula	0	0	blood_vessel_s1 heart_s2
+879	violin_s1	formula	1	0	stringed_instrument_s1
+880	work_s5	formula	0	0	force_s2
+881	brake_shoe_s1	formula	1	0	brake_s1 wheel_s1 pressure_s1
+882	capillary_s2	formula	1	0	blood_vessel_s1 artery_s1 vein_s1
+883	elastic_s3	formula	1	0	strain_s1 interval_s1
+884	electric_potential_s1	formula	1	0	electric_field_s1
+885	fluid_s2	formula	0	0	matter_s3 pressure_s1
+886	magnetic_field_s1	formula	1	0	electric_field_s1 electric_charge_s1 force_s2
+887	marimba_s1	formula	1	0	musical_instrument_s1 resonance_s2
+888	maxwell_s1	formula	1	0	gauss_s1 meter_s1
+889	metal_s2	formula	1	0	metal_s1 mixture_s1
+890	pint_s3	formula	1	0	quart_s1
+891	potential_energy_s1	formula	0	0	work_s5
+892	pressure_s3	formula	1	0	pressure_s1 interval_s1
+893	pulmonary_trunk_s1	formula	1	0	artery_s1
+894	pulmonary_vein_s1	formula	1	0	vein_s1 lung_s1
+895	rest_on_s1	formula	1	0	rest_s8 weight_s1 abut_s1 torque_s1
+896	salivary_gland_s1	formula	1	0	exocrine_gland_s1
+897	sebaceous_gland_s1	formula	1	0	exocrine_gland_s1
+898	solid_state_s1	formula	0	0	matter_s3 pressure_s1
+899	sound_pressure_s1	formula	0	0	sound_s3 pressure_s1
+900	suspend_s1	formula	1	0	hang_s4
+901	sweat_gland_s1	formula	1	0	exocrine_gland_s1 water_s1
+902	toss_s4	formula	1	0	force_s2 fall_s13
+903	uncompress_s1	formula	1	0	strain_s1 interval_s1
+904	vena_cava_s1	formula	1	0	vein_s1
+905	amalgam_s1	formula	1	0	metal_s2 mercury_s1
+906	crystal_s1	formula	1	0	solid_state_s1 atom_s1
+907	ear_s1	formula	0	0	sense_organ_s1 sound_pressure_s1
+908	electric_resistance_s1	formula	0	0	electric_potential_s1 electric_current_s1
+909	electromagnetic_radiation_s1	formula	0	0	electric_field_s1 magnetic_field_s1 speed_of_light_s1 frequency_s1
+910	electromagnetism_s1	formula	0	0	magnetic_field_s1 electric_current_s1
+911	energy_s1	formula	1	0	kinetic_energy_s1 potential_energy_s1 joule_s1
+912	grain_s1	formula	0	0	solid_state_s1
+913	ice_s1	formula	1	0	water_s1 solid_state_s1
+914	magnetic_flux_s1	formula	0	0	magnetic_field_s1 area_s6
+915	magnetic_moment_s1	formula	0	0	torque_s1 magnetic_field_s1
+916	press_down_s1	formula	1	0	pressure_s3
+917	telephone_s1	formula	1	0	electronic_device_s1 sound_pressure_s1 signal_s3
+918	weight_down_s1	formula	1	0	weight_s1 pressure_s3
+919	chemical_bond_s1	formula	0	0	atom_s1 energy_s1
+920	electromagnetic_s1	formula	1	0	electromagnetism_s1
+921	granular_s2	formula	1	0	grain_s1
+922	hearing_s6	formula	1	0	ear_s1 sound_s3
+923	ice_floe_s1	formula	1	0	ocean_s1 ice_s1 water_s1
+924	intensity_s1	formula	1	0	energy_s1 area_s6
+925	ionizing_radiation_s1	formula	0	0	ionization_s2 energy_s1
+926	magnetization_s1	formula	0	0	magnetic_moment_s1 volume_s1
+927	periclase_s1	formula	1	0	crystal_s1 magnesium_s1 oxygen_s1
+928	pitchblende_s1	formula	1	0	crystal_s1 uranium_s1 oxygen_s1
+929	powder_s1	formula	1	0	grain_s1
+930	sphalerite_s1	formula	1	0	crystal_s1 zinc_s1 sulfur_s1
+931	suspension_s1	formula	1	0	mixture_s1 grain_s1 fluid_s2 density_s1 gravity_s1
+932	temperature_s1	formula	0	0	energy_s1 entropy_s2 volume_s1
+933	thortveitite_s1	formula	1	0	crystal_s1 scandium_s1 yttrium_s1 silicon_s1 oxygen_s1
+934	uraninite_s1	formula	1	0	crystal_s1 uranium_s1 oxygen_s1
+935	water_of_crystallization_s1	formula	1	0	water_s1 crystal_s1
+936	wave_mechanics_s1	formula	1	0	quantum_theory_s1 energy_s1 mass_s1
+937	bulk_modulus_s1	formula	0	0	pressure_s1 temperature_s1 volume_s1
+938	chemical_reaction_s1	formula	0	0	chemical_bond_s1 atom_s1
+939	cold_s4	formula	1	0	temperature_s1
+940	compound_s2	formula	1	0	chemical_element_s1 chemical_bond_s1
+941	diamagnetism_s1	formula	0	0	magnetization_s1 magnetic_field_s1
+942	ferromagnetism_s1	formula	1	0	magnetization_s1 magnetic_field_s1
+943	fluid_s1	formula	1	0	fluid_s2 temperature_s1 kelvin_s1 atmosphere_s2
+944	gray_s5	formula	1	0	ionizing_radiation_s1 joule_s1 kilogram_s1
+945	heat_s1	formula	1	0	temperature_s1 energy_s1
+946	het_s1	formula	1	0	temperature_s1
+947	hydroxyl_s1	formula	0	0	chemical_bond_s1 oxygen_s1 hydrogen_s1
+948	light_s1	formula	1	0	electromagnetic_radiation_s1 intensity_s1
+949	molecule_s1	formula	0	0	chemical_bond_s1 electric_charge_s1
+950	noise_s1	formula	1	0	sound_s3 hearing_s6
+951	phase_s2	formula	1	0	matter_s3 temperature_s1 pressure_s1 density_s1
+952	thermometer_s1	formula	0	0	measuring_instrument_s1 temperature_s1
+953	acid_s1	formula	1	0	compound_s2 water_s1 hydrogen_ion_s1
+954	adenine_s1	formula	0	0	molecule_s1 carbon_s1 nitrogen_s1 hydrogen_s1
+955	alkali_s1	formula	1	0	compound_s2 water_s1 hydrogen_ion_s1
+956	burglar_alarm_s1	formula	1	0	noise_s1
+957	carboxyl_s1	formula	0	0	hydroxyl_s1 carbon_s1 oxygen_s1
+958	catalysis_s1	formula	0	0	chemical_reaction_s1
+959	chloric_acid_s1	formula	1	0	molecule_s1 hydrogen_s1 oxygen_s1 chlorine_s1
+960	chromic_acid_s1	formula	1	0	molecule_s1 hydrogen_s1 chromium_s1 oxygen_s1
+961	combustion_s1	formula	0	0	chemical_reaction_s1 oxygen_s1 heat_s1 light_s1
+962	cyanamide_s1	formula	1	0	molecule_s1 hydrogen_s1 carbon_s1 nitrogen_s1
+963	diamagnetic_s1	formula	1	0	diamagnetism_s1
+964	erosion_s4	formula	1	0	chemical_reaction_s1 mass_s1
+965	exchange_s1	formula	1	0	chemical_reaction_s1
+966	eye_s1	formula	0	0	sense_organ_s1 light_s1
+967	fluorescein_s1	formula	1	0	molecule_s1 carbon_s1 hydrogen_s1 oxygen_s1
+968	fringe_s3	formula	1	0	light_s1 intensity_s1
+969	gaseous_state_s1	formula	0	0	fluid_s2 bulk_modulus_s1
+970	hydrogen_bromide_s1	formula	0	0	molecule_s1 hydrogen_s1 bromine_s1
+971	hydrogen_cyanide_s1	formula	1	0	molecule_s1 hydrogen_s1 carbon_s1 nitrogen_s1
+972	inactive_s1	formula	1	0	chemical_reaction_s1
+973	light_s4	formula	1	0	light_s1 intensity_s1
+974	light_s9	formula	1	0	light_s1 intensity_s1
+975	liquid_state_s1	formula	0	0	fluid_s2 bulk_modulus_s1
+976	long_chain_s1	formula	1	0	molecule_s1
+977	manganic_acid_s1	formula	1	0	molecule_s1 manganese_s1 hydrogen_s1 oxygen_s1
+978	mineral_s1	formula	0	0	crystal_s1 atom_s1 compound_s2
+979	monomer_s1	formula	0	0	molecule_s1 chemical_reaction_s1
+980	nitrate_s1	formula	1	0	compound_s2 nitrogen_s1 oxygen_s1
+981	nitrous_acid_s1	formula	1	0	molecule_s1 hydrogen_s1 oxygen_s1 nitrogen_s1
+982	oxidation_s1	formula	1	0	chemical_reaction_s1 oxidation_number_s1
+983	pager_s1	formula	1	0	electronic_device_s1 radio_signal_s1 noise_s1
+984	permanganic_acid_s1	formula	1	0	molecule_s1 manganese_s1 hydrogen_s1 oxygen_s1
+985	react_s3	formula	1	0	chemical_reaction_s1
+986	salt_s1	formula	0	0	compound_s2 anion_s1 cation_s1
+987	silica_s1	formula	1	0	compound_s2 silicon_s1 oxygen_s1 solid_state_s1
+988	simple_sugar_s1	formula	1	0	molecule_s1 hydroxyl_s1 carbon_s1 hydrogen_s1 oxygen_s1
+989	solution_s1	formula	1	0	mixture_s1 phase_s2
+990	thiocyanic_acid_s1	formula	1	0	molecule_s1 hydrogen_s1 sulfur_s1 carbon_s1 nitrogen_s1
+991	uracil_s1	formula	1	0	molecule_s1 carbon_s1 oxygen_s1 hydrogen_s1 nitrogen_s1
+992	vitamin_c_s1	formula	1	0	molecule_s1 carbon_s1 hydrogen_s1 oxygen_s1
+993	absorption_s1	formula	0	0	fluid_s2 solid_state_s1 liquid_state_s1
+994	austenite_s1	formula	1	0	iron_s1 carbon_s1 solution_s1 crystal_s1
+995	burn_s10	formula	1	0	combustion_s1
+996	calcium_carbonate_s1	formula	0	0	salt_s1 calcium_s1 carbon_s1 oxygen_s1
+997	calcium_sulfate_s1	formula	0	0	salt_s1 calcium_s1 sulfur_s1 oxygen_s1
+998	carbohydrate_s1	formula	1	0	simple_sugar_s1 water_s1
+999	carboxyl_s2	formula	1	0	carboxyl_s1 molecule_s1
+1000	catalyze_s1	formula	1	0	catalysis_s1
+1001	concentration_s1	formula	0	0	solution_s1 volume_s1
+1002	dichromic_acid_s1	formula	1	0	chromic_acid_s1 water_s1
+1003	ferrocyanide_s1	formula	1	0	salt_s1 iron_s1 carbon_s1 nitrogen_s1
+1004	fire_s3	formula	1	0	combustion_s1
+1005	fluoride_s1	formula	1	0	salt_s1 fluorine_s1
+1006	fructose_s1	formula	0	0	simple_sugar_s1
+1007	gas_s2	formula	1	0	gaseous_state_s1 substance_s1
+1008	glucose_s1	formula	0	0	simple_sugar_s1
+1009	hydrobromic_acid_s1	formula	1	0	hydrogen_bromide_s1 solution_s1 water_s1
+1010	liquid_s1	formula	1	0	liquid_state_s1 temperature_s1 kelvin_s1 atmosphere_s2
+1011	magnesium_carbonate_s1	formula	1	0	salt_s1 magnesium_s1 carbon_s1 oxygen_s1
+1012	phosphocreatine_s1	formula	1	0	molecule_s1 carboxyl_s1 nitrogen_s1 phosphorus_s1 carbon_s1 hydrogen_s1 oxygen_s1
+1013	polymer_s1	formula	1	0	monomer_s1 long_chain_s1
+1014	quartz_s2	formula	1	0	silica_s1 crystal_s1
+1015	ribose_s1	formula	0	0	simple_sugar_s1
+1016	rock_s2	formula	0	0	material_s1 mineral_s1
+1017	sight_s3	formula	1	0	eye_s1
+1018	silver_iodide_s1	formula	1	0	salt_s1 silver_s1 iodine_s1
+1019	sugar_s2	formula	1	0	simple_sugar_s1 water_s1
+1020	surface_tension_s1	formula	0	0	liquid_state_s1 energy_s1 area_s6 entropy_s2
+1021	tungstate_s1	formula	1	0	salt_s1 tungsten_s1 oxygen_s1
+1022	vapor_pressure_s1	formula	0	0	pressure_s1 gaseous_state_s1 liquid_state_s1
+1023	vapor_s2	formula	1	0	gaseous_state_s1 liquid_state_s1
+1024	adenosine_s1	formula	1	0	adenine_s1 ribose_s1
+1025	adsorption_s1	formula	0	0	gas_s2 solid_state_s1 area_s6 volume_s1
+1026	air_s1	formula	1	0	solution_s1 gas_s2 nitrogen_s1 oxygen_s1 argon_s1
+1027	aragonite_s1	formula	1	0	calcium_carbonate_s1 crystal_s1
+1028	atmosphere_s5	formula	0	0	gas_s2
+1029	boil_s2	formula	1	0	vapor_pressure_s1 atmosphere_s2
+1030	calcite_s1	formula	0	0	calcium_carbonate_s1 crystal_s1
+1031	capillary_action_s1	formula	1	0	surface_tension_s1 density_s1 gravity_s1
+1032	carbonation_s1	formula	0	0	solution_s1 carbon_dioxide_s1 gas_s2
+1033	cliff_s1	formula	1	0	rock_s2
+1034	diluted_s1	formula	1	0	concentration_s1
+1035	distillation_s1	formula	0	0	vapor_s2 liquid_state_s1 mixture_s1
+1036	galactose_s1	formula	0	0	glucose_s1
+1037	gypsum_s1	formula	1	0	calcium_sulfate_s1 water_of_crystallization_s1
+1038	internal-combustion_engine_s1	formula	1	0	heat_engine_s1 gas_s2
+1039	molarity_s1	formula	0	0	concentration_s1 mole_s1 liter_s1
+1040	plaster_of_paris_s1	formula	1	0	powder_s1 calcium_sulfate_s1 water_of_crystallization_s1
+1041	scheelite_s1	formula	1	0	tungstate_s1 calcium_s1 crystal_s1
+1042	sucrose_s1	formula	0	0	glucose_s1 fructose_s1
+1043	visible_s1	formula	1	0	sight_s3
+1044	visual_acuity_s1	formula	1	0	sight_s3
+1045	atmosphere_s3	formula	0	0	atmosphere_s5 earth_s1
+1046	carbonated_s1	formula	1	0	carbonation_s1
+1047	cloud_s1	formula	1	0	visible_s1
+1048	exhalation_s2	formula	0	0	lung_s1 air_s1
+1049	gas_turbine_s1	formula	0	0	internal-combustion_engine_s1 turbine_s1
+1050	inhalation_s1	formula	1	0	lung_s1 air_s1
+1051	lactose_s1	formula	1	0	galactose_s1 glucose_s1
+1052	ph_s1	formula	1	0	hydrogen_ion_s1 molarity_s1
+1053	pipe_organ_s1	formula	1	0	musical_instrument_s1 keyboard_s1 air_s1
+1054	purify_s1	formula	1	0	distillation_s1 concentration_s1
+1055	sugar_s1	formula	1	0	sucrose_s1 crystal_s1
+1056	take_up_s8	formula	1	0	adsorption_s1 absorption_s1
+1057	titration_s1	formula	1	0	molarity_s1 chemical_reaction_s1
+1058	wet-bulb_thermometer_s1	formula	1	0	thermometer_s1 water_s1 air_s1
+1059	wind_instrument_s1	formula	0	0	musical_instrument_s1 air_s1 resonance_s2
+1060	wind_s1	formula	0	0	air_s1 pressure_s1
+1061	cyclone_s1	formula	0	0	wind_s1
+1062	diaphragm_s2	formula	1	0	muscle_s2 inhalation_s1
+1063	jet_engine_s1	formula	1	0	gas_turbine_s1
+1064	precipitation_s3	formula	1	0	atmosphere_s3 water_s1
+1065	recorder_s4	formula	1	0	wind_instrument_s1
+1066	respiration_s3	formula	1	0	inhalation_s1 exhalation_s2 oxygen_s1 carbon_dioxide_s1
+1067	sail_s1	formula	1	0	vessel_s2 wind_s1
+1068	single-reed_instrument_s1	formula	1	0	wind_instrument_s1
+1069	single-reed_woodwind_s1	formula	1	0	wind_instrument_s1
+1070	sky_s1	formula	1	0	atmosphere_s3 earth_s1
+1071	thermosphere_s1	formula	1	0	atmosphere_s3 temperature_s1
+1072	trachea_s1	formula	1	0	cartilage_s1 inhalation_s1
+1073	vital_capacity_s1	formula	1	0	inhalation_s1 exhalation_s2
+1074	airplane_s1	formula	1	0	vehicle_s1 propeller_s1 jet_engine_s1 air_s1
+1075	evening_s1	formula	1	0	sun_s1 sky_s1
+1076	larynx_s1	formula	1	0	trachea_s1 cartilage_s1
+1077	precipitation_s1	formula	0	0	precipitation_s3
+1078	sextant_s2	formula	1	0	measuring_instrument_s1 sky_s1
+1079	true_vocal_fold_s1	formula	1	0	larynx_s1 lung_s1 vibrate_s1
+1080	weather_s1	formula	1	0	atmosphere_s3 wind_s1 cloud_s1 precipitation_s1 pressure_s1 temperature_s1
+1081	resonance_s5	formula	1	0	resonance_s2 true_vocal_fold_s1 sound_s3
+4486	alcohol_s2	restored	1	0	series_s1 volatile_s2 hydroxyl_s1 compound_s2 make_s8 hydrocarbon_s1 distillation_s1
+5005	chalk_s1	restored	1	0	soft_s1 whitish_s2 calcite_s1
+2860	error_s2	restored	1	0	inadvertent_s1 incorrectness_s2
+4385	power_s10	restored	1	0	supply_s6 force_s1 power_s2 functioning_s1
+6689	show_s13	restored	1	0	indicate_s3 certain_s1 reading_s3 gauge_s1 instrument_s2

@@ -1,0 +1,8 @@
+scenario	admitted	concepts	rounds	root_notation	roots_linked	concepts_linked	new_terminals	restorable	restored	reverse_order	retained_from_eight	additional_restored	remaining	zero_links	net	edges	closed	indirect_closure
+Atlas	0	0	0	0	0	0	0	8	8	8	8	0	3362	3393	8	1126592	495	14
+Physical	83	83	6	51	44	44	2	10	10	10	7	3	3318	3349	52	1126489	602	38
+Ratios	143	143	16	88	81	81	2	10	10	10	6	4	3281	3312	89	1126460	676	52
+With units	285	284	17	165	156	155	3	6	6	6	0	6	3211	3242	159	1126275	849	83
+With context	423	414	19	280	270	261	4	7	7	7	0	7	3097	3128	273	1126343	1243	339
+No repairs	571	561	21	394	379	369	5	7	7	7	3	4	2989	3020	381	1126384	1443	391
+Full	600	589	21	412	397	386	5	5	5	5	0	5	2973	3004	397	1126372	1482	401

@@ -1,0 +1,86 @@
+{
+  "alcohol_s2": {
+    "changed_steps": [
+      "hydroxyl_s1"
+    ],
+    "old_path": [
+      "alcohol_s2",
+      "hydroxyl_s1",
+      "alcohol_s2"
+    ]
+  },
+  "chalk_s1": {
+    "changed_steps": [
+      "calcite_s1"
+    ],
+    "old_path": [
+      "chalk_s1",
+      "calcite_s1",
+      "chalk_s1"
+    ]
+  },
+  "error_s2": {
+    "changed_steps": [
+      "volume_s1"
+    ],
+    "old_path": [
+      "error_s2",
+      "inadvertent_s1",
+      "unintentionally_s1",
+      "unintentional_s2",
+      "intent_s1",
+      "guide_s7",
+      "course_s5",
+      "line_s11",
+      "extent_s2",
+      "volume_s1",
+      "3-dimensional_s1",
+      "illusion_s1",
+      "erroneous_s1",
+      "error_s2"
+    ]
+  },
+  "power_s10": {
+    "changed_steps": [
+      "watt_s1"
+    ],
+    "old_path": [
+      "power_s10",
+      "power_s2",
+      "watt_s1",
+      "current_s1",
+      "conductor_s2",
+      "electricity_s1",
+      "stationary_s1",
+      "stand_still_s1",
+      "immobile_s2",
+      "securely_s1",
+      "secure_s9",
+      "give_way_s2",
+      "break_down_s6",
+      "fall_s35",
+      "upright_s5",
+      "upright_s3",
+      "sloping_s1",
+      "oblique_s3",
+      "course_s3",
+      "orientation_s3",
+      "compass_s1",
+      "navigational_instrument_s1",
+      "navigate_s2",
+      "plane_s1",
+      "power_s10"
+    ]
+  },
+  "show_s13": {
+    "changed_steps": [
+      "measuring_instrument_s1"
+    ],
+    "old_path": [
+      "show_s13",
+      "gauge_s1",
+      "measuring_instrument_s1",
+      "show_s13"
+    ]
+  }
+}

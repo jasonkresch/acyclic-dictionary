@@ -6,6 +6,14 @@
 
 A research project proposed by Jason K. Resch. The initial aim is an ordered dictionary of 20,000 common English headwords, with each occurrence linked to its intended meaning. The project will also ask what an unfamiliar reader can infer from relationships among words alone.
 
+## Recursive physical definitions · Study III
+
+**[Download the offline dictionary](https://github.com/jasonkresch/acyclic-dictionary/raw/refs/heads/mathematical-kernel/dictionary/Acyclic-Dictionary-Reduction.html)** · [Results and limits](results/kernel-3/) · [Ranked foundations](results/kernel-3/foundations.tsv) · [Replay](kernel/reduction/)
+
+Open the HTML in a recent browser. **Reduction** starts at capillary action. Select an earlier input, follow a trail back, inspect the loop for `chalk_s1`, or compare **Physical** with **Ratios** in **Assumptions**. **Save order** exports every checked rank. The earlier Atlas, Kernel I and English views retain their own counts.
+
+The full model brings the supplied vocabulary from **3,370 to 2,973**. The 206,941-sense order is acyclic. This is conditional on the stated physics, measurement, biological and functional assumptions. The [full report](results/kernel-3/) separates the effects and lists the cases left open.
+
 ## Physical and mathematical atlas · Study II
 
 **[Download the offline Atlas](https://github.com/jasonkresch/acyclic-dictionary/raw/refs/heads/mathematical-kernel/dictionary/Acyclic-Dictionary-Atlas.html)** · [Results](results/kernel-2/) · [First 481 steps](results/kernel-2/first-steps.tsv) · [Reproduce the study](kernel/atlas/)

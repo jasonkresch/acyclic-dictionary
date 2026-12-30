@@ -1,0 +1,20 @@
+{
+  "edges": 1126372,
+  "export_sha256": "115bc631cf01ec7486541154f862f9cdb7963d52e3924c256ed7e8854ac93dc7",
+  "kahn_sorted": 206941,
+  "other_unlinked": 31,
+  "rechecked_reach": [
+    "point_s1",
+    "space_s1",
+    "location_s1",
+    "wolof_s1",
+    "yam_s1",
+    "pressure_s1",
+    "sensation_s1",
+    "resonance_s5",
+    "boil_s2",
+    "capillary_action_s1"
+  ],
+  "supplied": 2973,
+  "witnesses": 2920
+}

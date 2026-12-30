@@ -1,0 +1,236 @@
+label	level	group	inputs	assumptions	formula	note
+second_s1	model	units		si	s = 9192631770 / ΔνCs	ΔνCs is the unperturbed ground state hyperfine transition frequency of the caesium-133 atom. The assigned number is exact.
+meter_s1	model	units	second_s1	si	m = c s / 299792458	SI fixes the numerical value of vacuum light speed c in these length and time units.
+kilogram_s1	model	units	second_s1 meter_s1	si	kg = h s / (6.62607015 × 10⁻³⁴ m²)	h is the quantum of action with an exact SI numerical value.
+minute_s1	model	units	second_s1	convention	min = 60 s	Fixed duration used for timekeeping.
+hour_s1	model	units	minute_s1	convention	hₜ = 60 min	Fixed duration, a twenty-fourth of a conventional 86400-second day.
+hertz_s1	model	units	second_s1	si	Hz = 1/s	Frequency of a periodic process completing one cycle per second.
+newton_s2	model	units	kilogram_s1 meter_s1 second_s1	si	N = kg m / s²	Coherent SI force unit for unit mass and unit acceleration.
+joule_s1	model	units	newton_s2 meter_s1	si	J = N m	SI energy unit for a unit force acting along a unit displacement. Electrical energy uses this same unit.
+centimeter_s1	model	units	meter_s1	si	cm = m/100	Exact decimal prefix.
+gram_s1	model	units	kilogram_s1	si	g = kg/1000	Exact SI mass submultiple.
+yard_s1	model	units	centimeter_s1	convention	yd = 91.44 cm	International yard by exact agreement.
+foot_s2	model	units	yard_s1	convention	ft = yd/3	International foot in the same length standard.
+inch_s1	model	units	foot_s2	convention	in = ft/12	International inch.
+pound_s1	model	units	gram_s1	convention	lb = 453.59237 g = 0.45359237 kg	Exact international avoirdupois mass standard.
+grain_s6	model	units	pound_s1	convention	gr = lb/7000	Common mass increment used in both avoirdupois and troy measures.
+ounce_s2	model	units	pound_s1	convention	oz = lb/16	Avoirdupois subdivision. The short decimal in grams is approximate.
+ounce_s1	model	units	grain_s6	convention	ozₜ = 480 gr	Apothecaries’ mass increment, equal to the troy ounce.
+avoirdupois_s1	model	units	pound_s1 ounce_s2 grain_s6	convention	U = {lb, oz, oz/16, gr}, lb/oz = 16, lb/gr = 7000	Core mass scale with dram given by oz/16. Larger regional multiples vary.
+point_s1	model	geometry		math	P = {x}, x ∈ ℝⁿ, diam(P) = 0	A nonempty singleton represents a position with no extent in any direction.
+straight_line_s1	model	geometry	point_s1	math	L = {x + t u ∣ t ∈ ℝ}, ‖u‖ = 1	x is the coordinate of a point on the line. The direction is constant over the full parameter range.
+angle_s1	model	geometry		math	θ(u,v) = arccos[(u·v)/(‖u‖ ‖v‖)]	Nonzero directions select rays at the intersection. For two planes select the intended rays in a normal cross section through their common edge.
+right_angle_s1	model	geometry	angle_s1	math	θ(u,v) = π/2	One quarter turn for intersecting rays.
+parallel_s7	model	geometry	straight_line_s1	math	L₁ ∩ L₂ = ∅ ∧ ∃w, L₂ = {p+w ∣ p ∈ L₁}	For complete straight lines. Translation alone would allow coincident lines.
+circle_s1	model	geometry	point_s1	math	C(c,r) = {p ∈ Π ∣ ‖p−c‖ = r}, c ∈ Π, r > 0	All points in plane Π at one fixed positive radius from the center.
+circular_s2	model	geometry	circle_s1	math	∃c,r, ∂ΠB = C(c,r)	Planar outline criterion for a filled figure B. For a wire or drawn curve compare its trace directly to C.
+sphere_s6	model	geometry	point_s1	math	S(c,r) = {p ∈ ℝ³ ∣ ‖p−c‖ = r}, r > 0	Locus of points for the surface sense.
+sphere_s5	model	geometry	sphere_s6	math	B(c,r) = conv(S(c,r))	The convex hull fills the spherical surface, including its boundary.
+sphere_s2	model	geometry	sphere_s5	design region	made(A) ∧ hull(A) = B(c,r)	For a deliberately made object with a complete spherical exterior, hull denotes the convex hull of its occupied region. Hollow artifacts qualify.
+cone_s2	model	geometry	circle_s1	math	K = conv(C(c,r) ∪ {a}), a ∉ Π	A circular base and one apex outside its plane generate the solid, including oblique cases.
+cone_s1	model	geometry	cone_s2	design region	made(A) ∧ conv(A) = K	Ideal conical artifact identified by its outer envelope. Material need not fill the interior.
+frustum_s1	model	geometry	cone_s2	math	{(1−t)b + ta ∣ b ∈ B, 0 ≤ t ≤ h}, 0 < h < 1	Use the filled base B and apex a of the solid circular cone K, or substitute a filled polygonal base for a pyramid. The cut is parallel to the base and excludes the apex.
+cylinder_s1	model	geometry	circle_s1	math	Z = {b + tv ∣ b ∈ conv(C(c,r)), 0 ≤ t ≤ 1}, v ∉ Π−Π	Translating the disk between two distinct parallel planes gives a solid circular cylinder.
+cylindrical_s1	model	geometry	cylinder_s1	math	∃Z, conv(A) = Z	Ideal outer form of a solid or hollow body with circular end rims and straight generators.
+toroidal_s1	model	geometry		math	∃R > r > 0, B ≅ {(x,y,z) ∣ (√(x²+y²)−R)² + z² ≤ r²}	Ring torus up to a rigid transformation. Surface-only objects take equality in the inner test.
+curved_s1	model	geometry	angle_s1	math	∃s,t, θ(γ′(s),γ′(t)) > 0	Regular continuously differentiable trace γ on an interval. A change of parameter speed alone leaves the angle zero.
+wave_s7	model	geometry		math	γ(x) = (x,A sin(kx+φ)), A > 0, k > 0, Δx ≥ 2π/k	One or more full smooth undulations. This sinusoidal model is one regular family.
+unsymmetrical_s2	model	geometry		context	∃i, ∣aᵢ−bᵢ∣ > εᵢ	Corresponding measurements of the two intended parts exceed an allowed difference. This captures the unequal dimensions reading.
+area_s6	model	measure		math	A(S) = ∬ᴰ ‖∂ᵤx × ∂ᵥx‖ du dv	Use nonoverlapping regular patches x(u,v) of the bounded surface S and sum their integrals. For a plane rectangle this gives side times side.
+volume_s1	model	measure	area_s6	frame region	V(B) = ∫ A(B ∩ {z = h}) dh	Integrate the area of planar slices of a measurable occupied region over perpendicular distance.
+square_meter_s1	model	measure	meter_s1 area_s6	math	m² = A([0,m] × [0,m])	Area of the planar square with side one metre.
+are_s1	model	measure	square_meter_s1	convention	a = 100 m²	Exact metric land area unit.
+pascal_s1	model	measure	newton_s2 square_meter_s1	si	Pa = N/m²	SI pressure unit for one newton of normal force distributed uniformly over a square metre.
+cubic_meter_s1	model	measure	meter_s1 volume_s1	math	m³ = V([0,m]³)	Use a filled cube with three perpendicular edges of one metre.
+cubic_centimeter_s1	model	measure	centimeter_s1 volume_s1	math	cm³ = V([0,cm]³)	Use a filled cube one centimetre along each edge.
+liter_s1	model	measure	cubic_centimeter_s1 cubic_meter_s1	convention	L = 1000 cm³ = m³/1000	Current exact metric capacity convention.
+cubic_inch_s1	model	measure	inch_s1 volume_s1	math	in³ = V([0,in]³)	Filled cube of one-inch edges.
+gallon_s1	model	measure	cubic_inch_s1	convention	galᵤ = 231 in³	Exact US liquid measure.
+quart_s1	model	measure	gallon_s1	convention	qtᵤ = galᵤ/4	US liquid capacity.
+pint_s3	model	measure	quart_s1	convention	ptᵤ = qtᵤ/2	US liquid measure.
+quart_s3	model	measure	cubic_inch_s1	convention	qtᴅ = (2150.42/32) in³	US dry convention subdividing the exact dry bushel into 32 quarts.
+pint_s2	model	measure	quart_s3	convention	ptᴅ = qtᴅ/2	US dry capacity. Its cubic-inch value rounds to 33.6.
+gallon_s2	model	measure	liter_s1	convention	galᵢ = 4.54609 L	Modern imperial definition. The approximate decimal in the supplied description differs.
+pint_s1	model	measure	gallon_s2	convention	ptᵢ = galᵢ/8	Imperial convention common to wet and dry capacity.
+fluid_ounce_s1	model	measure	pint_s1	convention	fl ozᵢ = ptᵢ/20	British imperial subdivision. Use the exact ratio even where short decimal estimates differ.
+fluid_dram_s1	model	measure	fluid_ounce_s1	convention	fl drᵢ = fl ozᵢ/8	Imperial capacity, equivalent to sixty imperial minims.
+watt_s1	model	units	joule_s1 second_s1	si	W = J/s	SI rate of energy transfer.
+systeme_international_d'unites_s1	model	units	meter_s1 kilogram_s1 second_s1 ampere_s2 kelvin_s1 mole_s1 candela_s1	si	B = (m,kg,s,A,K,mol,cd), U(n) = ∏ᵢ Bᵢ^(nᵢ), n ∈ ℤ⁷	Base standards for length, mass, time, electric current, temperature, amount and luminous intensity generate coherent derived units. SI additionally stipulates quantity names and decimal prefixes.
+point_in_time_s1	model	time		time	I = {t}, sup I − inf I = 0	One member of the ordered physical time axis with no duration.
+interval_s1	model	time	point_in_time_s1	math	I(a,b) = {t ∣ a ≤ t < b}, a < b	Half-open convention marks the interval between two specified instants. Its duration is b−a.
+duration_s1	model	time	interval_s1	math	D(E) = b−a, support(E) = I(a,b)	a and b mark the onset and cessation of a single continuous episode.
+distance_s5	model	time	point_in_time_s1	math	dₜ(a,b) = ∣b−a∣	Nonnegative time difference in one frame.
+precede_s1	model	time	point_in_time_s1	math	t₁ < t₂	Compare occurrence times using one common clock.
+later_s3	model	time	precede_s1	math	tᵣ ≺ tₓ	The reference precedes the occurrence in question.
+present_s17	model	time	interval_s1	context	t₀ ∈ I(a,b)	An ongoing episode contains the speaker’s current instant t₀.
+past_s4	model	time	precede_s1 interval_s1	context	∀t ∈ I(a,b), t ≺ t₀	The entire episode lies before the current reference instant t₀.
+now_s2	model	time	point_in_time_s1	context convention	t = τ(k), τ(k) < t₀	A narration associates passage k with the past instant τ(k). The temporal index moves with the narrative.
+beginning_s1	model	time	interval_s1	math	a = inf I, ∃δ > 0, E inactive on [a−δ,a)	I is the time support of an uninterrupted episode of E that starts at a. This gives its onset event.
+end_s3	model	time	duration_s1	context	[b−λD(E), b), 0 < λ < 1	The last contextually chosen small fraction of an episode ending at b.
+early_s1	model	time	beginning_s1 duration_s1	context	0 ≤ t−a ≤ λD(E), 0 < λ < 1	a marks the onset of E. λ sets the contextually short initial part.
+extended_s1	model	time	duration_s1	context	D(E) > T₀	T₀ is a high reference duration for episodes of this kind, including the observer’s tolerance where relevant.
+prolonged_s1	model	time	duration_s1	context	D(E) > T₀	T₀ marks a contextually excessive duration, judged for comparable episodes.
+protracted_s1	model	time	duration_s1	context	D(E) > T₀	T₀ reflects how long this type of episode is expected or tolerated to last.
+time_s2	model	time	duration_s1	context design	∃I ⊆ A, D(I) ≥ D(task)	A is the agent’s set of free instants. I must be a contiguous available episode long enough for the intended uninterrupted task.
+time_s5	partial	time	precede_s1 present_s17	context	t < a ∨ t ∈ I(a,b) ∨ b ≤ t	A moving present window containing the observer’s instant partitions events into earlier, current and later ones. This leaves subjective passage unexplained.
+continuing_s1	model	time	interval_s1	context	∀t ∈ I(a,b), active(E,t)	The chosen interval begins after onset. No lapse of the activity or validity occurs during it.
+remain_s1	model	time	interval_s1	context	∀t ∈ I(a,b), q(t) = q(a)	The selected physical or categorical state q persists unchanged.
+stay_s6	model	time	interval_s1	context	∀t ∈ I(a,b), q(t) = q(a)	Constancy of the relevant state q during an observation interval.
+oldness_s2	model	time	distance_s5 beginning_s1	context	dₜ(a,t₀)/T₀, a ≤ t₀	Compare elapsed time since origin a with a positive characteristic lifetime T₀. Larger ratios indicate greater age.
+period_s2	model	time	interval_s1	math	T = min{h > 0 ∣ ∀t, x(t+h) = x(t)}	For a nonconstant continuous periodic signal the shortest repeating interval has duration T.
+frequency_s1	model	time	duration_s1	math	f = N(E)/D(E)	Count discrete occurrences over a positive observation duration. For completed cycles this is the average cycle rate.
+rhythmic_s1	model	time	distance_s5	context	∃T > 0, ∀i, ∣dₜ(tᵢ₊₁,tᵢ)−T∣ ≤ εT	Use ordered recurring events observed over multiple cycles with a small fractional timing tolerance ε.
+oscillation_s2	model	time	period_s2	math	μ = T⁻¹∫₀ᵀ x(t)dt, min x < μ < max x	The nonconstant continuous periodic quantity x varies on both sides of its mean over the fundamental period T.
+desynchronize_s1	model	time	rhythmic_s1 cause_s6	context	Δᵢ = tᵢ−sᵢ, range(Δ) ≤ ε initially ∧ cause(X, range(Δ) > ε)	Two previously locked event trains lose their stable timing offset under a perturbation. Range is maximum minus minimum lag across corresponding cycles.
+speed_s2	model	time	duration_s1	math	r = (q(b)−q(a))/D(E)	Mean rate of a process with cumulative progress q during its episode E.
+delay_s3	model	time	cause_s6 precede_s1	context	cause(X, t₀ ≺ t₁)	With X an event occurs at t₁, later than the time t₀ in a matched situation omitting X.
+yesterday_s1	model	time	interval_s1	convention context	I(bₖ₋₁,bₖ), bₖ ≤ t₀ < bₖ₊₁	bᵢ are consecutive local civil midnights and t₀ is now. Day length can vary.
+week_s3	model	time	interval_s1	convention	I(b₇ₖ,b₇ₖ₊₇)	Consecutive local midnight boundaries bᵢ indexed from a stipulated Sunday start at b₀.
+bell_s4	model	time	hour_s1	convention signal	tᵢ = t₀ + (i/2) hₜ, i ∈ {1,…,8}	The index counts strokes at successive half hours of a standard four-hour watch starting at midnight or a four-hour offset. Short watches can follow other conventions.
+space_s1	model	spatial		frame	E = ℝ³, ∀R > 0, ∃p ∈ E, ‖p‖ > R	Classical unbounded ambient physical space in Euclidean coordinates.
+location_s1	model	spatial	space_s1 point_s1	math	L ⊆ E, L ≠ ∅	An admissible locus is a singleton point or a spatial extent in the ambient frame.
+position_s1	model	spatial	location_s1	region	B = {X(i) ∣ i ∈ M}	Occupied locus of the body whose material points M have current coordinates X(i).
+surface_s2	model	spatial	position_s1	math	S = ∂U∞(E∖B)	U∞ selects the unbounded component outside a bounded regular solid B. Its boundary gives the exterior surface and excludes sealed cavities.
+space_s2	model	spatial	position_s1	context	G = component(W∖⋃ᵢ Bᵢ, x)	W limits the scene and x selects a free point. Take the connected unoccupied gap containing x among the relevant bodies.
+place_s1	model	spatial	location_s1	context	p ∈ S ∧ (p−aᵢ)ᵢ = (rᵢ)ᵢ	A specified point on geographic surface region S is identified by its relative offsets rᵢ to chosen landmarks aᵢ.
+here_s3	model	spatial	location_s1 point_in_time_s1	context	x(t₀) ∈ H ∧ observer(t₀) ∈ H	H is the observer’s current local region at the reference instant t₀.
+yon_s2	model	spatial	location_s1	context	x ∈ H, observer ∉ H	H is the separate location picked out by the speaker’s indication.
+target_s3	model	spatial	position_s1	design	T = {X(i) ∣ i ∈ Mₕᵢₜ}	Take the occupied locus of those material points whose intersection with a projectile counts as an intended hit.
+distance_s1	model	spatial	location_s1	math	d(A,B) = inf{‖a−b‖ ∣ a ∈ A, b ∈ B}	Minimum spatial gap for compact sets, reducing to ordinary Euclidean distance for individual points.
+near_s8	model	spatial	distance_s1 distance_s5	context	dₖ(A,B) ≤ εₖ, k ∈ {space,time}	Use the matching spatial gap or temporal separation with a positive context-specific threshold. Social relations lie outside this reading.
+close_s21	model	spatial	distance_s1 distance_s5	context	dₖ(A,B) ≤ εₖ, k ∈ {space,time}	Direct spatial or temporal proximity at the selected scale. A cluster reading can apply this criterion to each pair.
+apart_s3	model	spatial	distance_s1 distance_s5	math	dₖ(A,B) > 0, k ∈ {space,time}	Use a spatial gap for compact regions or a temporal separation for instants.
+farther_s4	model	spatial	distance_s1 distance_s5	math	dₖ(X,R) > dₖ(Y,R), k ∈ {space,time}	Both comparisons use the same reference R and type of separation.
+distant_s1	model	spatial	distance_s1	context	d(A,B) ≥ D₀	D₀ is a large separation in the selected scene.
+together_s2	model	spatial	distance_s1	region context	d(A,B) ≤ ε	Apply to impenetrable compact bodies with a small allowed gap including zero.
+abut_s1	model	spatial	position_s1	math	A ∩ B ≠ ∅ ∧ int(A) ∩ int(B) = ∅	Closed full-dimensional regions touch externally. A point suffices unless a shared edge is required.
+touch_s13	model	spatial	abut_s1 interval_s1	math	(∀t ∈ I(a,b), ¬abut(Aₜ,Bₜ)) ∧ abut(Aᵦ,Bᵦ)	Impenetrable bodies remain separate until first exterior contact at b.
+come_together_s1	model	spatial	together_s2 interval_s1	math	¬together(Aₐ,Bₐ) ∧ together(Aᵦ,Bᵦ)	Compare the two bodies at the endpoints of the interval. Their separation closes into contact or proximity.
+center_s1	model	spatial	location_s1 distance_s1	context	c = (∫ᴮ x dμ)/μ(B), C = {x ∈ B ∣ d(x,c) ≤ ε}	Use uniform area or volume measure μ on a bounded convex region B with positive measure. ε is a small central radius.
+surround_s2	model	spatial	location_s1	math	B ∩ A = ∅ ∧ ∀x ∈ B, ∀u, ‖u‖=1 ⇒ ∃t > 0, x+tu ∈ A	Every outward ray from the inner region intersects the surrounding set. Use planar directions for encirclement.
+enclose_s2	model	spatial	surround_s2 distance_s1	context	surround(A,B) ∧ supₓ∈∂B d(x,A) ≤ ε	A lies close around B in all directions under a stipulated gap tolerance.
+span_s7	model	spatial	location_s1 interval_s1	math	L ⊆ A ∨ I(a,b) ⊆ J	An extent A covers all of the specified locus L, or an episode J covers the specified time interval.
+take_up_s4	model	spatial	volume_s1 duration_s1	math	q = V(B) > 0 ∨ q = D(E) > 0	Select the occupied volume of a body or the elapsed duration of an episode in the appropriate units.
+direction_s2	model	mechanics	location_s1	math	u(p,q) = (q−p)/‖q−p‖, p,q ∈ E, q ≠ p	Normalize a nonzero segment from a position to a point along the indicated axis or course.
+dimension_s1	model	mechanics	position_s1 direction_s2	math	W(B,u) = maxₓ∈ᴮ x·u − minₓ∈ᴮ x·u	Distance between parallel support planes for a compact body B in the chosen unit direction u.
+length_s1	model	mechanics	dimension_s1	context	L(B) = maxᵤ∈ᴰ W(B,u)	D is the set of relevant longitudinal and transverse axes. Including every direction instead would yield the diameter.
+depth_s1	model	mechanics	dimension_s1	context	D(B) = W(B,uᵢₙ)	Measure from an opening or front reference plane along the selected inward, downward or rearward axis.
+width_s1	model	mechanics	dimension_s1	context	w(B) = W(B,uₛ)	uₛ is the side-to-side axis in the assigned arrangement.
+reach_s10	model	mechanics	dimension_s1	math	minₓ∈ᴮ x·u + W(B,u) = u·q	The end of the body extends exactly to the plane through q normal to u.
+project_s4	model	mechanics	dimension_s1	context	minₓ∈ᴮ x·u + W(B,u) > u·q	A protrusion extends beyond a chosen surrounding plane with outward normal u.
+stretch_out_s1	model	mechanics	length_s1 interval_s1	math	L(Bᵦ) > L(Bₐ)	Compare the same material body and corresponding axes at the interval endpoints. Straightening or material stretch may increase its longitudinal extent.
+slender_s1	model	mechanics	width_s1 length_s1	context	w(B)/L(B) < ε	Use a small class-specific ratio, taking the larger transverse width. Only the physical build reading is covered.
+rod-shaped_s1	model	mechanics	cylindrical_s1 length_s1 width_s1	context	B = Z ∪ H₁ ∪ H₂, L(B)/w(B) ≥ κ	A straight cylindrical trunk Z ends in hemispherical caps H₁,H₂ matching its radius. κ selects elongated forms.
+move_s6	model	mechanics	interval_s1 distance_s1	region	∃s,t ∈ I, d(p(s),p(t)) > 0	Track a designated body reference point p. A round trip counts as motion.
+travel_s4	model	mechanics	interval_s1 distance_s1	region	∃s,t ∈ I, d(p(s),p(t)) > 0	Spatial reading with a material reference position p in one frame. No minimum journey length is imposed.
+go_s5	model	mechanics	interval_s1 distance_s1	region	∃s,t ∈ I, d(p(s),p(t)) > 0	Physical change of reference position p, including journeys returning to the origin.
+rest_s8	model	mechanics	interval_s1 position_s1	math	∀i ∈ M, ∀t ∈ I, Xᵢ(t) = Xᵢ(a)	All macroscopic material points keep their initial positions in the selected frame.
+stay_put_s1	model	mechanics	interval_s1 location_s1	region context	∀t ∈ I, p(t) ∈ H	A reference point remains in the same designated place H, allowing local motion.
+move_s8	model	mechanics	displacement_s2 rest_s8	math	¬rest(B,I) ∧ ¬translation(B,I)	At least one material point moves and the displacements of all points do not coincide throughout the interval. Rotation and deformation both qualify.
+displacement_s2	model	mechanics	position_s1 interval_s1	math	∃d ≢ 0, ∀i ∈ M, ∀t ∈ I, Xᵢ(t) = Xᵢ(a)+d(t)	A translation shares one displacement vector across every material point i at any given instant t.
+speed_s1	model	mechanics	distance_s1 point_in_time_s1	region	s(t) = limₕ→₀ d(p(t+h),p(t))/∣h∣	Instantaneous speed of a differentiable trajectory in the given frame.
+acceleration_s3	model	mechanics	speed_s1 direction_s2	math	v = s u, a(t) = dv/dt	u is the instantaneous unit tangent of the trajectory. Set v to zero at zero speed and differentiate when the limit exists.
+mass_s1	model	mechanics	kilogram_s1 acceleration_s3	gravity dynamics	m = (1 kg) ‖aᵣ‖/‖a‖	In an isolated two-body comparison, a and aᵣ are nonzero opposing accelerations of the specimen and a reference kilogram. The inverse ratio fixes inertial mass. Equivalence of inertial and passive gravitational mass makes it the weight coefficient in a given gravitational field.
+body_s4	model	mechanics	mass_s1 volume_s1 position_s1	context	m(B) > 0 ∧ V(B) > 0 ∧ ∀C ∈ P∖{B}, int(B) ∩ int(C) = ∅	P is the scene’s partition into individually tracked macroscopic material regions. Identity of components is scale dependent.
+density_s1	model	mechanics	mass_s1 volume_s1	math	ρ = m(B)/V(B), V(B) > 0	Mean mass density of a material region. A local value uses shrinking representative volumes where the limit exists.
+center_of_mass_s1	model	mechanics	mass_s1 position_s1	math	c = (∑ᵢ mᵢXᵢ)/(∑ᵢ mᵢ)	Take a finite collection of material points with positive total mass. Continuous limits replace sums with mass integrals.
+momentum_s2	model	mechanics	mass_s1 speed_s1 direction_s2	math	p = m s u	Classical point momentum for speed s and direction u of motion. At rest take the zero vector.
+force_s2	model	mechanics	momentum_s2	math	Fₙₑₜ = dp/dt	Net external mechanical action on a fixed material system in an inertial frame. An individual contribution can be isolated by subtracting the others under superposition.
+gravity_s1	model	mechanics	mass_s1 distance_s1 direction_s2	constants	F₁←₂ = G m₁m₂ u(x₁,x₂)/d(x₁,x₂)²	Classical attraction of separated point masses or exterior spherical sources. G is the empirical gravitational constant. Sum contributions from multiple sources.
+weight_s1	model	mechanics	gravity_s1	math	W = ∑ⱼ Fᴮ←ʲ	Sum gravitational forces on the body from local sources. Take the downward component in the local vertical approximation, excluding support forces.
+torque_s1	model	mechanics	force_s2	math	τₒ = (x−o) × F	Moment about o of a force applied at x. Its component along an axis gives the twisting action about that axis.
+work_s5	model	mechanics	force_s2	math	W = ∫ᵧ F·dx	Integrate the applied force along the path of its point of application. Perpendicular forces contribute zero.
+kinetic_energy_s1	model	mechanics	mass_s1 speed_s1	math	K = ∑ᵢ mᵢ sᵢ²/2	Classical translational motion of point constituents relative to the same frame.
+potential_energy_s1	model	mechanics	work_s5	math	U(x)−U(x₀) = −∫ₓ₀ˣ F·dr	For a conservative force, the negative of the work between two configurations is path independent. Set a reference value at x₀.
+energy_s1	model	mechanics	kinetic_energy_s1 potential_energy_s1 joule_s1	stats	E = K + U + ∑ᵢ pᵢ εᵢ, Eₛᵢ = E/J	For a closed system, add bulk kinetic energy K, external potential U and the probability-weighted mean of microscopic internal levels εᵢ excluding bulk contributions. Eₛᵢ gives the numerical value in joules. Available work depends on constraints.
+newton's_law_of_motion_s1	model	mechanics	momentum_s2 acceleration_s3	math	L ∈ {ΣF = 0 ⇒ v constant, ΣF = dp/dt = ma, F₁←₂ = −F₂←₁}	Three classical laws for constant masses. The first identifies inertial frames by free motion. The last assumes direct pair interactions.
+fall_s13	model	mechanics	acceleration_s3 weight_s1 mass_s1 center_of_mass_s1	math	m c″ = W ∧ Σᵢ ‖Fᵢⁿᵒⁿᵍʳᵃᵛ‖ = 0 ∧ c′·W > 0	The center of mass c has downward motion and acceleration solely due to gravity in a local inertial frame. Upward ballistic travel fails the last test.
+pressure_s1	model	mechanics	force_s2 area_s6 pascal_s1	math	p = −F·n/A(S), A(S) > 0, pₛᵢ = p/Pa	Mean compressive normal force per area on a planar patch S with unit outward normal n. The SI numerical reading divides by the pascal. For local pressure take a small-patch limit.
+pressure_s3	model	mechanics	pressure_s1 interval_s1	math	∀t ∈ I, p(S,t) > 0	An external agent maintains compressive contact over a positive duration on patch S.
+stress_s5	model	mechanics	force_s2 area_s6	math	σn = limₐ→₀ F(Sₐ,n)/a, a = A(Sₐ)	Internal contact traction on a shrinking cut of normal n through a material point. Across all orientations this gives the stress tensor, including shear.
+strain_s1	model	mechanics	length_s1 force_s2	math	ε = (L(F)−L(0))/L(0)	Engineering strain of a uniaxially loaded specimen with positive reference length. Compression has negative sign.
+elastic_s3	model	mechanics	strain_s1 interval_s1	context	∀F ∈ R, limₜ→∞ ε(t after unloading F) = 0	For an ideal axial sample after a finite loading interval, over an explicitly chosen nonzero range R of extension and compression. Permanent set fails.
+uncompress_s1	model	mechanics	strain_s1 interval_s1	math	ε(a) < 0 ∧ ε(b) = 0	The initially compressed specimen regains its original axial form at the end of the chosen interval. Assume uniform axial deformation.
+resonance_s2	model	mechanics	oscillation_s2 force_s2 mass_s1	constants context	A = F₀/√((k−mω²)²+(bω)²), ∣ω−√(k/m)∣ ≤ δ, A ≥ M F₀/k	Steady harmonic response at ω = 2π/T to a small positive force amplitude F₀. Measured stiffness k and small positive damping b specify the oscillator. δ is narrow and M is a large gain threshold.
+vertical_s3	model	reference	direction_s2	gravity	∣u·U∣ = 1	For a unit direction u, U is the local upward unit vector opposite gravity.
+horizontal_s2	model	reference	right_angle_s1	gravity frame	θ(v,U) = π/2	A nonzero direction v forms a right angle with local up U.
+height_s1	model	reference	dimension_s1	gravity	H(B) = W(B,U)	Vertical size between a body’s lowest and highest support planes.
+topmost_s1	model	reference	height_s1	math	x ∈ B ∧ x·U = minₚ∈ᴮ p·U + H(B)	Among compact positions B select all ties at the greatest upward coordinate.
+lie_s5	model	reference	horizontal_s2	region	θ(v,U) = π/2, v = x₂−x₁	x₁ and x₂ are the lower and upper ends of the principal body axis. This captures horizontal posture.
+slanted_s1	model	reference	angle_s1	frame gravity	0 < θ(u,U) < π ∧ θ(u,U) ≠ π/2	A spatial line direction u is oblique to local vertical U.
+slantwise_s1	model	reference	direction_s2 angle_s1	gravity	0 < ∣cos θ(u(p,q),U)∣ < 1	The indicated course from p to q is neither level nor vertical relative to local up U.
+crosswise_s1	model	reference	right_angle_s1	frame	θ(u,v) = π/2	Transverse direction v across the designated long axis u, in the exact perpendicular case.
+forward_s4	model	reference	direction_s2	context	u(p,q)·F > 0	The indicated direction has positive projection on the assigned unit front F of the object.
+right_s13	model	reference	direction_s2	gravity context	(F × U)·u(p,q) > 0	With a right-handed frame, horizontal unit front F and upward unit U, this selects the right half-space.
+face_s16	model	reference	direction_s2	region context	F = u(p,q)	A body’s designated front normal F points from its location p toward the selected point q.
+orient_s3	model	reference	direction_s2	region context	R e = u(p,q)	An assigned body axis e under current rigid attitude R has the specified world direction from p to q.
+contrary_s1	partial	reference	direction_s2	math	u(p,q) = −u(p,r)	Covers directly opposed spatial directions only.
+north_s5	model	reference	direction_s2	gravity convention	N = u(0,Z−(Z·U)U)	Project the positive terrestrial spin axis Z onto the plane normal to local up U. Exclude the poles.
+east_s4	model	reference	north_s5	math	E = N × U	Take the cross product of true north and local up in a right-handed frame.
+south_s5	model	reference	north_s5	math	S = −N	Reverse true north on the horizon.
+bearing_s2	model	reference	east_s4 north_s5	convention	β(v) = atan2(v·E,v·N) mod 2π	Horizontal bearing measured clockwise from north. A vertical vector has no bearing.
+azimuth_s1	model	reference	bearing_s2	context	α = β(x−s)	Use the line of sight from observer s to the celestial body x in the local horizon frame. At zenith or nadir the angle is undefined.
+north-northeast_s1	model	reference	bearing_s2	convention	cos(β(v)−π/8) ≥ cos(π/16)	Classify an indicated location or travel vector v by nearest one of sixteen equally spaced compass directions, allowing boundary ties.
+north-northwest_s1	model	reference	bearing_s2	convention	cos(β(v)−15π/8) ≥ cos(π/16)	Classify by the sixteen-direction compass sector centered one step west of north, allowing boundary ties.
+south_s6	model	reference	bearing_s2	context	cos(β(v)−π) ≥ cos δ	v points toward the relevant location, front, course or source. δ sets a narrow directional tolerance.
+southern_s3	model	reference	south_s5 direction_s2	context	u(c,x)·S > 0	In a local horizontal map, x is the site or origin and c is the chosen regional dividing point.
+zenith_s1	model	reference	sphere_s6	frame gravity context	z = s + R U ∈ S(s,R)	Use the sphere centered at observer s with radius R and unit up U opposite local gravity.
+come_up_s10	model	reference	angle_s1 interval_s1	frame gravity context	θ(v(a),U) > π/2 ∧ θ(v(b),U) < π/2	A celestial sightline v crosses the geometric horizon upward during a single crossing interval. Ignore refraction and angular diameter.
+latitude_s1	model	reference	angle_s1	frame convention	φ = π/2 − θ(r,Z)	Signed geocentric latitude from radius r and positive polar axis Z, in the spherical-body approximation.
+longitude_s1	model	reference	direction_s2	convention	r = u(c,x), λ = atan2(r·(Z×G),r·G)	r points from terrestrial center c to site x, Z is the positive unit spin axis and G the prime meridian’s equatorial unit direction. East is positive and poles are excluded.
+right_ascension_s1	model	reference	direction_s2	convention	v = u(s,x), α = (12/π)[atan2(v·(Z×Q), v·Q) mod 2π]	Sightline v from s to x gives an eastward equatorial angle in hours for unit polar axis Z and vernal equinox direction Q at a common epoch. Exclude pole directions.
+arctic_circle_s1	model	reference	latitude_s1	constants	{x ∣ φ(x) = π/2 − ε}	ε is terrestrial obliquity at the chosen epoch. For a spherical Earth and a point Sun without refraction the solstitial midnight or noon center just grazes the horizon.
+sea_level_s1	model	reference	interval_s1	frame gravity convention constants	z̄ = (∑ᵢ zᵢ)/n, zₘ = (mean(H)+mean(L))/2	Use equally spaced measured ocean heights zᵢ over a fixed epoch for local mean sea level. The midpoint of high and low water means H,L is a distinct mean tide datum also suggested by the wording.
+rotate_s1	model	motion	position_s1 interval_s1 straight_line_s1	math	Xᵢ(t) = c + [uuᵀ + (I−uuᵀ)cos φ(t) + [u]× sin φ(t)](Xᵢ(a)−c), ∃i,t, Xᵢ(t) ≠ Xᵢ(a)	The fixed axis is the line c+ℝu for unit u and [u]×v means u×v. All points share one continuous angle φ with φ(a)=0 and I denotes the identity matrix.
+angular_velocity_s1	model	motion	rotate_s1	math	ω(t) = dφ/dt	Differentiate the continuously unwrapped signed angle about the assigned fixed axis.
+day_s1	model	motion	angular_velocity_s1	convention	T = min{τ > 0 ∣ ∫[t,t+τ] ω(s) ds = 2π}	Use Earth’s spin relative to the mean solar direction for the ordinary day. A stellar reference gives a different duration.
+turn_over_s3	model	motion	rotate_s1 move_s6	math	∣Δφ∣ = π ∧ d(p(a),p(b)) > 0	A half turn about a fixed support edge moves an off-axis body center p. This is the simple tipping case.
+turn_away_s4	model	motion	angle_s1 interval_s1	frame region context	θ(F(b),v) > θ(F(a),v)	The body front F turns farther from the selected reference direction v.
+twist_s14	model	motion	rotate_s1	math	∃z₁,z₂,t, φ(z₁,t) ≠ φ(z₂,t)	Sections of a flexible body at axial coordinates z₁,z₂ rotate through different angles about their shared axis relative to the initial state.
+twist_s18	model	motion	rotate_s1	dynamics	φ(z,b)−φ(z,a) = κz, κ ≠ 0	An applied end rotation with the other end fixed imposes a uniform twist on sections of a straight rod. z measures axial distance from the fixed end.
+vibrate_s1	model	motion	oscillation_s2 position_s1 frequency_s1	context	Xᵢ(t) = c + A u sin(2πt/T + φ), A > 0, f = N/D = 1/T ≥ f₀	A tracked point oscillates about c in unit direction u over at least two full cycles. f₀ sets a class-specific rapid rate.
+swing_s11	model	motion	oscillation_s2 direction_s2	region	p(t) = c(t) + A u sin(2πt/T + φ), A > 0	A tracked position oscillates laterally in unit direction u about a stationary or uniformly advancing center c(t).
+swing_s12	model	motion	rotate_s1 angle_s1	math	θ(v(a),v(b)) > 0 ∧ 0 < ∣φ(b)−φ(a)∣ ≤ π	A turn along a circular arc with continuously changing heading v about a fixed center. End headings are nonzero.
+swoop_s5	model	motion	speed_s1	context gravity	p(t) = c + R(u cos φ(t) − U sin φ(t)), 0 ≤ φ ≤ π, s(t) ≥ s₀	Follow a curved semicircular descent and rise in a vertical plane with horizontal unit u and upward U. The angle increases from zero to π, R is positive and s₀ sets a high speed threshold.
+direct_s14	model	motion	distance_s1 speed_s1	math	∫ₐᵇ s(t) dt = d(p(a),p(b)) > 0 ∧ ∀t ∈ (a,b), s(t) > 0	A smooth path between distinct endpoints uses the minimum length without pauses or reversals.
+slowly_s1	model	motion	speed_s1	context	0 < s(t) < s₀	The selected class supplies the threshold s₀ for slow motion.
+get_going_s1	model	motion	rest_s8 move_s6	math	rest(B,[a,c)) ∧ ∀h ∈ (0,b−c], move(B,[c,c+h))	A stationary body begins changing its tracked position at c with no further initial wait.
+reach_s5	model	motion	move_s6	context	p(b) ∈ H ∧ ∀t ∈ [a,b), p(t) ∉ H	A moving point first arrives in the closed destination H at b. This is spatial arrival.
+come_s3	model	motion	move_s6	context	p(b) ∈ H ∧ ∀t ∈ [a,b), p(t) ∉ H	The path reaches its selected destination H for the first time in this episode.
+go_away_s2	model	motion	move_s6	context	p(a) ∈ H ∧ d(p(b),H) > 0	A trajectory starts in the stated place and ends a positive distance outside it.
+forth_s2	model	motion	move_s6	context	p(a) ∈ H ∧ d(p(b),H) > 0	Marks the origin H of outward movement.
+follow_s1	model	motion	move_s6 direction_s2	math	∃τ > 0, ∀t, p(t) = q(t−τ) ∧ q′(t)·u(p(t),q(t)) > 0	One traveler traces the other’s course at fixed delay and remains behind along the leader’s direction of travel. Restrict to regular paths without loops.
+lag_s4	model	motion	move_s6 direction_s2	math	u·(q(b)−p(b)) > max(0,u·(q(a)−p(a)))	In the common direction of travel u, p finishes behind q with an increased deficit.
+catch_up_with_s1	model	motion	move_s6 direction_s2	math	u·(q(a)−p(a)) > 0 ∧ ∃t > a, u·(q(t)−p(t)) = 0	On the same straight course u, traveler p advances from behind and draws level with q. Passing is optional.
+overtake_s1	model	motion	move_s6 direction_s2	math	u·(q(a)−p(a)) > 0 ∧ ∃t > a, u·(q(t)−p(t)) = 0	This particular catch-up sense requires drawing level on a shared straight course u. Continued advance beyond q is optional.
+walk_around_s2	partial	motion	move_s6	math	p(a) = p(b) ∧ ∣∫ d arg(p(t)−c)∣ = 2π	A planar circuit avoiding c winds once about it. This leaves the walking gait open.
+step_s2	partial	motion	distance_s1	gravity region	d(Px₁,Px₂), P = I − UUᵀ	Horizontal separation of consecutive alternating foot placements x₁,x₂ for unit up U. The gait events must be identified separately.
+cause_s6	model	intervention	interval_s1	dynamics context	E(I ∣ X=1) = 1 ∧ E(I ∣ X=0) = 0	In a deterministic comparison over the same interval, applying physical intervention X produces event E and omitting it prevents E. Hold the initial conditions and other inputs fixed. Redundant causes fall outside this test.
+move_s7	model	intervention	cause_s6 move_s6	math	cause(X, d(p(a),p(b)) > 0)	Applying X changes the final position of the tracked point relative to its starting place, where omission would leave it there.
+raise_s6	model	intervention	cause_s6 move_s6	gravity	cause(X, (p(b)−p(a))·U > 0)	The intervention gives the moving object a net displacement upward along local vertical U.
+bring_back_s1	model	intervention	cause_s6 move_s6	math	cause(X, p(b) = p(a)) ∧ ∃t ∈ (a,b), d(p(t),p(a)) > 0	Apply X only after departure. Compare against the same outward journey without the returning action.
+place_s18	model	intervention	cause_s6 move_s6	context	p(a) ∉ H ∧ cause(X,p(b) ∈ H)	A physical intervention moves the individual into region H. Social situations are outside this reading.
+put_back_s1	model	intervention	cause_s6 move_s6	context	p(a) ∉ H ∧ cause(X,p(b) ∈ H)	H is the assigned home position previously occupied by the item.
+remove_s2	model	intervention	cause_s6 move_s6	context	p(a) ∈ H ∧ cause(X,p(b) ∉ H)	A physical action displaces an object from its original site H.
+take_away_s2	model	intervention	cause_s6 move_s6	context	p(a) ∈ H ∧ cause(X,p(b) ∉ H)	The concrete removal sense with the original place H as reference.
+take_out_s3	model	intervention	cause_s6 move_s6	context	p(a) ∈ int(H) ∧ cause(X,d(p(b),H) > 0)	The tracked item is moved from inside the container region H to outside.
+direct_s11	model	intervention	cause_s6 direction_s2 speed_s1	design	cause(X, ∀t ∈ I, p′(t) = s(t) u(t) ∧ s(t) > 0)	Action X steers an advancing body along the prescribed unit heading u(t). The scalar s(t) is its progress rate.
+urge_s3	model	intervention	force_s2 direction_s2	context	∫ₐᵇ F·u dt > 0	An applied force gives positive impulse in a specified direction u. Only physical urging is included.
+drive_back_s1	model	intervention	cause_s6 force_s2 direction_s2	math	F·u < 0 ∧ cause(F,(p(b)−p(a))·u < 0)	The applied force opposes the initial forward direction u and causes retreat.
+drive_out_s2	model	intervention	cause_s6 force_s2 move_s6	context	p(a) ∈ H ∧ cause(F,d(p(b),H) > 0)	An applied force expels an object across the boundary of H.
+press_down_s1	model	intervention	pressure_s3	gravity	press(S,I) ∧ ∀t ∈ I, F(t)·U < 0	An external force presses the patch S with a downward component opposite local up U.
+weight_down_s1	model	intervention	weight_s1 pressure_s3	math	Fₗₒₐd = Wₗₒₐd ∧ press(S,I)	A resting added load transmits its full downward weight through compressive contact with the underlying body.
+rest_on_s1	model	intervention	rest_s8 weight_s1 abut_s1 torque_s1	math	rest(B,I) ∧ abut(B,A) ∧ Fᴬ→ᴮ = −Wᴮ ∧ Στ = 0	A stationary body B is held up entirely by upward contact from the lower body A with zero total torque.
+hang_s4	model	intervention	weight_s1 rest_s8 direction_s2 vertical_s3	math	rest(B,I) ∧ vertical(u(p,q)) ∧ T u(p,q) = −Wᴮ, T > 0	A stationary body is held from above by tension T acting from its attachment p toward a higher anchor q. No lower support is present.
+suspend_s1	model	intervention	hang_s4	context	hang(B) ∧ ∃δ > 0, ∀θ ∈ (−δ,δ), admissible(θ)	A body hangs from a freely pivoting attachment. The available configurations admit small unobstructed swings in a selected vertical plane.
+pull_along_s1	model	intervention	force_s2 speed_s1 direction_s2	context	T·u > 0 ∧ R·u < −R₀ ∧ s > 0	Positive traction T moves a load along unit tangent u against substantial resisting force R throughout the interval. R₀ sets the local threshold.
+spring_s9	model	intervention	touch_s13 speed_s1 direction_s2	math	v₋·n < 0 < v₊·n	At first impact with a fixed face, the incoming and outgoing velocities s u have opposite normal signs for outward unit normal n.
+toss_s4	model	intervention	force_s2 fall_s13	context	0 < ‖∫ₐᵇ F dt‖ ≤ J₀ ∧ v(b)·U > 0 ∧ ∃t > b, fall(t)	A light applied impulse releases a body upward into a ballistic arc followed by free descent. Assume initial rest, negligible drag and a small impulse threshold J₀ for that object.
+sag_s3	model	intervention	cause_s6 position_s1	gravity	cause(X, ∃s ∈ (0,1), [x(s)−(1−s)x(0)−sx(1)]·U < 0)	An initially straight flexible span with fixed endpoints bows downward under X. x(s) is its final profile.
+bulge_s3	model	intervention	surface_s2 interval_s1	context	δ(x) = (Xᵦ(x)−x)·n(x), maxₓ∈ᴾ δ(x) > max(0,maxₓ∈∂P δ(x))	In body coordinates, an interior part of surface patch P moves outward farther than the rim along initial normals n. P is a compact local patch.
+sunken_s1	model	intervention	surface_s2	context	minₓ∈ᴾ x·n < minₓ∈∂P x·n − ε	A local surface patch P dips below its surrounding rim in a chosen outward normal direction n. ε sets the minimum perceptible depression.
+go_under_s1	partial	intervention	move_s6	gravity context	U·p(a) ≥ h ∧ U·p(b) < h	Spatial submergence below a reference surface at level h. The supplied description leaves the intended medium unspecified.
+enfold_s1	model	intervention	surface_s2 surround_s2 cause_s6	math	cause(X, surround(A,int(B)) ∧ ∂B ⊆ A)	An action wraps a complete covering A onto the exterior of B. Take a solid without closed cavities.
+spread_s13	model	intervention	area_s6 position_s1 interval_s1	context	A(PBᵦ ∩ S) > A(PBₐ ∩ S) ∧ S ⊆ PBᵦ	The footprint P of the material B expands over the designated planar region S until it covers it.
+life_s5	model	intervention	interval_s1	design	I(a,b) maximal with ∀t ∈ I, q(t) ∈ R	The uninterrupted service episode has measured performance q in the stipulated functional range R from commissioning until loss of function.
+unit_s1	model	intervention		convention	u > 0 ∧ ∀q ∈ Q, q = n(q)u ∧ n(u) = 1	On an additive ratio scale Q a community fixes a reference amount u, and numerical readings n compare like quantities to that standard.

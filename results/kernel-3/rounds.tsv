@@ -1,0 +1,22 @@
+step	labels	starts	examples
+1	32	19	antiparticle_s1 area_s6 artifact_s1 atomic_number_s1
+2	45	24	action_potential_s1 ampere_s2 animal_s1 arctic_circle_s1
+3	63	43	airwave_s1 anion_s1 aquatic_plant_s1 beginning_s1
+4	70	48	abut_s1 antiquark_s1 apart_s3 are_s1
+5	78	63	acceleration_s3 angular_velocity_s1 baryon_number_s1 brake_pad_s1
+6	28	20	atmosphere_s2 bearing_s2 bone_s1 cartilage_s1
+7	30	17	avoirdupois_s1 azimuth_s1 bell_s1 blood_s1
+8	22	12	bird_s1 blood_cell_s1 blood_vessel_s1 fetus_s1
+9	31	22	artery_s1 autonomic_nervous_system_s1 drive_back_s1 drive_out_s2
+10	24	20	brake_shoe_s1 capillary_s2 elastic_s3 electric_potential_s1
+11	14	7	amalgam_s1 crystal_s1 ear_s1 electric_resistance_s1
+12	18	14	chemical_bond_s1 electromagnetic_s1 granular_s2 hearing_s6
+13	16	10	bulk_modulus_s1 chemical_reaction_s1 cold_s4 compound_s2
+14	40	29	acid_s1 adenine_s1 alkali_s1 burglar_alarm_s1
+15	31	21	absorption_s1 austenite_s1 burn_s10 calcium_carbonate_s1
+16	21	13	adenosine_s1 adsorption_s1 air_s1 aragonite_s1
+17	16	11	atmosphere_s3 carbonated_s1 cloud_s1 exhalation_s2
+18	13	12	cyclone_s1 diaphragm_s2 jet_engine_s1 precipitation_s3
+19	5	4	airplane_s1 evening_s1 larynx_s1 precipitation_s1
+20	2	2	true_vocal_fold_s1 weather_s1
+21	1	1	resonance_s5

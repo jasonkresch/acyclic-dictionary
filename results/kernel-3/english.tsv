@@ -1,0 +1,14 @@
+label	earlier	now	original_inputs
+alcohol_s2	False	restored	series_s1 volatile_s2 hydroxyl_s1 compound_s2 make_s8 hydrocarbon_s1 distillation_s1
+chalk_s1	False	restored	soft_s1 whitish_s2 calcite_s1
+diamagnetic_s1	True	model	relate_s2 exhibit_s3 diamagnetism_s1 slightly_s1 repel_s2 magnet_s1
+electric_potential_s1	True	model	difference_s1 electrical_s2 charge_s1 point_s2 circuit_s1 express_s4 volt_s1
+error_s2	False	restored	inadvertent_s1 incorrectness_s2
+ferromagnetism_s1	True	model	phenomenon_s1 exhibit_s3 material_s1 like_s8 iron_s1 nickel_s1 cobalt_s1 become_s1 magnetized_s1 magnetic_field_s1 retain_s1 magnetism_s1 field_s5 remove_s2
+halogen_s1	True	model	related_s1 nonmetallic_s1 element_s3 fluorine_s1 chlorine_s1 bromine_s1 iodine_s1 astatine_s1 be_s2 monovalent_s2 readily_s1 form_s18 negative_s4 ion_s1
+negative_charge_s1	True	model	have_s2 surplus_s1 electron_s1 low_s6 electric_potential_s1
+power_s10	False	restored	supply_s6 force_s1 power_s2 functioning_s1
+scheelite_s1	True	model	mineral_s1 use_s8 ore_s1 tungsten_s1
+show_s13	False	restored	indicate_s3 certain_s1 reading_s3 gauge_s1 instrument_s2
+strong_interaction_s1	True	model	physics_s1 interaction_s2 bind_s10 proton_s1 neutron_s1 together_s2 nucleus_s1 atom_s1 mediate_s1 gluon_s1
+thortveitite_s1	True	model	mineral_s1 consist_s1 scandium_s1 yttrium_s1 silicate_s1 source_s1
