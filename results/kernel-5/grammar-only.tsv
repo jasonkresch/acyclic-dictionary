@@ -1,0 +1,16 @@
+gloss	sense_ids	role	illustration	assumptions
+ten 10s	100_s1 c_s7 century_s2 hundred_s1 one_c_s1	Arithmetic	10 × 10 = 100	Read the plural as a count of equal groups.
+twelve dozen	144_s1 gross_s1	Arithmetic	12 × 12 = 144	One dozen supplies the group size 12.
+in accordance with	accordingly_s2	Relation	Conforms(x, r)	This only names a relation. The standard r and the test of conformity are still missing.
+without anybody else or anything else	alone_s6 solo_s7 unaccompanied_s4	Absence	¬∃y ∈ S (y ≠ x ∧ accompanies(y,x))	Requires an interpretation of accompaniment and a domain S.
+one from the other	apart_s7	Relation	R(x,y), x ≠ y	The participants are distinct. Which separation or distinction applies is still open.
+before anything else	first_s13 first_of_all_s1 first_off_s1 firstly_s1 foremost_s5	Order	∀y ∈ S ∖ {x}, x ≺ y	Supply the comparison set S and a strict order. This version assumes a unique first item.
+of or concerning this	hereof_s1	Reference	About(x, d₁)	Resolve the demonstrative d₁ and the topic relation.
+one behind the other	in_tandem_s1 tandem_s3	Space	(p₁ − p₂) · u < 0	Take u to point forward. This tests depth only. Tandem alignment would need a lateral tolerance.
+a billion	milliard_s1	Arithmetic	10⁹	Use the short-scale convention. The sense label and the convention matter.
+on that	on_it_s1 on_that_s1 thereon_s1	Reference	On(x, d)	Resolve d. The preposition may be spatial or abstract.
+except that	only_s7	Scope	P subject to exception Q	The host claim and scope of the exception have to be supplied. No single truth function is assumed.
+as yourself	personally_s1	Reference	role(x) = self(addressee)	A schematic reading requires a conversational role, an addressee and a criterion for identity.
+of or concerning this or that	thereof_s1	Reference	About(x, d₁) ∨ About(x, d₂)	Supply the intended referents and the relevant topic relation.
+to that	thereto_s1 to_it_s1 to_that_s1	Reference	To(x, d)	Resolve d and whether the relation indicates a target, destination or another role.
+with that or this or it	therewith_s1	Reference	∃d ∈ D, With(x, d)	The context supplies the possible referents D and the sense of “with.”

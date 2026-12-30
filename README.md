@@ -6,9 +6,15 @@
 
 A research project proposed by Jason K. Resch. The initial aim is an ordered dictionary of 20,000 common English headwords, with each occurrence linked to its intended meaning. The project will also ask what an unfamiliar reader can infer from relationships among words alone.
 
+## Grammar, particle equations and two observers
+
+**[Download the latest single-file dictionary](https://github.com/jasonkresch/acyclic-dictionary/raw/refs/heads/mathematical-kernel/dictionary/Acyclic-Dictionary-Structure.html)** · [What did Grammar hide?](results/kernel-5/) · [Form directory](results/kernel-5/grammar-forms.tsv) · [Rebuild and test](kernel/grammar/)
+
+The new reader opens on the electron. Choose **Ψ Particles** to compare the field equations and move one observer relative to another. Choose **¶ Grammar** to inspect all 2,507 forms, search the actual uses of *without*, or review the 31 entries whose entire gloss received that tag. Both additions are inspection tools. All previous study data remain intact.
+
 ## Explore in both directions · Paths
 
-**[Download the latest offline dictionary](https://github.com/jasonkresch/acyclic-dictionary/raw/refs/heads/mathematical-kernel/dictionary/Acyclic-Dictionary-Paths.html)** · [What reaches mathematics?](results/kernel-4/) · [Inspect all 54 cases](results/kernel-4/math-paths.tsv) · [Reader code and checks](kernel/paths/)
+**[Download the Paths edition](https://github.com/jasonkresch/acyclic-dictionary/raw/refs/heads/mathematical-kernel/dictionary/Acyclic-Dictionary-Paths.html)** · [What reaches mathematics?](results/kernel-4/) · [Inspect all 54 cases](results/kernel-4/math-paths.tsv) · [Reader code and checks](kernel/paths/)
 
 Open the HTML locally in a recent browser. Start at **pressure**. Prerequisites appear on the left and direct dependents on the right. Click either heading to search the full list. Choose **∑ Kernel** for the symbols and their uses, **NAND** for an interactive adder, or **Evidence** for a route from personal observations to shared measurements. Try `asleep_s2` at three levels to see where its two paths end.
 
