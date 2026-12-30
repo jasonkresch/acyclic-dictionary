@@ -1,0 +1,127 @@
+.pPage{--indigo:#534289;--pale:#f4f0fd;padding:0;overflow-wrap:anywhere}
+.pPage .pBar,.pChoices,.pShortcuts,.pPager,.pRow,.pModules button>span,.pAxes,.pTruth,.pLegend{display:flex;align-items:center;gap:10px}
+.pBar,.pPager,.pModules button>span,.pAxes,.pTruth{justify-content:space-between}
+.pBar{padding:14px 2.2%;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.pChoices,.pShortcuts,.pLegend{flex-wrap:wrap}
+.pChoices{margin:auto;justify-content:center}
+.pChoices .pK{background:var(--pale);color:var(--indigo);border-color:#dcd5ee}
+.pHeading,.pBelow{display:grid;grid-template-columns:minmax(0,36fr) minmax(0,64fr);gap:5%;padding:21px 3.2%;align-items:center}
+.pHeading h1{margin:2px 0 8px;font-size:clamp(2.4rem,4.1vw,4rem)}
+.pHeading h1.long{font-size:clamp(1.9rem,3.05vw,3.1rem)}
+.pHeading .definition{font-size:clamp(1.16rem,1.54vw,1.43rem);margin:0}
+.pHeading .senseLine{gap:8px}
+.pLead{font:1.1rem/1.5 var(--serif)}
+.pFormula .kMath,.pHeading .kMath{color:var(--indigo);margin:8px 0 2px}
+.pNote,.pFormula details{font-size:.88rem;color:var(--soft);margin-top:6px}
+.pFormula summary{cursor:pointer;color:var(--pine);font-weight:600}
+.pShortcuts{margin:10px 0;gap:6px}
+.pShortcuts button{background:var(--mint);padding:4px 10px;border-radius:7px}
+.pShortcuts button:hover,.pModules button:hover,.pRow:hover{background:#e5efe6}
+.pBelow{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;padding-block:26px}
+.pBelow .numbers{padding:13px 0}
+.pBelow .entrybar{margin-bottom:14px}
+.pGraph{border:solid var(--line);border-width:1px 0;border-radius:0;height:auto;min-height:0}
+.pGraph .mapHead{padding:12px 2.2% 6px;display:flex;align-items:center;flex-wrap:wrap}
+.pGraph .mapHead h3{font-size:.97rem}
+.pGraph .mapHead .iconBtn{height:32px;min-width:32px}
+.pGraph .mapfoot{padding:5px 2.2% 13px}
+.pGraph .canvas{flex:1 0 auto;height:clamp(326px,39vh,428px);min-height:0}
+.pGraph.big{height:auto;min-height:0}
+.pGraph.big .canvas{flex:1 1 0;height:auto}
+.pAxes{width:min(100%,1150px);margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);text-align:center;gap:0;color:var(--soft);font-size:.84rem}
+.pAxes button{font-weight:700;color:var(--teal);padding:5px 1px}
+.pAxes button:hover:not(:disabled),.kText:hover{text-decoration:underline}
+.pAxes b{color:var(--ink);font-variant-numeric:tabular-nums}
+.pLegend{color:#4f675e;font-size:.81rem}
+.pLegend b{color:var(--amber)}
+.pLegend em{color:var(--indigo);font-weight:700;font-style:normal}
+.pLegend span{border-left:1px solid #c3d1c6;padding-left:12px}
+.pGraph .maptools .kText{font-size:.84rem;padding:4px}
+.pNode{position:absolute;transform:translate(-50%,-50%);border:1.5px solid #afc6ba;background:#fffefa;border-radius:13px;box-shadow:0 3px 6px #2a58350d;display:flex;align-items:stretch;justify-content:center}
+.pNode .pName{padding:4px 14px;width:100%;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:2px;border-radius:12px;min-width:0}
+.pName strong{font-size:1.02rem;line-height:1.18;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;max-width:100%;overflow-wrap:anywhere}
+.pName small{max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-align:center;font-size:.755rem;font-weight:600}
+.pName small span{font:400 .71rem var(--mono);margin-left:5px;opacity:.88}
+.pNode.start,.pNode.empty{border-color:#d7ab6a;background:#fff8e9}
+.pNode.empty{border-style:dashed}
+.pNode.start small,.pNode.empty small{color:#834b13}
+.pNode.math{background:var(--pale);border-color:#afa0da}
+.pNode.model{background:#eff5ff;border-color:#98b4da}
+.pNode.model small{color:#365b91}
+.pNode.math small,.pNode.uses small{color:var(--indigo)}
+.pNode.selected{background:#154f41;color:#fff;border-color:#154f41;box-shadow:0 5px 14px #154f4122}
+.pNode.selected small{color:#d7ebe0}
+.pNode.selected .pName:hover{color:white;background:#1b6050}
+.pNode.selected strong{font:500 1.2rem/1.06 var(--serif)}
+.pNode:not(.selected):hover{border-color:var(--teal);box-shadow:0 3px 10px #27432e20}
+.pNode .pFold{position:absolute;top:50%;transform:translateY(-50%);display:grid;place-items:center;background:white;border:1px solid #9bb7a8;color:var(--pine);border-radius:50%;height:26px;width:26px;font-size:.8rem}
+.pNode .pFold:hover{color:white;background:var(--pine)}
+.pNode.left .pFold{left:-14px}.pNode.right .pFold{right:-14px}
+.compact .pNode .pName{padding:3px 5px}
+.compact .left .pName{padding-left:10px}.compact .right .pName{padding-right:10px}
+.compact .pName small{font-size:.66rem;white-space:normal;line-height:1.13}
+.compact .pName strong{font-size:.84rem;-webkit-line-clamp:3}
+.compact .selected strong{font-size:.94rem}
+.compact .pFold{width:22px;height:22px}
+.pListHead input{width:100%;border-radius:9px;border:1px solid var(--line);padding:10px;margin:8px 0}
+.pPager{margin:10px 0}
+.pRow{border-bottom:1px solid var(--line);text-align:left;width:100%;padding:12px 4px;justify-content:space-between}
+.pRow>span{min-width:0;overflow-wrap:anywhere}
+.pRow>span span{display:block;font-size:.9rem}
+.pRow strong{flex:none;color:var(--teal);font-size:.93rem}
+.pEssays,.pTruth{padding:24px 3.2%}
+.pEssays p,.pFormula details p{margin:8px 0}
+.pModules{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:12px;margin:21px 0}
+.pModules button{text-align:left;border:1px solid var(--line);border-radius:14px;padding:17px;display:flex;flex-direction:column;align-items:stretch}
+.pModules p{font-size:.92rem}
+.pModules .kMath{color:var(--indigo)}
+.pMeasure{display:flex;gap:14px;flex-wrap:wrap;margin:16px 0}
+.pMeasure label{font-size:.91rem;font-weight:600}
+.pMeasure input{display:block;width:108px;padding:6px 8px;border:1px solid #b7cdc1;border-radius:8px}
+#pRatio{background:var(--mint);padding:11px 15px;display:block;color:var(--pine);font-weight:700;border-radius:10px}
+.pTruth{margin:0 3.2% 18px;border:1px solid var(--line);border-radius:15px;background:#fafaf6;padding-block:12px}
+.pTruth table{width:56%;border-collapse:collapse;text-align:center;font-variant-numeric:tabular-nums;font-size:.85rem}
+.pTruth th{color:var(--soft)}
+.pTruth tr.hit{background:var(--pine);color:white}
+.pTruth button{padding:8px 13px;border:1px solid #aebfb1;border-radius:8px;margin:8px 6px 8px 0}
+.pTruth button[aria-pressed=true]{background:var(--pine);color:white}
+@media(max-width:860px){
+ .pHeading,.pBelow{display:flex;flex-direction:column;align-items:stretch;gap:13px;padding:18px 4%}
+ .pChoices{gap:5px}.pChoices .tool,.pChoices .seg button{font-size:.79rem;padding:6px 8px}
+ .pGraph .mapHead h3{font-size:.89rem;gap:4px}
+ .pLegend span{display:none}
+ .pGraph .maptools{gap:4px}
+}
+@media(max-width:625px){
+ .pPage .pBar{padding:6px 10px;gap:4px}
+ .pChoices{order:3;width:100%;padding-bottom:4px;flex-wrap:wrap}
+ .pBar .iconBtn{min-width:30px;height:30px}
+ .pChoices .tool,.pChoices .seg button{font-size:.74rem;padding:5px 6px}
+ .pHeading{padding-block:13px;gap:9px}.pHeading h1{font-size:2rem}
+ .pHeading .definition,.pLead{font-size:1.03rem}
+ .pHeading .kMath{font-size:1rem}
+ .pAxes{font-size:.74rem}
+ .pGraph .mapHead{gap:3px;padding:7px 3% 3px}
+ .pGraph .mapHead h3{font-size:.8rem}
+ .pGraph .mapHead h3>svg,.pAxes span{display:none}
+ .pAxes{display:flex;justify-content:space-between;width:92%}
+ .pGraph .seg button{font-size:.7rem;padding:5px 6px}
+ .pGraph .maptools .kText,.pLegend{font-size:.75rem}
+ .pGraph .mapfoot{gap:3px;padding-inline:3%}
+ .pGraph .mapfoot .maptools{margin:0 auto;flex-wrap:wrap}
+ .pGraph .canvas{height:372px}
+ .pTruth{flex-wrap:wrap;justify-content:center}
+ .pTruth table{width:100%}
+}
+@media(max-height:530px){.pGraph.big .mapHead,.pGraph.big .mapfoot{padding-block:1px}.pGraph.big .pLegend{display:none}}
+.pRoutes{padding:20px 3.2% 10px;border-bottom:1px solid var(--line)}
+.pRoutes .pNote{padding-bottom:9px}
+.pStep{display:flex;gap:13px;align-items:baseline;border-bottom:1px solid var(--line);padding:12px 0}
+.pStep p{margin:3px 0}.pSymbols b{display:inline-block;min-width:125px;margin:0}
+.pStats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:16px 0}
+.pStats button{background:var(--pale);border-radius:10px;color:var(--indigo);font-size:.91rem;padding:15px 13px;text-align:left}
+.pStats button:hover{background:#e4dcfa}
+.pStats strong{display:block;font:1.8rem/1.3 var(--serif)}
+.pEssays h2:not(:first-child){margin-top:26px}
+@media(max-width:720px){.pStats{grid-template-columns:repeat(2,1fr)}}
+

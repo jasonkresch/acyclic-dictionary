@@ -6,6 +6,14 @@
 
 A research project proposed by Jason K. Resch. The initial aim is an ordered dictionary of 20,000 common English headwords, with each occurrence linked to its intended meaning. The project will also ask what an unfamiliar reader can infer from relationships among words alone.
 
+## Explore in both directions · Paths
+
+**[Download the latest offline dictionary](https://github.com/jasonkresch/acyclic-dictionary/raw/refs/heads/mathematical-kernel/dictionary/Acyclic-Dictionary-Paths.html)** · [What reaches mathematics?](results/kernel-4/) · [Inspect all 54 cases](results/kernel-4/math-paths.tsv) · [Reader code and checks](kernel/paths/)
+
+Open the HTML locally in a recent browser. Start at **pressure**. Prerequisites appear on the left and direct dependents on the right. Click either heading to search the full list. Choose **∑ Kernel** for the symbols and their uses, **NAND** for an interactive adder, or **Evidence** for a route from personal observations to shared measurements. Try `asleep_s2` at three levels to see where its two paths end.
+
+Paths uses the same 206,941 senses and the same model as Study III. Its new reach counts and examples are exploratory.
+
 ## Recursive physical definitions · Study III
 
 **[Download the offline dictionary](https://github.com/jasonkresch/acyclic-dictionary/raw/refs/heads/mathematical-kernel/dictionary/Acyclic-Dictionary-Reduction.html)** · [Results and limits](results/kernel-3/) · [Ranked foundations](results/kernel-3/foundations.tsv) · [Replay](kernel/reduction/)

@@ -1,0 +1,55 @@
+rank	sense	reading	immediate_senses	grammar_spans_in_active_English	formula_or_gloss
+1	angle_s1	formula			cos θ = (u·v)/(‖u‖ ‖v‖),  0 ≤ θ ≤ π
+2	augend_s1	formula			(a,b) ↦ a
+3	be_s2	formula			λ x:U, P:Pred. P(x)
+4	contrary_s3	formula			(¬∃v ∈ Ω, (p(v) ∧ q(v))) ∧ (∃v ∈ Ω, (¬p(v) ∧ ¬q(v)))
+5	difference_s5	formula			d + b = a
+6	differentiation_s2	formula			f ↦ (x ↦ limₕ→₀ (f(x+h) − f(x))/h)
+7	division_s11	formula			(x,y) ↦ q,  y ≠ 0 ∧ qy = x
+8	fixed_s1	formula			∀i,j ∈ I, xᵢ = xⱼ
+9	floating-point_representation_system_s1	formula			λ r:ℤ, m:ℤ, p:ℤ, e:ℤ, x:ℝ. r ≥ 2 ∧ p > 0 ∧ |m| < r ^ p ∧ x = (m / r ^ p) · r ^ e
+10	fourth_s1	formula			x ∈ S ∧ |{y ∈ S ∣ y ≺ x}| = 3
+11	frustum_s1	formula			{(1 − t)b + ta ∣ b ∈ B, 0 ≤ t ≤ h},  0 < h < 1
+12	function_s1	formula			F ⊆ A × B ∧ ∀x ∈ A, ∃!y ∈ B, (x,y) ∈ F
+13	integral_s1	formula			∀x ∈ I, F′(x) = f(x)
+14	magnitude_s2	formula			k = ⌊log₁₀(max(x,y)/min(x,y))⌋
+15	mantissa_s1	formula			m = L − ⌊L⌋
+16	moment_s6	formula			∫ (x − a)^n dμ(x)
+17	multiplication_s3	formula			(x,y) ↦ xy
+18	multiplier_s1	formula			(a,b) ↦ b
+19	order_of_magnitude_s2	formula			k = ⌊log₁₀(max(x,y)/min(x,y))⌋
+20	parallel_s7	formula			A ∩ B = ∅ ∧ ∃w, B = {x + w ∣ x ∈ A}
+21	parity_s2	formula			∃k ∈ ℤ, m − n = 2k
+22	point_s1	formula			p ∈ ℝⁿ
+23	predicate_s1	formula			λ a:Clause, P:Pred. ∃x:U. a = ⟨x ⊢ P⟩
+24	rational_number_s1	formula			∃p,q ∈ ℤ, q ≠ 0 ∧ x = p/q
+25	real_number_s1	formula			x ∈ ℝ
+26	reciprocal_s2	formula			xy = 1
+27	right_angle_s1	formula			θ = π/2
+28	same_s3	formula			x = y
+29	subtrahend_s1	formula			(a,b) ↦ b
+483	area_s6	formula			A(S) = ∬ᴰ ‖∂ᵤx × ∂ᵥx‖ du dv
+487	circle_s1	formula	point_s1		C(c,r) = {p ∈ Π ∣ ‖p−c‖ = r}, c ∈ Π, r > 0
+489	curved_s1	formula	angle_s1		∃s,t, θ(γ′(s),γ′(t)) > 0
+505	sphere_s6	formula	point_s1		S(c,r) = {p ∈ ℝ³ ∣ ‖p−c‖ = r}, r > 0
+508	straight_line_s1	formula	point_s1		L = {x + t u ∣ t ∈ ℝ}, ‖u‖ = 1
+510	toroidal_s1	formula			∃R > r > 0, B ≅ {(x,y,z) ∣ (√(x²+y²)−R)² + z² ≤ r²}
+513	wave_s7	formula			γ(x) = (x,A sin(kx+φ)), A > 0, k > 0, Δx ≥ 2π/k
+522	circular_s2	formula	circle_s1		∃c,r, ∂ΠB = C(c,r)
+523	cone_s2	formula	circle_s1		K = conv(C(c,r) ∪ {a}), a ∉ Π
+524	cylinder_s1	formula	circle_s1		Z = {b + tv ∣ b ∈ conv(C(c,r)), 0 ≤ t ≤ 1}, v ∉ Π−Π
+551	sphere_s5	formula	sphere_s6		B(c,r) = conv(S(c,r))
+575	cylindrical_s1	formula	cylinder_s1		∃Z, conv(A) = Z
+1437	direct_s4	English	be_s2	in | charge | of	be in charge of
+1694	lack_s2	English	be_s2	without	be without
+7304	head_s35	English	be_s2	in | charge | of	be in charge of
+7305	incline_s6	English	be_s2 angle_s1	at | an	be at an angle
+7308	lead_s24	English	be_s2	in | charge | of	be in charge of
+7319	miss_s9	English	be_s2	without	be without
+7320	pay_s8	English	be_s2	worth | it	be worth it
+7321	pitch_s16	English	be_s2 angle_s1	at | an	be at an angle
+7323	slope_s3	English	be_s2 angle_s1	at | an	be at an angle
+8028	parallel_s4	English	be_s2 parallel_s7	to	be parallel to
+8109	continuously_s1	English	point_s1	at | every	at every point
+8355	coincide_s3	English	be_s2 same_s3	the	be the same
+8631	aligned_s2	English	straight_line_s1	in | a	in a straight line
