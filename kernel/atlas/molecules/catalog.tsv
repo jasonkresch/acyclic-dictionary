@@ -1,0 +1,77 @@
+concept	kind	reference	composition	structure	note	url
+n14845743	species	water	H2O	HOH	Two hydrogen atoms share one oxygen neighbor. Z alone leaves isotope masses open.	https://webbook.nist.gov/cgi/inchi?ID=C7732185
+n14915184	component	water	H2O	HOH	One constituent water molecule. These counts and bonds also hold in liquid water, so the frozen phase remains essential.	https://webbook.nist.gov/cgi/inchi?ID=C7732185
+n15055442	component	water	H2O	HOH	One water molecule. The gas phase and atmospheric distribution are additional conditions.	https://webbook.nist.gov/cgi/inchi?ID=C7732185
+n15055181	component	water	H2O	HOH	The molecular component alone gives no phase, temperature or pressure.	https://webbook.nist.gov/cgi/inchi?ID=C7732185
+n15094136	component	water	H2O	HOH	One included water molecule. Its incorporation into a host and the hydration ratio remain unspecified.	https://webbook.nist.gov/cgi/inchi?ID=C7732185
+n14727508	component	water	H2O	HOH	The same proton counts occur in ordinary water. This test omits the deuterium isotope requirement.	https://webbook.nist.gov/cgi/inchi?ID=C7732185
+n14796969	species	carbon dioxide	CO2	O=C=O	The two oxygen atoms have the same carbon neighbor.	https://webbook.nist.gov/cgi/cbook.cgi?Name=Carbon+dioxide
+n14797641	species	carbon monoxide	CO	[C-]#[O+]	The triple-bond Lewis representation assigns opposite formal charges to the two atoms.	https://webbook.nist.gov/cgi/cbook.cgi?Name=carbonmonoxide
+n14743582	species	ammonia	NH3	N	A single nitrogen with three hydrogen neighbors. The solution sense has a separate entry.	https://webbook.nist.gov/cgi/cbook.cgi?Name=NH3&cMS=on
+n14743840	component	ammonia	NH3	N	Neutral solute reference only. Water and the aqueous acid-base equilibrium are omitted.	https://webbook.nist.gov/cgi/cbook.cgi?Name=NH3&cMS=on
+n14781225	species	hydrogen peroxide	H2O2	HOOH	The oxygens are directly joined. Conformational variation is ignored.	https://webbook.nist.gov/cgi/cbook.cgi?Name=hydrogen+peroxide
+n14972807	species	ozone	O3	O=[O+][O-]	A representative resonance form of the three-oxygen chain. Swapping the terminal labels represents the same species.	https://webbook.nist.gov/cgi/cbook.cgi?Name=Ozone
+n15064053	species	sulfur dioxide	SO2	O=S=O	A conventional expanded-valence Lewis graph. The double bonds are a representation of delocalized bonding.	https://webbook.nist.gov/cgi/cbook.cgi?Name=SO2
+n14951229	species	methane	CH4	C	One carbon with four hydrogen neighbors.	https://webbook.nist.gov/cgi/cbook.cgi?Name=methane
+n14850826	species	ethane	C2H6	CC	Two saturated carbon centers joined by a single bond.	https://webbook.nist.gov/cgi/cbook.cgi?Name=Ethane
+n14851157	species	ethylene	C2H4	C=C	Two carbons share a double bond.	https://webbook.nist.gov/cgi/cbook.cgi?Name=C2H4
+n14600742	example	acetylene	C2H2	C#C	This structure identifies ethyne. The source also groups the much broader class term alkyne with it.	https://webbook.nist.gov/cgi/cbook.cgi?Name=Acetylene
+n14691686	species	propane	C3H8	CCC	Three saturated carbons in a path.	https://webbook.nist.gov/cgi/cbook.cgi?Name=propane&cIR=on
+n14998826	species	propene	C3H6	CC=C	A terminal double bond distinguishes the chain from a three-membered ring of the same composition.	https://webbook.nist.gov/cgi/cbook.cgi?Name=Propylene
+n14685017	species	n-butane	C4H10	CCCC	The conventional straight-chain reading. A branched isomer has the same atom counts.	https://webbook.nist.gov/cgi/cbook.cgi?Name=butane
+n14687818	species	methanol	CH4O	CO	One hydroxyl group on a single carbon center.	https://webbook.nist.gov/cgi/cbook.cgi?Name=Methanol
+n14709265	species	ethanol	C2H6O	CCO	Oxygen has a hydrogen neighbor. Dimethyl ether has the same counts and oxygen between two carbons.	https://webbook.nist.gov/cgi/cbook.cgi?ID=64175
+n14998142	example	1-propanol	C3H8O	CCCO	Straight-chain propan-1-ol reading. The unqualified term can leave the hydroxyl position open.	https://webbook.nist.gov/cgi/cbook.cgi?ID=71-23-8
+n14709907	species	2-propanol	C3H8O	CC(O)C	The hydroxyl group attaches to the middle carbon. Moving it to an end leaves the counts unchanged.	https://webbook.nist.gov/cgi/cbook.cgi?ID=67-63-0
+n14885684	species	glycerol	C3H8O3	OCC(O)CO	Each carbon carries one hydroxyl group.	https://webbook.nist.gov/cgi/cbook.cgi?Name=glycerol&cIR=on
+n14711008	species	acetaldehyde	C2H4O	CC=O	One hydrogen attaches to the carbonyl carbon.	https://webbook.nist.gov/cgi/cbook.cgi?Name=Acetaldehyde
+n14998042	species	propanal	C3H6O	CCC=O	The carbonyl carbon has one carbon neighbor and one hydrogen neighbor. Propanone has the same counts.	https://webbook.nist.gov/cgi/cbook.cgi?ID=123-38-6
+n14600504	species	acetone	C3H6O	CC(=O)C	The carbonyl carbon has two carbon neighbors. Propanal has the same counts but a terminal carbonyl.	https://webbook.nist.gov/cgi/cbook.cgi?ID=67-64-1
+n14873344	species	formic acid	CH2O2	OC=O	The carboxyl carbon bears a hydrogen.	https://webbook.nist.gov/cgi/cbook.cgi?ID=C64186&Mask=80
+n14599168	species	acetic acid	C2H4O2	CC(=O)O	The carboxyl carbon is directly bonded to a methyl carbon.	https://webbook.nist.gov/cgi/cbook.cgi?Name=acetic+acid&cIR=on
+n14971022	species	oxalic acid	C2H2O4	OC(=O)C(=O)O	Two carboxyl carbons are joined directly.	https://webbook.nist.gov/cgi/cbook.cgi?ID=144-62-7
+n14788332	species	butanoic acid	C4H8O2	CCCC(=O)O	Straight chain with a terminal carboxyl group. Ethyl acetate has the same counts.	https://webbook.nist.gov/cgi/cbook.cgi?Name=butanoic+acid
+n14850948	species	ethyl acetate	C4H8O2	CC(=O)OCC	The ester oxygen connects the carbonyl and ethyl groups. Butanoic acid shares this composition.	https://webbook.nist.gov/cgi/cbook.cgi?Name=ethyl+acetate
+n14929062	example	lactic acid	C3H6O3	CC(O)C(=O)O	Both mirror-image configurations have this connectivity. The graph omits the stereocenter’s configuration.	https://webbook.nist.gov/cgi/cbook.cgi?Name=50-21-5
+n14812872	species	citric acid	C6H8O7	OC(=O)CC(O)(C(=O)O)CC(=O)O	The central hydroxyl-bearing carbon joins two identical arms and a carboxyl carbon.	https://webbook.nist.gov/cgi/cbook.cgi?ID=77-92-9
+n14799084	example	carbonic acid H2CO3	CH2O3	OC(=O)O	Neutral molecular structure. A solution can also contain dissolved carbon dioxide and ions.	https://pubchem.ncbi.nlm.nih.gov/compound/carbonic_acid
+n14792389	species	carbamic acid	CH3NO2	NC(=O)O	The carbonyl carbon is linked to an amino and a hydroxyl group. The graph concerns the free acid.	https://www.ebi.ac.uk/pdbe-srv/pdbechem/chemicalCompound/show/OUT
+n15085472	species	urea	CH4N2O	NC(=O)N	The carbonyl carbon is bonded to two amino nitrogens.	https://webbook.nist.gov/cgi/cbook.cgi?Name=UREA
+n14766725	example	nitrous acid	HNO2	ON=O	Neutral acid connectivity only. This leaves conformers and solution speciation open.	https://webbook.nist.gov/cgi/cbook.cgi?ID=7782-77-6
+n14606993	example	glycine	C2H5NO2	NCC(=O)O	This neutral representation omits the zwitterionic form and its proton placement.	https://webbook.nist.gov/cgi/inchi?ID=C56406&Mask=20
+n14774699	species	benzene	C6H6	C1=CC=CC=C1	The six carbon atoms form one ring. Alternating bonds show one Kekulé representation.	https://webbook.nist.gov/cgi/cbook.cgi?Name=benzene
+n14958564	species	naphthalene	C10H8	C1=CC=C2C=CC=CC2=C1	Two six-membered rings share a carbon edge. One Kekulé representation is shown.	https://webbook.nist.gov/cgi/cbook.cgi?Name=naphthalene&cUV=on
+n15075378	species	toluene	C7H8	CC1=CC=CC=C1	A methyl carbon is attached to a six-membered aromatic ring in a Kekulé representation.	https://webbook.nist.gov/cgi/cbook.cgi?Name=toluene
+n14796073	species	phenol	C6H6O	OC1=CC=CC=C1	A hydroxyl oxygen is directly attached to an aromatic carbon. Ring bonds use a Kekulé representation.	https://webbook.nist.gov/cgi/cbook.cgi?ID=108-95-2&cMS=on
+n15010038	species	salicylic acid	C7H6O3	OC1=CC=CC=C1C(=O)O	The hydroxyl and carboxyl substituents occupy adjacent ring positions. Other positions preserve the counts.	https://webbook.nist.gov/cgi/cbook.cgi?ID=69-72-7&Units=SI
+n14884120	example	glucose	C6H12O6	O=CC(O)C(O)C(O)C(O)CO	Open-chain aldose example only. Other aldohexoses share this graph. Stereochemistry, cyclic forms and anomers are omitted.	https://webbook.nist.gov/cgi/inchi?ID=C50997&Units=CAL
+n14874932	example	fructose	C6H12O6	OCC(=O)C(O)C(O)C(O)CO	Open-chain ketose example only. The carbonyl is internal. Stereochemistry, cyclic forms and anomers are omitted.	https://webbook.nist.gov/cgi/cbook.cgi?ID=57487
+n14929462	example	lactose	C12H22O11	OCC1OC(OC2C(CO)OC(O)C(O)C2O)C(O)C(O)C1O	Cyclic example with a 1→4 bridge. Maltose shares this graph. The galactose and glucose configurations and linkage stereochemistry are essential.	https://webbook.nist.gov/cgi/inchi?ID=C63423
+n14946618	example	maltose	C12H22O11	OCC1OC(OC2C(CO)OC(O)C(O)C2O)C(O)C(O)C1O	Cyclic example with a 1→4 bridge. Lactose shares this graph. The two glucose configurations and linkage stereochemistry are essential.	https://webbook.nist.gov/cgi/cbook.cgi?ID=C69794&Mask=FFF
+n15062778	example	sucrose	C12H22O11	OCC1OC(OC2(CO)OC(CO)C(O)C2O)C(O)C(O)C1O	Connected six- and five-membered rings. The graph leaves the glucose and fructose configurations and linkage stereochemistry open.	https://webbook.nist.gov/cgi/cbook.cgi?Name=Sucrose
+n07859284	component	sucrose	C12H22O11	.	The usual major compound of refined table sugar. Counts also fit lactose. Purity, refinement and crystal form remain unspecified.	https://webbook.nist.gov/cgi/cbook.cgi?Name=Sucrose
+n15093298	example	ascorbic acid	C6H8O6	C1(C(O)CO)OC(=O)C(O)=C1O	Neutral lactone structure. The graph omits the stereochemical configuration distinguishing L-ascorbic acid.	https://www.ebi.ac.uk/chebi/CHEBI%3A29073
+n15084357	example	uracil	C4H4N2O2	O=C1C=CNC(=O)N1	One neutral diketo tautomer. This representation fixes proton placement and omits other tautomers and biological roles.	https://webbook.nist.gov/cgi/cbook.cgi?ID=66-22-8
+n14707101	example	adenosine	C10H13N5O4	NC1=NC=NC2=C1N=CN2C3OC(CO)C(O)C3O	A graph connecting the base and a five-membered sugar ring. The sugar stereochemistry and anomeric configuration remain open.	https://www.ebi.ac.uk/pdbe-srv/pdbechem/chemicalCompound/show/ADN
+n14987695	example	fluorescein	C20H12O5	.	Neutral compound counts alone leave the ring system, structural forms and ionization state in solution open.	https://www.ebi.ac.uk/chebi/CHEBI%3A172923
+n14910926	component	hydrogen bromide	HBr	.	One formal solute unit. The aqueous solvent, dissociated ions and concentration are omitted.	https://webbook.nist.gov/cgi/cbook.cgi?ID=C10035106&Mask=F
+n14672023	unit	sodium chloride NaCl	NaCl	.	Ideal salt formula unit. It specifies neither ionic lattice nor purity of a sample.	https://pubchem.ncbi.nlm.nih.gov/compound/SodiumChloride
+n14672224	unit	Halite	NaCl	.	Ideal mineral formula. Crystal arrangement and geological context remain unspecified.	https://handbookofmineralogy.org/wp-content/uploads/2022/07/halite.pdf#page=1
+n14775995	unit	sodium bicarbonate NaHCO3	NaHCO3	.	One neutral formula unit. Counts leave the ions and hydrogen location unspecified.	https://webbook.nist.gov/cgi/cbook.cgi?ID=B6000512
+n15044844	unit	sodium carbonate Na2CO3	Na2CO3	.	Anhydrous reference unit. Some named forms contain water of crystallization.	https://pubchem.ncbi.nlm.nih.gov/compound/SODA
+n15045216	unit	sodium fluoride NaF	NaF	.	One neutral formula unit. Counts omit the lattice and ion charges.	https://pubchem.ncbi.nlm.nih.gov/compound/Sodium-Fluoride
+n14936905	unit	Calcite	CaCO3	.	Carbonate formula unit. Distinct crystal structures share these counts.	https://handbookofmineralogy.org/wp-content/uploads/2022/07/calcite.pdf#page=1
+n14935751	unit	Calcite	CaCO3	.	Same counts as aragonite. Crystal structure is required to distinguish the mineral.	https://handbookofmineralogy.org/wp-content/uploads/2022/07/calcite.pdf#page=1
+n14666758	unit	Aragonite	CaCO3	.	Same counts as calcite. The orthorhombic arrangement is absent from the formula.	https://handbookofmineralogy.org/pdfs/aragonite.pdf#page=1
+n14806598	component	Calcite	CaCO3	.	Ideal calcite component. Carbonate composition alone leaves texture and other constituents open.	https://handbookofmineralogy.org/wp-content/uploads/2022/07/calcite.pdf#page=1
+n14945254	unit	magnesium carbonate MgCO3	MgCO3	.	Ideal anhydrous formula. Dolomite also contains calcium, so this cannot describe its entire composition.	https://webbook.nist.gov/cgi/cbook.cgi?ID=546-93-0
+n14680514	unit	Magnesite	MgCO3	.	Ideal formula unit. Mineral structure and substitutions require more information.	https://www.handbookofmineralogy.org/pdfs/magnesite.pdf#page=1
+n14937521	unit	calcium sulfate CaSO4	CaSO4	.	Anhydrous reference unit. The hydration state and lattice are additional information.	https://pubchem.ncbi.nlm.nih.gov/compound/calcium_sulfate
+n14677778	unit	Gypsum	CaH4O6S	.	One CaSO₄ with two H₂O units. Total counts omit the arrangement and binding of crystal water.	https://www.handbookofmineralogy.org/pdfs/gypsum.pdf#page=1
+n14992613	component	plaster of paris calcium sulfate hemihydrate	Ca2H2O9S2	.	Ideal hemihydrate component, two CaSO₄ units to one H₂O. Prepared plaster need not consist solely of this material.	https://pubchem.ncbi.nlm.nih.gov/compound/Calcium-Sulfate-Hemihydrate
+n14945624	unit	magnesium sulfate MgSO4	MgSO4	.	Anhydrous reference formula. Hydration and lattice are unspecified.	https://webbook.nist.gov/cgi/cbook.cgi?Formula=mgso4
+n14690607	unit	Periclase	MgO	.	Ideal composition. The mineral reading requires crystal structure.	https://www.handbookofmineralogy.org/pdfs/periclase.pdf#page=1
+n15041277	unit	silica SiO2	SiO2	.	Network solid composition. These counts alone identify neither the vitreous nor a specific crystalline form.	https://pubchem.ncbi.nlm.nih.gov/compound/SiO2
+n14693733	unit	Quartz	SiO2	.	Network formula only. Glassy silica can have identical counts without a quartz lattice.	https://www.handbookofmineralogy.org/wp-content/uploads/2022/07/quartz.pdf#page=1
+n15015355	unit	silver iodide AgI	AgI	.	Ideal stoichiometric unit. Crystal structure remains unspecified.	https://pubchem.ncbi.nlm.nih.gov/compound/Silver-Iodide
+n15020794	unit	Scheelite	CaWO4	.	Ideal calcium tungstate formula. Crystal structure and substitutions remain unspecified.	https://handbookofmineralogy.org/wp-content/uploads/2022/07/scheelite.pdf#page=1

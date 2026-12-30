@@ -1,0 +1,36 @@
+scenario	labels	concepts	derived	primitive	model	key	partial	hold	math	with_models	with_keys	remaining_math	remaining_with_models	remaining_with_keys	enabled
+all	249	242	27	2	104	31	79	6	29	133	164	3374	3270	3239	identity logic predicates sets relations arithmetic order analysis geometry frame region motion scale context time particle constants si matter law convention
+pure	49	47	27	2	0	0	18	2	29	29	29	3374	3374	3374	identity logic predicates sets relations arithmetic order analysis geometry
+omit identity	10	10	1	4	0	0	5	0	5	5	5	3398	3398	3398	logic predicates sets relations arithmetic order analysis geometry frame region motion scale context time particle constants si matter law convention
+omit logic	67	65	11	5	38	0	10	3	16	54	54	3387	3349	3349	identity predicates sets relations arithmetic order analysis geometry frame region motion scale context time particle constants si matter law convention
+omit predicates	162	158	25	1	55	31	46	4	26	81	112	3377	3322	3291	identity logic sets relations arithmetic order analysis geometry frame region motion scale context time particle constants si matter law convention
+omit sets	49	49	16	2	24	0	4	3	18	42	42	3385	3361	3361	identity logic predicates relations arithmetic order analysis geometry frame region motion scale context time particle constants si matter law convention
+omit relations	72	72	12	2	45	0	11	2	14	59	59	3389	3344	3344	identity logic predicates sets arithmetic order analysis geometry frame region motion scale context time particle constants si matter law convention
+omit arithmetic	10	10	4	2	0	0	3	1	6	6	6	3397	3397	3397	identity logic predicates sets relations order analysis geometry frame region motion scale context time particle constants si matter law convention
+omit order	100	98	18	3	33	31	11	4	21	54	85	3382	3349	3318	identity logic predicates sets relations arithmetic analysis geometry frame region motion scale context time particle constants si matter law convention
+omit analysis	177	175	20	2	70	31	50	4	22	92	123	3381	3311	3280	identity logic predicates sets relations arithmetic order geometry frame region motion scale context time particle constants si matter law convention
+omit geometry	140	136	22	2	39	31	43	3	24	63	94	3379	3340	3309	identity logic predicates sets relations arithmetic order analysis frame region motion scale context time particle constants si matter law convention
+omit frame	157	153	27	2	45	31	48	4	29	74	105	3374	3329	3298	identity logic predicates sets relations arithmetic order analysis geometry region motion scale context time particle constants si matter law convention
+omit region	206	200	27	2	75	31	66	5	29	104	135	3374	3299	3268	identity logic predicates sets relations arithmetic order analysis geometry frame motion scale context time particle constants si matter law convention
+omit motion	210	206	27	2	84	31	61	5	29	113	144	3374	3290	3259	identity logic predicates sets relations arithmetic order analysis geometry frame region scale context time particle constants si matter law convention
+omit scale	231	224	27	2	94	31	71	6	29	123	154	3374	3280	3249	identity logic predicates sets relations arithmetic order analysis geometry frame region motion context time particle constants si matter law convention
+omit context	154	150	27	2	44	31	45	5	29	73	104	3374	3330	3299	identity logic predicates sets relations arithmetic order analysis geometry frame region motion scale time particle constants si matter law convention
+omit time	195	191	27	2	73	31	57	5	29	102	133	3374	3301	3270	identity logic predicates sets relations arithmetic order analysis geometry frame region motion scale context particle constants si matter law convention
+omit particle	178	173	27	2	88	0	55	6	29	117	117	3374	3286	3286	identity logic predicates sets relations arithmetic order analysis geometry frame region motion scale context time constants si matter law convention
+omit constants	245	238	27	2	100	31	79	6	29	129	160	3374	3274	3243	identity logic predicates sets relations arithmetic order analysis geometry frame region motion scale context time particle si matter law convention
+omit si	225	218	27	2	82	31	79	4	29	111	142	3374	3292	3261	identity logic predicates sets relations arithmetic order analysis geometry frame region motion scale context time particle constants matter law convention
+omit matter	215	208	27	2	93	31	57	5	29	122	153	3374	3281	3250	identity logic predicates sets relations arithmetic order analysis geometry frame region motion scale context time particle constants si law convention
+omit law	232	225	27	2	90	31	77	5	29	119	150	3374	3284	3253	identity logic predicates sets relations arithmetic order analysis geometry frame region motion scale context time particle constants si matter convention
+omit convention	198	191	27	2	59	31	75	4	29	88	119	3374	3315	3284	identity logic predicates sets relations arithmetic order analysis geometry frame region motion scale context time particle constants si matter law
+math plus frame	49	47	27	2	0	0	18	2	29	29	29	3374	3374	3374	identity logic predicates sets relations arithmetic order analysis geometry frame
+math plus region	49	47	27	2	0	0	18	2	29	29	29	3374	3374	3374	identity logic predicates sets relations arithmetic order analysis geometry region
+math plus motion	49	47	27	2	0	0	18	2	29	29	29	3374	3374	3374	identity logic predicates sets relations arithmetic order analysis geometry motion
+math plus scale	49	47	27	2	0	0	18	2	29	29	29	3374	3374	3374	identity logic predicates sets relations arithmetic order analysis geometry scale
+math plus context	49	47	27	2	0	0	18	2	29	29	29	3374	3374	3374	identity logic predicates sets relations arithmetic order analysis geometry context
+math plus time	49	47	27	2	0	0	18	2	29	29	29	3374	3374	3374	identity logic predicates sets relations arithmetic order analysis geometry time
+math plus particle	83	79	27	2	0	31	21	2	29	29	60	3374	3374	3343	identity logic predicates sets relations arithmetic order analysis geometry particle
+math plus constants	49	47	27	2	0	0	18	2	29	29	29	3374	3374	3374	identity logic predicates sets relations arithmetic order analysis geometry constants
+math plus si	49	47	27	2	0	0	18	2	29	29	29	3374	3374	3374	identity logic predicates sets relations arithmetic order analysis geometry si
+math plus matter	49	47	27	2	0	0	18	2	29	29	29	3374	3374	3374	identity logic predicates sets relations arithmetic order analysis geometry matter
+math plus law	49	47	27	2	0	0	18	2	29	29	29	3374	3374	3374	identity logic predicates sets relations arithmetic order analysis geometry law
+math plus convention	49	47	27	2	0	0	18	2	29	29	29	3374	3374	3374	identity logic predicates sets relations arithmetic order analysis geometry convention

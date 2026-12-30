@@ -1,0 +1,57 @@
+[
+  {
+    "label": "up_quark_s1",
+    "formula": "x ∈ ℱ,  (j,R,Q,g) = (½,3,⅔,1)",
+    "inputs": []
+  },
+  {
+    "label": "down_quark_s1",
+    "formula": "x ∈ ℱ,  (j,R,Q,g) = (½,3,−⅓,1)",
+    "inputs": []
+  },
+  {
+    "label": "electron_s1",
+    "formula": "x ∈ ℱ,  (j,R,Q,g) = (½,1,−1,1)",
+    "inputs": []
+  },
+  {
+    "label": "gluon_s1",
+    "formula": "x ∈ ℱ,  (j,R,Q,m) = (1,8,0,0)",
+    "inputs": []
+  },
+  {
+    "label": "nucleus_s2",
+    "formula": "Z ≥ 1,  N ≥ 0,  A = Z+N,  (A = 1 ∨ E < Eₛ)",
+    "inputs": [
+      "proton_s1",
+      "neutron_s1"
+    ]
+  },
+  {
+    "label": "proton_s1",
+    "formula": "x ∈ ℋ₀,  (V,j,I) = (uud,½,½)",
+    "inputs": [
+      "up_quark_s1",
+      "down_quark_s1",
+      "gluon_s1"
+    ]
+  },
+  {
+    "label": "neutron_s1",
+    "formula": "x ∈ ℋ₀,  (V,j,I) = (udd,½,½)",
+    "inputs": [
+      "up_quark_s1",
+      "down_quark_s1",
+      "gluon_s1"
+    ]
+  },
+  {
+    "label": "atom_s1",
+    "formula": "r = 1,  Z ≥ 1,  Nₑ = Z,  E < Eᵢ",
+    "inputs": [
+      "nucleus_s2",
+      "proton_s1",
+      "electron_s1"
+    ]
+  }
+]

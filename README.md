@@ -6,7 +6,15 @@
 
 A research project proposed by Jason K. Resch. The initial aim is an ordered dictionary of 20,000 common English headwords, with each occurrence linked to its intended meaning. The project will also ask what an unfamiliar reader can infer from relationships among words alone.
 
-## Mathematical kernel
+## Physical and mathematical atlas · Study II
+
+**[Download the offline Atlas](https://github.com/jasonkresch/acyclic-dictionary/raw/refs/heads/mathematical-kernel/dictionary/Acyclic-Dictionary-Atlas.html)** · [Results](results/kernel-2/) · [First 481 steps](results/kernel-2/first-steps.tsv) · [Reproduce the study](kernel/atlas/)
+
+Save the HTML and open it in a recent browser. Choose **Reading order** to start at water and follow its ingredients down to the physical inputs. The alternate order covers all 206,941 labels. In **Explore**, try `manner_s1` and select **Labeled** to see inflected words alongside their sense key.
+
+The Atlas tests spatial relations, measurement, mathematical definitions, elements, molecules and particles. **Kernel coverage** shows how the results depend on the selected assumptions. Of 3,403 starting labels, 29 have mathematical candidates, another 104 have model-dependent readings and 31 have atomic number keys. In a separate graph experiment, 37 starting labels gain prerequisites at a cost of four supplied field identities. Physical interpretation, laws and conventions remain explicit assumptions.
+
+## Mathematical kernel · Study I
 
 **[Download the mathematical dictionary](https://github.com/jasonkresch/acyclic-dictionary/raw/refs/heads/mathematical-kernel/dictionary/Acyclic-Dictionary-Kernel.html)** · [View file](dictionary/Acyclic-Dictionary-Kernel.html) · [English edition on main](https://github.com/jasonkresch/acyclic-dictionary/tree/main)
 

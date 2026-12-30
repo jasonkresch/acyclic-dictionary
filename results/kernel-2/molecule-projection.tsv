@@ -1,0 +1,69 @@
+label	start	element_inputs
+benzene_s1	1	hydrogen_s1 carbon_s1
+carbamic_acid_s1	1	hydrogen_s1 carbon_s1 atomic_number_7_s1 oxygen_s1
+naphthalene_s1	1	hydrogen_s1 carbon_s1
+salicylic_acid_s1	1	hydrogen_s1 carbon_s1 oxygen_s1
+sulfur_dioxide_s1	1	oxygen_s1 atomic_number_16_s1
+water_s1	1	hydrogen_s1 oxygen_s1
+2-hydroxybenzoic_acid_s1	0	hydrogen_s1 carbon_s1 oxygen_s1
+acetaldehyde_s1	0	hydrogen_s1 carbon_s1 oxygen_s1
+acetic_acid_s1	0	hydrogen_s1 carbon_s1 oxygen_s1
+acetone_s1	0	hydrogen_s1 carbon_s1 oxygen_s1
+ammonia_s2	0	hydrogen_s1 atomic_number_7_s1
+benzine_s1	0	hydrogen_s1 carbon_s1
+benzol_s1	0	hydrogen_s1 carbon_s1
+butane_s1	0	hydrogen_s1 carbon_s1
+butanoic_acid_s1	0	hydrogen_s1 carbon_s1 oxygen_s1
+butyric_acid_s1	0	hydrogen_s1 carbon_s1 oxygen_s1
+c2h6_s1	0	hydrogen_s1 carbon_s1
+carbamide_s1	0	hydrogen_s1 carbon_s1 atomic_number_7_s1 oxygen_s1
+carbolic_acid_s1	0	hydrogen_s1 carbon_s1 oxygen_s1
+carbon_dioxide_s1	0	carbon_s1 oxygen_s1
+carbon_monoxide_gas_s1	0	carbon_s1 oxygen_s1
+carbon_monoxide_s1	0	carbon_s1 oxygen_s1
+carbonic_acid_gas_s1	0	carbon_s1 oxygen_s1
+citric_acid_s1	0	hydrogen_s1 carbon_s1 oxygen_s1
+co2_s1	0	carbon_s1 oxygen_s1
+co_s1	0	carbon_s1 oxygen_s1
+dimethyl_ketone_s1	0	hydrogen_s1 carbon_s1 oxygen_s1
+ethanal_s1	0	hydrogen_s1 carbon_s1 oxygen_s1
+ethane_s1	0	hydrogen_s1 carbon_s1
+ethanedioic_acid_s1	0	hydrogen_s1 carbon_s1 oxygen_s1
+ethanoic_acid_s1	0	hydrogen_s1 carbon_s1 oxygen_s1
+ethanol_s1	0	hydrogen_s1 carbon_s1 oxygen_s1
+ethene_s1	0	hydrogen_s1 carbon_s1
+ethyl_acetate_s1	0	hydrogen_s1 carbon_s1 oxygen_s1
+ethyl_alcohol_s1	0	hydrogen_s1 carbon_s1 oxygen_s1
+ethylene_s1	0	hydrogen_s1 carbon_s1
+fermentation_alcohol_s1	0	hydrogen_s1 carbon_s1 oxygen_s1
+formic_acid_s1	0	hydrogen_s1 carbon_s1 oxygen_s1
+glycerin_s1	0	hydrogen_s1 carbon_s1 oxygen_s1
+glycerine_s1	0	hydrogen_s1 carbon_s1 oxygen_s1
+glycerol_s1	0	hydrogen_s1 carbon_s1 oxygen_s1
+grain_alcohol_s1	0	hydrogen_s1 carbon_s1 oxygen_s1
+h2o_s1	0	hydrogen_s1 oxygen_s1
+hydrogen_peroxide_s1	0	hydrogen_s1 oxygen_s1
+hydroxybenzene_s1	0	hydrogen_s1 carbon_s1 oxygen_s1
+isopropanol_s1	0	hydrogen_s1 carbon_s1 oxygen_s1
+isopropyl_alcohol_s1	0	hydrogen_s1 carbon_s1 oxygen_s1
+methane_s1	0	hydrogen_s1 carbon_s1
+methanol_s1	0	hydrogen_s1 carbon_s1 oxygen_s1
+methyl_alcohol_s1	0	hydrogen_s1 carbon_s1 oxygen_s1
+methylbenzene_s1	0	hydrogen_s1 carbon_s1
+oxalic_acid_s1	0	hydrogen_s1 carbon_s1 oxygen_s1
+oxybenzene_s1	0	hydrogen_s1 carbon_s1 oxygen_s1
+ozone_s1	0	oxygen_s1
+peroxide_s1	0	hydrogen_s1 oxygen_s1
+phenol_s2	0	hydrogen_s1 carbon_s1 oxygen_s1
+phenylic_acid_s1	0	hydrogen_s1 carbon_s1 oxygen_s1
+propanal_s1	0	hydrogen_s1 carbon_s1 oxygen_s1
+propane_s1	0	hydrogen_s1 carbon_s1
+propanone_s1	0	hydrogen_s1 carbon_s1 oxygen_s1
+propene_s1	0	hydrogen_s1 carbon_s1
+propionaldehyde_s1	0	hydrogen_s1 carbon_s1 oxygen_s1
+propylene_s1	0	hydrogen_s1 carbon_s1
+sulphur_dioxide_s1	0	oxygen_s1 atomic_number_16_s1
+toluene_s1	0	hydrogen_s1 carbon_s1
+urea_s1	0	hydrogen_s1 carbon_s1 atomic_number_7_s1 oxygen_s1
+wood_alcohol_s1	0	hydrogen_s1 carbon_s1 oxygen_s1
+wood_spirit_s1	0	hydrogen_s1 carbon_s1 oxygen_s1

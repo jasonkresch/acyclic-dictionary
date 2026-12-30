@@ -1,0 +1,58 @@
+atomic_counts	concepts	concept_ids	labels
+1×1 6×1 8×3 11×1	1	n14775995	baking_soda_s1 bicarbonate_of_soda_s1 saleratus_s1 sodium_bicarbonate_s1 sodium_hydrogen_carbonate_s1
+1×1 7×1 8×2	1	n14766725	nitrous_acid_s1
+1×1 35×1	1	n14910926	hydrobromic_acid_s1
+1×2 6×1 8×2	1	n14873344	formic_acid_s1
+1×2 6×1 8×3	1	n14799084	carbonic_acid_s1
+1×2 6×2	1	n14600742	acetylene_s1 alkyne_s1 ethyne_s1
+1×2 6×2 8×4	1	n14971022	ethanedioic_acid_s1 oxalic_acid_s1
+1×2 8×1	6	n14727508 n14845743 n14915184 n15055181 n15055442 n15094136	deuterium_oxide_s1 heavy_water_s1 water_s1 h2o_s1 ice_s1 water_ice_s1 steam_s1 water_vapor_s1 water_vapour_s1 water_of_crystallization_s1 water_of_crystallisation_s1 water_of_hydration_s1
+1×2 8×2	1	n14781225	hydrogen_peroxide_s1 peroxide_s1
+1×2 8×9 16×2 20×2	1	n14992613	plaster_of_paris_s1 plaster_s2
+1×3 6×1 7×1 8×2	1	n14792389	carbamic_acid_s1
+1×3 7×1	2	n14743582 n14743840	ammonia_s2 ammonia_s1 ammonia_water_s1 ammonium_hydroxide_s1
+1×4 6×1	1	n14951229	methane_s1
+1×4 6×1 7×2 8×1	1	n15085472	carbamide_s1 urea_s1
+1×4 6×1 8×1	1	n14687818	methanol_s1 methyl_alcohol_s1 wood_alcohol_s1 wood_spirit_s1
+1×4 6×2	1	n14851157	ethene_s1 ethylene_s1
+1×4 6×2 8×1	1	n14711008	acetaldehyde_s1 ethanal_s1
+1×4 6×2 8×2	1	n14599168	acetic_acid_s1 ethanoic_acid_s1
+1×4 6×4 7×2 8×2	1	n15084357	uracil_s1 u_s1
+1×4 8×6 16×1 20×1	1	n14677778	gypsum_s1
+1×5 6×2 7×1 8×2	1	n14606993	glycine_s1
+1×6 6×2	1	n14850826	c2h6_s1 ethane_s1
+1×6 6×2 8×1	1	n14709265	ethanol_s1 ethyl_alcohol_s1 fermentation_alcohol_s1 grain_alcohol_s1
+1×6 6×3	1	n14998826	propene_s1 propylene_s1
+1×6 6×3 8×1	2	n14600504 n14998042	acetone_s1 dimethyl_ketone_s1 propanone_s1 propanal_s1 propionaldehyde_s1
+1×6 6×3 8×3	1	n14929062	lactic_acid_s1
+1×6 6×6	1	n14774699	benzene_s1 benzine_s1 benzol_s1
+1×6 6×6 8×1	1	n14796073	carbolic_acid_s1 hydroxybenzene_s1 oxybenzene_s1 phenol_s2 phenylic_acid_s1
+1×6 6×7 8×3	1	n15010038	salicylic_acid_s1 2-hydroxybenzoic_acid_s1
+1×8 6×3	1	n14691686	propane_s1
+1×8 6×3 8×1	2	n14709907 n14998142	isopropanol_s1 isopropyl_alcohol_s1 propanol_s1 propyl_alcohol_s1
+1×8 6×3 8×3	1	n14885684	glycerin_s1 glycerine_s1 glycerol_s1
+1×8 6×4 8×2	2	n14788332 n14850948	butanoic_acid_s1 butyric_acid_s1 ethyl_acetate_s1
+1×8 6×6 8×6	1	n15093298	vitamin_c_s1 ascorbic_acid_s1 c_s3
+1×8 6×6 8×7	1	n14812872	citric_acid_s1
+1×8 6×7	1	n15075378	methylbenzene_s1 toluene_s1
+1×8 6×10	1	n14958564	naphthalene_s1
+1×10 6×4	1	n14685017	butane_s1
+1×12 6×6 8×6	2	n14874932 n14884120	fructose_s1 fruit_sugar_s1 laevulose_s1 levulose_s1 glucose_s1
+1×12 6×20 8×5	1	n14987695	fluorescein_s1 fluoresceine_s1 fluorescent_dye_s1 resorcinolphthalein_s1
+1×13 6×10 7×5 8×4	1	n14707101	adenosine_s1
+1×22 6×12 8×11	4	n07859284 n14929462 n14946618 n15062778	sugar_s1 refined_sugar_s1 lactose_s1 milk_sugar_s1 malt_sugar_s1 maltose_s1 saccharose_s1 sucrose_s1
+6×1 8×1	1	n14797641	carbon_monoxide_gas_s1 carbon_monoxide_s1 co_s1
+6×1 8×2	1	n14796969	carbon_dioxide_s1 carbonic_acid_gas_s1 co2_s1
+6×1 8×3 11×2	1	n15044844	sal_soda_s1 soda_ash_s1 soda_s1 sodium_carbonate_s1 washing_soda_s1
+6×1 8×3 12×1	2	n14680514 n14945254	magnesite_s1 magnesium_carbonate_s1
+6×1 8×3 20×1	4	n14666758 n14806598 n14935751 n14936905	aragonite_s1 chalk_s1 calcite_s1 calcium_carbonate_s1
+8×1 12×1	1	n14690607	periclase_s1 magnesia_s1 magnesium_oxide_s1
+8×2 14×1	2	n14693733 n15041277	quartz_s2 silica_s1 silicon_dioxide_s1 silicon_oxide_s1
+8×2 16×1	1	n15064053	sulfur_dioxide_s1 sulphur_dioxide_s1
+8×3	1	n14972807	ozone_s1
+8×4 12×1 16×1	1	n14945624	magnesium_sulfate_s1
+8×4 16×1 20×1	1	n14937521	calcium_sulfate_s1 calcium_sulphate_s1
+8×4 20×1 74×1	1	n15020794	scheelite_s1
+9×1 11×1	1	n15045216	sodium_fluoride_s1
+11×1 17×1	2	n14672023 n14672224	common_salt_s1 sodium_chloride_s1 halite_s1 rock_salt_s1
+47×1 53×1	1	n15015355	silver_iodide_s1

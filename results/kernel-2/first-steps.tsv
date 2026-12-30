@@ -1,0 +1,482 @@
+rank	label	modified_links	direct_lexical_inputs
+1	angle_s1	0	
+2	augend_s1	0	
+3	be_s2	0	
+4	contrary_s3	0	
+5	difference_s5	0	
+6	differentiation_s2	0	
+7	division_s11	0	
+8	fixed_s1	0	
+9	floating-point_representation_system_s1	0	
+10	fourth_s1	0	
+11	frustum_s1	0	
+12	function_s1	0	
+13	integral_s1	0	
+14	magnitude_s2	0	
+15	mantissa_s1	0	
+16	moment_s6	0	
+17	multiplication_s3	0	
+18	multiplier_s1	0	
+19	order_of_magnitude_s2	0	
+20	parallel_s7	0	
+21	parity_s2	0	
+22	point_s1	0	
+23	predicate_s1	0	
+24	rational_number_s1	0	
+25	real_number_s1	0	
+26	reciprocal_s2	0	
+27	right_angle_s1	0	
+28	same_s3	0	
+29	subtrahend_s1	0	
+30	up_quark_s1	1	
+31	down_quark_s1	1	
+32	electron_s1	1	
+33	gluon_s1	1	
+34	proton_s1	1	up_quark_s1 down_quark_s1 gluon_s1
+35	neutron_s1	1	up_quark_s1 down_quark_s1 gluon_s1
+36	nucleus_s2	1	proton_s1 neutron_s1
+37	atom_s1	1	nucleus_s2 proton_s1 electron_s1
+38	atomic_number_1_s1	1	atom_s1 nucleus_s2 proton_s1
+39	h_s1	1	atom_s1 nucleus_s2 proton_s1
+40	hydrogen_s1	1	atom_s1 nucleus_s2 proton_s1
+41	atomic_number_2_s1	1	atom_s1 nucleus_s2 proton_s1
+42	he_s1	1	atom_s1 nucleus_s2 proton_s1
+43	helium_s1	1	atom_s1 nucleus_s2 proton_s1
+44	atomic_number_3_s1	1	atom_s1 nucleus_s2 proton_s1
+45	li_s1	1	atom_s1 nucleus_s2 proton_s1
+46	lithium_s1	1	atom_s1 nucleus_s2 proton_s1
+47	atomic_number_4_s1	1	atom_s1 nucleus_s2 proton_s1
+48	be_s1	1	atom_s1 nucleus_s2 proton_s1
+49	beryllium_s1	1	atom_s1 nucleus_s2 proton_s1
+50	glucinium_s1	1	atom_s1 nucleus_s2 proton_s1
+51	atomic_number_5_s1	1	atom_s1 nucleus_s2 proton_s1
+52	b_s3	1	atom_s1 nucleus_s2 proton_s1
+53	boron_s1	1	atom_s1 nucleus_s2 proton_s1
+54	atomic_number_6_s1	1	atom_s1 nucleus_s2 proton_s1
+55	c_s6	1	atom_s1 nucleus_s2 proton_s1
+56	carbon_s1	1	atom_s1 nucleus_s2 proton_s1
+57	atomic_number_7_s1	1	atom_s1 nucleus_s2 proton_s1
+58	n_s1	1	atom_s1 nucleus_s2 proton_s1
+59	nitrogen_s1	1	atom_s1 nucleus_s2 proton_s1
+60	atomic_number_8_s1	1	atom_s1 nucleus_s2 proton_s1
+61	o_s1	1	atom_s1 nucleus_s2 proton_s1
+62	oxygen_s1	1	atom_s1 nucleus_s2 proton_s1
+63	atomic_number_9_s1	1	atom_s1 nucleus_s2 proton_s1
+64	f_s2	1	atom_s1 nucleus_s2 proton_s1
+65	fluorine_s1	1	atom_s1 nucleus_s2 proton_s1
+66	atomic_number_10_s1	1	atom_s1 nucleus_s2 proton_s1
+67	ne_s1	1	atom_s1 nucleus_s2 proton_s1
+68	neon_s1	1	atom_s1 nucleus_s2 proton_s1
+69	atomic_number_11_s1	1	atom_s1 nucleus_s2 proton_s1
+70	na_s1	1	atom_s1 nucleus_s2 proton_s1
+71	sodium_s1	1	atom_s1 nucleus_s2 proton_s1
+72	atomic_number_12_s1	1	atom_s1 nucleus_s2 proton_s1
+73	magnesium_s1	1	atom_s1 nucleus_s2 proton_s1
+74	mg_s2	1	atom_s1 nucleus_s2 proton_s1
+75	al_s1	1	atom_s1 nucleus_s2 proton_s1
+76	aluminium_s1	1	atom_s1 nucleus_s2 proton_s1
+77	aluminum_s1	1	atom_s1 nucleus_s2 proton_s1
+78	atomic_number_13_s1	1	atom_s1 nucleus_s2 proton_s1
+79	atomic_number_14_s1	1	atom_s1 nucleus_s2 proton_s1
+80	si_s1	1	atom_s1 nucleus_s2 proton_s1
+81	silicon_s1	1	atom_s1 nucleus_s2 proton_s1
+82	atomic_number_15_s1	1	atom_s1 nucleus_s2 proton_s1
+83	p_s1	1	atom_s1 nucleus_s2 proton_s1
+84	phosphorus_s1	1	atom_s1 nucleus_s2 proton_s1
+85	atomic_number_16_s1	1	atom_s1 nucleus_s2 proton_s1
+86	s_s2	1	atom_s1 nucleus_s2 proton_s1
+87	sulfur_s1	1	atom_s1 nucleus_s2 proton_s1
+88	sulphur_s1	1	atom_s1 nucleus_s2 proton_s1
+89	atomic_number_17_s1	1	atom_s1 nucleus_s2 proton_s1
+90	chlorine_s1	1	atom_s1 nucleus_s2 proton_s1
+91	cl_s1	1	atom_s1 nucleus_s2 proton_s1
+92	ar_s1	1	atom_s1 nucleus_s2 proton_s1
+93	argon_s1	1	atom_s1 nucleus_s2 proton_s1
+94	atomic_number_18_s1	1	atom_s1 nucleus_s2 proton_s1
+95	atomic_number_19_s1	1	atom_s1 nucleus_s2 proton_s1
+96	k_s2	1	atom_s1 nucleus_s2 proton_s1
+97	potassium_s1	1	atom_s1 nucleus_s2 proton_s1
+98	atomic_number_20_s1	1	atom_s1 nucleus_s2 proton_s1
+99	ca_s1	1	atom_s1 nucleus_s2 proton_s1
+100	calcium_s1	1	atom_s1 nucleus_s2 proton_s1
+101	atomic_number_21_s1	1	atom_s1 nucleus_s2 proton_s1
+102	sc_s1	1	atom_s1 nucleus_s2 proton_s1
+103	scandium_s1	1	atom_s1 nucleus_s2 proton_s1
+104	atomic_number_22_s1	1	atom_s1 nucleus_s2 proton_s1
+105	ti_s1	1	atom_s1 nucleus_s2 proton_s1
+106	titanium_s1	1	atom_s1 nucleus_s2 proton_s1
+107	atomic_number_23_s1	1	atom_s1 nucleus_s2 proton_s1
+108	v_s2	1	atom_s1 nucleus_s2 proton_s1
+109	vanadium_s1	1	atom_s1 nucleus_s2 proton_s1
+110	atomic_number_24_s1	1	atom_s1 nucleus_s2 proton_s1
+111	chromium_s1	1	atom_s1 nucleus_s2 proton_s1
+112	cr_s1	1	atom_s1 nucleus_s2 proton_s1
+113	atomic_number_25_s1	1	atom_s1 nucleus_s2 proton_s1
+114	manganese_s1	1	atom_s1 nucleus_s2 proton_s1
+115	mn_s1	1	atom_s1 nucleus_s2 proton_s1
+116	atomic_number_26_s1	1	atom_s1 nucleus_s2 proton_s1
+117	fe_s1	1	atom_s1 nucleus_s2 proton_s1
+118	iron_s1	1	atom_s1 nucleus_s2 proton_s1
+119	atomic_number_27_s1	1	atom_s1 nucleus_s2 proton_s1
+120	co_s2	1	atom_s1 nucleus_s2 proton_s1
+121	cobalt_s1	1	atom_s1 nucleus_s2 proton_s1
+122	atomic_number_28_s1	1	atom_s1 nucleus_s2 proton_s1
+123	ni_s1	1	atom_s1 nucleus_s2 proton_s1
+124	nickel_s1	1	atom_s1 nucleus_s2 proton_s1
+125	atomic_number_29_s1	1	atom_s1 nucleus_s2 proton_s1
+126	copper_s1	1	atom_s1 nucleus_s2 proton_s1
+127	cu_s1	1	atom_s1 nucleus_s2 proton_s1
+128	atomic_number_30_s1	1	atom_s1 nucleus_s2 proton_s1
+129	zinc_s1	1	atom_s1 nucleus_s2 proton_s1
+130	zn_s1	1	atom_s1 nucleus_s2 proton_s1
+131	atomic_number_31_s1	1	atom_s1 nucleus_s2 proton_s1
+132	ga_s2	1	atom_s1 nucleus_s2 proton_s1
+133	gallium_s1	1	atom_s1 nucleus_s2 proton_s1
+134	atomic_number_32_s1	1	atom_s1 nucleus_s2 proton_s1
+135	ge_s1	1	atom_s1 nucleus_s2 proton_s1
+136	germanium_s1	1	atom_s1 nucleus_s2 proton_s1
+137	arsenic_s2	1	atom_s1 nucleus_s2 proton_s1
+138	as_s1	1	atom_s1 nucleus_s2 proton_s1
+139	atomic_number_33_s1	1	atom_s1 nucleus_s2 proton_s1
+140	atomic_number_34_s1	1	atom_s1 nucleus_s2 proton_s1
+141	se_s1	1	atom_s1 nucleus_s2 proton_s1
+142	selenium_s1	1	atom_s1 nucleus_s2 proton_s1
+143	atomic_number_35_s1	1	atom_s1 nucleus_s2 proton_s1
+144	br_s1	1	atom_s1 nucleus_s2 proton_s1
+145	bromine_s1	1	atom_s1 nucleus_s2 proton_s1
+146	atomic_number_36_s1	1	atom_s1 nucleus_s2 proton_s1
+147	kr_s1	1	atom_s1 nucleus_s2 proton_s1
+148	krypton_s1	1	atom_s1 nucleus_s2 proton_s1
+149	atomic_number_37_s1	1	atom_s1 nucleus_s2 proton_s1
+150	rb_s1	1	atom_s1 nucleus_s2 proton_s1
+151	rubidium_s1	1	atom_s1 nucleus_s2 proton_s1
+152	atomic_number_38_s1	1	atom_s1 nucleus_s2 proton_s1
+153	sr_s1	1	atom_s1 nucleus_s2 proton_s1
+154	strontium_s1	1	atom_s1 nucleus_s2 proton_s1
+155	atomic_number_39_s1	1	atom_s1 nucleus_s2 proton_s1
+156	y_s1	1	atom_s1 nucleus_s2 proton_s1
+157	yttrium_s1	1	atom_s1 nucleus_s2 proton_s1
+158	atomic_number_40_s1	1	atom_s1 nucleus_s2 proton_s1
+159	zirconium_s1	1	atom_s1 nucleus_s2 proton_s1
+160	zr_s1	1	atom_s1 nucleus_s2 proton_s1
+161	atomic_number_41_s1	1	atom_s1 nucleus_s2 proton_s1
+162	nb_s1	1	atom_s1 nucleus_s2 proton_s1
+163	niobium_s1	1	atom_s1 nucleus_s2 proton_s1
+164	atomic_number_42_s1	1	atom_s1 nucleus_s2 proton_s1
+165	mo_s2	1	atom_s1 nucleus_s2 proton_s1
+166	molybdenum_s1	1	atom_s1 nucleus_s2 proton_s1
+167	atomic_number_43_s1	1	atom_s1 nucleus_s2 proton_s1
+168	tc_s1	1	atom_s1 nucleus_s2 proton_s1
+169	technetium_s1	1	atom_s1 nucleus_s2 proton_s1
+170	atomic_number_44_s1	1	atom_s1 nucleus_s2 proton_s1
+171	ru_s1	1	atom_s1 nucleus_s2 proton_s1
+172	ruthenium_s1	1	atom_s1 nucleus_s2 proton_s1
+173	atomic_number_45_s1	1	atom_s1 nucleus_s2 proton_s1
+174	rh_s2	1	atom_s1 nucleus_s2 proton_s1
+175	rhodium_s1	1	atom_s1 nucleus_s2 proton_s1
+176	atomic_number_46_s1	1	atom_s1 nucleus_s2 proton_s1
+177	palladium_s1	1	atom_s1 nucleus_s2 proton_s1
+178	pd_s1	1	atom_s1 nucleus_s2 proton_s1
+179	ag_s1	1	atom_s1 nucleus_s2 proton_s1
+180	atomic_number_47_s1	1	atom_s1 nucleus_s2 proton_s1
+181	silver_s1	1	atom_s1 nucleus_s2 proton_s1
+182	atomic_number_48_s1	1	atom_s1 nucleus_s2 proton_s1
+183	cadmium_s1	1	atom_s1 nucleus_s2 proton_s1
+184	cd_s1	1	atom_s1 nucleus_s2 proton_s1
+185	atomic_number_49_s1	1	atom_s1 nucleus_s2 proton_s1
+186	in_s2	1	atom_s1 nucleus_s2 proton_s1
+187	indium_s1	1	atom_s1 nucleus_s2 proton_s1
+188	atomic_number_50_s1	1	atom_s1 nucleus_s2 proton_s1
+189	sn_s1	1	atom_s1 nucleus_s2 proton_s1
+190	tin_s1	1	atom_s1 nucleus_s2 proton_s1
+191	antimony_s1	1	atom_s1 nucleus_s2 proton_s1
+192	atomic_number_51_s1	1	atom_s1 nucleus_s2 proton_s1
+193	sb_s1	1	atom_s1 nucleus_s2 proton_s1
+194	atomic_number_52_s1	1	atom_s1 nucleus_s2 proton_s1
+195	te_s1	1	atom_s1 nucleus_s2 proton_s1
+196	tellurium_s1	1	atom_s1 nucleus_s2 proton_s1
+197	atomic_number_53_s1	1	atom_s1 nucleus_s2 proton_s1
+198	i_s1	1	atom_s1 nucleus_s2 proton_s1
+199	iodin_s1	1	atom_s1 nucleus_s2 proton_s1
+200	iodine_s1	1	atom_s1 nucleus_s2 proton_s1
+201	atomic_number_54_s1	1	atom_s1 nucleus_s2 proton_s1
+202	xe_s1	1	atom_s1 nucleus_s2 proton_s1
+203	xenon_s1	1	atom_s1 nucleus_s2 proton_s1
+204	atomic_number_55_s1	1	atom_s1 nucleus_s2 proton_s1
+205	caesium_s1	1	atom_s1 nucleus_s2 proton_s1
+206	cesium_s1	1	atom_s1 nucleus_s2 proton_s1
+207	cs_s1	1	atom_s1 nucleus_s2 proton_s1
+208	atomic_number_56_s1	1	atom_s1 nucleus_s2 proton_s1
+209	ba_s1	1	atom_s1 nucleus_s2 proton_s1
+210	barium_s1	1	atom_s1 nucleus_s2 proton_s1
+211	atomic_number_57_s1	1	atom_s1 nucleus_s2 proton_s1
+212	la_s1	1	atom_s1 nucleus_s2 proton_s1
+213	lanthanum_s1	1	atom_s1 nucleus_s2 proton_s1
+214	atomic_number_58_s1	1	atom_s1 nucleus_s2 proton_s1
+215	ce_s1	1	atom_s1 nucleus_s2 proton_s1
+216	cerium_s1	1	atom_s1 nucleus_s2 proton_s1
+217	atomic_number_59_s1	1	atom_s1 nucleus_s2 proton_s1
+218	pr_s1	1	atom_s1 nucleus_s2 proton_s1
+219	praseodymium_s1	1	atom_s1 nucleus_s2 proton_s1
+220	atomic_number_60_s1	1	atom_s1 nucleus_s2 proton_s1
+221	nd_s1	1	atom_s1 nucleus_s2 proton_s1
+222	neodymium_s1	1	atom_s1 nucleus_s2 proton_s1
+223	atomic_number_61_s1	1	atom_s1 nucleus_s2 proton_s1
+224	pm_s2	1	atom_s1 nucleus_s2 proton_s1
+225	promethium_s1	1	atom_s1 nucleus_s2 proton_s1
+226	atomic_number_62_s1	1	atom_s1 nucleus_s2 proton_s1
+227	samarium_s1	1	atom_s1 nucleus_s2 proton_s1
+228	sm_s1	1	atom_s1 nucleus_s2 proton_s1
+229	atomic_number_63_s1	1	atom_s1 nucleus_s2 proton_s1
+230	eu_s1	1	atom_s1 nucleus_s2 proton_s1
+231	europium_s1	1	atom_s1 nucleus_s2 proton_s1
+232	atomic_number_64_s1	1	atom_s1 nucleus_s2 proton_s1
+233	gadolinium_s1	1	atom_s1 nucleus_s2 proton_s1
+234	gd_s2	1	atom_s1 nucleus_s2 proton_s1
+235	atomic_number_65_s1	1	atom_s1 nucleus_s2 proton_s1
+236	tb_s1	1	atom_s1 nucleus_s2 proton_s1
+237	terbium_s1	1	atom_s1 nucleus_s2 proton_s1
+238	atomic_number_66_s1	1	atom_s1 nucleus_s2 proton_s1
+239	dy_s1	1	atom_s1 nucleus_s2 proton_s1
+240	dysprosium_s1	1	atom_s1 nucleus_s2 proton_s1
+241	atomic_number_67_s1	1	atom_s1 nucleus_s2 proton_s1
+242	ho_s1	1	atom_s1 nucleus_s2 proton_s1
+243	holmium_s1	1	atom_s1 nucleus_s2 proton_s1
+244	atomic_number_68_s1	1	atom_s1 nucleus_s2 proton_s1
+245	er_s1	1	atom_s1 nucleus_s2 proton_s1
+246	erbium_s1	1	atom_s1 nucleus_s2 proton_s1
+247	atomic_number_69_s1	1	atom_s1 nucleus_s2 proton_s1
+248	thulium_s1	1	atom_s1 nucleus_s2 proton_s1
+249	tm_s1	1	atom_s1 nucleus_s2 proton_s1
+250	atomic_number_70_s1	1	atom_s1 nucleus_s2 proton_s1
+251	yb_s1	1	atom_s1 nucleus_s2 proton_s1
+252	ytterbium_s1	1	atom_s1 nucleus_s2 proton_s1
+253	atomic_number_71_s1	1	atom_s1 nucleus_s2 proton_s1
+254	lu_s1	1	atom_s1 nucleus_s2 proton_s1
+255	lutecium_s1	1	atom_s1 nucleus_s2 proton_s1
+256	lutetium_s1	1	atom_s1 nucleus_s2 proton_s1
+257	atomic_number_72_s1	1	atom_s1 nucleus_s2 proton_s1
+258	hafnium_s1	1	atom_s1 nucleus_s2 proton_s1
+259	hf_s1	1	atom_s1 nucleus_s2 proton_s1
+260	atomic_number_73_s1	1	atom_s1 nucleus_s2 proton_s1
+261	ta_s1	1	atom_s1 nucleus_s2 proton_s1
+262	tantalum_s1	1	atom_s1 nucleus_s2 proton_s1
+263	atomic_number_74_s1	1	atom_s1 nucleus_s2 proton_s1
+264	tungsten_s1	1	atom_s1 nucleus_s2 proton_s1
+265	w_s1	1	atom_s1 nucleus_s2 proton_s1
+266	wolfram_s1	1	atom_s1 nucleus_s2 proton_s1
+267	atomic_number_75_s1	1	atom_s1 nucleus_s2 proton_s1
+268	re_s1	1	atom_s1 nucleus_s2 proton_s1
+269	rhenium_s1	1	atom_s1 nucleus_s2 proton_s1
+270	atomic_number_76_s1	1	atom_s1 nucleus_s2 proton_s1
+271	os_s2	1	atom_s1 nucleus_s2 proton_s1
+272	osmium_s1	1	atom_s1 nucleus_s2 proton_s1
+273	atomic_number_77_s1	1	atom_s1 nucleus_s2 proton_s1
+274	ir_s1	1	atom_s1 nucleus_s2 proton_s1
+275	iridium_s1	1	atom_s1 nucleus_s2 proton_s1
+276	atomic_number_78_s1	1	atom_s1 nucleus_s2 proton_s1
+277	platinum_s1	1	atom_s1 nucleus_s2 proton_s1
+278	pt_s1	1	atom_s1 nucleus_s2 proton_s1
+279	atomic_number_79_s1	1	atom_s1 nucleus_s2 proton_s1
+280	au_s1	1	atom_s1 nucleus_s2 proton_s1
+281	gold_s3	1	atom_s1 nucleus_s2 proton_s1
+282	atomic_number_80_s1	1	atom_s1 nucleus_s2 proton_s1
+283	hg_s1	1	atom_s1 nucleus_s2 proton_s1
+284	hydrargyrum_s1	1	atom_s1 nucleus_s2 proton_s1
+285	mercury_s1	1	atom_s1 nucleus_s2 proton_s1
+286	quicksilver_s1	1	atom_s1 nucleus_s2 proton_s1
+287	atomic_number_81_s1	1	atom_s1 nucleus_s2 proton_s1
+288	thallium_s1	1	atom_s1 nucleus_s2 proton_s1
+289	tl_s1	1	atom_s1 nucleus_s2 proton_s1
+290	atomic_number_82_s1	1	atom_s1 nucleus_s2 proton_s1
+291	lead_s2	1	atom_s1 nucleus_s2 proton_s1
+292	pb_s1	1	atom_s1 nucleus_s2 proton_s1
+293	atomic_number_83_s1	1	atom_s1 nucleus_s2 proton_s1
+294	bi_s1	1	atom_s1 nucleus_s2 proton_s1
+295	bismuth_s1	1	atom_s1 nucleus_s2 proton_s1
+296	atomic_number_84_s1	1	atom_s1 nucleus_s2 proton_s1
+297	po_s1	1	atom_s1 nucleus_s2 proton_s1
+298	polonium_s1	1	atom_s1 nucleus_s2 proton_s1
+299	astatine_s1	1	atom_s1 nucleus_s2 proton_s1
+300	at_s1	1	atom_s1 nucleus_s2 proton_s1
+301	atomic_number_85_s1	1	atom_s1 nucleus_s2 proton_s1
+302	atomic_number_86_s1	1	atom_s1 nucleus_s2 proton_s1
+303	radon_s1	1	atom_s1 nucleus_s2 proton_s1
+304	rn_s1	1	atom_s1 nucleus_s2 proton_s1
+305	atomic_number_87_s1	1	atom_s1 nucleus_s2 proton_s1
+306	fr_s1	1	atom_s1 nucleus_s2 proton_s1
+307	francium_s1	1	atom_s1 nucleus_s2 proton_s1
+308	atomic_number_88_s1	1	atom_s1 nucleus_s2 proton_s1
+309	ra_s1	1	atom_s1 nucleus_s2 proton_s1
+310	radium_s1	1	atom_s1 nucleus_s2 proton_s1
+311	ac_s1	1	atom_s1 nucleus_s2 proton_s1
+312	actinium_s1	1	atom_s1 nucleus_s2 proton_s1
+313	atomic_number_89_s1	1	atom_s1 nucleus_s2 proton_s1
+314	atomic_number_90_s1	1	atom_s1 nucleus_s2 proton_s1
+315	th_s2	1	atom_s1 nucleus_s2 proton_s1
+316	thorium_s1	1	atom_s1 nucleus_s2 proton_s1
+317	atomic_number_91_s1	1	atom_s1 nucleus_s2 proton_s1
+318	pa_s2	1	atom_s1 nucleus_s2 proton_s1
+319	protactinium_s1	1	atom_s1 nucleus_s2 proton_s1
+320	protoactinium_s1	1	atom_s1 nucleus_s2 proton_s1
+321	atomic_number_92_s1	1	atom_s1 nucleus_s2 proton_s1
+322	u_s2	1	atom_s1 nucleus_s2 proton_s1
+323	uranium_s1	1	atom_s1 nucleus_s2 proton_s1
+324	atomic_number_93_s1	1	atom_s1 nucleus_s2 proton_s1
+325	neptunium_s1	1	atom_s1 nucleus_s2 proton_s1
+326	np_s1	1	atom_s1 nucleus_s2 proton_s1
+327	atomic_number_94_s1	1	atom_s1 nucleus_s2 proton_s1
+328	plutonium_s1	1	atom_s1 nucleus_s2 proton_s1
+329	pu_s1	1	atom_s1 nucleus_s2 proton_s1
+330	am_s1	1	atom_s1 nucleus_s2 proton_s1
+331	americium_s1	1	atom_s1 nucleus_s2 proton_s1
+332	atomic_number_95_s1	1	atom_s1 nucleus_s2 proton_s1
+333	atomic_number_96_s1	1	atom_s1 nucleus_s2 proton_s1
+334	cm_s2	1	atom_s1 nucleus_s2 proton_s1
+335	curium_s1	1	atom_s1 nucleus_s2 proton_s1
+336	atomic_number_97_s1	1	atom_s1 nucleus_s2 proton_s1
+337	berkelium_s1	1	atom_s1 nucleus_s2 proton_s1
+338	bk_s1	1	atom_s1 nucleus_s2 proton_s1
+339	atomic_number_98_s1	1	atom_s1 nucleus_s2 proton_s1
+340	californium_s1	1	atom_s1 nucleus_s2 proton_s1
+341	cf_s1	1	atom_s1 nucleus_s2 proton_s1
+342	atomic_number_99_s1	1	atom_s1 nucleus_s2 proton_s1
+343	e_s2	1	atom_s1 nucleus_s2 proton_s1
+344	einsteinium_s1	1	atom_s1 nucleus_s2 proton_s1
+345	es_s1	1	atom_s1 nucleus_s2 proton_s1
+346	atomic_number_100_s1	1	atom_s1 nucleus_s2 proton_s1
+347	fermium_s1	1	atom_s1 nucleus_s2 proton_s1
+348	fm_s2	1	atom_s1 nucleus_s2 proton_s1
+349	atomic_number_101_s1	1	atom_s1 nucleus_s2 proton_s1
+350	md_s1	1	atom_s1 nucleus_s2 proton_s1
+351	mendelevium_s1	1	atom_s1 nucleus_s2 proton_s1
+352	mv_s2	1	atom_s1 nucleus_s2 proton_s1
+353	atomic_number_102_s1	1	atom_s1 nucleus_s2 proton_s1
+354	no_s2	1	atom_s1 nucleus_s2 proton_s1
+355	nobelium_s1	1	atom_s1 nucleus_s2 proton_s1
+356	atomic_number_103_s1	1	atom_s1 nucleus_s2 proton_s1
+357	lawrencium_s1	1	atom_s1 nucleus_s2 proton_s1
+358	lr_s1	1	atom_s1 nucleus_s2 proton_s1
+359	atomic_number_104_s1	1	atom_s1 nucleus_s2 proton_s1
+360	element_104_s1	1	atom_s1 nucleus_s2 proton_s1
+361	rf_s2	1	atom_s1 nucleus_s2 proton_s1
+362	rutherfordium_s1	1	atom_s1 nucleus_s2 proton_s1
+363	unnilquadium_s1	1	atom_s1 nucleus_s2 proton_s1
+364	unq_s1	1	atom_s1 nucleus_s2 proton_s1
+365	atomic_number_105_s1	1	atom_s1 nucleus_s2 proton_s1
+366	db_s1	1	atom_s1 nucleus_s2 proton_s1
+367	dubnium_s1	1	atom_s1 nucleus_s2 proton_s1
+368	element_105_s1	1	atom_s1 nucleus_s2 proton_s1
+369	hahnium_s1	1	atom_s1 nucleus_s2 proton_s1
+370	atomic_number_106_s1	1	atom_s1 nucleus_s2 proton_s1
+371	element_106_s1	1	atom_s1 nucleus_s2 proton_s1
+372	seaborgium_s1	1	atom_s1 nucleus_s2 proton_s1
+373	sg_s1	1	atom_s1 nucleus_s2 proton_s1
+374	atomic_number_107_s1	1	atom_s1 nucleus_s2 proton_s1
+375	bh_s1	1	atom_s1 nucleus_s2 proton_s1
+376	bohrium_s1	1	atom_s1 nucleus_s2 proton_s1
+377	element_107_s1	1	atom_s1 nucleus_s2 proton_s1
+378	atomic_number_108_s1	1	atom_s1 nucleus_s2 proton_s1
+379	element_108_s1	1	atom_s1 nucleus_s2 proton_s1
+380	hassium_s1	1	atom_s1 nucleus_s2 proton_s1
+381	hs_s1	1	atom_s1 nucleus_s2 proton_s1
+382	atomic_number_109_s1	1	atom_s1 nucleus_s2 proton_s1
+383	element_109_s1	1	atom_s1 nucleus_s2 proton_s1
+384	meitnerium_s1	1	atom_s1 nucleus_s2 proton_s1
+385	mt_s1	1	atom_s1 nucleus_s2 proton_s1
+386	atomic_number_110_s1	1	atom_s1 nucleus_s2 proton_s1
+387	darmstadtium_s1	1	atom_s1 nucleus_s2 proton_s1
+388	ds_s1	1	atom_s1 nucleus_s2 proton_s1
+389	element_110_s1	1	atom_s1 nucleus_s2 proton_s1
+390	atomic_number_111_s1	1	atom_s1 nucleus_s2 proton_s1
+391	element_111_s1	1	atom_s1 nucleus_s2 proton_s1
+392	rg_s1	1	atom_s1 nucleus_s2 proton_s1
+393	roentgenium_s1	1	atom_s1 nucleus_s2 proton_s1
+394	atomic_number_112_s1	1	atom_s1 nucleus_s2 proton_s1
+395	element_112_s1	1	atom_s1 nucleus_s2 proton_s1
+396	ununbium_s1	1	atom_s1 nucleus_s2 proton_s1
+397	uub_s1	1	atom_s1 nucleus_s2 proton_s1
+398	atomic_number_113_s1	1	atom_s1 nucleus_s2 proton_s1
+399	element_113_s1	1	atom_s1 nucleus_s2 proton_s1
+400	ununtrium_s1	1	atom_s1 nucleus_s2 proton_s1
+401	uut_s1	1	atom_s1 nucleus_s2 proton_s1
+402	atomic_number_114_s1	1	atom_s1 nucleus_s2 proton_s1
+403	element_114_s1	1	atom_s1 nucleus_s2 proton_s1
+404	ununquadium_s1	1	atom_s1 nucleus_s2 proton_s1
+405	uuq_s1	1	atom_s1 nucleus_s2 proton_s1
+406	atomic_number_115_s1	1	atom_s1 nucleus_s2 proton_s1
+407	element_115_s1	1	atom_s1 nucleus_s2 proton_s1
+408	ununpentium_s1	1	atom_s1 nucleus_s2 proton_s1
+409	uup_s1	1	atom_s1 nucleus_s2 proton_s1
+410	atomic_number_116_s1	1	atom_s1 nucleus_s2 proton_s1
+411	element_116_s1	1	atom_s1 nucleus_s2 proton_s1
+412	ununhexium_s1	1	atom_s1 nucleus_s2 proton_s1
+413	uuh_s1	1	atom_s1 nucleus_s2 proton_s1
+414	2-hydroxybenzoic_acid_s1	1	hydrogen_s1 carbon_s1 oxygen_s1
+415	acetaldehyde_s1	1	hydrogen_s1 carbon_s1 oxygen_s1
+416	acetic_acid_s1	1	hydrogen_s1 carbon_s1 oxygen_s1
+417	acetone_s1	1	hydrogen_s1 carbon_s1 oxygen_s1
+418	ammonia_s2	1	hydrogen_s1 atomic_number_7_s1
+419	benzene_s1	1	hydrogen_s1 carbon_s1
+420	benzine_s1	1	hydrogen_s1 carbon_s1
+421	benzol_s1	1	hydrogen_s1 carbon_s1
+422	butane_s1	1	hydrogen_s1 carbon_s1
+423	butanoic_acid_s1	1	hydrogen_s1 carbon_s1 oxygen_s1
+424	butyric_acid_s1	1	hydrogen_s1 carbon_s1 oxygen_s1
+425	c2h6_s1	1	hydrogen_s1 carbon_s1
+426	carbamic_acid_s1	1	hydrogen_s1 carbon_s1 atomic_number_7_s1 oxygen_s1
+427	carbamide_s1	1	hydrogen_s1 carbon_s1 atomic_number_7_s1 oxygen_s1
+428	carbolic_acid_s1	1	hydrogen_s1 carbon_s1 oxygen_s1
+429	carbon_dioxide_s1	1	carbon_s1 oxygen_s1
+430	carbon_monoxide_gas_s1	1	carbon_s1 oxygen_s1
+431	carbon_monoxide_s1	1	carbon_s1 oxygen_s1
+432	carbonic_acid_gas_s1	1	carbon_s1 oxygen_s1
+433	citric_acid_s1	1	hydrogen_s1 carbon_s1 oxygen_s1
+434	co2_s1	1	carbon_s1 oxygen_s1
+435	co_s1	1	carbon_s1 oxygen_s1
+436	dimethyl_ketone_s1	1	hydrogen_s1 carbon_s1 oxygen_s1
+437	ethanal_s1	1	hydrogen_s1 carbon_s1 oxygen_s1
+438	ethane_s1	1	hydrogen_s1 carbon_s1
+439	ethanedioic_acid_s1	1	hydrogen_s1 carbon_s1 oxygen_s1
+440	ethanoic_acid_s1	1	hydrogen_s1 carbon_s1 oxygen_s1
+441	ethanol_s1	1	hydrogen_s1 carbon_s1 oxygen_s1
+442	ethene_s1	1	hydrogen_s1 carbon_s1
+443	ethyl_acetate_s1	1	hydrogen_s1 carbon_s1 oxygen_s1
+444	ethyl_alcohol_s1	1	hydrogen_s1 carbon_s1 oxygen_s1
+445	ethylene_s1	1	hydrogen_s1 carbon_s1
+446	fermentation_alcohol_s1	1	hydrogen_s1 carbon_s1 oxygen_s1
+447	formic_acid_s1	1	hydrogen_s1 carbon_s1 oxygen_s1
+448	glycerin_s1	1	hydrogen_s1 carbon_s1 oxygen_s1
+449	glycerine_s1	1	hydrogen_s1 carbon_s1 oxygen_s1
+450	glycerol_s1	1	hydrogen_s1 carbon_s1 oxygen_s1
+451	grain_alcohol_s1	1	hydrogen_s1 carbon_s1 oxygen_s1
+452	h2o_s1	1	hydrogen_s1 oxygen_s1
+453	hydrogen_peroxide_s1	1	hydrogen_s1 oxygen_s1
+454	hydroxybenzene_s1	1	hydrogen_s1 carbon_s1 oxygen_s1
+455	isopropanol_s1	1	hydrogen_s1 carbon_s1 oxygen_s1
+456	isopropyl_alcohol_s1	1	hydrogen_s1 carbon_s1 oxygen_s1
+457	methane_s1	1	hydrogen_s1 carbon_s1
+458	methanol_s1	1	hydrogen_s1 carbon_s1 oxygen_s1
+459	methyl_alcohol_s1	1	hydrogen_s1 carbon_s1 oxygen_s1
+460	methylbenzene_s1	1	hydrogen_s1 carbon_s1
+461	naphthalene_s1	1	hydrogen_s1 carbon_s1
+462	oxalic_acid_s1	1	hydrogen_s1 carbon_s1 oxygen_s1
+463	oxybenzene_s1	1	hydrogen_s1 carbon_s1 oxygen_s1
+464	ozone_s1	1	oxygen_s1
+465	peroxide_s1	1	hydrogen_s1 oxygen_s1
+466	phenol_s2	1	hydrogen_s1 carbon_s1 oxygen_s1
+467	phenylic_acid_s1	1	hydrogen_s1 carbon_s1 oxygen_s1
+468	propanal_s1	1	hydrogen_s1 carbon_s1 oxygen_s1
+469	propane_s1	1	hydrogen_s1 carbon_s1
+470	propanone_s1	1	hydrogen_s1 carbon_s1 oxygen_s1
+471	propene_s1	1	hydrogen_s1 carbon_s1
+472	propionaldehyde_s1	1	hydrogen_s1 carbon_s1 oxygen_s1
+473	propylene_s1	1	hydrogen_s1 carbon_s1
+474	salicylic_acid_s1	1	hydrogen_s1 carbon_s1 oxygen_s1
+475	sulfur_dioxide_s1	1	oxygen_s1 atomic_number_16_s1
+476	sulphur_dioxide_s1	1	oxygen_s1 atomic_number_16_s1
+477	toluene_s1	1	hydrogen_s1 carbon_s1
+478	urea_s1	1	hydrogen_s1 carbon_s1 atomic_number_7_s1 oxygen_s1
+479	water_s1	1	hydrogen_s1 oxygen_s1
+480	wood_alcohol_s1	1	hydrogen_s1 carbon_s1 oxygen_s1
+481	wood_spirit_s1	1	hydrogen_s1 carbon_s1 oxygen_s1

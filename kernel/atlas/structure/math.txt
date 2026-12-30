@@ -1,0 +1,348 @@
+# Arithmetic
+P ra n00872107 v00640828 ~ (x,y) ↦ x + y ~ Binary real addition, iterated for more terms.
+P ra n00871862 v00641252 ~ (x,y) ↦ x − y ~ Order matters. Exchanging inputs reverses the sign.
+P ra n00871576 v00641672 ~ (x,y) ↦ xy ~ Real multiplication. A zero input is allowed.
+D ilra n00870912 v00642098 ~ (x,y) ↦ q,  y ≠ 0 ∧ qy = x ~ On real inputs the nonzero denominator guarantees a unique quotient.
+P ra n00872411 v00641929 ~ (x,n) ↦ x^n ~ Exponentiation on its domain. Positive integral n gives a product of n identical factors.
+D ra v00642357 ~ x ↦ x/2 ~ Splits a divisible amount into two equal shares.
+D ra v00642498 ~ x ↦ x/4 ~ Each of four equal shares of a divisible amount.
+D ra v00640136 ~ x ↦ x·x ~ Real input, including negative values.
+D ra v00640262 ~ x ↦ x·x·x ~ Three equal real factors preserve the sign.
+D ila n00869260 ~ (x + a = y) ⇔ (x = y − a) ~ Remove the summand a from both sides of a real equation.
+D ira n13728924 ~ (a,b) ↦ a ~ First input of the ordered sum a + b. The sum alone loses this information.
+D ira n13728818 ~ (a,b) ↦ b ~ Second input of the ordered sum a + b.
+D ira n13729031 ~ (a,b) ↦ a ~ First operand in a − b.
+D ira n13729135 ~ (a,b) ↦ b ~ Second operand in a − b.
+D ira n13733818 ~ (a,b) ↦ b ~ In a·b, b scales the given multiplicand a. Roles use the supplied ordering.
+D ira n13733979 ~ (a,b) ↦ a ~ In a·b, a is scaled by b. The result alone does not identify a.
+D ira n13732953 n13732871 ~ (a,b) ↦ a,  b ≠ 0 ~ First input in the given quotient a/b. Use the displayed terms before cancellation.
+D ira n13733167 n13733066 ~ (a,b) ↦ b,  b ≠ 0 ~ Second input in the given quotient a/b. It changes if the fraction is reduced.
+D ia n13729236 ~ d + b = a ~ d is the result of subtracting b from a. Negative values are permitted.
+P a n05859630 ~ a·b ~ The value of multiplying two factors. Iterate for longer products.
+D srao n05861067 v00641138 ~ ∑ᵢ xᵢ ~ Add all entries of the given finite list or column. Include repeats.
+D srao n05860869 ~ ∑ᵢ ∑ⱼ xᵢⱼ ~ First sum each finite group i over its entries j, then add the group totals.
+D srao n05860975 ~ ∑ᵢ∈J xᵢ,  J ⊊ I ~ Sum only entries with indices in a specified proper subset J of the full index set I.
+P a n13733316 n13824815 n13819207 ~ a/b,  b ≠ 0 ~ Ordered quotient with nonzero second input.
+D ia n13817526 ~ p = 100a/b,  b ≠ 0 ~ p is the numeric percentage of the whole b represented by a.
+D ilrsa n13824675 n13593634 ~ ∃k ∈ ℝ ∀(x,y) ∈ S, y = kx ~ A common proportionality constant k fits all pairs in S. Require some nonzero x to identify k uniquely.
+D ia n13843001 ~ x + y = 0 ~ For given x, y is uniquely determined.
+D ia n13843173 ~ xy = 1 ~ In the reals zero has no such partner.
+D a n05860200 ~ 2x ~ Twice the input quantity x.
+D a n05860377 ~ 3x ~ Three times the input quantity x.
+D a n05860498 ~ 4x ~ Four times the input quantity x.
+D sia n05859811 ~ ∏ₖ₌₁ⁿ k,  n ∈ ℕ₀ ~ The empty product for zero is one.
+D ia n13731021 ~ x·x ~ Value of the product, always nonnegative over the reals.
+D ia n13731241 ~ x·x·x ~ Product of three copies of x.
+D ilsa n13731669 n13731530 ~ y^n = x,  n ∈ ℕ₊ ~ All roots y of the specified order n. Choice of a principal root requires a convention.
+D ia n13731840 ~ y·y = x ~ A relation. Both 3 and −3 qualify for 9. A principal real square root would also require y ≥ 0.
+D ia n13731959 ~ y·y·y = x ~ For real numbers y exists uniquely even for negative x.
+# Number classes
+P sa n13728499 a02685703 ~ x ∈ ℤ ~ Includes all negative integers as well as zero.
+P sa n13729902 ~ x ∈ ℝ ~ The ambient real line includes both rational and irrational values.
+D lsao n13728367 ~ n ∈ ℤ ∧ n ≥ 1 ~ This sense uses the convention excluding zero.
+D ilsa n13730469 a02929901 n13732295 ~ ∃p,q ∈ ℤ, q ≠ 0 ∧ x = p/q ~ Integers qualify with denominator one. The representation need not be reduced.
+D ilsa n13732078 ~ ∃a,b ∈ ℚ, b ≠ 0 ∧ x = a/b ~ Rational operands, with a nonzero divisor. The possible values are precisely the rationals.
+D ilsa n13730584 a02930083 ~ x ∈ ℝ ∧ ¬∃p,q ∈ ℤ, (q ≠ 0 ∧ qx = p) ~ Excludes nonreal complex numbers.
+D ilsra n13730902 ~ ∃p ∈ ℚ[X], p ≠ 0 ∧ p(x) = 0 ~ x can be complex. The zero polynomial would admit every number.
+D ilsra n13730756 ~ x ∈ ℝ ∧ ∀p ∈ ℚ[X], p ≠ 0 ⇒ p(x) ≠ 0 ~ Real reading in the source. Complex generalizations drop the restriction to ℝ.
+D ilsao n13735800 ~ p,q ∈ ℕ₊ ∧ p > q ~ For the presented fraction p/q. This gloss uses a strict inequality, excluding 3/3.
+D ilsao n13735921 ~ p,q ∈ ℕ₊ ∧ p < q ~ Positive numerator and denominator in the supplied representation.
+D ilsao n13736197 ~ p ∈ ℕ₀ ∧ ∃k ∈ ℕ₊, q = 10^k ∧ p < q ~ Proper decimal fraction p/q in its displayed form. Reduction could hide the power of ten.
+D ilsrao n13736376 ~ ∃m,k ∈ ℕ₊ ∀i ≥ m, dᵢ₊ₖ = dᵢ ~ d is a nonterminating decimal digit stream after the point, excluding eventual all-zero or all-nine tails.
+X ilsra n13729428 ~ z = (a,b),  a,b ∈ ℝ,  i = (0,1),  i² = −1 ~ Pair represents a + bi. The gloss uses imaginary broadly. A strictly imaginary reading would impose additional conditions.
+D ira n13729732 ~ (a,b) ↦ (a,−b) ~ Conjugation in real and imaginary coordinates.
+D isra n13730054 ~ (0,b),  b ∈ ℝ ~ Real coordinate zero, allowing b = 0 as the gloss does.
+X ra n13730189 ~ (a,b) ↦ b ~ Standard imaginary coefficient of a + bi. The gloss may instead refer to the whole term bi.
+D ra n13730377 ~ (a,b) ↦ √(a² + b²) ~ Nonnegative magnitude of a + bi.
+D sa n13753894 ~ |ℕ₀| ~ Cardinality of the nonnegative integers. This is an infinite cardinal, outside ℤ.
+D rsoac n13754008 ~ 4∫₀¹ (1 + t²)⁻¹ dt ~ Exact mathematical value of the circle constant.
+D rsoac n13754165 ~ limₙ→∞ (1 + 1/n)^n ~ Limit over positive integers.
+P ao a01819692 ~ x > 0 ~ Real order. Zero is excluded.
+P ao a01819976 ~ x < 0 ~ Real order. Zero is excluded.
+P ia a02186265 ~ x ≠ 0 ~ A numerical input x.
+D lsao n13745420 ~ n ∈ ℤ ∧ n ≥ 10 ~ The source supplies this specific threshold.
+D lsao n13746419 ~ n ∈ ℤ ∧ 10 ≤ n ≤ 99 ~ Positive two-digit decimal integers.
+D lsao n13747114 ~ {n ∈ ℤ ∣ 13 ≤ n ≤ 19} ~ Numeric extension of the English ending in this sense.
+# Divisibility
+D ilsa a00913387 ~ ∃k ∈ ℤ, n = 2k ~ Integer n. Zero is even.
+D ilsa a00913454 ~ ∃k ∈ ℤ, n = 2k + 1 ~ Includes negative odd integers.
+D ilsa n13790133 ~ ∃k ∈ ℤ, m − n = 2k ~ Same parity for integer inputs m and n. Failure means different parity.
+D ilsra n13625482 ~ b ∈ {0,1} ∧ (b + ∑ᵢ dᵢ) mod 2 = t ~ Data bits dᵢ, check bit b and target t of zero for even or one for odd. Two flips can escape detection.
+D ilsa n13733402 n13734629 ~ d ≠ 0 ∧ ∃k ∈ ℤ, n = dk ~ For integer divisor candidate d and integer n. The division-based sense excludes a zero divisor.
+D ilsa n13734816 ~ d ≠ 0 ∧ ¬∃k ∈ ℤ, n = dk ~ Nonzero integer d leaves a nonzero remainder on dividing integer n.
+D ilsa n05859991 ~ ∃k ∈ ℤ, y = kx ~ Includes zero and negative multiples.
+D ilsa n13735622 ~ d ≠ 0 ∧ ∃k ∈ ℤ, a − b = kd ~ Integer inputs a, b and divisor d. Equivalently a and b agree modulo |d|.
+D ilsao n13733663 ~ n = qd + r ∧ 0 ≤ r < |d| ~ Integers n, q, d, r with d ≠ 0. Euclidean division gives r = 0 in the exact case.
+D ilsa n13734992 ~ d ≠ 0 ∧ ∀n ∈ S, d ∣ n ~ Integer d divides each member of a set of at least two integers.
+D ilsao n13735163 ~ max {d ∈ ℕ₊ ∣ ∀n ∈ S, d ∣ n} ~ S is a finite collection of integers with at least one nonzero entry.
+D ilsa n13735355 ~ ∀d ∈ S, d ∣ m ~ Integer m is divisible by each of the given nonzero integers d in S.
+D ilsao n13735476 ~ m ∈ ℕ₊ ∧ ∀d ∈ S, d ∣ m ~ S contains the given nonzero denominators. Use positive m by convention.
+D ilsao n05860639 ~ min {m ∈ ℕ₊ ∣ ∀d ∈ S, d ∣ m} ~ S is a finite nonempty set of nonzero integers. The positive restriction rules out zero.
+D ilsao n13594005 n13594302 a03012209 ~ p ∈ ℕ₊ ∧ p > 1 ∧ ∀d ∈ ℕ₊, d ∣ p ⇒ (d = 1 ∨ d = p) ~ Testing positive divisors excludes negative associates. One is excluded explicitly.
+D ilsao n13594136 ~ p ∣ n ∧ p > 1 ∧ {d ∈ ℕ₊ ∣ d ∣ p} = {1,p} ~ Integer n and positive integer p. A composite divisor fails the second test on divisors.
+D ilsao n13594417 ~ ∃a,b ∈ ℤ, a > 1 ∧ b > 1 ∧ n = ab ~ Positive composite integers. One has no such factorization.
+# Logic
+X ilpsr n13783259 ~ ∀v ∈ Ω, (p(v) ⇔ ¬q(v)) ~ Under each admissible valuation v exactly one proposition holds. This uses the standard strong reading, ruling out both joint truth and joint falsity.
+D ilpsr n13783421 ~ (¬∃v ∈ Ω, (p(v) ∧ q(v))) ∧ (∃v ∈ Ω, (¬p(v) ∧ ¬q(v))) ~ Joint truth is impossible but joint falsity must remain possible. Opposite truth values everywhere fail this test.
+D lpr n13860281 ~ (p,q) ↦ (¬p ∨ q) ~ Material conditional in classical logic. Only a true antecedent and false consequent make it false.
+D lpsr n06751572 ~ ∀v ∈ Ω, (q(v) ⇔ ¬p(v)) ~ q reverses the truth of p at every valuation.
+D lpsr n07091385 ~ ∀v ∈ Ω, p(v) ~ Every classical valuation satisfies proposition p.
+D lpsr n07206887 ~ ¬∃v ∈ Ω, p(v) ~ No classical valuation satisfies p.
+D lpsr n05781663 ~ ∃v ∈ Ω, (∀p ∈ Γ, p(v)) ∧ ¬q(v) ~ One valuation making all premises Γ true and the conclusion q false suffices.
+X lpsr n06753030 ~ ∀v ∈ Ω, (∀p ∈ Γ, p(v)) ⇒ q(v) ~ q follows deductively from premises Γ. Omits the act of reasoning and defeasible inference.
+X lpsr n06750804 ~ p ∈ {⊤,⊥}^Ω ~ Represents truth conditions over valuations Ω. Distinct statements can share a truth function.
+X lpsr n06302542 ~ Q ∈ {⊤,⊥}^𝒫(D),  Q({x ∈ D ∣ P(x)}) ~ A unary binder acts on the set satisfying P. This captures extensional semantics, leaving grammar and word forms open.
+P lpsr n06302755 ~ P ↦ (∃x ∈ D, P(x)) ~ Applies a binder to P. The empty domain gives false.
+P lpsr n06302967 ~ P ↦ (∀x ∈ D, P(x)) ~ Applies a binder to P. The empty domain gives true.
+D lpsr n06751142 ~ (∃x ∈ D, P(x)) ∧ (∃y ∈ D, ¬P(y)) ~ Follows the gloss’s strict some-but-not-all reading. A bare existential is weaker.
+D lpsr n06751367 ~ ∀x ∈ D, P(x) ~ P holds throughout class D, including the vacuous case.
+X lpsr n06316813 ~ P ∈ {⊤,⊥}^D,  s ↦ P(s) ~ Unary truth function applied to subject s. Omits grammatical structure and predicate wording.
+X lpsra n06732169 ~ R ⊆ Dⁿ,  (x₁,…,xₙ) ∈ R ~ Represents an atomic assertion about a given mathematical relation R. Compound statements require connectives or quantifiers.
+X ilpsrao v00665630 ~ ∀i ≤ n, pᵢ ∈ Γ ∨ (∃J ⊆ {1,…,i−1}, ((pⱼ)ⱼ∈J,pᵢ) ∈ R),  pₙ = q ~ A finite proof of q from axioms Γ and inference rules R. Line numbers start at one. This checks a proposed derivation. Construction of the proof is left open.
+X ilpsr n04785195 ~ ¬∃p, (p ∈ T ∧ (¬p) ∈ T) ~ T is the set of derivable formulas supplied by the chosen calculus. Here ¬p inside membership denotes syntactic negation.
+# Sets and functions
+P s n07999699 ~ S ∈ 𝒫(U) ~ The ambient universe U supplies the numbers or symbols under consideration.
+D ls n08001209 ~ ∀x, x ∈ A ⇒ x ∈ B ~ A is included in B. Equality is allowed.
+D ls n08001344 ~ ¬∃x, x ∈ S ~ The set containing the empty set fails this test because it has one member.
+D ls n08000644 ~ ∀S ∈ 𝒞, S ⊆ U ~ Universe U is relative to a specified collection 𝒞 of sets in the problem.
+P sa n13591586 n13597585 ~ |S| ~ Cardinality of S, independent of order.
+X sa n05121418 n13591761 ~ |S| ~ Number of distinct occurrences in the specified finite collection. Indefinite quantities and the act of counting need further interpretation.
+D isa n13742980 ~ |S| = 1 ~ A collection with one occurrence.
+D ilsrao n13597280 ~ 1 + |{y ∈ S ∣ y ≺ x}| ~ One-based position of occurrence x in a discrete ordered sequence S with finitely many predecessors per position.
+D ilsro n13597444 ~ x ∈ S ∧ ¬∃y ∈ S, y ≺ x ~ An occurrence without predecessors in a linearly ordered series.
+D ilsro n13850148 ~ x ∈ S ∧ ¬∃y ∈ S, x ≺ y ~ Some infinite orders lack a final position.
+D ilsr n13783816 ~ F ⊆ A × B ∧ ∀x ∈ A, ∃!y ∈ B, (x,y) ∈ F ~ A is the domain and B the codomain. Missing inputs or two distinct values at one input disqualify F. Surjectivity is optional.
+D lsr n08000118 ~ {x ∣ ∃y, (x,y) ∈ F} ~ First coordinates of the graph F.
+D lsr n08000304 ~ {y ∣ ∃x, (x,y) ∈ F} ~ Values actually attained. For real squaring the range excludes negative outputs.
+D ilsr n13784537 ~ G = {(y,x) ∣ (x,y) ∈ F} ~ For an injective function graph F, G is a function on the image. Without injectivity a reversed graph can be multivalued.
+D ilra n13784763 ~ δ(i,j) = 1 if i = j, 0 otherwise ~ Label equality chooses between the two outputs.
+D ilrao n13789281 ~ h(x) = 1 if f(x) > t, 0 otherwise ~ The given function f must strictly exceed t. Equality returns zero.
+D ilsrao n13784906 n08004695 ~ d(x,y) ≥ 0 ∧ (d(x,y) = 0 ⇔ x = y) ∧ d(x,y) = d(y,x) ∧ d(x,z) ≤ d(x,y) + d(y,z) ~ For all points x,y,z of S and a real function d on pairs. Together (S,d) form the space.
+D ilsraog n13786187 ~ ∀x,y ∈ A, d₂(f(x),f(y)) = d₁(x,y) ~ Distances in the given metric spaces agree on all input pairs. This allows embeddings.
+D ilra n13786748 ~ ∀x, f(x) = x ~ All inputs remain fixed.
+D ilra n13786595 ~ ∀a,b,x,y, T(ax + by) = aT(x) + bT(y) ~ Scalars a,b and vectors x,y. Standard linearity includes scalar compatibility in addition to additivity.
+D ilsrao n13903855 ~ ∀x ∈ S, x ≤ b ~ A bound b can lie outside S.
+D ilsrao n13904011 ~ ∀x ∈ S, b ≤ x ~ A bound b need not be attained.
+D ilsrao n00870786 ~ ∃x ∈ D, f(x) = M ∧ ∀y ∈ D, f(y) ≤ M ~ Return the attained value M. A supremum alone can fail this test.
+# Matrices
+D ilsrao n08267640 ~ A ∈ D^({1,…,m} × {1,…,n}) ~ A rectangular array of entries from D with m rows and n columns.
+D ira n00872900 ~ Cᵢⱼ = Aᵢⱼ + Bᵢⱼ ~ For all entries of two matrices of the same size.
+D isra n00872986 ~ Cᵢⱼ = ∑ₖ₌₁ⁿ Aᵢₖ Bₖⱼ ~ The n columns of A match the n rows of B. Entrywise multiplication gives a different operation.
+D ilsra n05856589 ~ ∃v ≠ 0, Av = λv ~ For a square matrix A over the specified field. Allowing the zero vector would admit every λ.
+D israg n05864884 ~ ∑ᵢ xᵢyᵢ ~ Real vectors in the same orthonormal basis.
+D irag n05864758 ~ (x₂y₃ − x₃y₂, x₃y₁ − x₁y₃, x₁y₂ − x₂y₁) ~ Real three-vectors x and y in a right-handed orthonormal basis.
+D isra n05865034 ~ sⱼ = ∑ᵢ vᵢⱼ ~ Add each coordinate j over at least two vectors with index i.
+# Analysis
+D irsac n00870640 v00642803 n06014730 ~ f ↦ (x ↦ limₕ→₀ (f(x+h) − f(x))/h) ~ Real derivative where the finite two-sided limit exists, using h ≠ 0. Absolute value fails at zero.
+D irsac n06015053 ~ limₕ→₀ (f(x + heᵢ) − f(x))/h ~ eᵢ is the coordinate vector at position i. Hold the other coordinates fixed and require a finite limit.
+D ilrsac n06015505 ~ ∀x ∈ I, F′(x) = f(x) ~ F is an antiderivative on an open interval I. Adding any constant preserves the relation.
+D ilrsac n06015700 ~ {x ↦ F(x) + c ∣ c ∈ ℝ},  F′ = f ~ On a connected open interval. Disjoint intervals can admit independent constants.
+P rsac n06015863 ~ ∫ₐᵇ f(t) dt ~ Real integral on the specified interval for integrable f.
+X irsac n00871418 v00642980 ~ f ↦ {F ∣ F′ = f} ~ Indefinite integration on a real interval. Definite integration would return a value for specified endpoints.
+X ilrsaoc n05864047 ~ limₙ→∞ xₙ = 0 ~ Real sequence version of the source’s limiting variable. This uses ordinary analysis.
+D ilrsaoc n05863106 ~ ∃L ∈ ℝ, limₙ→∞ ∑ₖ₌₁ⁿ aₖ = L ~ A real series converges if its partial sums approach a finite limit.
+D ilrsaoc n05863302 ~ ¬∃L ∈ ℝ, limₙ→∞ ∑ₖ₌₁ⁿ aₖ = L ~ Includes unbounded growth and oscillation of partial sums.
+D rsac n05862721 ~ ∑ₖ₌₁ᴺ aₖ,  N ∈ ℕ₊ ∪ {∞} ~ For an infinite series the expression can be formal. A real value requires convergence.
+D rsac n05862970 ~ ∑ₖ₌₀^∞ aₖ x^k ~ Formal power series in x. Evaluation as a real function requires convergence.
+D rsac n05863480 ~ ∑ₖ₌₀ᴺ a r^k ~ Finite or infinite sum with common multiplier r, starting at a. For nonzero a the infinite sum converges exactly when |r| < 1.
+D irsa n08460924 ~ xₖ₊₁ = xₖ + d ~ Same real increment d at every successive step.
+D irsa n08461172 ~ xₖ₊₁ = r xₖ ~ Same real multiplier r at every step, including when a term vanishes.
+D irsa n08461424 ~ 1/xₖ₊₁ = 1/xₖ + d ~ All terms are nonzero. The reciprocals have constant successive difference d.
+D irsa n08373818 ~ F₀ = 0, F₁ = 1, Fₙ₊₂ = Fₙ₊₁ + Fₙ ~ Conventional initial values choose this sequence among others satisfying the recurrence.
+D ilrsa n13593908 ~ ∃n ∈ ℕ₀, x = Fₙ ~ F starts with 0 and 1, then each term is the sum of the two preceding terms.
+D ilsraoc n06812631 ~ b^y = x,  b > 0, b ≠ 1, x > 0 ~ Unique real exponent y for a fixed base b.
+D iraoc n06812794 ~ x = b^y,  b > 0, b ≠ 1 ~ For logarithm y in base b, recover the original x.
+D iraoc n06812915 ~ 10^y = x,  x > 0 ~ Solve for the real exponent y.
+D iraoc n06813004 ~ y = ∫₁ˣ dt/t,  x > 0 ~ Real logarithm with base e.
+D iraoc n06813115 ~ m = L − ⌊L⌋ ~ L is the logarithm. For L = −1.2 the fractional part is 0.8. Integral L gives zero.
+D iraoc n06813310 ~ k = ⌊L⌋ ~ Take the greatest integer no larger than the logarithm L. For negative L truncation toward zero can disagree.
+X ilsraoc n06813700 n13598013 ~ x = m b^e,  e ∈ ℤ, b ∈ ℤ, b ≥ 2 ~ Significand m at a specified finite precision and variable exponent e. Leaves normalization, exponent limits, encoding and special values open.
+X ilsraoc n06813506 n13598128 ~ x = m b^(−k),  m ∈ ℤ ~ Base b ≥ 2 and fixed number k of fractional places. Leaves digit width and overflow conventions open.
+D irsaoc n13823651 ~ k = ⌊log₁₀(max(x,y)/min(x,y))⌋ ~ Positive quantities x,y. k counts full factors of ten between them. Equality to a ratio of ten already gives k = 1.
+D iraoc n13789462 ~ f(x) = b^x,  b > 0, b ≠ 1 ~ Nonconstant real exponential with fixed base b.
+D irsaocg n13789751 ~ {(x,b^x) ∣ x ∈ ℝ},  b > 0, b ≠ 1 ~ Graph of a nonconstant exponential in the Cartesian plane.
+D rsac n13790004 ~ ∑ₖ₌₀^∞ x^k/k! ~ Expansion of the natural exponential. k! is the product of integers from one through k and 0! = 1.
+# Statistics
+D ilsraoc n06022509 ~ ∫ (x − a)^n dμ(x) ~ Probability distribution μ, fixed reference a and nonnegative integer order n. Require integrability.
+D irsac n06022291 ~ x − E[X] ~ Difference between observation x and finite expectation of random variable X.
+D irsac n06023476 ~ E[|X − E[X]|] ~ Average absolute displacement from the population mean.
+D irsac n06024936 ~ E[(X − E[X])²] ~ Population variance for finite second moment. A sample estimator can use a different divisor.
+D irsac n06025172 ~ √E[(X − E[X])²] ~ Nonnegative population standard deviation for finite second moment.
+D irsac n06025287 ~ E[(X − E[X])(Y − E[Y])] ~ Joint distribution with finite second moments.
+D irsaoc n06033427 ~ E[(X − μₓ)(Y − μᵧ)]/(σₓσᵧ) ~ μ and σ denote means and positive finite standard deviations. Use equal weights for paired sample observations.
+X irsaoc n06032246 ~ E[(X − μₓ)(Y − μᵧ)]/(σₓσᵧ) ~ Pearson reading, with means μ and positive finite standard deviations σ. Other association measures exist and zero need not imply independence.
+X irsac n06024230 ~ (∑ᵢ₌₁ⁿ xᵢ)/n ~ Equiprobable values or equally weighted data, n positive. Unequal probabilities require a weighted mean.
+D irsaoc n06024431 ~ (∏ᵢ₌₁ⁿ xᵢ)^(1/n) ~ Nonnegative real data, n positive. Choose the nonnegative root.
+D irsa n06024576 ~ n/(∑ᵢ₌₁ⁿ 1/xᵢ) ~ Nonempty list of nonzero reals with nonzero reciprocal sum.
+D ilsraoc n06023821 ~ Pr(X ≤ m) ≥ 1/2 ∧ Pr(X ≥ m) ≥ 1/2 ~ Handles ties and discrete distributions. A median m need not be unique.
+D ilrsao n13821570 ~ |{i ∈ I ∣ xᵢ ∈ C}|/|I| ~ C is the category and I the finite nonempty set of observation indices.
+D irsaoc n06025689 ~ f(x) = exp(−(x − μ)²/(2σ²))/(σ√(2π)) ~ Real probability density with mean μ and positive standard deviation σ. Finite variance alone is insufficient.
+D irsaoc n06025854 ~ Pr(X = k) = exp(−λ)λ^k/k!,  k ∈ ℕ₀ ~ Probability mass function on nonnegative integers with parameter λ > 0. The zero-rate limit puts all mass at zero.
+# Identity
+P i a02068476 a02068946 n04743024 ~ x = y ~ Strict identity in a specified domain. Similarity alone is insufficient.
+X ils a02069355 ~ ∀y ∈ M, x ≠ y ~ Relative to a supplied set M of mentioned or implied referents. Discourse determines M.
+D ilrsa a00740217 ~ ∀i,j ∈ I, xᵢ = xⱼ ~ Numerical value is independent of the allowed index or parameter assignment.
+# Euclidean geometry
+P sag n05865998 ~ p ∈ ℝⁿ ~ Primitive Euclidean point with n real coordinates. A singleton location has zero diameter.
+D ilrsaog n08004953 ~ (ℝⁿ,d),  d(x,y) = √(∑ᵢ (xᵢ − yᵢ)²) ~ Finite dimension n. Coordinates in an orthonormal basis.
+X ilrsaog n06005518 ~ (ℝⁿ,d),  d(x,y)² = ∑ᵢ (xᵢ − yᵢ)² ~ A standard Euclidean model. The formula omits the axioms, deductive system and subject as a field of study.
+D ilrsaog n13869991 ~ {p + tv ∣ t ∈ ℝ},  v ≠ 0 ~ Points in Euclidean space through p with a fixed nonzero direction v. The entire real parameter range distinguishes a line from a ray.
+D ilrsaog n13913427 ~ {p + tv ∣ t ≥ 0},  v ≠ 0 ~ Includes the origin p and extends indefinitely in direction v.
+D ilrsaog n13861050 ~ {p + su + tv ∣ s,t ∈ ℝ} ~ u and v are fixed linearly independent vectors. A dependent pair collapses the dimension.
+P rsag n13861449 ~ ℝ × ℝ ~ Cartesian coordinates relative to a chosen origin and two orthogonal unit axes.
+D ilsrag a00658513 ~ ∃p,v, v ≠ 0 ∧ ∀x ∈ S, ∃t ∈ ℝ, x = p + tv ~ All points of S lie on one line.
+D ilsrag a00659181 ~ ∃b ∈ ℝ ∃n ≠ 0 ∀x ∈ S, n·x = b ~ In three dimensions, one fixed normal n and offset b must work for the entire collection S.
+D ilsrag n13873213 ~ {x ∣ ∀S ∈ 𝒞, x ∈ S} ~ Common points of at least two given geometric sets.
+D ilsrag n05866653 ~ p ∈ L₁ ∧ p ∈ L₂ ~ p is a common point of two distinct lines.
+D ilsrag n13870680 a01720280 ~ L₁ ∩ L₂ ≠ ∅ ∧ u·v = 0 ~ Lines must meet. Their direction vectors u and v are nonzero. In three dimensions orthogonal directions alone allow skew lines.
+D ilsrag n13880994 a01718158 ~ A ∩ B = ∅ ∧ ∃w, B = {x + w ∣ x ∈ A} ~ For lines or planes of equal dimension. Distinct translated copies are required.
+D irsag a00542953 ~ c₁ = c₂ ~ Given the unique centers of two circles or spheres.
+D irsag n06009086 ~ (0,…,0) ∈ ℝⁿ ~ Point at which all Cartesian coordinates vanish.
+D rsag n06009233 ~ {(x,0) ∣ x ∈ ℝ} ~ First axis of the usual Cartesian plane.
+D rsag n06009334 ~ {(0,y) ∣ y ∈ ℝ} ~ Second axis of the usual Cartesian plane.
+D rsag n06009433 ~ {(0,0,z) ∣ z ∈ ℝ} ~ Third Cartesian axis.
+D rag n06011589 ~ (x,y) ↦ x ~ First Cartesian coordinate.
+D rag n06011692 ~ (x,y) ↦ y ~ Second Cartesian coordinate.
+D irsag n06011092 ~ xᵢ = (p − o)·eᵢ ~ Coordinate relative to origin o and an orthonormal axis vector eᵢ.
+D irsaocg n06011903 ~ (x,y) = (r cos θ,r sin θ),  r ≥ 0 ~ A polar pair relative to the Cartesian origin. At radius zero any angle gives the same point.
+D irsag n13785404 ~ x ↦ x − 2(x·u)u,  ‖u‖ = 1 ~ Negates the component along the selected unit axis u through the origin.
+D irsag n13785736 ~ x ↦ x + b,  b ≠ 0 ~ Fixed displacement b preserves all axis directions. Take b as the coordinate shift.
+D irsaog n13785965 ~ x ↦ Ax + b ~ Fixed matrix A and offset vector b. Coordinate changes require invertible A.
+D irsaocg n13785557 ~ (x,y) ↦ (x cos θ − y sin θ, x sin θ + y cos θ) ~ Plane rotation about the origin. A passive change of axes uses the opposite sign for θ.
+D ilsraog n13817066 ~ 0 < s < l ∧ s/l = l/(s + l) ~ Short length s and long length l.
+# Angles
+D ilrsaocg n13887509 n13889216 ~ cos θ = (u·v)/(‖u‖ ‖v‖),  0 ≤ θ ≤ π ~ Nonzero vectors along the selected rays. For intersecting planes take the perpendicular cross-section through their common edge and choose the intended pair of rays.
+D iaog n13888387 ~ α + β = π/2 ~ Two nonnegative angles totaling a quarter turn.
+D laog n13891937 ~ 0 < θ < π/2 ~ A strictly positive angle smaller than a quarter turn.
+D laog n13892048 ~ π/2 < θ < π ~ Neither endpoint is included.
+D iag n13892237 ~ θ = π/2 ~ A quarter turn in radians.
+D iag n13612688 ~ θ = π ~ A half turn.
+D ilaog n13892383 ~ 2θ/π ∉ ℤ ~ Excludes every integer multiple of a right angle.
+D laog n13892562 ~ π < θ < 2π ~ A reflex rotation strictly between half and full turns.
+D iag n13892674 ~ θ = 2π ~ A complete turn, retaining the full angle before any reduction modulo 2π.
+D laog n13890064 ~ π < α < 2π ~ α is the interior angle at a polygon vertex.
+D laog n13890226 ~ 0 < α < π ~ α is the interior angle at a polygon vertex.
+D iag n13890535 ~ β = π − α ~ Exterior turning angle β for interior angle α. Negative at a reflex vertex.
+D ilsrag a02043587 ~ ∃i, αᵢ = π/2 ~ At least one angle in the figure is a right angle.
+# Polygons
+D ilsraog n13866144 ~ ∂P = ⋃ᵢ [vᵢ,vᵢ₊₁],  n ≥ 3 ~ P is a bounded plane region. Use a simple closed chain of n nonzero edges with cyclic indexing.
+D ilsraog n13866515 a02048794 ~ ∀i,j, αᵢ = αⱼ ~ Compare every pair of interior angles of the polygon.
+D ilsraog n13862552 ~ ∀i,j, sᵢ = sⱼ ~ All side lengths of the figure agree.
+D ilsraog n13867133 ~ ∀i,j, sᵢ = sⱼ ∧ αᵢ = αⱼ ~ A simple plane polygon must be both equilateral and equiangular.
+D ilsraog n13866626 n13884261 ~ ∀x,y ∈ P, [x,y] ⊆ P ~ For a filled polygon or polyhedral solid P. Every segment between points must remain in the figure.
+D ilsraog n13866827 n13884384 ~ ∃x,y ∈ P, [x,y] ⊈ P ~ For a filled polygon or polyhedral solid P. One segment leaving the figure suffices.
+D ilsraog n13867005 ~ ∃i, αᵢ > π ~ A simple polygon with at least one reflex interior angle.
+X ilsraog n13882385 ~ n = 6 ∧ ∀i,j, sᵢ = sⱼ ∧ αᵢ = αⱼ ~ Standard regularity requires equal angles too. Equal sides alone admit nonregular hexagons.
+D ilsraog n13879816 ~ maxᵢ αᵢ < π/2 ~ Largest interior angle of a nondegenerate triangle is acute.
+D ilsraog n13879947 ~ s₁ = s₂ = s₃ ~ All three side lengths of a nondegenerate triangle agree.
+D ilsraog n13880199 a02372951 ~ s₁ = s₂ ∨ s₂ = s₃ ∨ s₁ = s₃ ~ The inclusive two-equal-sides reading admits an equilateral triangle.
+D ilsraog n13880295 ~ ∀i, αᵢ ≠ π/2 ~ In a triangle no interior angle is right.
+D ilsraog n13880415 ~ maxᵢ αᵢ > π/2 ~ Largest interior angle of a nondegenerate triangle exceeds a right angle.
+D ilsraog n13880551 ~ maxᵢ αᵢ = π/2 ~ A nondegenerate triangle then has exactly one right angle.
+D ilsraog n13880704 a02792424 ~ |{s₁,s₂,s₃}| = 3 ~ All three side lengths of the triangle are distinct.
+D ilsraog n13897528 ~ [B,C],  (B − A)·(C − A) = 0 ~ For a nondegenerate triangle with right angle at A, take the side opposite A.
+D ilsraog n13881175 ~ v₁ + v₃ = v₂ + v₄ ~ In a simple quadrilateral the diagonals bisect one another exactly when both opposite side pairs are parallel.
+D ilsraog n13881381 ~ e₁ ∦ e₃ ∧ e₂ ∦ e₄ ~ Simple quadrilateral with no parallel opposite edge pair. Uses the source’s regional convention.
+D ilsraog n13881512 ~ e₁ ∥ e₃ ∨ e₂ ∥ e₄ ~ Inclusive convention for a quadrilateral with at least one parallel pair. Exclusive usage would require exactly one.
+D ilsraog n13883346 ~ ∀i ∈ {1,2,3,4}, αᵢ = π/2 ~ A simple quadrilateral with four right angles. Squares qualify.
+D ilsraog n13878634 ~ n = 4 ∧ ∀i, sᵢ = s₁ ∧ αᵢ = π/2 ~ A simple quadrilateral requires equal sides as well as four right angles.
+X ilsraog a02043217 ~ n = 4 ∧ ∀i, sᵢ = s₁ ∧ αᵢ = π/2 ~ Exact square shape only. The isolated right-angle reading is broader.
+X ilsraog n13882961 ~ s₁ = s₂ = s₃ = s₄ ∧ α₁ ≠ π/2 ~ Simple quadrilateral under the source’s oblique-angle reading. Inclusive conventions also admit squares.
+D ilsraog n13883133 ~ v₁ + v₃ = v₂ + v₄ ∧ s₁ ≠ s₂ ∧ α₁ ≠ π/2 ~ Simple quadrilateral. Excludes rectangles and rhombi.
+D ilsraog n13904325 ~ [vᵢ,vⱼ],  (j − i) mod n ∉ {0,1,n−1} ~ Segment between two distinct nonadjacent vertices in a cyclic list of n vertices.
+# Curves and conics
+D ilsraocg n13868248 ~ γ(0) = γ(1) ~ A nonconstant continuous curve γ on [0,1] returns to its starting point.
+D ilsraocg n13868371 ~ γ(0) = γ(1) ∧ ∀s,t ∈ [0,1), γ(s) = γ(t) ⇒ s = t ~ Continuous curve γ on [0,1]. No repeated point except the joined endpoints.
+X ilsraocg a02315002 n13867641 ~ ∃s,t, γ′(s)/‖γ′(s)‖ ≠ γ′(t)/‖γ′(t)‖ ~ Smooth regular curve with a changing unit tangent. Corners and nonsmooth curves need other criteria.
+D ilsraog n13873502 ~ {x ∈ ℝ² ∣ ‖x − c‖ = r},  r > 0 ~ Plane circumference with center c. Its interior fails the equality.
+X ilsraog a02040652 ~ ∂S = {x ∈ ℝ² ∣ ‖x − c‖ = r},  r > 0 ~ Exact circular outline. Ordinary judgments of approximate roundness require a tolerance.
+D ilsraog n13871538 ~ [c,p],  ‖p − c‖ = r ~ Radius segment from center c to a point p of the given circle or spherical surface of radius r.
+D ilsraog n13871717 ~ [c − u,c + u],  ‖u‖ = r ~ For circle or spherical surface centered at c with radius r, join opposite points.
+D ilsraog n13874927 ~ [p,q],  p,q ∈ C ∧ p ≠ q ~ Segment joining distinct points of the given curve C.
+D ilsraog n13871338 ~ |L ∩ C| ≥ 2 ~ The given straight line L must share at least two distinct points with curve C.
+D ilsraog n13874251 ~ {x ∈ ℝ² ∣ ‖x − c‖ = r ∧ (x − c)·u ≥ 0} ~ Half circumference including both endpoints, with nonzero direction u and positive radius r.
+D ilsraocg n13874384 ~ {c + r(cos t,sin t) ∣ α ≤ t ≤ β} ~ Positive radius r and angular span strictly between zero and one turn.
+D ilsraocg n13875027 ~ {c + ρ(cos t,sin t) ∣ 0 ≤ ρ ≤ r, α ≤ t ≤ β} ~ Filled circular sector for positive r and a span strictly between zero and one turn.
+D ilsraog n13878306 ~ x²/a² + y²/b² = 1 ~ In principal coordinates, a and b are positive semiaxis lengths. Equal lengths give a circle.
+D ilsraog n13886371 ~ y² = 4px,  p > 0 ~ Canonical coordinates with vertex at the origin and focus (p,0).
+D ilsraog n13886575 ~ x²/a² − y²/b² = 1 ~ Principal coordinates with positive a and b. Includes both branches.
+D ilsraog n13872975 ~ Π ∩ {(x,y,z) ∈ ℝ³ ∣ x² + y² = z²} ~ Plane Π cuts the double cone. Exclude a plane through the apex for a nondegenerate section.
+X ilsraocg n13868607 ~ y = a(exp(x/a) + exp(−x/a))/2,  a > 0 ~ Standard curve up to a rigid transformation. Mechanical assumptions about a suspended cord are omitted.
+D ilsraocg n13908777 ~ t ↦ (r(t − sin t),r(1 − cos t)),  r > 0 ~ Locus generated by a point on a circle rolling without slipping along a straight line.
+D ilsraocg n13909190 ~ {(x,sin x) ∣ x ∈ ℝ} ~ Standard unit-amplitude graph with angles in radians.
+D ilsraocg n13909632 ~ t ↦ r(2 cos t − cos(2t),2 sin t − sin(2t)),  r > 0 ~ Fixed and rolling circles have the same positive radius r. One turn covers the curve.
+# Solids and surfaces
+D ilsraog n13898899 ~ {x ∈ ℝ³ ∣ ‖x − c‖ = r},  r > 0 ~ Surface only. Its center c fails this equality.
+D ilsraog n13899200 ~ {x ∈ ℝ³ ∣ ‖x − c‖ ≤ r},  r > 0 ~ The closed ball contains its center c and boundary.
+D ilsraog n13899109 ~ {x ∈ ℝ³ ∣ ‖x − c‖ = r ∧ (x − c)·u ≥ 0} ~ Half a spherical surface including its equator, with r positive and u nonzero.
+D ilsraog n13897198 ~ x²/a² + y²/b² + z²/c² = 1 ~ Principal coordinates with positive semiaxis lengths a,b,c.
+D ilsraog n13898645 ~ (x² + y²)/a² + z²/c² = 1 ~ Positive semiaxes. Two equal axes give rotational symmetry.
+X ilsraog n13896854 ~ x²/a² − (y² + z²)/b² = 1 ~ Two-sheeted surface of revolution about the transverse axis of the hyperbola, with a,b positive. The gloss specifies this axis.
+D ilsraog n13897002 ~ z = x²/a² + y²/b² ~ Elliptic paraboloid in principal coordinates with a,b positive.
+D ilsraog n13900088 ~ (√(x² + y²) − R)² + z² = r²,  R > r > 0 ~ Ring torus surface with major radius R and minor radius r. The strict bounds prevent self-contact.
+D ilsraog n13900287 ~ (√(x² + y²) − R)² + z² ≤ r²,  R > r > 0 ~ Solid ring torus, including the bounding surface.
+X ilsraog a02817647 ~ (√(x² + y²) − R)² + z² ≤ r²,  R > r > 0 ~ Ideal solid ring shape only. Approximation and general relatedness are omitted.
+D ilsraog n13899804 ~ {(x,y,z) ∈ ℝ³ ∣ x² + y² = r²},  r > 0 ~ Unbounded circular surface around the third axis.
+X ilsraog n13865298 ~ {b + tv ∣ b ∈ B, 0 ≤ t ≤ 1} ~ B is a filled circular base. Translation vector v has a nonzero component normal to the base plane.
+D ilsraog n13872592 ~ {(1 − t)b + ta ∣ b ∈ B, 0 ≤ t ≤ 1} ~ Filled circular base B and apex a outside its plane.
+D ilsraog n13914837 ~ {(1 − t)b + ta ∣ b ∈ B, 0 ≤ t ≤ 1} ~ Filled polygonal base B and apex a outside its plane.
+D ilsraog n13917457 ~ {(1 − t)b + ta ∣ b ∈ B, 0 ≤ t ≤ h},  0 < h < 1 ~ B is a filled circular or polygonal base and a is the apex outside its plane. A single cutoff h ensures a parallel section and removes the apex.
+D ilsraog n13917690 ~ {(1 − t)b + ta ∣ b ∈ B, 0 ≤ t ≤ h},  0 < h < 1 ~ B is the filled polygonal base and a the apex outside its plane. Keep the base and remove the apex.
+D ilsraog n13917785 ~ {(1 − t)b + ta ∣ b ∈ B, 0 ≤ t ≤ h},  0 < h < 1 ~ B is the filled circular base and a the apex outside its plane. Keep the base and remove the apex.
+D ilsraog n13883885 ~ ∂P = ⋃ᵢ₌₁ⁿ Fᵢ ~ P is a bounded solid with a closed non-self-intersecting surface of finitely many planar polygonal faces Fᵢ meeting edge to edge.
+D ilsraog n13884511 ~ {b + tv ∣ b ∈ B, 0 ≤ t ≤ 1} ~ Filled polygon B and translation vector v with nonzero component normal to its plane.
+D ilsraog n13885011 ~ {b + tv ∣ b ∈ B, 0 ≤ t ≤ 1} ~ Filled quadrilateral B and translation vector v with nonzero component normal to its plane.
+D ilsraog n13885111 ~ {b + tv ∣ b ∈ B, 0 ≤ t ≤ 1} ~ Filled triangle B and translation vector v with nonzero component normal to its plane.
+D ilsraog n13884740 ~ {p + su + tv + rw ∣ s,t,r ∈ [0,1]} ~ Three linearly independent edge vectors u,v,w issuing from a common vertex p.
+D ilsraog n13884930 n13914608 ~ [0,a] × [0,b] × [0,c] ~ Positive side lengths in orthonormal coordinates. Equal lengths are optional in this source sense.
+D ilsraog n13916927 ~ [0,a]⁴,  a > 0 ~ Cartesian product of four identical intervals, up to a rigid displacement.
+D ilsraog n13915999 ~ ∀f ∈ F, f ≅ R(p,s) ∧ ∀v ∈ V, deg(v) = q ~ For one convex polyhedron, all faces are congruent regular p-gons of side s and each vertex has the same number q of incident edges.
+D ilsraog n13917874 ~ ∀v ∈ V, n·v ∈ {a,b},  n ≠ 0 ∧ a ≠ b ~ Vertices of a three-dimensional polyhedron lie on two distinct parallel planes with common normal n.
+D ilsraog n08648153 ~ S ∩ Π ~ The part of solid S lying in the cutting plane Π.
+# Trigonometry
+D iraog n13787379 ~ o/h ~ For an acute angle, opposite leg o over hypotenuse h in a right triangle.
+D iraog n13787723 ~ a/h ~ For an acute angle, adjacent leg a over hypotenuse h in a right triangle.
+D iraog n13788035 ~ o/a ~ For an acute angle, opposite leg o over adjacent leg a in a right triangle.
+D iraog n13788369 ~ a/o ~ For an acute angle, adjacent leg a over opposite leg o in a right triangle.
+D iraog n13788690 ~ h/a ~ For an acute angle, hypotenuse h over adjacent leg a in a right triangle.
+D iraog n13789002 ~ h/o ~ For an acute angle, hypotenuse h over opposite leg o in a right triangle.
+D irsaocg n13787551 ~ sin θ = x,  −π/2 ≤ θ ≤ π/2 ~ Principal angle for real x between −1 and 1 inclusive.
+D irsaocg n13787853 ~ cos θ = x,  0 ≤ θ ≤ π ~ Principal angle for real x between −1 and 1 inclusive.
+D irsaocg n13788182 ~ sin θ = x cos θ,  −π/2 < θ < π/2 ~ Unique angle in this branch for each real x.
+D irsaocg n13788502 ~ cos θ = x sin θ,  0 < θ < π ~ One common real branch, with π/2 at zero.
+D irsaocg n13788820 ~ cos θ = 1/x,  0 ≤ θ ≤ π ~ Principal branch for |x| ≥ 1. No finite x produces π/2.
+D irsaocg n13789136 ~ sin θ = 1/x,  −π/2 ≤ θ ≤ π/2 ~ Principal branch for |x| ≥ 1. No finite x produces zero.
+# Algebra and intervals
+D ilsrao n06016276 ~ ∀x,z ∈ I ∀y ∈ ℝ, x < y < z ⇒ y ∈ I ~ For a nonempty bounded set I of reals. Endpoint inclusion is left open.
+X ilsrao n06016462 ~ {x ∈ ℝ ∣ a ≤ x ≤ b},  a ≤ b ~ Closed interval with finite endpoints. Boundedness alone does not ensure endpoint inclusion.
+X ilsrao n06016600 ~ {x ∈ ℝ ∣ a < x < b},  a < b ~ Open interval between finite endpoints. The alias unbounded interval conflicts with this example.
+D ilsrao n06016746 ~ ∀x ∈ I, x ∈ J ~ Both I and J are given intervals. Equality is permitted.
+D ilsra n06016853 ~ (xy)z = x(yz) ∧ ex = xe = x ∧ ∃u ∈ G, xu = ux = e ~ For all x,y,z in G, one fixed e in G and a given total operation from G × G to G. Juxtaposition denotes that operation.
+D ilsra n06017053 ~ ∅ ≠ H ⊆ G ∧ ∀x,y ∈ H, xy⁻¹ ∈ H ~ G is a group. The inherited operation must satisfy the subgroup criterion, since a nonempty subset alone is insufficient.
+D ilsrao n05861855 ~ p(x) = ∑ₖ₌₀ⁿ aₖ x^k ~ Finite nonnegative integer powers and scalar coefficients. Multivariate versions use finite products of powers.
+D ilsrao n05861579 n05861317 ~ max {k ∣ aₖ ≠ 0} ~ For a nonzero polynomial in one variable after collecting terms. In several variables maximize total monomial degree.
+D ilsrao n05861463 ~ ∑ᵢ kᵢ ~ Degree of a nonzero monomial with exponents kᵢ on its variables.
+D ilsrao n05862113 ~ p(x) = ∑ₖ₌₀⁴ aₖ x^k,  a₄ ≠ 0 ~ Univariate polynomial of degree four.
+D ilsrao n13731356 ~ ∑ₖ₌₀⁴ aₖ x^k = 0,  a₄ ≠ 0 ~ Equation of degree four. The source groups the phrase fourth power with the equation.
+D ilsrao n05862501 ~ p(x) = ax² + bx + c,  a ≠ 0 ~ Nonzero leading coefficient prevents collapse to lower degree.
+D ilsrao n05862268 ~ p(tx) = t^d p(x) ~ For a given real polynomial, all real t and input vectors x, and one fixed nonnegative integer d.
+D ilsrao n05862613 ~ p(tx) = t^d p(x),  x ∈ ℝⁿ, n ≥ 2 ~ Real polynomial in at least two variables. Require one fixed nonnegative integer d for every real t and vector x.
+# Further counts
+D a n13598408 ~ 10^100 ~ One followed by one hundred zeros in base ten.
+D a n13598556 ~ 10^(10^100) ~ One followed by 10^100 zeros in base ten.
+D ilsra n13598237 ~ |{i ∈ I ∣ xᵢ ∈ C}| ~ Number of indexed observations falling in category C, counting duplicates by their indices.
+X ilsraoc n06026635 ~ (X₁,…,Xₙ) ∈ Uⁿ,  (X₁,…,Xₙ) ∼ μ ~ Random observations from population U with joint sampling law μ. The purpose of testing a hypothesis is external.
+D ilsraoc n06026885 ~ ∀u ∈ U, Pr(u ∈ S) = n/|U| ~ Random subset S of fixed size n in a finite nonempty population U. Equal inclusion probabilities alone do not make all subsets equiprobable.
+# Evaluation
+X ilsra n00868910 n00869583 ~ x₀ = x,  xᵢ = fᵢ(xᵢ₋₁),  y = xₙ ~ Finite evaluation trace on states, with a specified sequence of elementary operations fᵢ. Choosing and validating a method remains open.
+X ilsra n05855125 n05856066 ~ q ∈ ℝ ~ Single numerical magnitude only. The input scale, interpretation and representation by a variable remain open.
+X ilsra n05856388 ~ y = f(x) ∈ ℝ ~ Numerical output for a given assignment or evaluation function f. The measurement or computation procedure is unspecified.
+X ilsra n00872541 ~ f ∈ ℝ^(ℝⁿ) ~ A total operation on n real inputs. Partially defined operations and the distinction between arithmetic and arbitrary functions remain open.
+X ilsraocg n13868944 ~ y = A sin(kx + φ),  Ak ≠ 0 ~ Sinusoidal example of an undulating curve. Irregular repeated bends need a more general criterion.
+X ilsraog n13877129 ~ ‖f₁ − f₂‖/(2a) ~ Ratio for an ellipse with foci f₁,f₂ and positive semimajor axis a. The focus-directrix convention extends to parabolas.
+D ilsraog n06009685 ~ a = max {‖p − c‖ ∣ p ∈ E} ~ E is an ellipse with center c. The longest radius gives the semimajor length.
+D ilsraog n06009988 ~ b = min {‖p − c‖ ∣ p ∈ E} ~ E is an ellipse with center c. The shortest radius gives the semiminor length.
+D ilsraog n13897657 ~ h = min {‖x − p‖ ∣ x ∈ L} ~ L is the line or plane supporting the chosen base. Take p at the opposite vertex or on a parallel opposite side.
+D ilsraocg n13862144 ~ {x ∈ ℝ³ ∣ ∇f(p)·(x − p) = 0} ~ For a smooth surface f = 0 at p with nonzero gradient, the plane is orthogonal to that gradient.
+X ilsraocg n13871134 ~ {γ(t) + sγ′(t) ∣ s ∈ ℝ} ~ Tangent line to a smooth regular curve at parameter t. It may cross the curve at an inflection point. The surface case needs a tangent plane.
+D ilsraog n13863020 ~ ∃p, ∀L ∈ 𝓛, p ∈ L ~ Family 𝓛 of straight lines through one common point.

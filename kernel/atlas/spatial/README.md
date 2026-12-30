@@ -1,0 +1,50 @@
+# Spatial readings of English senses
+
+The input is the supplied English WordNet inventory in `all.jsonl`. Its concept IDs select the senses and its glosses and examples constrain the readings. The formulas are proposals. No other dictionary, published list of formulas or experimental data was used. The directional and angular conventions below are part of the model. None of the proposed thresholds estimates a population parameter.
+
+## Reproduction
+
+From the directory containing the inventory, use Python 3.9 or newer with its standard library.
+
+```
+python3 build/build.py all.jsonl output.jsonl
+python3 build/test_build.py all.jsonl
+python3 build/build.py --supplement regenerated.jsonl
+```
+
+The first command writes a UTF-8 JSON Lines overlay sorted by exact source label. Join on `label` to keep all source text and metadata intact. Each selected concept expands to its actual labels. A duplicate output label or missing selected concept stops the build. The last command regenerates the separate `build/supplement.jsonl` content at the requested path. Its `prep_` records have locally written glosses and no source IDs. The source inventory has no preposition category. In particular, `in_s7` denotes direction, while `prep_in_locative` expresses containment.
+
+The supplied inventory yields 1,265 source labels from 599 concepts, including 81 starting labels. Of these proposals 1,070 are models and 195 are partial. There are 34 extra constructions. A model gives a complete test for a stated literal reading under its assumptions. A partial proposal identifies a component while leaving out, for instance, causal agency, locomotion mode or a different part of a broad gloss. Language can license readings outside the named model. No source gloss is replaced and no interpretation of a physical object is counted as pure mathematics.
+
+## What the inputs supply
+
+- `frame` supplies the coordinates of relevant points, observer and landmarks, units, handedness and applicable axes. The default is a local right-handed Euclidean frame. Geographic maps are local flat charts unless a spherical model is specified.
+- `region` supplies the regions or sampled object parts representing an object, location, surface or landmark. Material, usable cavity, projected footprint and closed external envelope are different choices.
+- `context` binds the subject, reference, scope of comparison, sense of a directional construction, speaker, destination and other discourse parameters. A threshold or demonstration is set independently of the result. A site's identification is external.
+- `scale` supplies context-dependent tolerances, distances, speed bounds or resolution. The near and far cutoffs can leave a middle band.
+- `motion` and `time` supply trajectories or directed extensions, the relevant interval and sometimes a planned, apparent or projected path. The time of a static observation may instead be supplied directly.
+- `convention` supplies a coordinate zero, indexing rule, instrument reading or directional convention. In particular a signed bearing cannot recover a prime meridian without a reference.
+
+Modules include the costs of typed Euclidean coordinates, real arithmetic and order, predicates, identity, logic and sets. Relations cover indexed data, mappings and quantified comparisons. Analysis includes boundaries and interiors, curve length, angular functions, limiting or differential operations, and continuous path models. These declarations describe the tools used in a proposed reading. They do not prove minimal dependencies.
+
+## Notation
+
+A predicate is true exactly when its displayed test passes in the specified model. A set or numerical expression denotes its value. Symbols are scoped to a record. A record's note can specialize a symbol to that construction.
+
+- E is the ambient space, normally ℝ³, sometimes the Euclidean plane ℝ². Points also serve as position vectors. Lowercase x,y,z,p,q,a,b,c are points when used in geometric expressions, often figure x, reference y and center c. Uppercase A,B,C,D,H,T,K,O,S are sets. Typical roles are subject A, landmark B, comparison set or cavity C, outer ball D, speaker's area H, indicated area T, reference route K, opaque obstacles O and surface S. The speaker or observer is s. L can denote a tuple of landmark displacements. I,J are index sets. Xᵢ are coordinates of tracked material points.
+- =, ≠, <, >, ≤, ≥ are equality, inequality and scalar comparisons. ∧, ∨, ¬, ⇒, ⇔ mean and, inclusive or, negation, implication and equivalence. ∀ and ∃ quantify over the named or understood domains. A comma following a quantifier begins its scope. Set braces list elements or select them by a condition after ∣. ∈ and ∉ test membership. ∅, ⊆, ⊈, ∩, ⋃ and ∖ denote empty set, inclusion, failed inclusion, intersection, union and difference. Vertical bars give absolute value of a scalar or cardinality of a finite set. Π is a partition into nonempty relevant place cells. k counts cells or indexes directions. k(x) is an increasing floor index.
+- Regions used for minima and maxima are nonempty compact sets. int(B) is the set of points with an open ball contained in B. ∂B is the set whose every neighborhood meets B and its complement. Both depend on E. conv(A) contains all finite convex combinations of points in A. μ is length, area or volume as appropriate, and ∫_B integrates over B against ordinary volume. n(x) is a unit outward surface normal at a regular point. [x,y] is the closed segment joining points. Scalar brackets [0,1] include endpoints, while (0,1) excludes them.
+- Juxtaposition denotes multiplication or linear application. +, − and / give addition, subtraction or negation, and division. ‖w‖ is Euclidean norm, · is dot product or scalar multiplication and × is cross product. d(A,B) is the minimum of ‖a−b‖ over a ∈ A and b ∈ B, with a point treated as a singleton. For a closed solid, sd(x,B) equals d(x,∂B) inside B and −d(x,B) outside. A decrease in this signed distance can occur before exit. min and max select extrema. W(B,u) is max over B of p·u minus min over B of p·u.
+- U is the unit upward direction, F a unit forward vector perpendicular to U, and L = F×U the rightward direction when used as an axis. Unit directions u,v and indexed headings f₁,f₂ have length one. A general bearing vector w can have arbitrary nonzero length. h(x) = U·x. Px = P(x) = x−h(x)U is horizontal projection and P(A) its image on a set. g gives terrain height. Q is a rotation matrix. SO(3) consists of orthogonal three-dimensional matrices of determinant one. eᵢ and bⱼ are ordered unit coordinate and body axes. Matrix subscripts give row and column.
+- Positive ε and R are short and long distances, unless a zero tolerance is explicitly allowed. κ is the tangent of a cone's half angle. δ lies between zero inclusive and π/2 exclusive. r is a radius. q can be a specified real measure or height and a can be a positive width, delay or amplitude. Scalars use compatible units. A comparison class supplies the applicable physical scale.
+- Paths p,q and γ are continuous on the normalized interval [0,1], with any extension stated locally. A lone p or q may instead denote a point. In a path formula s,t are normalized parameters unless s explicitly denotes the speaker. A subscript 0 or 1 denotes the start or end. Aₜ,Bₜ denote regions at t. v(t) is a unit heading or sightline. Δ = p₁−p₀. p([0,1]) is the path image. L(p) is path length, the supremum of chord sums over finite ordered partitions. σ gives arclength along the designated route to a unique nearest projection. A prime denotes derivative in normalized time. If T denotes physical duration, speed is ‖p′(t)‖/T. V, Ω, f₀ and τ are speed, angular speed, frequency and duration cutoffs. f is cycles per time unit and φ a phase.
+- Rᵤ(θ) rotates by θ around the oriented unit axis u. θ(t) is a continuous unwrapped polar angle about the stated center in a chosen oriented plane or a body's unwrapped axial rotation from a tracked marker. Counterclockwise is positive from the selected viewing side. Winding uses the total change of this continuous angle across the whole path. A radius-zero point has no polar angle.
+- sin, cos, arcsin and atan2 are ordinary trigonometric functions with radians by default. atan2(y,x) returns the signed principal angle made by (x,y) with the positive first axis and excludes the zero pair. mod 2π chooses [0,2π). π is half a turn and ° multiplies a number by π/180. N and Eₑ denote local unit north and east. b(α) = cos(α)N + sin(α)Eₑ measures bearing clockwise from north. Z is the supplied north polar unit axis. G is the zero-longitude equatorial unit direction for the selected terrestrial or celestial frame. m denotes the compass needle vector.
+
+## Interpretation checks
+
+The tests rebuild twice, verify source keys and supplementary data, check that textual and nonspatial homographs stay separate and exercise concrete examples of the geometric tests. They use hand-coded reference cases and selected formula checks. They do not parse or prove every formula.
+
+A point on the rim is outside the strict interior. A ball touching a container floor can still be wholly inside. Two regions touching at one corner satisfy external contact. A small overlap fails that test. A plane can be above a house with no projected overlap, whereas strict projected under needs overlap from the other side. For distributed around, three or more sites can surround a point with gaps. A path going around once and then retracing has net winding zero. The end of a closed trip can equal the start despite positive path length. A bearing from north reverses the direction of travel toward north.
+
+Common limitations include threshold sensitivity, occlusion, changing reference frames, uncertain region segmentation, and choice of representative points. A projected direction ignores the manner or cause of travel. A topological barrier and a distributed ring answer different questions. Lexical selection and comparison with speakers' judgments remain open to revision.

@@ -1,0 +1,304 @@
+{
+  "new": {
+    "starts": {
+      "labels": 248,
+      "concepts": 241,
+      "derived": 22,
+      "primitive": 4,
+      "model": 104,
+      "key": 31,
+      "partial": 81,
+      "hold": 6,
+      "math": 26,
+      "with_models": 130,
+      "with_keys": 161
+    },
+    "inventory": {
+      "labels": 4362,
+      "concepts": 2099,
+      "derived": 1360,
+      "primitive": 46,
+      "model": 2109,
+      "key": 376,
+      "partial": 450,
+      "hold": 21,
+      "math": 1406,
+      "with_models": 3515,
+      "with_keys": 3891
+    }
+  },
+  "combined": {
+    "starts": {
+      "labels": 249,
+      "concepts": 242,
+      "derived": 27,
+      "primitive": 2,
+      "model": 104,
+      "key": 31,
+      "partial": 79,
+      "hold": 6,
+      "math": 29,
+      "with_models": 133,
+      "with_keys": 164
+    },
+    "inventory": {
+      "labels": 4363,
+      "concepts": 2100,
+      "derived": 1365,
+      "primitive": 44,
+      "model": 2109,
+      "key": 376,
+      "partial": 448,
+      "hold": 21,
+      "math": 1409,
+      "with_models": 3518,
+      "with_keys": 3894
+    }
+  },
+  "quantity": {
+    "starts": {
+      "labels": 51,
+      "concepts": 51,
+      "derived": 0,
+      "primitive": 0,
+      "model": 40,
+      "key": 0,
+      "partial": 8,
+      "hold": 3,
+      "math": 0,
+      "with_models": 40,
+      "with_keys": 40
+    },
+    "inventory": {
+      "labels": 936,
+      "concepts": 486,
+      "derived": 0,
+      "primitive": 0,
+      "model": 889,
+      "key": 0,
+      "partial": 29,
+      "hold": 18,
+      "math": 0,
+      "with_models": 889,
+      "with_keys": 889
+    }
+  },
+  "spatial": {
+    "starts": {
+      "labels": 81,
+      "concepts": 78,
+      "derived": 0,
+      "primitive": 0,
+      "model": 51,
+      "key": 0,
+      "partial": 29,
+      "hold": 1,
+      "math": 0,
+      "with_models": 51,
+      "with_keys": 51
+    },
+    "inventory": {
+      "labels": 1265,
+      "concepts": 599,
+      "derived": 0,
+      "primitive": 0,
+      "model": 1065,
+      "key": 0,
+      "partial": 199,
+      "hold": 1,
+      "math": 0,
+      "with_models": 1065,
+      "with_keys": 1065
+    }
+  },
+  "structure": {
+    "starts": {
+      "labels": 51,
+      "concepts": 49,
+      "derived": 22,
+      "primitive": 4,
+      "model": 0,
+      "key": 0,
+      "partial": 23,
+      "hold": 2,
+      "math": 26,
+      "with_models": 26,
+      "with_keys": 26
+    },
+    "inventory": {
+      "labels": 1543,
+      "concepts": 758,
+      "derived": 1360,
+      "primitive": 46,
+      "model": 2,
+      "key": 0,
+      "partial": 133,
+      "hold": 2,
+      "math": 1406,
+      "with_models": 1408,
+      "with_keys": 1408
+    }
+  },
+  "molecules": {
+    "starts": {
+      "labels": 26,
+      "concepts": 26,
+      "derived": 0,
+      "primitive": 0,
+      "model": 6,
+      "key": 0,
+      "partial": 20,
+      "hold": 0,
+      "math": 0,
+      "with_models": 6,
+      "with_keys": 6
+    },
+    "inventory": {
+      "labels": 150,
+      "concepts": 76,
+      "derived": 0,
+      "primitive": 0,
+      "model": 68,
+      "key": 0,
+      "partial": 82,
+      "hold": 0,
+      "math": 0,
+      "with_models": 68,
+      "with_keys": 68
+    }
+  },
+  "particles": {
+    "starts": {
+      "labels": 10,
+      "concepts": 10,
+      "derived": 0,
+      "primitive": 0,
+      "model": 9,
+      "key": 0,
+      "partial": 1,
+      "hold": 0,
+      "math": 0,
+      "with_models": 9,
+      "with_keys": 9
+    },
+    "inventory": {
+      "labels": 107,
+      "concepts": 73,
+      "derived": 0,
+      "primitive": 0,
+      "model": 100,
+      "key": 0,
+      "partial": 7,
+      "hold": 0,
+      "math": 0,
+      "with_models": 100,
+      "with_keys": 100
+    }
+  },
+  "elements": {
+    "starts": {
+      "labels": 31,
+      "concepts": 29,
+      "derived": 0,
+      "primitive": 0,
+      "model": 0,
+      "key": 31,
+      "partial": 0,
+      "hold": 0,
+      "math": 0,
+      "with_models": 0,
+      "with_keys": 31
+    },
+    "inventory": {
+      "labels": 376,
+      "concepts": 116,
+      "derived": 0,
+      "primitive": 0,
+      "model": 0,
+      "key": 376,
+      "partial": 0,
+      "hold": 0,
+      "math": 0,
+      "with_models": 0,
+      "with_keys": 376
+    }
+  },
+  "before_extension": {
+    "starts": {
+      "labels": 213,
+      "concepts": 206,
+      "derived": 27,
+      "primitive": 2,
+      "model": 89,
+      "key": 31,
+      "partial": 58,
+      "hold": 6,
+      "math": 29,
+      "with_models": 118,
+      "with_keys": 149
+    },
+    "inventory": {
+      "labels": 4106,
+      "concepts": 1951,
+      "derived": 1365,
+      "primitive": 44,
+      "model": 1941,
+      "key": 376,
+      "partial": 359,
+      "hold": 21,
+      "math": 1409,
+      "with_models": 3350,
+      "with_keys": 3726
+    }
+  },
+  "supplement": {
+    "labels": 34,
+    "concepts": 0,
+    "derived": 0,
+    "primitive": 0,
+    "model": 34,
+    "key": 0,
+    "partial": 0,
+    "hold": 0,
+    "math": 0,
+    "with_models": 34,
+    "with_keys": 34
+  },
+  "change": {
+    "new_math_labels": [
+      "angle_s1",
+      "differentiation_s2",
+      "frustum_s1",
+      "magnitude_s2",
+      "mantissa_s1",
+      "moment_s6",
+      "order_of_magnitude_s2",
+      "parallel_s7"
+    ],
+    "previously_without_formula": 153,
+    "starts_with_any_formula": 361
+  },
+  "compositions": {
+    "concepts": 76,
+    "vectors": 57,
+    "shared_vectors": 11,
+    "concepts_sharing_a_vector": 30,
+    "atomic_numbers": [
+      1,
+      6,
+      7,
+      8,
+      9,
+      11,
+      12,
+      14,
+      16,
+      17,
+      20,
+      35,
+      47,
+      53,
+      74
+    ]
+  }
+}

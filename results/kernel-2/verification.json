@@ -1,0 +1,302 @@
+{
+  "link_changes": [
+    "do_s5",
+    "fashion_s1",
+    "manner_s1",
+    "mode_s1",
+    "style_s1",
+    "way_s1"
+  ],
+  "physical_prefix": 481,
+  "verified_order": 206941,
+  "minimum_within_four_fields": [
+    [
+      "up_quark_s1",
+      "down_quark_s1",
+      "electron_s1",
+      "gluon_s1"
+    ]
+  ],
+  "minimum_within_three_bridges": [
+    [
+      "nucleus_s2"
+    ]
+  ],
+  "english_entries": 206941,
+  "starts": 3403,
+  "element_starts": 31,
+  "molecular_labels": 68,
+  "molecular_starts": [
+    "benzene_s1",
+    "carbamic_acid_s1",
+    "naphthalene_s1",
+    "salicylic_acid_s1",
+    "sulfur_dioxide_s1",
+    "water_s1"
+  ],
+  "projections": [
+    {
+      "key": "english",
+      "replaced": {},
+      "external_references": [],
+      "acyclic": true,
+      "sorted": 206941,
+      "edges": 1129662,
+      "zero_dependencies": 3434,
+      "max_depth": 402,
+      "remaining_supplied_labels": 3403
+    },
+    {
+      "key": "inflected_reader",
+      "replaced": {},
+      "external_references": [],
+      "acyclic": true,
+      "sorted": 206941,
+      "edges": 1129661,
+      "zero_dependencies": 3434,
+      "max_depth": 402,
+      "remaining_supplied_labels": 3403
+    },
+    {
+      "key": "atom_nucleus_proton",
+      "replaced": {},
+      "external_references": [],
+      "acyclic": true,
+      "sorted": 206941,
+      "edges": 1129754,
+      "zero_dependencies": 3403,
+      "max_depth": 402,
+      "remaining_supplied_labels": 3372
+    },
+    {
+      "key": "atomic_number",
+      "replaced": {},
+      "external_references": [],
+      "acyclic": false,
+      "sorted": 97157,
+      "edges": 1129692,
+      "zero_dependencies": 3403,
+      "max_depth": null,
+      "remaining_supplied_labels": null
+    },
+    {
+      "key": "with_molecules_lexical",
+      "replaced": {},
+      "external_references": [],
+      "acyclic": false,
+      "sorted": 85751,
+      "edges": 1126559,
+      "zero_dependencies": 3397,
+      "max_depth": null,
+      "remaining_supplied_labels": null
+    },
+    {
+      "key": "with_molecules_external_1",
+      "replaced": {},
+      "external_references": [
+        "atom_s1"
+      ],
+      "acyclic": false,
+      "sorted": 85751,
+      "edges": 1126552,
+      "zero_dependencies": 3398,
+      "max_depth": null,
+      "remaining_supplied_labels": null
+    },
+    {
+      "key": "with_molecules_external_2",
+      "replaced": {},
+      "external_references": [
+        "nucleus_s2"
+      ],
+      "acyclic": true,
+      "sorted": 206941,
+      "edges": 1126555,
+      "zero_dependencies": 3398,
+      "max_depth": 402,
+      "remaining_supplied_labels": 3366
+    },
+    {
+      "key": "with_molecules_external_3",
+      "replaced": {},
+      "external_references": [
+        "atom_s1",
+        "nucleus_s2"
+      ],
+      "acyclic": true,
+      "sorted": 206941,
+      "edges": 1126548,
+      "zero_dependencies": 3399,
+      "max_depth": 402,
+      "remaining_supplied_labels": 3366
+    },
+    {
+      "key": "with_molecules_external_4",
+      "replaced": {},
+      "external_references": [
+        "proton_s1"
+      ],
+      "acyclic": false,
+      "sorted": 85751,
+      "edges": 1126553,
+      "zero_dependencies": 3398,
+      "max_depth": null,
+      "remaining_supplied_labels": null
+    },
+    {
+      "key": "with_molecules_external_5",
+      "replaced": {},
+      "external_references": [
+        "atom_s1",
+        "proton_s1"
+      ],
+      "acyclic": false,
+      "sorted": 85751,
+      "edges": 1126546,
+      "zero_dependencies": 3399,
+      "max_depth": null,
+      "remaining_supplied_labels": null
+    },
+    {
+      "key": "with_molecules_external_6",
+      "replaced": {},
+      "external_references": [
+        "nucleus_s2",
+        "proton_s1"
+      ],
+      "acyclic": true,
+      "sorted": 206941,
+      "edges": 1126549,
+      "zero_dependencies": 3399,
+      "max_depth": 402,
+      "remaining_supplied_labels": 3366
+    },
+    {
+      "key": "with_molecules_external_7",
+      "replaced": {},
+      "external_references": [
+        "atom_s1",
+        "nucleus_s2",
+        "proton_s1"
+      ],
+      "acyclic": true,
+      "sorted": 206941,
+      "edges": 1126542,
+      "zero_dependencies": 3400,
+      "max_depth": 402,
+      "remaining_supplied_labels": 3366
+    },
+    {
+      "key": "with_molecules_nuclear_only",
+      "replaced": {
+        "nucleus_s2": [
+          "proton_s1",
+          "neutron_s1"
+        ]
+      },
+      "external_references": [],
+      "acyclic": false,
+      "sorted": 85751,
+      "edges": 1126557,
+      "zero_dependencies": 3397,
+      "max_depth": null,
+      "remaining_supplied_labels": null
+    },
+    {
+      "key": "with_molecules_nucleons",
+      "replaced": {
+        "nucleus_s2": [
+          "proton_s1",
+          "neutron_s1"
+        ],
+        "proton_s1": [
+          "up_quark_s1",
+          "down_quark_s1",
+          "gluon_s1"
+        ],
+        "neutron_s1": [
+          "up_quark_s1",
+          "down_quark_s1",
+          "gluon_s1"
+        ]
+      },
+      "external_references": [],
+      "acyclic": false,
+      "sorted": 85746,
+      "edges": 1126548,
+      "zero_dependencies": 3397,
+      "max_depth": null,
+      "remaining_supplied_labels": null
+    },
+    {
+      "key": "with_molecules_atomic",
+      "replaced": {
+        "nucleus_s2": [
+          "proton_s1",
+          "neutron_s1"
+        ],
+        "proton_s1": [
+          "up_quark_s1",
+          "down_quark_s1",
+          "gluon_s1"
+        ],
+        "neutron_s1": [
+          "up_quark_s1",
+          "down_quark_s1",
+          "gluon_s1"
+        ],
+        "atom_s1": [
+          "nucleus_s2",
+          "proton_s1",
+          "electron_s1"
+        ]
+      },
+      "external_references": [],
+      "acyclic": false,
+      "sorted": 84758,
+      "edges": 1126544,
+      "zero_dependencies": 3397,
+      "max_depth": null,
+      "remaining_supplied_labels": null
+    },
+    {
+      "key": "with_molecules_fields",
+      "replaced": {
+        "nucleus_s2": [
+          "proton_s1",
+          "neutron_s1"
+        ],
+        "proton_s1": [
+          "up_quark_s1",
+          "down_quark_s1",
+          "gluon_s1"
+        ],
+        "neutron_s1": [
+          "up_quark_s1",
+          "down_quark_s1",
+          "gluon_s1"
+        ],
+        "atom_s1": [
+          "nucleus_s2",
+          "proton_s1",
+          "electron_s1"
+        ]
+      },
+      "external_references": [
+        "up_quark_s1",
+        "down_quark_s1",
+        "electron_s1",
+        "gluon_s1"
+      ],
+      "acyclic": true,
+      "sorted": 206941,
+      "edges": 1126526,
+      "zero_dependencies": 3401,
+      "max_depth": 402,
+      "remaining_supplied_labels": 3366
+    }
+  ],
+  "math_masks": 512,
+  "interpretation_masks": 4096,
+  "note": "Identification experiment only. Each numerical element key still presupposes counting, a set of nuclear protons for each atom and a physical interpretation. The projection can be regenerated from element-projection.tsv. Neither the English graph nor its reading order changes."
+}

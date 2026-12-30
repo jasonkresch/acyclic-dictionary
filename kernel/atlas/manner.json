@@ -1,0 +1,14 @@
+{
+  "label": "manner_s1",
+  "rationale": "The passive ‘is done’ asks how an action is performed (do_s5). Completion (do_s6) is possible for a task but is not required. ‘Happens’ asks how an event occurs (happen_s1). The broader happen_s2 overlaps, but nothing suggests chance or a statement of circumstance.",
+  "proposed": {
+    "done": "do_s5",
+    "happens": "happen_s1"
+  },
+  "resolution": {
+    "label": "do_s5",
+    "span": "carry out",
+    "target": "perform_s1",
+    "reason": "Keep “carry out or perform an action” verbatim. Link the whole phrase “carry out” as a contextual paraphrase of “perform” to perform_s1, a starting label in the same synset as do_s5 (v01712704). This bypasses the completion reading carry_out_s2 and its cycle. The explicit “perform” and “action” retain their starting targets perform_s1 and action_s1."
+  }
+}

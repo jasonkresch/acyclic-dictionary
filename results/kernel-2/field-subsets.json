@@ -1,0 +1,247 @@
+{
+  "species": [
+    "up_quark_s1",
+    "down_quark_s1",
+    "electron_s1",
+    "gluon_s1"
+  ],
+  "tests": [
+    {
+      "external": [],
+      "acyclic": false
+    },
+    {
+      "external": [
+        "up_quark_s1"
+      ],
+      "acyclic": false
+    },
+    {
+      "external": [
+        "down_quark_s1"
+      ],
+      "acyclic": false
+    },
+    {
+      "external": [
+        "up_quark_s1",
+        "down_quark_s1"
+      ],
+      "acyclic": false
+    },
+    {
+      "external": [
+        "electron_s1"
+      ],
+      "acyclic": false
+    },
+    {
+      "external": [
+        "up_quark_s1",
+        "electron_s1"
+      ],
+      "acyclic": false
+    },
+    {
+      "external": [
+        "down_quark_s1",
+        "electron_s1"
+      ],
+      "acyclic": false
+    },
+    {
+      "external": [
+        "up_quark_s1",
+        "down_quark_s1",
+        "electron_s1"
+      ],
+      "acyclic": false
+    },
+    {
+      "external": [
+        "gluon_s1"
+      ],
+      "acyclic": false
+    },
+    {
+      "external": [
+        "up_quark_s1",
+        "gluon_s1"
+      ],
+      "acyclic": false
+    },
+    {
+      "external": [
+        "down_quark_s1",
+        "gluon_s1"
+      ],
+      "acyclic": false
+    },
+    {
+      "external": [
+        "up_quark_s1",
+        "down_quark_s1",
+        "gluon_s1"
+      ],
+      "acyclic": false
+    },
+    {
+      "external": [
+        "electron_s1",
+        "gluon_s1"
+      ],
+      "acyclic": false
+    },
+    {
+      "external": [
+        "up_quark_s1",
+        "electron_s1",
+        "gluon_s1"
+      ],
+      "acyclic": false
+    },
+    {
+      "external": [
+        "down_quark_s1",
+        "electron_s1",
+        "gluon_s1"
+      ],
+      "acyclic": false
+    },
+    {
+      "external": [
+        "up_quark_s1",
+        "down_quark_s1",
+        "electron_s1",
+        "gluon_s1"
+      ],
+      "acyclic": true
+    }
+  ],
+  "minimum": [
+    [
+      "up_quark_s1",
+      "down_quark_s1",
+      "electron_s1",
+      "gluon_s1"
+    ]
+  ],
+  "routes": {
+    "up_quark_s1": {
+      "electron_s1": [
+        "up_quark_s1",
+        "electron_s1"
+      ],
+      "up_quark_s1": [
+        "up_quark_s1",
+        "electric_charge_s1",
+        "electricity_s1",
+        "proton_s1",
+        "up_quark_s1"
+      ],
+      "down_quark_s1": [
+        "up_quark_s1",
+        "electric_charge_s1",
+        "electricity_s1",
+        "proton_s1",
+        "down_quark_s1"
+      ],
+      "gluon_s1": [
+        "up_quark_s1",
+        "electric_charge_s1",
+        "electricity_s1",
+        "proton_s1",
+        "gluon_s1"
+      ]
+    },
+    "down_quark_s1": {
+      "electron_s1": [
+        "down_quark_s1",
+        "electron_s1"
+      ],
+      "up_quark_s1": [
+        "down_quark_s1",
+        "electric_charge_s1",
+        "electricity_s1",
+        "proton_s1",
+        "up_quark_s1"
+      ],
+      "down_quark_s1": [
+        "down_quark_s1",
+        "electric_charge_s1",
+        "electricity_s1",
+        "proton_s1",
+        "down_quark_s1"
+      ],
+      "gluon_s1": [
+        "down_quark_s1",
+        "electric_charge_s1",
+        "electricity_s1",
+        "proton_s1",
+        "gluon_s1"
+      ]
+    },
+    "electron_s1": {
+      "electron_s1": [
+        "electron_s1",
+        "elementary_particle_s1",
+        "atom_s1",
+        "electron_s1"
+      ],
+      "up_quark_s1": [
+        "electron_s1",
+        "elementary_particle_s1",
+        "atom_s1",
+        "proton_s1",
+        "up_quark_s1"
+      ],
+      "down_quark_s1": [
+        "electron_s1",
+        "elementary_particle_s1",
+        "atom_s1",
+        "proton_s1",
+        "down_quark_s1"
+      ],
+      "gluon_s1": [
+        "electron_s1",
+        "elementary_particle_s1",
+        "atom_s1",
+        "proton_s1",
+        "gluon_s1"
+      ]
+    },
+    "gluon_s1": {
+      "electron_s1": [
+        "gluon_s1",
+        "gauge_boson_s1",
+        "elementary_particle_s1",
+        "atom_s1",
+        "electron_s1"
+      ],
+      "up_quark_s1": [
+        "gluon_s1",
+        "gauge_boson_s1",
+        "elementary_particle_s1",
+        "atom_s1",
+        "proton_s1",
+        "up_quark_s1"
+      ],
+      "down_quark_s1": [
+        "gluon_s1",
+        "gauge_boson_s1",
+        "elementary_particle_s1",
+        "atom_s1",
+        "proton_s1",
+        "down_quark_s1"
+      ],
+      "gluon_s1": [
+        "gluon_s1",
+        "gauge_boson_s1",
+        "elementary_particle_s1",
+        "atom_s1",
+        "proton_s1",
+        "gluon_s1"
+      ]
+    }
+  }
+}

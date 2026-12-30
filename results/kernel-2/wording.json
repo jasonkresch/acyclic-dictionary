@@ -1,0 +1,21 @@
+{
+  "wording_checked_each_mode": 206941,
+  "modes": [
+    "Plain",
+    "Labeled"
+  ],
+  "labeled_keys": 203507,
+  "manner": "how something is done or how it happens",
+  "sense_ids": [
+    "do_s5",
+    "happen_s1"
+  ],
+  "changed_links": [
+    "do_s5",
+    "fashion_s1",
+    "manner_s1",
+    "mode_s1",
+    "style_s1",
+    "way_s1"
+  ]
+}

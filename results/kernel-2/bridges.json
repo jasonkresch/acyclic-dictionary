@@ -1,0 +1,291 @@
+{
+  "proton_s1": {
+    "english": "a stable particle with positive charge equal to the negative charge of an electron",
+    "reachable_starts": 435,
+    "element_starts": 0,
+    "cycles": []
+  },
+  "atomic_number_s1": {
+    "english": "the order of an element in Mendeleyev's table of the elements; equal to the number of protons in the nucleus or electrons in the neutral state of an atom of an element",
+    "reachable_starts": 995,
+    "element_starts": 4,
+    "cycles": [
+      [
+        "atomic_number_s1",
+        "mendeleyev_s1",
+        "russian_s3",
+        "russia_s1",
+        "soviet_s1",
+        "elected_s1",
+        "election_s1",
+        "vote_s2",
+        "vote_s6",
+        "cast_s11",
+        "deposit_s11",
+        "bank_account_s1",
+        "withdrawal_s7",
+        "coitus_s1",
+        "procreation_s1",
+        "conceive_s3",
+        "conception_s2",
+        "fertilization_s1",
+        "germ_cell_s1",
+        "dna_s1",
+        "biochemistry_s1",
+        "organic_chemistry_s1",
+        "carbon_s1"
+      ],
+      [
+        "atomic_number_s1",
+        "mendeleyev_s1",
+        "russian_s3",
+        "russia_s1",
+        "asia_s1",
+        "west_s1",
+        "north_america_s1",
+        "isthmus_of_panama_s1",
+        "isthmus_s1",
+        "water_s2",
+        "earth's_surface_s1",
+        "sea_s1",
+        "saltwater_s1",
+        "salt_s1",
+        "hydrogen_s1"
+      ],
+      [
+        "atomic_number_s1",
+        "mendeleyev_s1",
+        "russian_s3",
+        "russia_s1",
+        "soviet_s1",
+        "elected_s1",
+        "election_s1",
+        "vote_s2",
+        "vote_s6",
+        "cast_s11",
+        "deposit_s11",
+        "bank_account_s1",
+        "withdrawal_s7",
+        "coitus_s1",
+        "vagina_s1",
+        "canal_s2",
+        "epithelial_cell_s1",
+        "packed_cells_s1",
+        "plasma_s1",
+        "erythrocyte_s1",
+        "hemoglobin_s1",
+        "hemoprotein_s1",
+        "iron_s1"
+      ],
+      [
+        "atomic_number_s1",
+        "mendeleyev_s1",
+        "russian_s3",
+        "russia_s1",
+        "soviet_s1",
+        "elected_s1",
+        "election_s1",
+        "vote_s2",
+        "vote_s6",
+        "cast_s11",
+        "deposit_s11",
+        "bank_account_s1",
+        "withdrawal_s7",
+        "coitus_s1",
+        "vagina_s1",
+        "canal_s2",
+        "epithelial_cell_s1",
+        "packed_cells_s1",
+        "plasma_s1",
+        "erythrocyte_s1",
+        "oxygen_s1"
+      ]
+    ]
+  },
+  "nucleus_s2": {
+    "english": "the positively charged dense center of an atom",
+    "reachable_starts": 509,
+    "element_starts": 0,
+    "cycles": []
+  },
+  "atom_s1": {
+    "english": "(physics and chemistry) the smallest component of an element having the chemical properties of the element",
+    "reachable_starts": 430,
+    "element_starts": 0,
+    "cycles": []
+  },
+  "meter_s1": {
+    "english": "the basic unit of length adopted under the Systeme International d'Unites (approximately 1.094 yards)",
+    "reachable_starts": 274,
+    "element_starts": 0,
+    "cycles": []
+  },
+  "speed_of_light_s1": {
+    "english": "the speed at which light travels in a vacuum; the constancy and universality of the speed of light is recognized by defining it to be exactly 299,792,458 meters per second",
+    "reachable_starts": 502,
+    "element_starts": 0,
+    "cycles": []
+  },
+  "planck's_constant_s1": {
+    "english": "the constant of proportionality relating the energy of a photon to its frequency; approximately 6.626 x 10^-34 joule-second",
+    "reachable_starts": 788,
+    "element_starts": 1,
+    "cycles": [
+      [
+        "planck's_constant_s1",
+        "constant_of_proportionality_s1",
+        "y_s2",
+        "roman_alphabet_s1",
+        "western_s5",
+        "west_s3",
+        "west_s1",
+        "north_america_s1",
+        "isthmus_of_panama_s1",
+        "isthmus_s1",
+        "water_s2",
+        "earth's_surface_s1",
+        "sea_s1",
+        "saltwater_s1",
+        "salt_s1",
+        "hydrogen_s1"
+      ]
+    ]
+  },
+  "gravitational_constant_s1": {
+    "english": "(physics) the universal constant relating force to mass and distance in Newton's law of gravitation",
+    "reachable_starts": 652,
+    "element_starts": 0,
+    "cycles": []
+  },
+  "caesium_s1": {
+    "english": "a soft silver-white ductile metallic element (liquid at normal temperatures); the most electropositive and alkaline metal (any of the monovalent metals of group I of the periodic table (lithium or sodium or potassium or rubidium or this liquid or francium))",
+    "reachable_starts": 1020,
+    "element_starts": 10,
+    "cycles": [
+      [
+        "caesium_s1",
+        "francium_s1",
+        "actinium_s1",
+        "uranium_ore_s1",
+        "ore_s1",
+        "mineral_s1",
+        "inorganic_s1",
+        "carbon_s1"
+      ],
+      [
+        "caesium_s1",
+        "monovalent_s2",
+        "valence_s2",
+        "hydrogen_atom_s1",
+        "hydrogen_s1"
+      ],
+      [
+        "caesium_s1",
+        "francium_s1",
+        "actinium_s1",
+        "lawrencium_s1",
+        "californium_s1",
+        "curium_s1",
+        "bombard_s2",
+        "missile_s1",
+        "nuclear_s1",
+        "release_s1",
+        "record_s2",
+        "disk_s4",
+        "magnetic_s1",
+        "magnetism_s1",
+        "iron_s1"
+      ],
+      [
+        "caesium_s1",
+        "lithium_s1"
+      ],
+      [
+        "caesium_s1",
+        "francium_s1",
+        "actinium_s1",
+        "lawrencium_s1",
+        "californium_s1",
+        "curium_s1",
+        "helium_s1",
+        "natural_gas_s1",
+        "cook_s3",
+        "hot_s1",
+        "burning_s3",
+        "oxygen_s1"
+      ],
+      [
+        "caesium_s1",
+        "francium_s1",
+        "actinium_s1",
+        "lawrencium_s1",
+        "californium_s1",
+        "curium_s1",
+        "plutonium_s1"
+      ],
+      [
+        "caesium_s1",
+        "potassium_s1"
+      ],
+      [
+        "caesium_s1",
+        "rubidium_s1"
+      ],
+      [
+        "caesium_s1",
+        "sodium_s1"
+      ],
+      [
+        "caesium_s1",
+        "francium_s1",
+        "actinium_s1",
+        "uranium_ore_s1",
+        "uranium_s1"
+      ]
+    ]
+  },
+  "second_s1": {
+    "english": "1/60 of a minute; the basic unit of time adopted under the Systeme International d'Unites",
+    "reachable_starts": 1,
+    "element_starts": 0,
+    "cycles": []
+  },
+  "kilogram_s1": {
+    "english": "one thousand grams; the basic unit of mass adopted under the Systeme International d'Unites",
+    "reachable_starts": 1,
+    "element_starts": 0,
+    "cycles": []
+  },
+  "number_s1": {
+    "english": "the property possessed by a sum or total or indefinite quantity of units or individuals",
+    "reachable_starts": 1,
+    "element_starts": 0,
+    "cycles": []
+  },
+  "up_s1": {
+    "english": "raise",
+    "reachable_starts": 1,
+    "element_starts": 0,
+    "cycles": []
+  },
+  "counting_route": {
+    "bridges": [
+      "atom_s1",
+      "nucleus_s2",
+      "proton_s1"
+    ],
+    "reachable_starts": 509,
+    "hits": [],
+    "element_starts_tested": 31,
+    "molecular_cycles": [
+      [
+        "water_s1",
+        "hydrogen_s1",
+        "nucleus_s2",
+        "dense_s3",
+        "specific_gravity_s1",
+        "water_s1"
+      ]
+    ]
+  }
+}

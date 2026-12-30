@@ -1,0 +1,118 @@
+{
+  "quantity/24-hour_interval_s1": {
+    "level": "hold",
+    "reason": "A fixed civil duration and one rotation relative to the stars are different readings. The source does not specify the reference."
+  },
+  "quantity/366_days_s1": {
+    "level": "hold",
+    "reason": "The expression follows the Gregorian rule. The source exception gives the wrong answers for both 1900 and 2000."
+  },
+  "quantity/bissextile_year_s1": {
+    "level": "hold",
+    "reason": "The expression follows the Gregorian rule. The source exception gives the wrong answers for both 1900 and 2000."
+  },
+  "quantity/bushel_s1": {
+    "level": "hold",
+    "reason": "The expression uses the standard US bushel of 2,150.42 cubic inches. The source prints 2,152.42."
+  },
+  "quantity/day_s1": {
+    "level": "hold",
+    "reason": "A fixed civil duration and one rotation relative to the stars are different readings. The source does not specify the reference."
+  },
+  "quantity/electric_potential_s1": {
+    "level": "hold",
+    "reason": "This gives a voltage in an electrostatic field. Read literally, the source calls for a difference of charge, measured in coulombs."
+  },
+  "quantity/femtovolt_s1": {
+    "level": "hold",
+    "reason": "The voltage expression cannot satisfy the time comparison in the source."
+  },
+  "quantity/intercalary_year_s1": {
+    "level": "hold",
+    "reason": "The expression follows the Gregorian rule. The source exception gives the wrong answers for both 1900 and 2000."
+  },
+  "quantity/leap_year_s1": {
+    "level": "hold",
+    "reason": "The expression follows the Gregorian rule. The source exception gives the wrong answers for both 1900 and 2000."
+  },
+  "quantity/mean_solar_day_s1": {
+    "level": "hold",
+    "reason": "A fixed civil duration and one rotation relative to the stars are different readings. The source does not specify the reference."
+  },
+  "quantity/phot_s1": {
+    "level": "hold",
+    "reason": "The two conversions in the source contradict one another. The expression agrees with the lumen per square centimetre clause."
+  },
+  "quantity/potential_difference_s1": {
+    "level": "hold",
+    "reason": "This gives a voltage in an electrostatic field. Read literally, the source calls for a difference of charge, measured in coulombs."
+  },
+  "quantity/potential_drop_s1": {
+    "level": "hold",
+    "reason": "This gives a voltage in an electrostatic field. Read literally, the source calls for a difference of charge, measured in coulombs."
+  },
+  "quantity/potential_s2": {
+    "level": "hold",
+    "reason": "This gives a voltage in an electrostatic field. Read literally, the source calls for a difference of charge, measured in coulombs."
+  },
+  "quantity/saturday_s1": {
+    "level": "partial",
+    "reason": "The equation captures position in a week. It leaves the religious practice unspecified."
+  },
+  "quantity/solar_day_s1": {
+    "level": "hold",
+    "reason": "A fixed civil duration and one rotation relative to the stars are different readings. The source does not specify the reference."
+  },
+  "quantity/twenty-four_hour_period_s1": {
+    "level": "hold",
+    "reason": "A fixed civil duration and one rotation relative to the stars are different readings. The source does not specify the reference."
+  },
+  "quantity/twenty-four_hours_s1": {
+    "level": "hold",
+    "reason": "A fixed civil duration and one rotation relative to the stars are different readings. The source does not specify the reference."
+  },
+  "quantity/voltage_s2": {
+    "level": "hold",
+    "reason": "This gives a voltage in an electrostatic field. Read literally, the source calls for a difference of charge, measured in coulombs."
+  },
+  "spatial/go_s5": {
+    "level": "partial",
+    "reason": "A geometric trajectory accounts for the literal reading. The gloss explicitly includes abstract or metaphorical movement."
+  },
+  "spatial/go_under_s1": {
+    "level": "hold",
+    "reason": "The source is truncated. It does not specify which kind of descent is meant."
+  },
+  "spatial/move_s6": {
+    "level": "partial",
+    "reason": "A geometric trajectory accounts for the literal reading. The gloss explicitly includes abstract or metaphorical movement."
+  },
+  "spatial/reach_s5": {
+    "level": "partial",
+    "reason": "A geometric trajectory accounts for the literal reading. The gloss explicitly includes abstract or metaphorical movement."
+  },
+  "spatial/travel_s4": {
+    "level": "partial",
+    "reason": "A geometric trajectory accounts for the literal reading. The gloss explicitly includes abstract or metaphorical movement."
+  },
+  "structure/contradictory_s1": {
+    "level": "hold",
+    "reason": "The logical test excludes joint truth and joint falsity. The source uses “or”, which also admits a weaker reading."
+  },
+  "structure/differentiation_s2": {
+    "level": "derived",
+    "reason": "The formula now takes a function to the derivative on its domain of differentiability. It need not impose differentiability throughout an open interval."
+  },
+  "structure/parallel_s7": {
+    "level": "derived",
+    "reason": "The explicit restriction to lines or planes of equal dimension rules out the singleton counterexample. Translating arbitrary disjoint sets would fail."
+  },
+  "structure/parity_s3": {
+    "level": "partial",
+    "reason": "The congruence defines the extra bit. The procedure of transmitting and checking the block is left to the note."
+  },
+  "structure/straight_line_s1": {
+    "level": "hold",
+    "reason": "The all-real parameter restriction still raises the scope question from the first reading. A finite straight trace satisfies the wording as well."
+  }
+}
