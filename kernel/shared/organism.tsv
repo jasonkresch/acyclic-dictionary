@@ -1,0 +1,2 @@
+alive_s1	having life	have_s2 life_s4	The life condition does not require attribution of property.	ready
+organism_s1	a living entity that can act as an independent whole either now or as it develops	alive_s1 entity_s1 act_s6 independent_s3 whole_s2 now_s5 develop_s10	Allows the capacity to emerge during development and excludes merely living parts.	ready

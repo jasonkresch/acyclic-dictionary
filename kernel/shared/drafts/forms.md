@@ -1,0 +1,3 @@
+The frozen proposals follow assigned order. Ready means suitable for further screening. It does not certify independence from all active or jointly restored links. All proposed labels were checked against the supplied dictionary and for immediate target concept overlap. The held sensation entry remains blank. Some short or technical sources are still uncertain, including regional crochet terminology. Synonyms in the supplied table clarified the insertion, rearing and sinking readings.
+
+The separate organism experiment retains possible future development. A living part and an individual living cell within tissue can satisfy the shorter descriptions without being independent wholes. The life condition is assumed supplied in this experiment.

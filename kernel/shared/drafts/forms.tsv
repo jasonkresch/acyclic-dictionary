@@ -1,0 +1,364 @@
+have_s2	be related to something as one who owns it, keeps it, experiences it or is characterized by it	be_s2 related_s1 own_s1 keep_s6 experience_s6 characterize_s1	Concrete holding, attributes and experience are distinct subcases.	review
+large_s2	greater than normal for its kind in dimensions, number or extent	greater_s1 normal_s2 kind_s1 dimension_s1 number_s1 extent_s1	Explicit comparison class.	review
+not_s1	used to exclude what a word or group of words would otherwise express	use_s8 exclude_s1 word_s1 group_s1 otherwise_s1 express_s4	Covers scope within a phrase as well as a statement.	review
+act_s1	a written decision of a committee, society or legislature that has legal force	written_s1 decision_s2 committee_s1 society_s1 legislature_s1 have_s2 legal_s3 force_s9	Legal effect distinguishes the decision from minutes.	ready
+part_s1	something regarded as less than a whole but helping to form it	regard_s8 less_s1 whole_s1 help_s10 form_s18	Requires a constitutive relation.	review
+yellow_s3	of the color of light with a wavelength of about 570 to 590 nanometers	color_s1 light_s1 wavelength_s1 about_s2 nanometer_s1	Identifies the spectral range without color names.	ready
+become_s1	be now what one was not	be_s2 now_s5 not_s1	The tenses distinguish successive states.	ready
+form_s18	be what a whole consists of, alone or with other parts	be_s3 whole_s2 consist_s4 alone_s6 other_s1 part_s1	Allows both single and multiple constituents.	review
+characteristic_s5	by which a person, thing or group can be recognized	person_s1 thing_s8 group_s1 recognize_s4	Recognition can be individual or collective.	ready
+wood_s1	the hard material made of plant fibers inside the stem and branches of a tree	hard_s3 material_s1 make_s19 plant_s2 fiber_s1 stem_s2 branch_s2 tree_s1	Composition and position distinguish inner tissue.	ready
+live_s1	spend one's daily life in a place as a resident	spend_s1 daily_s2 life_s3 place_s1 resident_s1	Residential presence distinguishes a workplace but resident needs checking.	review
+involve_s1	show or suggest a close connection with something, often with a crime	show_s7 suggest_s3 close_s22 connection_s1 often_s1 crime_s1	Preserves the frequent implication of guilt.	ready
+particular_s4	characteristic of this person, thing or group alone	characteristic_s5 person_s1 thing_s8 group_s1 alone_s5	Exclusivity need not imply component status.	ready
+area_s1	a part of the earth's surface without precisely defined boundaries, often distinguished by its people, culture, geography or purpose	part_s1 earth_s1 surface_s2 precisely_s2 define_s5 boundary_s1 often_s1 distinguish_s3 people_s1 culture_s3 geography_s1 purpose_s1	No lower bound on geographic extent.	ready
+hard_s1	demanding much physical or mental exertion to do, understand or endure	demand_s7 much_s2 physical_s1 mental_s1 exertion_s1 do_s5 understand_s1 endure_s4	Includes mental exertion and endurance.	review
+africa_s1	the second largest continent, south of Europe and west of Asia	second_s13 large_s2 continent_s1 south_s7 europe_s1 west_s10 asia_s1	Uses compass directions.	ready
+thing_s8	an entity referred to without saying exactly which one	entity_s1 refer_s1 say_s2 exactly_s1	Leaves identification unspecified.	ready
+similar_s1	sharing many of the same important features	share_s6 many_s1 same_s3 important_s1 feature_s1	Requires multiple salient correspondences.	ready
+word_s1	a unit of language recognizable as separate by those who learned the language from childhood	unit_s4 language_s1 recognizable_s1 separate_s16 learn_s1 childhood_s1	Identifiability by native users delimits the unit.	review
+power_s1	the capacity to control what happens or how people act	capacity_s1 control_s12 happen_s1 people_s1 act_s7	Includes influence over events and conduct.	ready
+feeling_s1	the experience of an emotion such as joy, anger or fear	experience_s2 emotion_s1 joy_s1 anger_s1 fear_s1	The examples distinguish affect from thought.	review
+fungus_s1	an organism such as a yeast or mushroom that absorbs nutrients from organic matter	organism_s1 yeast_s2 mushroom_s1 absorb_s4 nutrient_s1 organic_s2 matter_s3	Names representatives and mode of nutrition.	ready
+number_s1	how many units or individuals there are, whether counted or not	unit_s5 individual_s2 count_s4 not_s1	Allows an unspecified count.	ready
+mark_s18	be that by which a person or thing can be identified	be_s2 person_s1 thing_s8 identify_s1	Identifying characteristic.	ready
+head_s1	the part at the top of a person's body or the front of an animal's body that contains the brain and bears the face	part_s1 top_s1 person_s1 body_s1 front_s1 animal_s1 contain_s2 brain_s1 bear_s3 face_s1	Combines position with both anatomical landmarks.	ready
+action_s1	something done, usually more than words alone	do_s4 usually_s1 more_s2 word_s1 alone_s5	Speech contrast is customary.	review
+important_s1	of great value or likely to make a great difference to what happens	great_s2 value_s2 likely_s1 make_s5 difference_s4 happen_s1	Covers intrinsic worth and consequences.	ready
+force_s1	an effect or influence of great degree	effect_s1 influence_s1 great_s2 degree_s1	Degree applies to the influence itself.	ready
+object_s1	a visible entity that can be touched and can stop light from passing through it	visible_s1 entity_s1 touch_s13 stop_s14 light_s1 pass_s17	Unpacks the capacity to cast a shadow.	ready
+money_s1	what is generally accepted in exchange for products and services and by law in payment of debts	generally_s1 accept_s2 exchange_s4 product_s1 service_s1 law_s1 payment_s1 debt_s1	Includes legally recognized payment.	ready
+fern_s1	a seedless vascular plant with roots from a rhizome and leaves that uncurl upward, producing spores instead of flowers	seedless_s1 vascular_s1 plant_s2 root_s1 rhizome_s1 leaf_s1 uncurl_s1 upward_s3 produce_s2 spore_s1 instead_s1 flower_s2	Spore production avoids a copying sense.	ready
+india_s1	the largest country in southern Asia, a republic independent of the United Kingdom since 1947	large_s2 country_s2 southern_s3 asia_s1 republic_s2 independent_s3 united_kingdom_s1	Territory is the head of the definition.	ready
+grass_s1	plants with narrow leaves grown to cover the ground or for animals to eat fresh or dried	plant_s2 narrow_s6 leaf_s1 grow_s7 cover_s12 ground_s1 animal_s1 eat_s1 fresh_s1 dry_s3	Describes turf and forage.	ready
+state_s1	the territory of one of the principal political divisions that form a nation	territory_s1 one_s3 principal_s7 political_s1 division_s2 form_s18 nation_s1	Specifies a constituent political division.	ready
+building_s1	a structure with walls and a roof built to stand more or less permanently in one location	structure_s1 wall_s1 roof_s1 build_s3 stand_s15 more_or_less_s1 permanently_s1 one_s3 location_s1	The built enclosure has a lasting location.	ready
+degree_s1	a position in a series ranging from less to more of a quality, amount or intensity	position_s14 series_s1 range_s10 less_s1 more_s2 quality_s1 amount_s3 intensity_s2	Specifies gradation rather than a physical coordinate.	ready
+value_s1	a number obtained by measurement or calculation or chosen to represent something	number_s1 obtain_s1 measurement_s1 calculation_s1 choose_s1 represent_s5	Includes stipulated quantities.	ready
+government_s3	the way authority over a community is distributed and exercised	way_s1 authority_s1 community_s1 distribute_s4 exercise_s6	Constitution and exercise of authority.	ready
+south_america_s1	the continent between the South Atlantic and the South Pacific joined to North America at Panama	continent_s1 south_atlantic_s1 south_pacific_s1 join_s4 north_america_s1 panama_s1	Locates it by oceans and isthmus.	ready
+associate_s6	consider two things related by logic or as cause and effect	consider_s1 two_s3 thing_s8 related_s1 logic_s5 cause_s1 effect_s1	Covers inference and causation.	ready
+flow_s8	move freely in a continuous succession like water	move_s6 freely_s1 continuous_s1 succession_s1 water_s1	Specifies motion from place to place.	ready
+purpose_s1	what someone hopes to achieve by an action or plan	hope_s9 achieve_s1 action_s1 plan_s1	Intended result guides conduct.	ready
+determine_s1	learn with certainty by calculation, observation or careful study	learn_s2 certainty_s1 calculation_s1 observation_s1 careful_s1 study_s1	Covers computation and empirical inquiry.	ready
+order_s1	an instruction from someone entitled to require action	instruction_s1 entitle_s1 require_s1 action_s1	Authority to require compliance.	review
+behavior_s1	how someone acts or controls their actions	act_s7 control_s12 action_s1	Includes self-regulation.	ready
+free_s13	able to act as one chooses without being forced or restricted	able_s1 act_s6 choose_s1 force_s11 restrict_s1	Includes social freedom from constraint.	ready
+own_s2	belonging to or on behalf of the person indicated by a preceding possessive	belong_s1 behalf_s1 person_s1 indicate_s1 precede_s2 possessive_s1	Includes representation as well as ownership.	ready
+specific_s3	applying to a particular case or kind or serving to distinguish it	apply_s2 particular_s4 case_s1 kind_s1 serve_s2 distinguish_s1	Covers limited application and identification.	ready
+protect_s1	prevent or reduce the risk of injury, damage or loss to	prevent_s1 reduce_s1 risk_s1 injury_s1 damage_s1 loss_s1	Risk covers anticipated harm as well.	ready
+right_s1	what is due to a person or public body under rules, by tradition or by nature	due_s1 person_s1 public_s3 body_s2 rule_s1 tradition_s2 nature_s1	Includes natural and customary entitlements.	ready
+basic_s3	forming or concerning the foundation of something	form_s18 concern_s6 foundation_s1	Foundational relation.	ready
+connect_s1	put pieces together so that they stay in place together	put_s2 piece_s1 together_s2 stay_s7 place_s9	Continued contact distinguishes simple placement.	review
+southwestern_united_states_s1	the region of the United States toward the south and west, including Arizona, New Mexico and parts of California and Texas	region_s1 united_states_s1 south_s5 west_s4 include_s1 arizona_s1 new_mexico_s1 part_s1 california_s1 texas_s1	Names the core of a region with variable boundaries.	ready
+add_s2	put something with what is already there so there is more or it is better	put_s2 already_s1 more_s2 better_s8	Includes increases in quantity or quality.	ready
+knowledge_s1	what a person has in mind as true through perception, study or reasoning	person_s1 have_s2 mind_s1 true_s3 perception_s1 study_s1 reasoning_s1	Covers experiential and learned content.	review
+normal_s2	conforming to or setting the usual or accepted standard for a kind or a society	conform_s1 set_s16 usual_s1 accepted_s1 standard_s1 kind_s1 society_s1	Includes socially prescribed standards.	ready
+arm_s1	the human limb from shoulder to hand, in anatomy especially the part from shoulder to elbow	human_s4 limb_s1 shoulder_s3 hand_s1 anatomy_s1 especially_s1 part_s1 elbow_s1	Gives both anatomical and common boundaries.	ready
+larva_s1	a young free-living animal unlike the adult that must change form to reach maturity	young_s10 free-living_s1 animal_s1 unlike_s1 adult_s2 change_s13 form_s4 reach_s5 maturity_s1	Compares stages of the same animal.	ready
+character_s1	an imaginary person represented in a story, play or film	imaginary_s2 person_s1 represent_s12 story_s2 play_s1 film_s1	Names forms of narrative representation.	ready
+seed_s2	a mature plant structure containing a young plant and its food within a protective coat	mature_s9 plant_s2 structure_s1 contain_s2 young_s10 food_s1 protective_s1 coat_s2	Includes contents and enclosure.	ready
+engage_s1	take part in an activity or in some part of it	take_part_s1 activity_s1 part_s1	Allows partial participation.	review
+play_s1	a dramatic work written for actors to perform on a stage	dramatic_s1 work_s2 write_s1 actor_s1 perform_s3 stage_s3	Drama need not be fictional.	ready
+arrange_s1	put things in their proper places or in a sequence following a plan	put_s2 thing_s8 proper_s4 place_s9 sequence_s1 follow_s5 plan_s2	Gives spatial and systematic ordering.	ready
+attention_s1	concentration of the mind on some things around one more than on others	concentration_s5 mind_s1 thing_s8 more_s5 other_s1	Makes selective focus explicit.	ready
+mind_s1	that in a person by which they think, reason and feel	person_s1 think_s4 reason_s9 feel_s5	Includes thinking, rational inference and emotion.	ready
+require_s1	regard as necessary because useful, fair or appropriate	regard_s8 necessary_s2 useful_s2 fair_s6 appropriate_s3	Preserves practical and normative grounds.	ready
+face_s1	the front of a person's head from forehead to chin and from ear to ear	front_s1 person_s1 head_s1 forehead_s1 chin_s1 ear_s1	Preserves anatomical limits.	ready
+religious_s2	concerned with belief in a divine power or with the practices and institutions expressing it	concern_s6 belief_s1 divine_s7 power_s1 practice_s1 institution_s1 express_s4	Includes beliefs outside institutions.	ready
+feel_s5	undergo an emotion or be in a certain state of mind	undergo_s1 emotion_s1 be_s2 certain_s1 state_s2 mind_s1	Includes affect and mental state.	ready
+room_s1	an enclosed space inside a building bounded by walls, a floor and a ceiling	enclose_s3 space_s2 inside_s1 building_s1 bound_s6 wall_s1 floor_s1 ceiling_s1	Specifies enclosure on all sides.	ready
+paper_s1	sheet material made by pressing and drying wet pulp of plant fibers, usually from wood, rags or grasses	sheet_s6 material_s1 make_s19 press_s10 dry_s3 wet_s5 pulp_s3 plant_s2 fiber_s1 usually_s1 wood_s1 rag_s1 grass_s1	The pulp process excludes woven sheets.	ready
+meaning_s1	the message someone intends or actually expresses	message_s2 intend_s1 actually_s1 express_s4	Both intended and expressed messages.	ready
+extent_s1	how far something reaches in space or in degree	far_s8 reach_s5 space_s2 degree_s1	Allows a spatial endpoint.	ready
+human_s4	having the appearance or qualities of a person as distinct from an animal or a god	have_s2 appearance_s1 quality_s1 person_s1 distinct_s3 animal_s1 god_s2	Gives both shape and traits.	ready
+human_s1	a living or extinct member of the family Hominidae distinguished by high intelligence, articulate speech and upright posture	alive_s1 extinct_s1 member_s2 family_s6 hominidae_s1 distinguish_s1 high_s8 intelligence_s1 articulate_s6 speech_s2 upright_s3 posture_s1	Preserves source taxonomy and traits, but scope of modern Hominidae is wider.	review
+special_s4	characteristic of this person, thing or group alone	characteristic_s5 person_s1 thing_s8 group_s1 alone_s5	Exclusivity need not imply component status.	ready
+print_s8	produce visible copies of text or pictures by transferring ink or a similar substance to a surface	produce_s4 visible_s1 copy_s1 text_s1 picture_s1 transfer_s8 ink_s1 similar_s1 substance_s4 surface_s1	No restriction to machinery or paper.	ready
+official_s3	authorized by a person or body with authority to act for an institution	authorize_s1 person_s1 body_s2 authority_s1 act_s6 institution_s1	Institutional authorization distinguishes personal approval.	ready
+begin_s2	do the initial part of an action	do_s5 initial_s3 part_s1 action_s1	Spontaneous and planned starts.	ready
+central_america_s1	the narrow strip of land joining North and South America between Mexico and Colombia	narrow_s6 strip_s1 land_s4 join_s7 north_america_s1 south_america_s1 mexico_s1 colombia_s1	Specifies both endpoints of the isthmus.	ready
+practice_s1	a way a person or group usually acts or does something	way_s1 person_s1 group_s1 usually_s1 act_s7 do_s5	Includes individual habits and shared procedures.	ready
+statement_s1	a spoken or written message setting forth facts or what someone asserts	spoken_s1 written_s1 message_s1 set_forth_s1 fact_s2 assert_s4	Includes assertions and factual reports.	ready
+skill_s1	an ability developed through instruction or practice	ability_s1 develop_s3 instruction_s2 practice_s2	Practice denotes deliberate training.	ready
+rule_s1	a principle or condition that usually governs how people behave	principle_s3 condition_s7 usually_s1 govern_s2 people_s1 behave_s1	Includes governing conditions.	ready
+sense_s1	a general awareness of what one is experiencing	general_s9 awareness_s1 experience_s6	References conscious experience.	review
+italy_s1	the largest country on the Italian Peninsula in southern Europe	large_s2 country_s2 italian_peninsula_s1 southern_s3 europe_s1	Relative size distinguishes smaller states.	ready
+independent_s3	free to act without being controlled or restricted from outside	free_s13 act_s6 control_s12 restrict_s1 outside_s1	States both external constraints and control.	ready
+wild_s4	living or growing naturally without having been tamed, domesticated or cultivated	live_s5 grow_s3 naturally_s2 tame_s4 domesticate_s2 cultivate_s1	Includes untamed status.	ready
+soldier_s1	a person enlisted for service in a country's land forces	person_s1 enlist_s1 service_s1 country_s2 land_s4 force_s5	Distinguishes enlisted service.	ready
+theory_s1	an organized explanation of natural phenomena strongly supported by evidence and applicable under different conditions	organized_s2 explanation_s2 natural_s4 phenomenon_s1 strongly_s1 support_s16 evidence_s1 applicable_s1 different_s1 condition_s1	Requires strong support across circumstances.	ready
+cattle_s1	domesticated animals of the genus Bos considered as a group regardless of sex or age	domesticated_s1 animal_s1 genus_s2 bos_s1 consider_s1 group_s1 regardless_s2 sex_s4 age_s1	Uses taxonomic affiliation without age or sex restrictions.	ready
+formal_s3	conforming to accepted conventions for an occasion, as in dress or conduct	conform_s1 accepted_s1 convention_s2 occasion_s1 dress_s3 conduct_s1	Custom determines propriety.	ready
+glossy_s3	of paper, fabric or leather with a smooth shining surface, often made by pressing between rollers	paper_s1 fabric_s1 leather_s1 smooth_s5 shining_s3 surface_s1 often_s1 make_s19 press_s10 roller_s4	Shine distinguishes a matte surface.	ready
+baseball_s1	a game between two teams of nine players taking turns hitting a ball with a bat and running to score	game_s1 two_s3 team_s1 nine_s4 player_s1 take_turns_s1 hit_s8 ball_s1 bat_s5 run_s17 score_s12	Team size, equipment and alternating roles.	ready
+inhabit_s1	spend one's daily life in a place as a resident	spend_s1 daily_s2 life_s3 place_s1 resident_s1	Residential presence distinguishes a workplace but resident needs checking.	review
+office_s1	a business workplace for professional or administrative duties	business_s1 workplace_s1 professional_s4 administrative_s1 duty_s2	Business setting limits professional work.	ready
+understand_s1	grasp what something is or what it means	grasp_s6 be_s3 mean_s4	Includes nature as well as meaning.	review
+principle_s3	a basic idea accepted as true or assumed as a starting point for reasoning	basic_s3 idea_s1 accept_s1 true_s3 assume_s1 starting_point_s1 reasoning_s1	Covers general truths and assumptions.	ready
+form_s1	the sequence of sounds or written symbols by which a word is identified	sequence_s1 sound_s6 written_s1 symbol_s1 word_s1 identify_s1	Distinguishes spoken and written realization.	ready
+force_s11	cause someone to act through necessity or through physical, moral or intellectual pressure	cause_s7 act_s6 necessity_s1 physical_s1 moral_s2 intellectual_s2 pressure_s2	Covers pressures beyond threats.	ready
+chemistry_s1	the science of what substances consist of, their properties and how they change into other substances	science_s1 substance_s7 consist_s4 property_s4 change_s13 other_s1	Includes decomposition and other transformations.	ready
+human_being_s1	a living or extinct member of the family Hominidae distinguished by high intelligence, articulate speech and upright posture	alive_s1 extinct_s1 member_s2 family_s6 hominidae_s1 distinguish_s1 high_s8 intelligence_s1 articulate_s6 speech_s2 upright_s3 posture_s1	Preserves source taxonomy and traits, but scope of modern Hominidae is wider.	review
+well_s10	in a good or satisfactory manner or to a high standard	good_s5 satisfactory_s1 manner_s1 high_s8 standard_s2	Retains both acceptable and superior results.	ready
+list_s1	an ordered collection of individual items such as names or topics	ordered_s1 collection_s1 individual_s4 item_s1 name_s1 topic_s2	Explicit separation of entries.	ready
+shoe_s1	footwear fitting below the ankle with a flexible upper part of leather or plastic and a heavier sole and heel	footwear_s2 fit_s6 below_s1 ankle_s1 flexible_s2 upper_s4 part_s1 leather_s1 plastic_s1 heavy_s3 sole_s1 heel_s1	Includes materials and distinctive construction.	ready
+goal_s1	the result a plan aims at, whose achievement ends the actions taken for it	result_s1 plan_s1 aim_s6 achievement_s1 end_s18 action_s1 take_s3	Achievement ends the pursuit.	ready
+limb_s1	a jointed part projecting from an animal's body and used for movement or grasping	jointed_s1 part_s1 project_s4 animal_s1 body_s1 use_s8 movement_s2 grasping_s2	Jointed projection distinguishes other body parts.	ready
+assign_s1	select a person to fill a post or do a specified task	select_s1 person_s1 fill_s6 post_s3 do_s5 specified_s1 task_s2	Both jobs and individual tasks qualify.	ready
+japan_s2	the island country east of Korea whose capital is Tokyo and whose emperor rules under a constitution	island_s1 country_s2 east_s7 korea_s1 capital_s3 tokyo_s1 emperor_s1 rule_s13 constitution_s1	Locates the polity and identifies its constitutional monarchy.	review
+virus_s1	an infectious agent consisting of DNA or RNA in a protein coat that can replicate only inside living cells	infectious_s1 agent_s3 consist_s4 dna_s1 rna_s1 protein_s1 coat_s2 replicate_s2 only_s4 inside_s1 alive_s1 cell_s2	Cellular dependence does not restrict host taxa.	ready
+odor_s2	a sensation caused by airborne chemicals stimulating receptors in the nose	sensation_s1 cause_s6 airborne_s1 chemical_s1 stimulate_s7 receptor_s1 nose_s1	Specifies receptor location.	ready
+old_testament_s1	the first part of the Christian Bible, comprising the sacred books of the Jewish people	first_s7 part_s1 christian_bible_s1 comprise_s1 sacred_s4 book_s1 jewish_s1 people_s1	Identifies religious tradition and position.	ready
+law_s2	a legally binding written statement of rules for a certain kind of activity	legally_s1 binding_s6 written_s1 statement_s1 rule_s3 certain_s1 kind_s1 activity_s1	Legal force distinguishes internal policy.	ready
+carnivorous_s1	relating to or characteristic of mammals of the order Carnivora	relate_s2 characteristic_s5 mammal_s1 order_s12 carnivora_s1	Check taxonomic reading against dietary usage.	review
+sharp_s11	having a thin edge or fine tip suitable for cutting or piercing	have_s2 thin_s5 edge_s1 fine_s6 tip_s1 suitable_s1 cut_s24 pierce_s5	The tip need not be V-shaped.	ready
+worship_s1	acts expressing religious respect and devotion to a god	act_s2 express_s4 religious_s2 respect_s3 devotion_s1 god_s2	Names the divine object.	ready
+anxiety_s1	a lasting state of worry and nervousness in mental disorders, often accompanied by compulsive behavior or sudden panic	lasting_s1 state_s2 worry_s2 nervousness_s2 mental_disorder_s1 often_s1 accompany_s1 compulsive_s2 behavior_s1 sudden_s1 panic_s1	Preserves the clinical scope.	ready
+knee_s1	the joint in the human leg between the thigh and the shin that bends like a hinge and is protected in front by the patella	joint_s1 human_s4 leg_s1 thigh_s1 shin_s1 bend_s7 hinge_s1 protect_s1 front_s1 patella_s1	Combines articulation, position and protection.	ready
+phrase_s1	one or more words functioning together as a single grammatical unit within a sentence	one_s3 more_s3 word_s1 function_s9 together_s6 single_s6 grammatical_s1 unit_s4 sentence_s1	Names syntactic function.	ready
+gun_s1	a weapon that fires a projectile at high speed, usually through a metal tube	weapon_s1 fire_s11 projectile_s1 high_s8 speed_s1 usually_s1 metal_s1 tube_s1	Firing denotes propulsion.	ready
+be_born_s1	emerge as offspring from the mother's body or from an egg	emerge_s2 offspring_s1 mother_s1 body_s1 egg_s1	Covers live birth and hatching.	ready
+iran_s1	the country in western Asia between Iraq and Pakistan governed as a theocratic republic	country_s2 western_s5 asia_s1 iraq_s1 pakistan_s1 govern_s3 theocratic_s1 republic_s2	Location and form of government.	ready
+distinguish_s3	be that by which a person or thing can be identified	be_s2 person_s1 thing_s8 identify_s1	Identifying characteristic.	ready
+phenomenon_s1	a state or process known through sensory experience rather than by intuition or reasoning	state_s2 process_s6 know_s6 sensory_s2 experience_s2 rather_s1 intuition_s1 reasoning_s1	Distinguishes empirical access.	ready
+physically_s1	as the laws of matter and energy allow	law_s4 matter_s3 energy_s1 allow_s7	Conformity to natural laws.	ready
+gene_s1	a hereditary unit consisting of a segment of DNA that directs production of a polypeptide chain and may include introns and nearby regions	hereditary_s1 unit_s5 consist_s4 segment_s2 dna_s1 direct_s4 production_s1 polypeptide_s1 chain_s2 include_s1 intron_s1 nearby_s1 region_s1	Includes noncoding material within the unit.	review
+turkey_s2	the country in Asia and the Balkans established as a republic in 1923	country_s2 asia_s1 balkans_s2 establish_s1 republic_s2	Territory and date identify the polity.	ready
+perceive_s2	become aware of something previously unnoticed	become_s1 aware_s1 previously_s1 unnoticed_s1	Highlights the onset of awareness.	ready
+delicate_s1	exceptionally fine, subtle and pleasing but easily injured	exceptionally_s1 fine_s6 subtle_s1 pleasing_s2 easily_s1 injure_s1	Retains fineness and vulnerability.	ready
+liver_s1	a large reddish-brown glandular organ in the upper right abdomen that processes nutrients and removes toxins from the blood	large_s2 reddish-brown_s1 glandular_s1 organ_s1 upper_s4 right_s13 abdomen_s1 process_s7 nutrient_s1 remove_s2 toxin_s1 blood_s1	Location and functions identify the organ.	ready
+own_s1	have something as one's property, with the right to keep it or give it to someone else	have_s2 property_s1 right_s1 keep_s6 give_s4	Transfer of title distinguishes a custodian.	ready
+sexual_intercourse_s1	sexual activity in which a man inserts his penis into a woman's vagina, often leading to orgasm and ejaculation	sexual_s2 activity_s1 man_s1 insert_s5 penis_s1 woman_s1 vagina_s1 often_s1 lead_s20 orgasm_s1 ejaculation_s2	Anatomical description distinguishes this reading.	ready
+corporation_s1	a business firm whose founding documents have been approved by a state, giving the firm a separate legal identity	business_firm_s1 found_s2 document_s1 approve_s1 state_s3 give_s2 separate_s16 legal_s1 identity_s2	State approval of the charter is explicit.	ready
+rare_s1	known to few people and often valued for being unusual	know_s2 few_s2 people_s1 often_s1 value_s9 unusual_s1	Esteem is frequent but optional.	ready
+sensation_s1			Retain as the elementary starting sense of sensory experience.	held
+reptile_s1	a cold-blooded vertebrate of the class Reptilia, such as a snake, lizard, turtle or crocodile	cold-blooded_s2 vertebrate_s1 class_reptilia_s1 snake_s1 lizard_s1 turtle_s2 crocodile_s1	Adds representative groups to taxonomy.	ready
+real_s4	existing or happening in fact, as distinct from being imagined or seeming to exist	exist_s1 happen_s1 fact_s2 distinct_s3 imagine_s1 seem_s1	Distinguishes appearance and imagination.	review
+sentence_s1	a sequence of words that can stand alone as a complete grammatical unit in a language	sequence_s1 word_s1 stand_s14 alone_s6 complete_s6 grammatical_s1 unit_s4 language_s1	Independent grammatical status.	ready
+cat_s1	a mammal of the family Felidae, usually with thick soft hair and unable to roar	mammal_s1 family_s6 felidae_s1 usually_s1 thick_s2 soft_s1 hair_s1 unable_s1 roar_s8	Includes domestic and wild forms.	ready
+expression_s3	putting what one believes or thinks into spoken or written words	put_s2 believe_s1 think_s3 spoken_s1 written_s1 word_s1	Both verbal channels are specified.	ready
+judgment_s1	a view reached by considering and evaluating something	view_s6 reach_s5 consider_s5 evaluate_s1	Evaluation does not imply a decision to act.	ready
+egg_s2	an oval reproductive body laid by a bird, especially a hen, and used as food	oval_s2 reproductive_s1 body_s4 lay_s6 bird_s1 especially_s1 hen_s1 use_s8 food_s1	Food use distinguishes the culinary reading.	ready
+window_s1	a frame of wood or metal holding glass in a wall or roof to let light or air through	frame_s9 wood_s1 metal_s1 hold_s19 glass_s1 wall_s1 roof_s1 let_s3 light_s1 air_s1	The frame permits passage.	ready
+worthy_s2	deserving praise or respect for good qualities	deserve_s1 praise_s1 respect_s3 good_s5 quality_s1	Relates esteem to merit.	ready
+reproduce_s1	make another thing matching the first in all relevant details or equivalent in function	make_s8 thing_s8 match_s18 first_s7 relevant_s1 detail_s1 equivalent_s3 function_s2	Requires faithful duplication or equivalence.	ready
+united_kingdom_s1	the country in northwestern Europe comprising England, Scotland, Wales and Northern Ireland under one monarchy	country_s2 northwestern_s1 europe_s1 comprise_s1 england_s1 scotland_s1 wales_s1 northern_ireland_s1 one_s3 monarchy_s1	Names the four constituent territories.	ready
+difficulty_s1	an effort that causes trouble or interferes with one's plans	effort_s2 cause_s6 trouble_s1 interfere_s1 plan_s1	Specifies a practical burden.	ready
+grape_s1	a juicy fruit of a vine of the genus Vitis, growing in clusters with green or purple skin	juicy_s1 fruit_s1 vine_s1 genus_s2 vitis_s1 grow_s3 cluster_s1 green_s10 purple_s5 skin_s5	Names the genus.	ready
+publication_s1	an individual copy of a printed work offered for distribution to readers	individual_s4 copy_s1 print_s8 work_s2 offer_s4 distribution_s3 reader_s1	The object is one copy intended for circulation.	ready
+antelope_s1	a graceful Old World ruminant with long legs and horns curving or pointing upward and backward	graceful_s1 old_world_s1 ruminant_s1 long_s3 leg_s2 horn_s2 curve_s8 point_s28 upward_s3 backward_s5	Specifies orientation of the horns.	ready
+new_testament_s1	the second part of the Christian Bible, containing the Gospels, Acts, the epistles and Revelation	second_s13 part_s1 christian_bible_s1 contain_s1 gospels_s1 acts_of_the_apostles_s1 epistle_s1 revelation_s4	Lists divisions in canonical order.	ready
+entity_s1	something perceived, known or inferred to exist separately, whether alive or not	perceive_s2 know_s2 infer_s1 exist_s1 separately_s1 alive_s1 not_s1	Includes inferred and nonliving entities.	ready
+photograph_s1	a print or transparent slide showing a person or scene recorded with a camera on light-sensitive material	print_s2 transparent_s1 slide_s6 show_s9 person_s1 scene_s3 record_s9 camera_s1 light-sensitive_s1 material_s1	Specifies capture and resulting format.	ready
+whole_s1	all of something with every part included	part_s1 include_s1	All constituents must be present.	ready
+pakistan_s1	the country west of India and east of Iran that became independent of the United Kingdom in 1947	country_s2 west_s10 india_s1 east_s7 iran_s1 become_s1 independent_s3 united_kingdom_s1	Uses modern neighbors and date of independence.	ready
+scale_s10	one of the flat thin rigid pieces that form an animal's outer covering	flat_s9 thin_s5 rigid_s1 piece_s1 form_s18 animal_s1 outer_s1 covering_s1	Three shape and material constraints.	ready
+anew_s1	another time but in a different way	time_s1 different_s1 way_s1	Allows any repetition.	ready
+attack_s1	a military action that initiates armed fighting against an opponent	military_s3 action_s1 initiate_s8 armed_s1 fighting_s1 opponent_s2	Offensive initiative distinguishes defense.	review
+hat_s1	a shaped covering for the head with a raised top and usually a projecting edge to protect against bad weather	shaped_s1 covering_s2 head_s1 raise_s6 top_s1 usually_s1 project_s4 edge_s1 protect_s1 bad_weather_s1	Describes the crown by shape.	ready
+tendency_s3	a natural likelihood of developing a certain quality or condition or producing a certain effect	natural_s4 likelihood_s1 develop_s4 certain_s1 quality_s1 condition_s1 produce_s4 effect_s1	Applies to objects as well as people.	ready
+problem_s2	a question proposed for thought or for an answer	question_s1 propose_s1 thought_s1 answer_s1	Includes matters for discussion and solution.	ready
+choose_s1	decide which of the available possibilities to accept, use or pursue	decide_s1 available_s1 possibility_s1 accept_s2 use_s8 pursue_s1	Selection need not involve desire.	ready
+unite_s1	act together for a purpose or belief that all share	act_s6 together_s6 purpose_s1 belief_s1 share_s6	Common aims bind the participants.	ready
+issue_s12	prepare and make available to the public for sale or circulation	prepare_s1 make_s4 available_s1 public_s1 sale_s2 circulation_s1	Sale and circulation of prepared material.	ready
+identify_s1	establish which person or thing something is	establish_s3 person_s1 thing_s8	Specifies identity rather than description.	ready
+firm_s4	showing determination that does not weaken under pressure	show_s10 determination_s2 not_s1 weaken_s1 pressure_s2	Covers intentions as well as decisions.	ready
+score_s12	win points by successful play in a game	win_s5 point_s10 successful_s1 play_s15 game_s1	Names the units awarded.	review
+hire_s3	agree to pay someone to work for one	agree_s2 pay_s2 work_s9	Creates a paid working relationship.	ready
+branch_s7	grow smaller stems or similar structures projecting from a main stem or axis	grow_s4 small_s3 stem_s2 similar_s1 structure_s2 project_s4 main_s3 axis_s1	Uses outward spatial projection.	ready
+hear_s1	perceive sound through the ears	perceive_s1 sound_s2 ear_s1	Distinguishes auditory perception from touch.	ready
+hold_s14	believe something to be true or express it as one's opinion	believe_s1 true_s3 express_s4 opinion_s1	Includes private conviction and stated opinion.	ready
+refuse_s3	choose not to accept what is offered or proposed	choose_s1 not_s1 accept_s2 accept_s4 offer_s4 propose_s1	Covers proposals as well as objects.	ready
+worship_s4	show religious devotion to a god	show_s10 religious_s2 devotion_s1 god_s2	Specifies the divine object.	ready
+apply_s6	transfer something by direct contact, as heat or pressure	transfer_s8 direct_s15 contact_s2 heat_s1 pressure_s1	Requires physical transmission.	ready
+deceive_s1	deliberately cause someone to believe what is false	deliberately_s1 cause_s6 believe_s1 false_s1	Requires intention to mislead.	ready
+estimate_s6	form a judgment of the likely quantity or time	form_s17 judgment_s1 likely_s1 quantity_s1 time_s5	Preserves uncertainty.	ready
+smoke_s9	inhale and exhale the fumes of burning tobacco	inhale_s1 exhale_s1 fumes_s1 burn_s8 tobacco_s1	Covers cigarettes, cigars and pipes.	ready
+solve_s1	find the answer to a question or problem or understand its meaning	find_s12 answer_s1 question_s1 problem_s2 understand_s1 meaning_s1	Covers answers and interpretation.	ready
+deliver_s1	express an idea in spoken words to an audience	express_s4 idea_s1 spoken_s1 word_s1 audience_s1	Public spoken delivery.	ready
+blow_s9	move as wind does, sometimes with the force of a storm	move_s6 wind_s1 do_s5 sometimes_s1 force_s3 storm_s1	Covers wind movement and storms.	ready
+earn_s1	receive pay for work or profit from a business transaction	receive_s1 pay_s1 work_s1 profit_s1 business_s1 transaction_s1	Excludes loans and transfers without gain.	ready
+valid_s1	supported by sound reasoning or by facts, or having force under law	support_s16 sound_s20 reasoning_s1 fact_s2 have_s2 force_s9 law_s1	Separates logical warrant and legal effect.	review
+stop_s14	cause something not to happen or develop	cause_s6 not_s1 happen_s1 develop_s10	No claim of impossibility.	ready
+take_s6	bring something into one's grasp with the hands	bring_s1 grasp_s4 hand_s1	Specifies physical acquisition.	ready
+mix_s4	put different elements together so they are distributed among one another	put_s2 different_s1 element_s1 together_s2 distribute_s7	Does not require uniformity.	ready
+favorable_s1	giving encouragement or expressing approval or giving pleasure	give_s2 encouragement_s1 express_s4 approval_s1 pleasure_s1	Preserves three distinct readings.	ready
+artistic_s2	meeting standards of beauty and taste	meet_s6 standard_s2 beauty_s1 taste_s3	Standards are criteria to meet.	ready
+come_s4	happen as time passes	happen_s1 time_s5 pass_s20	Denotes occurrence in due time.	ready
+logical_s1	capable of sound reasoning or showing that capacity	capable_s1 sound_s20 reasoning_s1 show_s10 capacity_s1	Includes persons and products of thought.	ready
+desirable_s1	worth having, seeking or achieving because of its good qualities	worth_s4 have_s2 seek_s3 achieve_s1 good_s5 quality_s1	Includes pursuit and attainment.	ready
+meet_s6	have what is required by a rule, requirement or restriction	have_s2 require_s1 rule_s1 requirement_s1 restriction_s1	Compliance with a constraint.	review
+introduce_s3	put something inside something else	put_s2 inside_s1	The alternate readings concern physical insertion.	ready
+pregnant_s1	having offspring growing within the body or about to produce new life	have_s2 offspring_s1 grow_s3 body_s1 about_s8 produce_s2 new_s1 life_s4	Growth concerns offspring.	ready
+perform_s2	do the work that a person or thing is meant to do	do_s5 work_s1 person_s1 thing_s8 mean_s8	Work identified by intended role.	ready
+relevant_s1	directly related to the subject under discussion	directly_s1 related_s1 subject_s1 discussion_s1	Requires a relation to the matter at issue.	ready
+ordered_s1	arranged systematically, especially in a sequence following a rule	arrange_s1 systematically_s1 especially_s1 sequence_s1 follow_s5 rule_s1	Specifies systematic succession.	ready
+explicit_s1	expressed directly and clearly or plainly visible, with nothing left to be inferred	express_s4 directly_s1 clearly_s1 plainly_s1 visible_s1 leave_s6 infer_s1	No essential point must be inferred.	ready
+agree_s2	indicate willingness to do something or to be bound by a condition	indicate_s1 willingness_s1 do_s5 bind_s7 condition_s7	Agreement concerns action or terms.	ready
+consume_s2	serve oneself food or drink, or eat or drink something regularly	serve_s6 food_s1 drink_s1 eat_s1 drink_s6 regularly_s1	Includes a single serving and habitual intake.	ready
+discover_s3	find something not previously known	find_s4 not_s1 previously_s1 know_s2	Novelty distinguishes the result.	ready
+think_about_s1	keep one's attention on an idea or subject and actively consider it	keep_s4 attention_s1 idea_s1 subject_s4 actively_s1 consider_s5	Emphasizes sustained thought.	ready
+lay_s6	produce eggs by passing them out of the body	produce_s2 egg_s1 pass_s41 body_s1	Eggs are animal reproductive bodies.	ready
+musical_s5	having or forming a pleasing sequence of musical sounds	have_s2 form_s18 pleasing_s2 sequence_s1 musical_s4 sound_s1	A pitched sequence supplies melody.	ready
+abandon_s3	leave someone or something behind, giving up all support or care	leave_s5 behind_s4 give_up_s4 support_s1 care_s1	Distinguishes forsaking from departure.	review
+midwestern_s1	of the north central region of the United States extending from Ohio west to Kansas and Nebraska	north_s8 central_s3 region_s1 united_states_s1 extend_s1 ohio_s1 west_s10 kansas_s1 nebraska_s1	Gives central location and outer states.	ready
+precise_s1	exact down to the smallest detail or confined within sharply defined limits	exact_s4 small_s3 detail_s1 confine_s1 sharply_s2 define_s5 limit_s1	Includes exact description and sharp boundaries.	ready
+spoken_s1	expressed aloud in words	express_s5 aloud_s1 word_s1	Distinguishes speech from writing.	ready
+deem_s1	believe something to be true or express it as one's opinion	believe_s1 true_s3 express_s4 opinion_s1	Includes private conviction and stated opinion.	ready
+literally_s1	according to the ordinary meaning of the words without metaphor or exaggeration	according_s1 ordinary_s6 meaning_s1 word_s1 metaphor_s1 exaggeration_s1	Specifies the figurative contrast.	ready
+mark_s19	observe an occasion by performing a ceremony or other commemorative act	observe_s6 occasion_s1 perform_s1 ceremony_s1 other_s1 commemorative_s2 act_s2	Specifies an observance.	ready
+soil_s5	put dirt or stains on something	put_s2 dirt_s1 stain_s1	Physical defilement.	ready
+be_active_s1	be acting or doing something	be_s2 act_s6 do_s5	Specifies ongoing action.	ready
+consistent_s1	in accord with something else or remaining reliably the same over time	accord_s1 remain_s1 reliably_s1 same_s6 time_s5	Includes compatibility and constancy.	ready
+sacred_s3	dedicated to a god or religious use or believed to deserve religious reverence	dedicate_s1 god_s2 religious_s2 use_s1 believe_s1 deserve_s1 reverence_s1	Includes holy status by belief.	ready
+throw_away_s1	throw something away from oneself to get rid of it	throw_s6 away_s4 get_rid_of_s1	Combines physical casting with disposal.	review
+brew_s2	prepare a drink by soaking ingredients in hot water or by fermentation	prepare_s2 drink_s1 soak_s3 ingredient_s3 hot_s1 water_s1 fermentation_s2	Includes tea and fermented beverages.	ready
+develop_s10	change gradually as parts grow or acquire different forms or functions under suitable conditions	change_s13 gradually_s1 part_s1 grow_s3 acquire_s1 different_s1 form_s4 function_s2 suitable_s1 condition_s1	Includes growth and differentiation.	ready
+satisfy_s3	provide enough of what someone wants or needs	provide_s1 enough_s2 want_s5 need_s6	Adequacy distinguishes partial fulfillment.	ready
+train_s7	develop a skill or habit through teaching and repeated exercises	develop_s1 skill_s1 habit_s1 teach_s2 repeated_s1 exercise_s4	Exercises imply deliberate learning.	ready
+mine_s3	obtain material by digging into soil or rock	obtain_s1 material_s1 dig_s6 soil_s3 rock_s1	Specifies excavation without restricting the product.	ready
+run_away_s1	leave quickly to escape danger or pursuit	leave_s4 quickly_s1 escape_s10 danger_s1 pursuit_s1	Gives the purpose of flight.	ready
+material_s6	concerned with possessions and interests of this world as opposed to spiritual matters	concern_s6 possession_s2 interest_s1 world_s7 oppose_s3 spiritual_s3 matter_s1	The worldly contrast is explicit.	ready
+binding_s6	made enforceable by proper legal authority	make_s4 enforceable_s1 proper_s1 legal_s1 authority_s1	Specifies legal effect.	ready
+mid-atlantic_s1	of the region on the Atlantic coast of the United States between New England and the South	region_s1 atlantic_s1 coast_s1 united_states_s1 new_england_s1 south_s1	The South is a named US region.	ready
+semitic_s2	relating to the language group that includes Hebrew, Aramaic and Arabic	relate_s2 language_s1 group_s1 include_s1 hebrew_s1 aramaic_s1 arabic_s1	Names representative branches.	ready
+bend_s10	move the upper body forward from the waist	move_s7 upper_s4 body_s1 forward_s8 waist_s1	Transitive motion from the waist.	ready
+consent_s2	answer favorably to show that one is willing	answer_s6 favorably_s1 show_s10 willing_s2	Reply grants assent.	ready
+whistle_s10	produce a high-pitched sound like air passing through a narrow opening	produce_s4 high-pitched_s1 sound_s1 air_s1 pass_s17 narrow_s6 opening_s1	No minimum duration required.	ready
+earnest_s3	showing deep and sincere feeling	show_s10 deep_s10 sincere_s1 feeling_s1	Heartfelt and devout point to sincerity.	ready
+surprising_s1	causing a sudden strong emotion because something was unexpected	cause_s6 sudden_s1 strong_s1 emotion_s1 unexpected_s1	Unexpectedness must provoke a reaction.	ready
+take_in_s13	receive a substance into oneself or information into one's mind	receive_s1 substance_s4 information_s1 mind_s1	Covers absorption and figurative intake.	ready
+drown_s3	die when submerged in water because water enters the lungs and prevents breathing	die_s4 submerge_s1 water_s1 enter_s1 lung_s1 prevent_s1 breathe_s1	Requires submersion and respiratory failure.	ready
+homeless_s4	without a home or deprived of spiritual security	home_s1 deprive_s2 spiritual_s3 security_s3	Retains both literal and spiritual deprivation.	ready
+inquire_s1	ask someone for information about something	ask_s2 information_s1	Describes the request and its object.	ready
+unclean_s1	covered with dirt or likely to transfer dirt to something	cover_s11 dirt_s1 likely_s1 transfer_s8	Includes transferable grime.	ready
+contentious_s2	marked by or likely to cause strong disagreement	mark_s18 likely_s1 cause_s6 strong_s1 disagreement_s3	Disputes need not be public.	ready
+open_s9	move parts apart from a closed or folded position	move_s7 part_s1 apart_s3 closed_s1 fold_s8 position_s7	Specifies displacement of the parts.	ready
+sponsor_s3	undertake responsibility for supporting a person, event or project	undertake_s1 responsibility_s1 support_s13 person_s1 event_s1 project_s1	Includes organized support and sponsorship of a person.	ready
+sweep_s7	move rapidly across or over a wide area	move_s6 rapidly_s1 wide_s1 area_s1	Specifies travel across an area.	ready
+agricultural_s1	relating to, used in or promoting the growing of crops or raising of livestock	relate_s2 use_s8 promote_s1 grow_s7 crop_s1 raise_s9 livestock_s1	Includes nonfood crops.	review
+desert_s3	abandon a cause, country or army in violation of one's duty, often to join the opposing side	abandon_s3 cause_s3 country_s2 army_s1 violation_s2 duty_s1 often_s1 join_s3 opposing_s1 side_s2	Requires breach of allegiance.	ready
+pickle_s3	preserve food in vinegar or brine	preserve_s7 food_s1 vinegar_s1 brine_s1	Names the preserving liquids.	ready
+spur_s6	give someone a reason or encouragement to act more vigorously	give_s2 reason_s1 encouragement_s1 act_s6 more_s5 vigorously_s1	Emphasizes motivation to act.	ready
+absolutely_s2	completely and beyond any doubt	completely_s1 doubt_s2	Includes degree and certainty.	ready
+cast_away_s1	throw something away from oneself to get rid of it	throw_s6 away_s4 get_rid_of_s1	Combines physical casting with disposal.	review
+concede_s2	be willing to admit the truth of another person's claim in a disagreement	willing_s2 admit_s1 truth_s1 person_s1 claim_s2 disagreement_s3	Allows assent to another side.	ready
+put_up_s4	allow an unpleasant person or thing to remain despite one's dislike	allow_s10 unpleasant_s1 person_s1 thing_s8 remain_s1 dislike_s1	Allowance does not imply welcome.	ready
+seat_s10	show someone where to sit or designate a place for them to sit	show_s15 sit_s1 designate_s3 place_s11	Includes benches and assigned places.	ready
+come_upon_s1	encounter someone or something by chance	encounter_s6 chance_s2	Includes encounters through any sense.	ready
+detach_s3	become separate from something previously joined to it	become_s1 separate_s16 previously_s1 join_s4	Preserves the prior bond.	ready
+germanic_s3	relating to the ancient peoples of northern Europe whose languages gave rise to English and German or to those languages	relate_s2 ancient_s3 people_s1 northern_s2 europe_s1 language_s1 give_rise_s1 english_s1 german_s2	Names descendants of the languages.	ready
+interconnect_s1	be joined to one another by direct or indirect links	join_s7 direct_s15 indirect_s1 link_s1	Describes mutual linkage.	ready
+soiled_s1	covered with dirt or likely to transfer dirt to something	cover_s11 dirt_s1 likely_s1 transfer_s8	Includes transferable grime.	ready
+click_s6	make a short sharp sound like two small hard objects striking together	make_s7 short_s6 sharp_s3 sound_s1 two_s3 small_s3 hard_s3 object_s1 strike_s9 together_s2	Specifies a brief impact.	ready
+collapse_s6	suddenly fall from weakness caused by fatigue, illness or an attack	suddenly_s1 fall_s35 weakness_s3 cause_s6 fatigue_s1 illness_s1 attack_s7	Fall means loss of upright posture.	ready
+go_through_s1	experience personally what happens during an event or period	experience_s5 personally_s1 happen_s1 event_s1 period_s1	Requires firsthand participation.	ready
+grave_s6	dignified and serious in manner and committed to keeping promises	dignified_s1 serious_s5 manner_s1 commit_s2 keep_s8 promise_s1	Solemnity concerns demeanor.	ready
+mow_s2	cut growing plants with a blade, as in cutting grass	cut_s21 grow_s3 plant_s2 blade_s9 grass_s1	Does not limit the crop.	ready
+semiprecious_s1	of a gemstone less valuable in trade than precious stones such as diamonds or rubies	gemstone_s1 less_s1 valuable_s2 trade_s1 precious_stone_s1 diamond_s1 ruby_s1	Specifies comparative commercial value.	ready
+take_on_s2	begin to hold a title or office or be responsible for a duty or task	begin_s2 hold_s18 title_s6 office_s7 responsible_s1 duty_s2 task_s2	Covers status and obligations.	ready
+treacherous_s2	likely to betray someone who trusts one	likely_s1 betray_s3 trust_s7	Breach of trust need not involve a lie.	ready
+aesthetically_s1	in a way showing good taste in matters of beauty	way_s1 show_s10 good_s5 taste_s3 matter_s1 beauty_s1	Taste concerns aesthetic discrimination.	ready
+attentive_s1	giving attention to someone or something with care	give_s6 attention_s1 care_s5	Attentive treatment.	review
+come_into_s1	acquire something, especially by chance	acquire_s1 especially_s1 chance_s2	Acquisition need not be a transfer.	ready
+divine_s6	resulting from a god's guidance and protection	result_s7 god_s2 guidance_s1 protection_s1	Unpacks divine providence.	ready
+free_s3	remove a burden, obligation or restriction from someone	remove_s9 burden_s1 obligation_s1 restriction_s1	Gives several kinds of relief.	ready
+germinate_s1	begin to grow from a seed or produce new buds or shoots	begin_s2 grow_s3 seed_s2 produce_s2 new_s1 bud_s2 shoot_s1	Includes emergence and sprouting.	ready
+jag_s5	cut a row of pointed projections along an edge	cut_s42 row_s1 pointed_s1 projection_s5 edge_s1	Describes serrations.	ready
+look_on_s2	regard someone or something as being a certain way	regard_s8 certain_s1 way_s1	Makes the predication explicit.	ready
+bubble_s6	flow unevenly with the sound of air passing through liquid	flow_s8 unevenly_s1 sound_s1 air_s1 pass_s17 liquid_s1	Uses uneven motion.	ready
+crack_s21	cause a narrow split to form in a surface without completely separating the parts	cause_s6 narrow_s6 split_s5 form_s19 surface_s2 completely_s1 separate_s7 part_s1	Incomplete fracture distinguishes a slit.	ready
+crease_s5	form ridges or narrow lines in a surface by folding or pressing it	form_s20 ridge_s2 narrow_s6 line_s12 surface_s2 fold_s8 press_s10	Requires deformation.	ready
+inefficient_s1	failing to produce the desired result or using more time or work than necessary	fail_s1 produce_s4 desired_s2 result_s1 use_s8 more_s2 time_s5 work_s1 necessary_s2	Includes failure and waste.	ready
+romany_s3	relating to the Roma or their language or culture	relate_s2 roma_s1 language_s1 culture_s3	Identifies the people and associated language.	ready
+snip_s3	sever or remove by pinching or by a quick cut with scissors	sever_s2 remove_s2 pinch_s8 quick_s2 cut_s16 scissors_s1	Pinching by fingers and cutting by scissors.	ready
+unyielding_s1	determined to continue a course of action or belief despite pressure to change	determined_s1 continue_s1 course_s4 action_s1 belief_s1 pressure_s2 change_s13	Includes persistence in conduct.	ready
+bring_up_s2	care for and educate a child as it grows up	care_s8 educate_s1 child_s1 grow_up_s1	The accompanying parental readings establish rearing.	ready
+civilize_s2	cause a society to develop organized institutions and customs	cause_s6 society_s1 develop_s1 organized_s2 institution_s1 custom_s1	The source reflects a historical value judgment.	review
+mark_s23	leave a scar on something	leave_s10 scar_s1	Scar is a lasting result.	ready
+question_s8	ask someone a series of questions	ask_s5 series_s1 question_s1	Specifies repeated questioning.	ready
+scratch_s13	scrape or rub the skin as if to relieve an itch	scrape_s5 rub_s3 skin_s1 relieve_s4 itch_s3	The itch is a cutaneous sensation.	ready
+transplant_s6	surgically put an organ from one body into another	surgically_s1 put_s2 organ_s1 one_s3 body_s1	Transitive transfer across bodies.	ready
+bowl_s12	play the game of rolling a ball to knock down pins	play_s18 game_s1 roll_s16 ball_s1 knock_s6 down_s21 pin_s11	Identifies the sport by action and target.	ready
+dig_out_s2	uncover by removing soil or snow from above	uncover_s1 remove_s2 earth_s2 snow_s2 above_s4	Uses loose ground material.	ready
+earnest_s4	concentrating only on the goal	concentrate_s5 only_s4 goal_s1	Exclusive focus excludes distraction.	ready
+fall_s37	hang or flow in a certain way	hang_s4 flow_s8 certain_s1 way_s1	Covers the manner in which material drapes.	ready
+guarantee_s7	promise to be responsible for the quality, accuracy or condition of something	promise_s3 responsible_s1 quality_s1 accuracy_s1 condition_s1	An undertaking rather than mere assertion.	ready
+intelligible_s2	spoken distinctly and loudly enough for the words to be heard	speak_s1 distinctly_s2 loudly_s1 enough_s3 word_s1 hear_s1	Requires both clarity and volume.	ready
+malayo-polynesian_s2	relating to the branch of Austronesian that includes Malay and the Polynesian languages	relate_s2 branch_s1 austronesian_s2 include_s1 malay_s2 polynesian_s3 language_s1	Examples identify the language grouping.	ready
+physical_s4	as permitted by laws of matter and energy that also apply to nonliving things	permit_s5 law_s4 matter_s3 energy_s1 also_s1 apply_s2 nonliving_s1 thing_s8	Excludes laws peculiar to life.	ready
+sweep_s9	move loose material across a surface with a long-handled brush or a similar motion	move_s7 loose_s5 material_s1 surface_s2 long-handled_s1 brush_s2 similar_s1 motion_s6	Transitive movement with a sweeping implement.	ready
+thrust_s9	impose something on someone with urgent or relentless pressure	impose_s2 urgent_s1 relentless_s1 pressure_s2	Can concern burdens and demands.	ready
+break_s73	cause a bone to split partly or completely	cause_s6 bone_s1 split_s12 partly_s1 completely_s1	Includes partial fractures.	review
+bring_forth_s3	produce something as a result of one's activity	produce_s4 result_s3 activity_s1	Makes the production relation explicit.	ready
+commissioned_s1	of a military officer holding by commission a rank at or above second lieutenant or its naval equivalent	military_s3 officer_s1 hold_s18 commission_s7 rank_s4 above_s4 second_lieutenant_s1 naval_s1 equivalent_s1	Rank denotes hierarchical station.	ready
+genuine_s3	being or showing the essential nature of something	be_s2 show_s10 essential_s2 nature_s1	Covers both inherent and reflected character.	ready
+go_off_s3	send out a projectile or explode	send_s1 projectile_s1 explode_s9	Includes firing and detonation.	ready
+play_s32	use a card or game piece as one's move in a game or act strategically as in a card game	use_s8 card_s1 piece_s13 move_s5 game_s2 act_s7 strategically_s1 card_game_s1	Game equipment and figurative strategy are included.	ready
+print_s10	produce a photographic image on paper	produce_s4 photographic_s1 image_s3 paper_s1	Specifies the photographic output.	ready
+prove_s4	demonstrate a mathematical statement by a formal sequence of deductions from stated premises	demonstrate_s2 mathematical_s1 statement_s1 formal_s7 sequence_s1 deduction_s3 state_s9 premise_s1	Requires formal mathematical inference.	ready
+put_right_s1	correct an error or settle a problem	correct_s1 error_s1 settle_s4 problem_s2	Includes correction and resolution.	ready
+resist_s5	react against foreign tissue or an organ through an immune response	react_s1 foreign_s3 tissue_s1 organ_s1 immune_s4 response_s2	Physiological rejection of a graft.	ready
+rub_s5	scrape or rub the skin as if to relieve an itch	scrape_s5 rub_s3 skin_s1 relieve_s4 itch_s3	The itch is a cutaneous sensation.	ready
+semiformal_s1	of dress, moderately formal and requiring a tuxedo or equivalent clothing	dress_s3 moderately_s1 formal_s8 require_s1 tuxedo_s1 equivalent_s1 clothing_s1	Gives the conventional level of dress.	review
+tailor_s3	make or alter clothing to fit a person in a specified style	make_s8 alter_s1 clothing_s1 fit_s6 person_s1 specified_s1 style_s1	Includes cutting and styling.	ready
+charge_s39	restore energy to a battery by passing an electric current through it against the direction of discharge	restore_s1 energy_s1 battery_s2 pass_through_s2 electric_s2 current_s1 direction_s1 discharge_s1	Specifies the reverse current.	review
+get_away_s2	avoid unpleasant consequences, especially after doing something forbidden	avoid_s2 unpleasant_s1 consequence_s1 especially_s1 do_s5 forbid_s1	Forbidden acts are a special case.	ready
+go_under_s1	sink beneath the surface of water	sink_s5 surface_s2 water_s1	Submersion fits the accompanying readings.	ready
+have_in_mind_s1	intend one's words to refer to someone or something	intend_s1 word_s1 refer_s1	Identifies the intended referent.	ready
+leastways_s1	even if nothing else is true	even_s11 true_s3	Colloquial minimum claim.	ready
+pour_out_s2	let liquid flow from a container	let_s3 liquid_s1 flow_s8 container_s1	Specifies the material and source.	ready
+put_aside_s2	turn one's attention away from something, sometimes only temporarily	turn_s32 attention_s1 away_s4 sometimes_s1 only_s3 temporarily_s1	Withdrawal can be temporary.	ready
+quechuan_s2	relating to the Andean people whose language was used by the Incas or to that language	relate_s2 andean_s1 people_s1 language_s1 use_s8 inca_s3	Identifies the language by historical use.	ready
+teem_s1	be full of activity or things moving about	be_s2 full_s5 activity_s1 thing_s8 move_s6 about_s1	Includes bustling motion.	ready
+tenacious_s2	determined to continue a course of action or belief despite pressure to change	determined_s1 continue_s1 course_s4 action_s1 belief_s1 pressure_s2 change_s13	Includes persistence in conduct.	ready
+vitreous_s3	of pottery with a shiny nonporous surface made by heating a glaze until it melts onto the surface	pottery_s1 shiny_s1 nonporous_s1 surface_s1 make_s4 heat_s8 glaze_s3 melt_s3	Specifies heat and glaze on ceramic objects.	ready
+wholeheartedly_s1	with complete enthusiasm and commitment and without any doubts	complete_s6 enthusiasm_s1 commitment_s1 doubt_s2	Excludes inner reservations.	ready
+beat_out_s2	produce a rhythm by repeatedly tapping or striking something	produce_s4 rhythm_s1 repeatedly_s1 tap_s11 strike_s7	Allows light or heavy strokes.	ready
+cut_s30	select and assemble sections of a film or recording, removing unwanted material	select_s1 assemble_s1 section_s4 film_s1 recording_s1 remove_s2 unwanted_s1 material_s2	Describes the editing sense.	ready
+even_up_s2	align the edges of sheets in a stack of paper for printing	align_s1 edge_s1 sheet_s6 stack_s1 paper_s1 printing_s3	Aligning denotes bringing into the same position.	ready
+haunt_s3	follow someone persistently as a ghost might	follow_s1 persistently_s1 ghost_s3	Specifies persistent spectral pursuit.	ready
+promote_s5	replace a pawn in chess or a man in checkers with a more powerful piece on reaching the last row	replace_s1 pawn_s3 chess_s2 man_s10 checkers_s1 more_s4 powerful_s1 piece_s13 reach_s5 last_s12 row_s1	Limits the exchange to the eligible game pieces.	ready
+shoo_s1	drive someone away with a short hissing cry	drive_s16 away_s4 short_s6 hiss_s1 cry_s2	The cry is used to dismiss.	ready
+slashing_s1	like forceful sweeping blows with a blade	forceful_s2 sweep_s7 blow_s1 blade_s9	Specifies the motion and instrument.	ready
+stir_up_s1	try to influence public opinion by arousing strong feelings	try_s2 influence_s7 public_opinion_s1 arouse_s1 strong_s1 feeling_s1	Names the intended public effect.	ready
+strain_s15	separate coarse particles by passing a mixture through a sieve or other filtering device	separate_s7 coarse_s1 particle_s1 pass_through_s2 mixture_s1 sieve_s1 other_s1 filter_s1 device_s1	Includes alternative filters.	ready
+swage_s2	shape metal by forcing it against a die with pressure or repeated blows	shape_s11 metal_s1 force_s13 die_s2 pressure_s3 repeated_s1 blow_s1	Specifies a die as the shaping tool.	ready
+aerate_s2	introduce air into sewage to encourage growth of organisms that decompose organic matter	introduce_s3 air_s1 sewage_s1 encourage_s1 growth_s1 organism_s1 decompose_s1 organic_s2 matter_s3	Names the biological purpose.	ready
+bring_outside_s1	move an organ outside the body for surgery	move_s7 organ_s1 body_s1 surgery_s4	Transitive movement for surgical access.	ready
+carven_s1	formed by cutting away material, especially in literary use	form_s20 cut_s21 away_s4 material_s1 literary_s1 use_s1 especially_s1	Gives the process and literary register.	ready
+clean_s17	without impurity according to religious rules	impurity_s2 according_s1 religious_s2 rule_s1	Ritual purity is specified.	ready
+disconnected_s1	of music with short sounds separated by distinct pauses	music_s1 short_s6 sound_s1 separate_s7 distinct_s3 pause_s1	Brief pauses differentiate the articulation.	ready
+double_stitch_s2	crochet a stitch by drawing yarn through two loops at a time, twice	crochet_s3 stitch_s1 draw_s10 yarn_s2 two_s3 loop_s2 time_s1 twice_s1	Uses US double crochet terminology.	review
+goffer_s4	make wavy by pressing with a heated ridged metal tool	make_s4 wavy_s2 press_s10 heat_s8 ridged_s1 metal_s1 tool_s1	Identifies the tool by shape and heat.	ready
+hieroglyphic_s3	resembling picture writing in which signs represent words or sounds	resemble_s1 picture_s1 writing_s4 sign_s1 represent_s5 word_s1 sound_s6	Describes the script without a modern polity.	ready
+make_a_point_s1	deliberately take special care to do something	deliberately_s1 take_s3 special_s4 care_s5 do_s5	Emphasizes determined attention to doing it.	review
+mandaean_s3	of the religious group in Iraq and Iran that honors John the Baptist or their language or culture	religious_s2 group_s1 iraq_s1 iran_s1 honor_s6 john_the_baptist_s1 language_s1 culture_s3	Identifies the group through geography and belief.	ready
+plunder_s3	steal property from a town after its capture	steal_s3 property_s1 town_s1 capture_s1	Capture is the preceding event.	ready
+puddle_s5	work wet clay into a dense mass to prevent water from passing through	work_s12 wet_s5 clay_s1 dense_s3 mass_s5 prevent_s1 water_s1 pass_s17	Clay sealing is plausible but the source does not exclude iron refining.	review
+rearing_s3	standing on the left hind leg with front legs raised and head usually seen from the side	stand_s13 left_s6 hind_leg_s1 foreleg_s1 raise_s6 head_s1 usually_s1 see_s2 side_s3	Specifies the side view.	ready
+remain_down_s1	stay down until the referee counts to ten	stay_s6 down_s21 referee_s1 count_s7 ten_s1	The referee recites numbers.	ready
+romansh_s2	relating to the Romance language of southeastern Switzerland that is one of the four national languages	relate_s2 romance_s10 language_s1 southeastern_s1 switzerland_s1 one_s3 four_s3 national_s2	Regional and national status distinguish the variety.	ready
+sellotape_s2	fasten with transparent adhesive tape	fasten_s1 transparent_s1 adhesive_s2 tape_s1	Describes the product by function and material.	review
+serial_s4	of music composed using a fixed ordered series of pitches or other musical elements to control the composition	music_s1 compose_s2 use_s8 fixed_s4 ordered_s1 series_s1 pitch_s1 other_s1 musical_s4 element_s1 control_s12 composition_s4	The sequence governs musical organization.	ready
+single_stitch_s2	crochet a stitch by drawing yarn through both loops on the hook at once	crochet_s3 stitch_s1 draw_s10 yarn_s2 loop_s2 hook_s5 at_once_s1	Uses US single crochet terminology.	review
+sotho_s3	relating to the group of Bantu languages including Sesotho and Tswana	relate_s2 group_s1 bantu_s3 language_s1 include_s1 sesotho_s1 tswana_s2	Names representative languages.	ready
+unresolved_s3	of musical dissonance not yet followed by consonance	musical_s4 dissonance_s2 not_s1 yet_s1 follow_s1 consonance_s2	No final position in a piece is implied.	ready
+untoughened_s1	not made physically stronger or more resistant to damage by use or treatment	not_s1 make_s4 physically_s1 strong_s1 more_s4 resistant_s3 damage_s1 use_s1 treatment_s3	Concerns acquired resistance.	review
+aah_s1	express admiration and pleasure by uttering a long open or rounded vowel sound	express_s5 admiration_s1 pleasure_s1 utter_s1 long_s7 open_s29 rounded_s1 vowel_s1 sound_s6	Describes characteristic vocalization.	ready
+break_s65	undergo a sudden loss of continuity or separation into parts	undergo_s1 sudden_s1 loss_s5 continuity_s1 separation_s1 part_s1	Source does not resolve which sort of break.	review
+deconstruct_s1	interpret a text or work of art by examining how its language or structure undermines its apparent meaning	interpret_s1 text_s4 work_of_art_s1 examine_s1 language_s1 structure_s1 undermine_s1 apparent_s2 meaning_s1	Looks for conflicts within the work itself.	ready
+dropforge_s1	shape metal between dies by repeated impacts of a falling weight	shape_s11 metal_s1 die_s2 repeated_s1 impact_s1 fall_s13 weight_s4	Specifies the falling mass and dies.	ready
+foreclose_s2	end a mortgagor's right to redeem a mortgage by legal proceedings	end_s18 mortgagor_s1 right_s1 redeem_s5 mortgage_s1 legal_s1 proceedings_s1	Extinguishes a right through legal procedure.	ready
+gallop_s2	ride a horse at its fastest natural gait	ride_s3 horse_s1 fast_s4 natural_s4 gait_s2	Gait identifies animal motion.	ready
+nilotic_s3	of the group of African languages including Luo and Masai	group_s1 african_s2 language_s1 include_s1 luo_s1 masai_s1	Representative language names define the grouping.	ready
+notch_s6	cut a small V-shaped indentation into a surface to record something	cut_s42 small_s3 v-shaped_s1 indentation_s1 surface_s2 record_s9	Specifies the shape and recording purpose.	ready
+ooh_s1	express admiration and pleasure by uttering a long open or rounded vowel sound	express_s5 admiration_s1 pleasure_s1 utter_s1 long_s7 open_s29 rounded_s1 vowel_s1 sound_s6	Describes characteristic vocalization.	ready
+pipe-clay_s1	whiten or clean with fine white clay	whiten_s1 clean_s2 fine_s5 white_s14 clay_s1	Gives the treatment and material.	ready
+prime_s7	fill a pump or similar mechanism with an initial quantity of liquid so that it can start operating	fill_s3 pump_s1 similar_s1 mechanism_s5 initial_s3 quantity_s1 liquid_s1 start_s12 operate_s2	An initial charge enables operation.	ready
+saddled_s1	having a saddle fastened on the back or riding an animal fitted with one	have_s2 saddle_s1 fasten_s1 back_s1 ride_s3 animal_s1 fit_s12	The saddle must be fitted for riding.	ready
+shell_stitch_s2	crochet several stitches into one stitch so that they spread out like a fan	crochet_s3 several_s1 stitch_s1 one_s3 spread_out_s1 fan_s1	Gives shared insertion point and resulting shape.	ready
+shush_s1	silence someone with a prolonged hissing sound	silence_s5 prolong_s1 hiss_s1 sound_s1	The sound is intended to quiet someone.	ready
+tongue_s9	start or separate musical sounds on a wind instrument by interrupting the flow of air with the tongue	start_s17 separate_s7 musical_s4 sound_s1 wind_instrument_s1 interrupt_s2 flow_s1 air_s1 tongue_s1	Describes control of airflow.	ready
+trot_s7	cause an animal to move faster than a walk with diagonal pairs of legs moving together	cause_s6 animal_s1 move_s6 fast_s14 walk_s1 diagonal_s7 pair_s1 leg_s2 together_s5	Specifies diagonal leg pairs.	ready

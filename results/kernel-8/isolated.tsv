@@ -1,0 +1,5 @@
+variant	all_stops	alive_depth	organism_depth	mean_depth	maximum_depth	shorter	longer
+Study VII	1317	51	0	296.525522	445	0	0
+alive only	1317	1	0	296.517964	445	41	0
+alive and short gloss	1316	1	2	296.5191	445	41	120
+alive and full gloss	1316	1	42	296.586501	445	41	430
