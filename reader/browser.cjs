@@ -1,0 +1,51 @@
+// Browser regression test for the distributed HTML. No web server is required.
+const {chromium}=require('playwright');
+const {pathToFileURL}=require('node:url');
+const assert=require('node:assert/strict');
+const url=pathToFileURL(process.argv[2]).href;
+(async()=>{
+ const browser=await chromium.launch({executablePath:process.env.CHROME_BIN||undefined});
+ try{
+  for(const width of [1440,390]){
+   const page=await browser.newPage({viewport:{width,height:900},offline:true,hasTouch:width===390});
+   const errors=[];page.on('pageerror',e=>errors.push(e.message));
+   await page.goto(url);
+   const picker=page.locator('#sensePicker');
+   await picker.waitFor({state:'attached',timeout:60000});
+   const label=()=>page.locator('.sensePick span').textContent();
+   const enter=async text=>{
+     const q=page.getByRole('combobox',{name:'Search the dictionary'});
+     await q.fill(text);await q.press('Enter');assert.equal(await label(),text)
+   };
+   const clickWord=word=>page.locator('.definition').getByRole('button',{name:word,exact:true}).click();
+   assert.equal(await label(),'organism_s1');
+   assert(await page.locator('.pNode.left').count()>0);
+   assert(await page.locator('.pNode.right').count()>0);
+   assert(await page.locator('.sensePick').isVisible());
+   assert(await page.locator('#graph').isVisible());
+   assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+   await clickWord('living');assert.equal(await label(),'alive_s1');
+   await clickWord('having');assert.equal(await label(),'have_s2');
+   await page.goBack();assert.equal(await label(),'alive_s1');
+   await enter('bank_s1');
+   await picker.selectOption({index:1});assert.equal(await label(),'bank_s2');
+   await enter('manner_s1');await clickWord('performed');assert.equal(await label(),'perform_s1');
+   await enter('organism_s1');
+   await page.locator('[data-key="l0"] .pFold').click();
+   assert(await page.locator('[data-key="l00"]').count());
+   await page.locator('#levels button').first().click();
+   await page.locator('[data-key="l0"] .pName').click();assert.equal(await label(),'alive_s1');
+   await page.locator('.pNode.right .pName').first().click();assert.notEqual(await label(),'alive_s1');
+   await enter('unpaired_s1');await clickWord('pair');assert.equal(await label(),'pair_s1');
+   await enter('sensation_s1');await clickWord('awareness');assert.equal(await label(),'awareness_s2');
+   await enter('water_s1');
+   await page.locator('.pNode.left .pName').filter({hasText:'Mathematical kernel'}).click();
+   assert.equal(await page.locator('h1').textContent(),'Mathematical kernel');
+   await page.locator('[data-page="coverage"]').click();
+   await page.locator('#cvFind').fill('sensation_s1');
+   await page.locator('.cvCurrent button').click();assert.equal(await label(),'sensation_s1');
+   assert.deepEqual(errors,[]);
+   console.log(width,'px · controls and navigation passed');await page.close()
+  }
+ }finally{await browser.close()}
+})().catch(e=>{console.error(e);process.exitCode=1});

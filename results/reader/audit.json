@@ -1,0 +1,173 @@
+{
+  "senses": 206941,
+  "edges": 1140567,
+  "starts": 598,
+  "models": 52,
+  "unlinked": 31,
+  "longest": 519,
+  "mean": 339.64276774539604,
+  "thresholds": [
+    [
+      50,
+      208
+    ],
+    [
+      90,
+      262
+    ],
+    [
+      95,
+      281
+    ],
+    [
+      99,
+      370
+    ]
+  ],
+  "changed": [
+    "pair_s1",
+    "brace_s3",
+    "pair_s2",
+    "brace_s2",
+    "couple_s4",
+    "couplet_s1",
+    "distich_s1",
+    "duad_s1",
+    "duet_s1",
+    "duo_s1",
+    "dyad_s1",
+    "span_s3",
+    "twain_s1",
+    "twosome_s1",
+    "yoke_s3",
+    "paired_s1",
+    "mated_s2",
+    "unpaired_s1",
+    "odd_s5",
+    "unmatched_s1",
+    "unmated_s2",
+    "hosiery_s1",
+    "hose_s1",
+    "north-northeast_s1",
+    "north-northwest_s1",
+    "orient_s3",
+    "pour_out_s2",
+    "press_down_s1"
+  ],
+  "checks": {
+    "unpaired_s1": {
+      "inputs": [
+        "not_s1",
+        "belong_s6",
+        "complete_s6",
+        "pair_s1"
+      ],
+      "downstream": 79197,
+      "depth": 81,
+      "requires_sock": false,
+      "requires_hosiery": false
+    },
+    "paired_s1": {
+      "inputs": [
+        "belong_s6",
+        "complete_s6",
+        "pair_s1"
+      ],
+      "downstream": 107,
+      "depth": 81,
+      "requires_sock": false,
+      "requires_hosiery": false
+    },
+    "pair_s1": {
+      "inputs": [
+        "similar_s1",
+        "thing_s8",
+        "consider_s1",
+        "unit_s6"
+      ],
+      "downstream": 123891,
+      "depth": 41,
+      "requires_sock": false,
+      "requires_hosiery": false
+    },
+    "sock_s1": {
+      "inputs": [
+        "hosiery_s1",
+        "consist_s1",
+        "cloth_s1",
+        "covering_s2",
+        "foot_s1",
+        "wear_s4",
+        "shoe_s1",
+        "reach_s10",
+        "ankle_s1",
+        "knee_s1"
+      ],
+      "downstream": 44,
+      "depth": 399,
+      "requires_sock": false,
+      "requires_hosiery": true
+    },
+    "hosiery_s1": {
+      "inputs": [
+        "close-fitting_s1",
+        "garment_s1",
+        "foot_s1",
+        "leg_s1",
+        "usually_s1",
+        "knitted_s1"
+      ],
+      "downstream": 73,
+      "depth": 398,
+      "requires_sock": false,
+      "requires_hosiery": false
+    },
+    "gamete_s1": {
+      "inputs": [
+        "mature_s9",
+        "sexual_s2",
+        "reproductive_cell_s1",
+        "have_s2",
+        "single_s4",
+        "set_s1",
+        "unpaired_s1",
+        "chromosome_s1"
+      ],
+      "downstream": 79024,
+      "depth": 395,
+      "requires_sock": false,
+      "requires_hosiery": false
+    },
+    "organism_s1": {
+      "inputs": [
+        "alive_s1",
+        "entity_s1",
+        "act_s6",
+        "independent_s3",
+        "whole_s2",
+        "now_s5",
+        "develop_s10"
+      ],
+      "downstream": 199862,
+      "depth": 29,
+      "requires_sock": false,
+      "requires_hosiery": false
+    },
+    "pour_out_s2": {
+      "inputs": [
+        "cause_s6",
+        "liquid_s3",
+        "flow_s8",
+        "container_s1"
+      ],
+      "downstream": 18,
+      "depth": 277,
+      "requires_sock": false,
+      "requires_hosiery": false
+    }
+  },
+  "inline_edges": 1138408,
+  "inline_active": 205502,
+  "inline_any": 206910,
+  "only_grammar_spans": 31
+}

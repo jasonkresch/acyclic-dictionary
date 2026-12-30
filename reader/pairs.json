@@ -1,0 +1,204 @@
+[
+  {
+    "labels": [
+      "pair_s1",
+      "brace_s3"
+    ],
+    "text": "two similar things considered as a unit",
+    "spans": [
+      [
+        "similar",
+        "similar_s1"
+      ],
+      [
+        "things",
+        "thing_s8"
+      ],
+      [
+        "considered",
+        "consider_s1"
+      ],
+      [
+        "unit",
+        "unit_s6"
+      ]
+    ],
+    "formula": "P ∈ U ∧ ∃x,y (P = {x,y} ∧ x ≠ y ∧ x ∼ y)",
+    "note": "P is an unordered set of individual things. U is the family of groups treated as units in this context, and ∼ means similarity in the features that matter here. The grouping and the standard of similarity are independent inputs.",
+    "modules": [
+      "sets",
+      "logic",
+      "identity",
+      "relations"
+    ],
+    "example": "The left and right gloves make a pair."
+  },
+  {
+    "labels": [
+      "pair_s2",
+      "brace_s2",
+      "couple_s4",
+      "couplet_s1",
+      "distich_s1",
+      "duad_s1",
+      "duet_s1",
+      "duo_s1",
+      "dyad_s1",
+      "span_s3",
+      "twain_s1",
+      "twosome_s1",
+      "yoke_s3"
+    ],
+    "text": "two items of the same kind",
+    "spans": [
+      [
+        "items",
+        "item_s3"
+      ],
+      [
+        "same",
+        "same_s3"
+      ],
+      [
+        "kind",
+        "kind_s1"
+      ]
+    ],
+    "formula": "|P| = 2 ∧ P ⊆ K",
+    "note": "P is a set of individual items. K is the class of items of the kind specified by the context, fixed before P is tested. The two items need not function as a unit.",
+    "modules": [
+      "sets",
+      "logic",
+      "arithmetic"
+    ],
+    "example": "A pair of robins landed on the lawn."
+  },
+  {
+    "labels": [
+      "paired_s1",
+      "mated_s2"
+    ],
+    "text": "belonging to a complete pair",
+    "spans": [
+      [
+        "belonging",
+        "belong_s6"
+      ],
+      [
+        "complete",
+        "complete_s6"
+      ],
+      [
+        "pair",
+        "pair_s1"
+      ]
+    ],
+    "formula": "x ∈ ⋃{P ∈ M ∣ P ⊆ A}",
+    "note": "A is the set of relevant items present. M is a family of disjoint two-member units of similar things identified by design, arrangement or structure. The union collects the items x in units with both members present. Mere resemblance does not establish a unit.",
+    "modules": [
+      "sets"
+    ],
+    "example": "The fish has paired fins, one on each side."
+  },
+  {
+    "labels": [
+      "unpaired_s1"
+    ],
+    "text": "not belonging to a complete pair",
+    "spans": [
+      [
+        "not",
+        "not_s1"
+      ],
+      [
+        "belonging",
+        "belong_s6"
+      ],
+      [
+        "complete",
+        "complete_s6"
+      ],
+      [
+        "pair",
+        "pair_s1"
+      ]
+    ],
+    "formula": "x ∈ A ∖ ⋃{P ∈ M ∣ P ⊆ A}",
+    "note": "A is the set of relevant items present. M is a family of disjoint two-member units of similar things identified by design, arrangement or structure. An item x in A can lack a partner because the other member is absent or because no unit in M contains x. For chromosomes, A is the collection in the cell and the relevant relation is between homologues.",
+    "modules": [
+      "sets"
+    ],
+    "example": "A gamete carries a single set of unpaired chromosomes."
+  },
+  {
+    "labels": [
+      "odd_s5",
+      "unmatched_s1",
+      "unmated_s2"
+    ],
+    "text": "lacking the other member of its pair",
+    "spans": [
+      [
+        "lacking",
+        "lack_s2"
+      ],
+      [
+        "other",
+        "other_s1"
+      ],
+      [
+        "member",
+        "member_s2"
+      ],
+      [
+        "pair",
+        "pair_s1"
+      ]
+    ],
+    "formula": "∃P ∈ M (P ∩ A = {x})",
+    "note": "A is the set of relevant items present. M is a family of disjoint two-member units of similar things identified by design, arrangement or structure. Here a designated unit P must exist, and x must be its only member present. An item with no designated counterpart does not qualify.",
+    "modules": [
+      "sets",
+      "logic",
+      "identity"
+    ],
+    "example": "An odd sock lay at the bottom of the basket."
+  },
+  {
+    "labels": [
+      "hosiery_s1",
+      "hose_s1"
+    ],
+    "text": "close-fitting garments for the feet or legs, usually knitted",
+    "spans": [
+      [
+        "close-fitting",
+        "close-fitting_s1"
+      ],
+      [
+        "garments",
+        "garment_s1"
+      ],
+      [
+        "feet",
+        "foot_s1"
+      ],
+      [
+        "legs",
+        "leg_s1"
+      ],
+      [
+        "usually",
+        "usually_s1"
+      ],
+      [
+        "knitted",
+        "knitted_s1"
+      ]
+    ],
+    "formula": "",
+    "note": "In some British usage the term also includes underwear.",
+    "modules": [],
+    "example": "The hosiery department sells socks, stockings and tights."
+  }
+]

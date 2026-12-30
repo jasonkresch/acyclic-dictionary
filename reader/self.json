@@ -1,0 +1,47 @@
+[
+  {
+    "labels": ["north-northeast_s1"],
+    "text": "on a bearing between 11.25° and 33.75°",
+    "spans": [["bearing", "bearing_s2"]],
+    "example": "The boat sailed north-northeast.",
+    "note": "β(v) is the bearing of the nonzero horizontal vector v measured clockwise from north in radians. The sector is centered at 22.5° and includes both boundaries.",
+    "formula": "cos(β(v)−π/8) ≥ cos(π/16)",
+    "modules": []
+  },
+  {
+    "labels": ["north-northwest_s1"],
+    "text": "on a bearing between 326.25° and 348.75°",
+    "spans": [["bearing", "bearing_s2"]],
+    "example": "The trail runs north-northwest.",
+    "note": "β(v) is the bearing of the nonzero horizontal vector v measured clockwise from north in radians. The sector is centered at 337.5° and includes both boundaries.",
+    "formula": "cos(β(v)−15π/8) ≥ cos(π/16)",
+    "modules": []
+  },
+  {
+    "labels": ["orient_s3"],
+    "text": "face in a specified direction",
+    "spans": [["direction", "direction_s2"]],
+    "example": "The windows face east.",
+    "note": "The object's rotation R takes its local forward unit vector e into the unit direction u(p,q) from p toward a distinct point q. This describes a state.",
+    "formula": "R e = u(p,q)",
+    "modules": []
+  },
+  {
+    "labels": ["pour_out_s2"],
+    "text": "cause a liquid to flow out of a container",
+    "spans": [["cause", "cause_s6"], ["liquid", "liquid_s3"], ["flow", "flow_s8"], ["container", "container_s1"]],
+    "example": "She poured out the last of the tea.",
+    "note": "The liquid leaves the vessel that held it, typically as someone tips the vessel.",
+    "formula": "",
+    "modules": []
+  },
+  {
+    "labels": ["press_down_s1"],
+    "text": "apply downward pressure",
+    "spans": [["pressure", "pressure_s3"]],
+    "example": "Press down on the lid to seal the box.",
+    "note": "press(S,I) denotes pressure applied to surface S over interval I. F(t) is the force applied at time t and U is the upward unit vector. A negative dot product means the force has a downward component.",
+    "formula": "press(S,I) ∧ ∀t ∈ I, F(t)·U < 0",
+    "modules": []
+  }
+]

@@ -6,9 +6,20 @@
 
 A research project proposed by Jason K. Resch. The initial aim is an ordered dictionary of 20,000 common English headwords, with each occurrence linked to its intended meaning. The project will also ask what an unfamiliar reader can infer from relationships among words alone.
 
+## Read the dictionary
+
+**[Download the offline dictionary](https://github.com/jasonkresch/acyclic-dictionary/raw/refs/heads/mathematical-kernel/dictionary/Acyclic-Dictionary-Shared.html)** · [How the reader works](reader/) · [Ranked starting senses](results/reader/coverage.tsv)
+
+Open the downloaded HTML file in a recent browser. Choose a meaning from the menu beside the headword. Select an underlined word to follow its sense, or use **+** to expand a branch in place. The tree shows prerequisites on the left and words using the selected meaning on the right.
+
+Try *unpaired* to see how two items form a pair, or *water* to trace a physical formula. **Coverage** shows how much of the dictionary each additional starting sense unlocks.
+
+<details>
+<summary>Research archive and earlier readers</summary>
+
 ## Shared foundations · Study VIII
 
-**[Download the dictionary](https://github.com/jasonkresch/acyclic-dictionary/raw/refs/heads/mathematical-kernel/dictionary/Acyclic-Dictionary-Shared.html)** · **[Interactive coverage](https://github.com/jasonkresch/acyclic-dictionary/raw/refs/heads/mathematical-kernel/dictionary/Acyclic-Dictionary-Shared-Coverage.html)** · [Results and caveats](results/kernel-8/) · [All starting decisions](results/kernel-8/audit.tsv) · [Shared inputs](results/kernel-8/payments.tsv) · [Methods and tests](kernel/shared/)
+**[Download the dictionary](https://github.com/jasonkresch/acyclic-dictionary/raw/refs/heads/mathematical-kernel/dictionary/archive/Acyclic-Dictionary-Shared.html)** · **[Interactive coverage](https://github.com/jasonkresch/acyclic-dictionary/raw/refs/heads/mathematical-kernel/dictionary/archive/Acyclic-Dictionary-Shared-Coverage.html)** · [Results and caveats](results/kernel-8/) · [All starting decisions](results/kernel-8/audit.tsv) · [Shared inputs](results/kernel-8/payments.tsv) · [Methods and tests](kernel/shared/)
 
 Open either downloaded HTML file offline. The new reader opens on *organism*. Follow *alive* to *have* and *life*, or select **Shared starting senses** to see why one sense of *stone* can stand in for both *cherry* and *plum*. Choose **Refined** to compare with the previous edition.
 
@@ -87,6 +98,9 @@ Save the HTML and open it in a current browser. The reader works offline without
 - [Source credits, citations and notices](dictionary/SOURCES.md)
 
 This exploratory study uses **Princeton WordNet 3.0** and the **[Princeton WordNet Gloss Corpus](https://wordnetcode.princeton.edu/glosstag.shtml)**. The project is responsible for its readings, revisions and ordering.
+
+
+</details>
 
 ## Begin here
 

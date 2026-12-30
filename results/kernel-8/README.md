@@ -2,7 +2,7 @@
 
 **600 English starting senses suffice for this particular graph of 206,941 WordNet sense labels.** The previous edition supplied 1,233. We derived 640 of those, kept 593, and introduced seven other starts. That is a net reduction of 633, or 51.3%. One additional model stop, `organism_s1`, now has an English derivation.
 
-[Download the offline dictionary](https://github.com/jasonkresch/acyclic-dictionary/raw/refs/heads/mathematical-kernel/dictionary/Acyclic-Dictionary-Shared.html) · [Open the downloaded coverage table](https://github.com/jasonkresch/acyclic-dictionary/raw/refs/heads/mathematical-kernel/dictionary/Acyclic-Dictionary-Shared-Coverage.html) · [All decisions](audit.tsv) · [Changed entries](changes.tsv) · [Methods and replay](../../kernel/shared/)
+[Download the offline dictionary](https://github.com/jasonkresch/acyclic-dictionary/raw/refs/heads/mathematical-kernel/dictionary/archive/Acyclic-Dictionary-Shared.html) · [Open the downloaded coverage table](https://github.com/jasonkresch/acyclic-dictionary/raw/refs/heads/mathematical-kernel/dictionary/archive/Acyclic-Dictionary-Shared-Coverage.html) · [All decisions](audit.tsv) · [Changed entries](changes.tsv) · [Methods and replay](../../kernel/shared/)
 
 This is a minimum for the particular admitted readings, eligible starts and constraints used in the optimization. The pool was chosen adaptively. No upper bound of 600 on the number of concepts needed to understand English follows from this experiment. Sense selection, completeness and fidelity require further review.
 
