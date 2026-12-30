@@ -1,0 +1,27 @@
+Use only the provided construction folder and public technical references. No history, user context, previous reports, results, predictions or queries for this project. Do not consult other local files. Write only inside your assigned subfolder. No network posting. The inventory gives unique WordNet labels, their sense wording and status. roots.tsv lists all remaining starting senses in neutral order. atlas.json gives earlier annotations by sense, including partial and disputed readings. Keep the English text untouched.
+
+Design a recursive set of physical definitions for as many of your domain's starting senses as can be responsibly modeled. Supply a carefully chosen set of non-starting senses as intermediate steps to derive further concepts. Aim for depth as well as breadth. Only propose a replacement if it actually characterizes the sense or a defensible physical interpretation of it. Do not present any as a proof of equivalence. Do not quietly introduce a primitive equivalent to a word being defined. Preserve the distinctions in the source senses. Include useful partial proposals separately. Prioritize direct, interpretable notation. No symbolic equations that merely restate the target word. Each input should be genuinely used in the proposed definition.
+
+In your assigned folder create a UTF-8 tab-separated file defs.tsv with literal header
+label	level	group	inputs	assumptions	formula	note
+one sense per row, no embedded tabs or newlines, using simple split by tab. Level is 'model' (defensible core reading under stated assumptions), or 'partial' (also useful but cannot stand for the sense). group is a brief topical name. inputs is a space-separated list of exact other labels (may be empty). Prefer other labels you explicitly define or ones marked built or field. Other required lexical inputs permitted and should be listed. Do not use yourself or a synonym of the same concept. Never redefine existing built/field labels. Reusing previous atlas formulas is fine if appropriate but improve their decomposition, record inputs and assumptions. Assumptions is a space-separated list of required external packages. Use math only if no others. Formula is plain Unicode notation. Note is 1–3 concise English sentences explaining symbols, limits and any other assumptions. Only include in assumptions what is additional locally. Dependencies bring their own assumptions transitively. Distinguish stipulated conventions, measured values and idealizations. No semicolons or explanatory colons in prose. Do not refer to any experimental history or people in the definitions. No source gloss quotations required.
+
+Approved shared packages (external, always charged and reported, details must be clear)
+math = logic, quantification, functions, sets, numbers, algebra, calculus and Euclidean geometry
+frame = a physical space, reference frame and oriented axes
+time = ordered physical instants and durations
+region = material bodies, their positions and occupied regions, boundaries and paths
+fields = basic field properties, particle theory and interactions including electroweak, QCD and electromagnetic laws
+gravity = gravitational interaction and local vertical
+dynamics = inertial mechanics, forces, momentum and energy conservation
+stats = microstates, thermodynamic laws, distributions, entropy and equilibria
+bonds = bound-state, electronic, atomic or chemical structure and bonding model
+constants = empirical constants, parameters or material values
+si = SI unit conventions and reference standards
+convention = other stated scales, coordinates, calendars or human conventions
+context = observer, comparison class, pragmatic criterion or salience, thresholds
+life = living systems, their compartments, functions, heredity and populations
+design = intended function of an artifact or agent goals
+signal = source, signal states, observer response, coding or discrimination
+Any additional content necessary but not reasonably included in a package or listed in inputs warrants partial credit only. Provide a short README.md explaining scope, references with URLs and examples of decisions. Provide a Python 3 test.py using only standard library, reading defs.tsv next to the script, no outside files, testing relevant positive and negative cases for several nontrivial definitions or identities. No interim scripts in the final directory. Do not produce a user-facing file or publish anything. 
+

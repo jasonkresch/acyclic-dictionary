@@ -1,0 +1,21 @@
+// Neutral construction material and, separately, evaluation-only edge lists.
+const fs=require("node:fs"),zlib=require("node:zlib"),assert=require("node:assert/strict");
+const [base,out,graph]=process.argv.slice(2);
+const html=fs.readFileSync(base+"/dictionary/Acyclic-Dictionary-Atlas.html");
+assert.equal(require('node:crypto').createHash('sha256').update(html).digest('hex'),'1e21b11f387e6672ca392fe70a0a2cc685d49e7c5c39e358a8c2b717ee6b02ba');
+const text=html.toString('utf8'),block=key=>zlib.gunzipSync(Buffer.from(text.split('id="'+key+'">')[1].split('</script>')[0],'base64'));
+const load=(file,name)=>new Function(fs.readFileSync(base+'/'+file,'utf8')+';return '+name)();
+const a=JSON.parse(block('atlasData')),pack=load('dictionary/reader/unpack.js','unpack')(block('dataset'));
+load('kernel/atlas/links.js','atlasLinks')(pack,JSON.parse(fs.readFileSync(base+'/kernel/atlas/manner.json')));
+const E=pack.entries,ids=new Map(E.map(([l],i)=>[l,i])),named=a.route.linked;
+const d=E.map(([l,n,p,g,s])=>Object.hasOwn(named,l)?named[l].map(label=>ids.get(label)):s?[]:[...new Set(pack.glosses[g][2].flatMap(r=>r[2]))]);
+const rows=E.map(([label,spelling,p,g,s,gaps,ok,id,t,c],i)=>({id,label,concept:pack.concepts[c],pos:['n','v','a','r'][p],gloss:pack.glosses[g][0],status:Object.hasOwn(named,label)?(d[i].length?'built':'field'):s?'start':!d[i].length?'unlinked':'other'})).sort((a,b)=>a.id<b.id?-1:1);
+const starts=rows.filter(x=>x.status==='start');
+assert.equal(starts.length,3366);assert.equal(rows.length,206941);
+fs.mkdirSync(out,{recursive:true});
+const write=(file,x)=>fs.writeFileSync(out+'/'+file,x);
+write('roots.tsv',['label\tpos\tgloss',...starts.map(r=>[r.label,r.pos,r.gloss].join('\t'))].join('\n')+'\n');
+write('inventory.jsonl',rows.map(r=>JSON.stringify(r)).join('\n')+'\n');
+write('atlas.json',JSON.stringify(a.rows.filter(r=>ids.has(r.label)).map(({label,level,formula,anchors,modules,note,source})=>({label,level,formula,anchors,modules,note,source}))));
+const restore=Object.fromEntries(E.flatMap((e,i)=>e[4]?[[i,[...new Set(pack.glosses[e[3]][2].flatMap(t=>t[2]))]]]:[]));
+if(graph)fs.writeFileSync(graph,JSON.stringify({restore,labels:E.map(r=>r[0]),edges:d,order:a.route.order,first:a.route.first,original:E.map(e=>e[4]),concepts:E.map(e=>pack.concepts[e[9]]),gaps:E.map(e=>e[5])}));
