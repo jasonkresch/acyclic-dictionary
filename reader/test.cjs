@@ -76,7 +76,7 @@ async function run(){
  assert(pageHTML().includes('id="treeRank"'));
  assert(!D[cur].d.length);
  assert(pageHTML().includes('>sense</button>'));
- assert(pageHTML().includes('Lookup only · Project review'));
+ assert(pageHTML().includes('Lookup only · Contextual reading'));
  assert(!pageHTML().includes('>have</button> or'));
  for(const l of ['have_s2','organism_s1','water_s1','sensation_s1','electron_s1','sense_s2']){
    const i=id(l);
@@ -101,11 +101,11 @@ async function run(){
  assert.equal(P.found[0],id('give_s2'));assert($('pRows').innerHTML.includes('<mark>have</mark>'));
  setPriority('reach');assert.equal(P.found[0],id('give_s2'));
  assert($('dbody').innerHTML.includes('listRank'));closeModal();setPriority('typical');
- details(cur);assert($('dbody').innerHTML.includes('sense_s2')&&$('dbody').innerHTML.includes('Project review'));closeModal();
+ details(cur);assert($('dbody').innerHTML.includes('sense_s2')&&$('dbody').innerHTML.includes('Contextual reading'));closeModal();
  click(pageHTML(),/onclick="(go[(][0-9]+[)])">sense</);
  assert.equal(D[cur].l,'sense_s2');walk(-1);assert.equal(D[cur].l,'have_s2');walk(-1);assert.equal(D[cur].l,'alive_s1');
  enter('concrete_s4');click(pageHTML(),/onclick="(go[(][0-9]+[)])">senses</);assert.equal(D[cur].l,'sense_s3');
- enter('sensible_s4');assert(pageHTML().includes('Reviewed · uncertain'));
+ enter('sensible_s4');assert(pageHTML().includes('Uncertain reading'));
  enter('writer_s2');assert(!D[cur].d.includes(id('have_s2')));
  assert(pageHTML().includes('>has</button>')&&pageHTML().includes('Grammar annotation · Auxiliaries and copulas'));
  const cold=def(id('cold_s4'))[2];
@@ -186,11 +186,19 @@ async function run(){
  click(world(),/class="pName" onclick="(go[(][0-9]+[)])"/);assert(D[from].d.includes(cur));
  enter('electron_s1');assert(pageHTML().includes('Particle physics'));
  setMode(1);setMode(2);setMode(0);
- coverage();cvFind('sensation_s1');assert($('cvNow').innerHTML.includes('sensation_s1'));
+ coverage();
+ for(const [query,target] of [['sensation_s1','sensation_s1'],['human being','human_being_s1'],['form_s18','form_s18'],['form_s1','form_s1'],['have','have_s2']]){
+   cvFind(query);const j=CV.rows[CV.k-1][0];assert.equal(D[j].l,target);
+   assert($('cvNow').innerHTML.includes(cvWord(j)));assert(cvWord(j).includes('>'+esc(D[j].n)+'</a>'));
+ }
  assert.equal(CV.max,check.starts);
  for(const [k,p] of check.thresholds)assert.equal(CV.v.findIndex((v,j)=>cvRate(j)>=k),p);
  for(const den of ['all','lexical']){
    cvSet('den',den);assert.equal(CV.v.at(-1),D.length);
+   for(const [i] of CV.rows){
+     const link=cvWord(i);assert(link.includes('href="#'+encodeURIComponent(D[i].l)+'"'));
+     assert(link.includes('>'+esc(D[i].n)+'</a>'));assert($('cvBody').innerHTML.includes(link))
+   }
    let rank=new Uint32Array(D.length),known=Array(CV.rows.length+1).fill(0);
    CV.rows.forEach(([i,t,d],k)=>{assert.equal(P.reverse[i].length,d);assert(!D[i].d.length);rank[i]=k+1});
    for(const i of R.order){
@@ -226,7 +234,7 @@ async function run(){
        assert($('categoryResults').innerHTML.includes('france_s1'));
        enter('france_s1');assert(D[cur].d.includes(id('europe_s1')));
        click(pageHTML(),/onclick="(go[(][0-9]+[)])">country</);assert.equal(cur,id('country_s1'));
-       for(const i of CR.new){enter(D[i].l);assert(pageHTML().includes('Editorial entry'))}
+       for(const i of CR.new){enter(D[i].l);assert(pageHTML().includes('Country · '))}
      }
    }else assert.equal(packed(prior)===$('dataset').frozen,true,'Packed graph, primary annotations and coverage must be identical');
    assert.equal(P.direct.size,1101);
@@ -308,6 +316,7 @@ async function run(){
    for(const [i,r] of MA.words){
      assert(!D[i].d.length);assert.equal(r.key,D[i].l);
      assert.equal(r.direct,P.reverse[i].length);assert.equal(r.weight,D[i].reach);
+     if(!r.formula){assert.equal(auditFinding(r),'');continue}
      assert(auditFinding(r).includes(esc(r.note)));
      if(r.formula)assert(auditFinding(r).includes(esc(r.formula)))
    }
@@ -320,17 +329,18 @@ async function run(){
    for(const width of [1440,390]){
      $('canvas').clientWidth=width-56;
      pRoute('#view-audit');assert.equal(P.id,'audit');
-     assert(pageHTML().includes('Mathematical audit'));assert($('maResults').innerHTML.includes('human_being_s1'));
-     auditFilter('status','exact');assert($('maResults').innerHTML.includes('previous_s1'));
-     auditFilter('query','previous');assert(!$('maResults').innerHTML.includes('number_s1'));
-     click($('maResults').innerHTML,/onclick="(go[(][0-9]+[)])">previous_s1/);
+     assert.equal(pHash(),'#view-notation');pRoute('#view-notation');assert.equal(P.id,'audit');
+     assert(pageHTML().includes('Words and symbols'));assert($('maResults').innerHTML.includes('human being ↗'));
+     auditFilter('status','exact');assert($('maResults').innerHTML.includes('>previous ↗'));
+     auditFilter('query','previous');assert(!$('maResults').innerHTML.includes('>number ↗'));
+     click($('maResults').innerHTML,/onclick="(go[(][0-9]+[)])">previous ↗/);
      assert.equal(cur,id('previous_s1'));assert(pageHTML().includes('no intervening element'));
-     setMode(2);assert(!pageHTML().includes('Mathematical audit'));setMode(0);
+     setMode(2);assert(!pageHTML().includes('class="maNote"'));setMode(0);
      pOpen('audit');auditFilter('query','');auditFilter('status','');auditTurn(24);
      assert($('maResults').innerHTML.includes('25–48'));auditTurn(-24);
      pOpen('grammar');click(pageHTML(),/onclick="(pOpen[(]'audit-grammar'[)])"/);
      auditFilter('query','without');assert($('maResults').innerHTML.includes('without ↗'));auditFilter('query','');
-     pOpen(gId(GR.by.get('in')));assert(pageHTML().includes('12-context check'));
+     pOpen(gId(GR.by.get('in')));assert(pageHTML().includes('In context'));
      pOpen('math');click(pageHTML(),/onclick="(pOpen[(]'audit-inputs'[)])"/);
      assert.equal(P.id,'audit-inputs');
      if(check.review.category){

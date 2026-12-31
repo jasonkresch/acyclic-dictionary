@@ -24,4 +24,4 @@ Coverage includes supplied senses. At rank zero the 83 model and grammar inputs 
 
 A starting sense is an unresolved input under these definitions. Neither the graph nor its rankings establish a minimum vocabulary. WordNet contains ambiguous groupings, and some definitions are approximate. Dates, grammar, names and models carry information beyond the number of starting senses.
 
-The distribution SHA-256 is `1474f615e6f516b6bc079cfc58d104f18168a9d1c306f00d4063ae3397515a01`.
+The distribution SHA-256 is `2087b227439257ab2d3174d1f868fe5b98714c8d3f5af4668b12d7ac987e779e`.

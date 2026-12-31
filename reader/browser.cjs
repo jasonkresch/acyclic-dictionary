@@ -96,7 +96,9 @@ const release=JSON.parse(fs.readFileSync(require('node:path').join(__dirname,'..
    assert.match(await page.locator('#categoryResults').innerText(),/1–20 of 195/);
    await press(page.locator('[data-page="coverage"]'));
    await page.locator('#cvFind').fill('sensation_s1');
-   await page.locator('.cvCurrent button').click();assert.equal(await label(),'sensation_s1');
+   assert.equal(await page.locator('.cvCurrent .cvWord').innerText(),'sensation');
+   assert.equal(await page.locator('.cvCurrent .cvWord').getAttribute('href'),'#sensation_s1');
+   await page.locator('.cvCurrent .cvWord').click();assert.equal(await label(),'sensation_s1');
    assert.deepEqual(errors,[]);
    console.log(width,'px · controls and navigation passed');await page.close()
   }

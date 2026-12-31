@@ -1,6 +1,7 @@
 """Replace the offline payload, preserving the reader, notation and tagged tokens."""
 import re,base64,gzip,json,sys,struct,hashlib
 from pathlib import Path
+from presentation import public_notes,reader_display,coverage_display
 w,dest=map(Path,sys.argv[1:])
 here=Path(__file__).resolve().parent
 html=(w/'source.html').read_text()
@@ -50,6 +51,7 @@ for k,key in enumerate(new,2495):
 audit['summary']=data['summary']
 audit['places']=data.get('places',[])
 audit['extras']=data['extras']
+public_notes(audit)
 encoded=b64(gzip.compress(js(audit).encode(),compresslevel=9,mtime=0))
 html=html[:a]+'const readerNotes='+js(notes)+';\nconst encodedAudit=[\n'+',\n'.join("'"+s+"'" for s in array(encoded))+"\n].join('');\n"+(here/'view.js').read_text()+'\n'+html[c:]
 swap('const {senses,forms,summary,scope}=await new Response(stream).json();','const {senses,forms,summary,scope,places,extras}=await new Response(stream).json(); Object.assign(CR,{places,extras});categoryInit();')
@@ -79,8 +81,10 @@ swap('Research archive and code ↗','Method and code ↗')
 swap('tree/mathematical-kernel/reader">Method','tree/mathematical-kernel/reader/category">Method')
 swap('The tree and coverage use the original inputs for those entries.','Only required inputs count toward coverage.')
 dest.mkdir(parents=True,exist_ok=True)
-(dest/'Acyclic-Dictionary-Shared.html').write_text(html)
+(dest/'Acyclic-Dictionary-Shared.html').write_text(reader_display(html))
 with gzip.open(w/'data.gz','rb') as f:
     coverage=json.loads(f.read(struct.unpack('<I',f.read(4))[0]))['coverage']
+    names=json.loads(f.read(struct.unpack('<I',f.read(4))[0]))
 table=table[:table.index('CV.all={current:')]+'CV.all={current:'+js(coverage)+'};CV.n='+str(coverage['all'][-1])+';\nconst labels='+js(terms)+';\n'+table[table.index('const cvLabel='):]
+table=coverage_display(table,names)
 (dest/'Acyclic-Dictionary-Shared-Coverage.html').write_text(table.replace('${fmt(c.n)} WordNet senses','${fmt(c.n)} senses'))

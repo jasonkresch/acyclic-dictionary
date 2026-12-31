@@ -28,6 +28,8 @@ Use the HTML intended for publication. Check the release at desktop width and ph
 
 ## Coverage and publication
 
+- [ ] Both tables and the selected definition show ordinary spellings, including spaces and capitalization. Check **human being**, **New Testament**, both **form** links and **have**. Hover for meanings. Search by spelling and by ID. Open the right sense from both tables and confirm exported IDs remain exact.
+- [ ] Entries, grammar forms, the symbols index and its filters use reader-facing descriptions. No internal audit labels or reviewer instructions appear. Check that formulas, limits and examples remain available. Old notation bookmarks must still resolve.
 - [ ] Rank zero explains the supplied model and grammar inputs. Check thresholds, slider, rank box, search, all-terminals toggle, the three percentage measures, exported table and final 100% row. The standalone coverage page agrees.
 - [ ] Check every dependency points to a lower depth, all 38 grammar scenarios agree with independent recomputation, and all start counts match the current graph.
 - [ ] Confirm the reader, index, navigation and landing page contain only the current edition. There are no superseded rankings or former-start badges.

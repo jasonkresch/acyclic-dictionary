@@ -3,13 +3,16 @@ const doc=fs.readFileSync('dictionary/Acyclic-Dictionary-Shared.html','utf8');
 assert(!/Former starting sense|Ranks 251|view-categories|500 English starts|Review former starts/i.test(doc));
 const data=zlib.gunzipSync(Buffer.from(doc.split('id="dataset">')[1].split('</script>')[0],'base64'));
 const info=JSON.parse(data.subarray(4,4+data.readUInt32LE(0)));
+const off=4+data.readUInt32LE(0),names=JSON.parse(data.subarray(off+4,off+4+data.readUInt32LE(off)));
+assert.doesNotMatch(doc,/Mathematical audit|12-context check|candidate for review|Save audit TSV|review only|Audit all \d/i);
 const audit=JSON.parse(zlib.gunzipSync(Buffer.from(doc.split('const encodedAudit=[')[1].split('].join')[0].replaceAll(/[^A-Za-z0-9=+/]/g,''),'base64')));
+assert.doesNotMatch(JSON.stringify(audit),/second review|needs review/i);
 assert(!Object.hasOwn(audit,'review'));const summary=JSON.parse(fs.readFileSync('results/category/summary.json'));assert.equal(audit.senses.length,summary.starts+summary.unlinked);assert.equal(audit.forms.length,summary.grammar_forms);
 const source=fs.readFileSync('dictionary/Acyclic-Dictionary-Shared-Coverage.html','utf8').split('<script>')[1].split('</script>')[0];
 const nodes=new Map(),noop=()=>{};function element(id){if(!nodes.has(id))nodes.set(id,{innerHTML:'',value:'',classList:{add:noop,remove:noop},setAttribute:noop,click:noop});return nodes.get(id)}
 const document={getElementById:element,querySelector:element,querySelectorAll:()=>[],createElement:()=>element('anchor')};
 let exported;const link={createObjectURL:b=>{exported=b;return 'fake'},revokeObjectURL:noop};
-const api=new Function('document','URL','setTimeout',source+';return {CV,cvSave,cvMove,cvSet,cvFind,cvRate}')(document,link,noop);
+const api=new Function('document','URL','setTimeout',source+';return {CV,cvSave,cvMove,cvSet,cvFind,cvRate,cvLabel,cvName,cvWord,esc}')(document,link,noop);
 assert.deepEqual(api.CV.all.current,info.coverage);
 (async()=>{
 for(const den of ['lexical','all']){
@@ -22,9 +25,19 @@ for(const den of ['lexical','all']){
    assert.equal(api.cvRate(k),100*(known?x:x-k-api.CV.free)/(m==='nonterminal'?n-info.coverage.terms.length:n));
   }
  }
- api.cvFind('sensation_s1');assert.match(element('cvNow').innerHTML,/sensation_s1/);
+ const body=element('cvBody').innerHTML;
+ for(const [i] of api.CV.rows){
+   const name=names[i],id=api.cvLabel(i),word=api.cvWord(i);
+   assert.equal(api.cvName(i),name);assert(word.includes('>'+api.esc(name)+'</a>'));
+   assert(word.includes('href="Acyclic-Dictionary-Shared.html#'+encodeURIComponent(id)+'"'));
+   assert(body.includes(word));api.cvFind(id);assert.equal(api.CV.rows[api.CV.k-1][0],i);assert(element('cvNow').innerHTML.includes(word))
+ }
+ for(const name of ['human being','New Testament','form','human']){
+   api.cvFind(name);assert.equal(names[api.CV.rows[api.CV.k-1][0]],name)
+ }
  api.cvSave();const t=(await exported.text()).trimEnd().split('\n');assert.equal(t.length,api.CV.max+2);
+ assert.deepEqual(t.slice(2).map(l=>l.split('\t')[1]),api.CV.rows.map(([i])=>api.cvLabel(i)));
  assert.deepEqual(t.slice(1).map(l=>Number(l.split('\t')[7])),info.coverage[den])
 }
-console.log('Full and standalone coverage match. Both exported tables and all ranks at all three measures passed. Current audit only.')
+console.log('Full and standalone coverage match. Both exported tables and all ranks at all three measures passed. Plain spellings, exact links and export IDs passed.')
 })()
