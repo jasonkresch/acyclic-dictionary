@@ -1,1 +1,61 @@
-{"163201": ["The genus includes sage.", [[19, 23, 2516, 17]], "Example"]}
+{
+  "163201": [
+    "The genus includes sage.",
+    [
+      [
+        19,
+        23,
+        2516,
+        17
+      ]
+    ],
+    "Example"
+  ],
+  "1179": [
+    "The new calendar corrected a drift in the Julian calendar. Where the change took effect in 1582, October 15 followed October 4. Britain and its American colonies adopted it in 1752.",
+    [
+      [
+        42,
+        57,
+        199964,
+        17
+      ],
+      [
+        97,
+        104,
+        1896,
+        17
+      ],
+      [
+        128,
+        135,
+        123394,
+        17
+      ],
+      [
+        153,
+        161,
+        41804,
+        17
+      ]
+    ],
+    "Context"
+  ],
+  "35432": [
+    "In the Gregorian calendar, 2000 was a leap year because 400 divides it evenly. The years 1900 and 2100 are not leap years.",
+    [
+      [
+        7,
+        25,
+        1179,
+        17
+      ]
+    ],
+    "Context"
+  ],
+  "776": [
+    "This older term has been used for Inuit and Yupik peoples. Many people find it offensive. Use the name a person or community uses for itself.",
+    [],
+    "Context"
+  ]
+}

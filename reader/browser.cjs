@@ -45,6 +45,7 @@ const release=JSON.parse(fs.readFileSync(require('node:path').join(__dirname,'..
    await clickWord('sense');assert.equal(await label(),'sense_s2');
    await enter('concrete_s4');await clickWord('senses');assert.equal(await label(),'sense_s3');
    await enter('have_s2');
+   assert.equal(await page.locator('#treeRank').inputValue(),'reach');
    for(const order of ['usage','reach','examples','alpha','typical']){
      await page.locator('#treeRank').selectOption(order);
      assert.equal(await page.locator('.pNode.right').count(),4)

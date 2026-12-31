@@ -10,16 +10,18 @@ A research project proposed by Jason K. Resch. The dictionary links words to the
 
 **[Open the dictionary](https://jasonkresch.github.io/acyclic-dictionary/dictionary/Acyclic-Dictionary-Shared.html)** · [Download the self-contained HTML](https://github.com/jasonkresch/acyclic-dictionary/raw/refs/heads/mathematical-kernel/dictionary/Acyclic-Dictionary-Shared.html) · [Countries and continents](https://jasonkresch.github.io/acyclic-dictionary/dictionary/Acyclic-Dictionary-Shared.html#view-countries)
 
-The dictionary contains **206,944 senses**. It uses 208 English starts, 52 mathematical or physical model inputs and 31 grammar-only inputs. The [coverage table](https://jasonkresch.github.io/acyclic-dictionary/dictionary/Acyclic-Dictionary-Shared.html#coverage) shows how much of the dictionary each additional starting sense unlocks.
+The dictionary contains **206,952 senses**. It uses 119 English starts, 52 mathematical or physical model inputs and 31 grammar-only inputs. The [coverage table](https://jasonkresch.github.io/acyclic-dictionary/dictionary/Acyclic-Dictionary-Shared.html#coverage) shows how much of the dictionary each additional starting sense unlocks.
+
+Try [Chianti](https://jasonkresch.github.io/acyclic-dictionary/dictionary/Acyclic-Dictionary-Shared.html#chianti_s1) and follow **wine** or **Tuscany**. Choosing **Chianti** within the definition opens the region that gave the wine its name. [Cognac](https://jasonkresch.github.io/acyclic-dictionary/dictionary/Acyclic-Dictionary-Shared.html#cognac_s1) and [Armagnac](https://jasonkresch.github.io/acyclic-dictionary/dictionary/Acyclic-Dictionary-Shared.html#armagnac_s1) lead to brandy. [Gregorian calendar](https://jasonkresch.github.io/acyclic-dictionary/dictionary/Acyclic-Dictionary-Shared.html#gregorian_calendar_s1) leads to a solar calendar and the general idea of a date.
 
 Try [sage](https://jasonkresch.github.io/acyclic-dictionary/dictionary/Acyclic-Dictionary-Shared.html#sage_s3) and follow its genus. The genus describes the flowers and shows sage as an optional example. [France](https://jasonkresch.github.io/acyclic-dictionary/dictionary/Acyclic-Dictionary-Shared.html#france_s1) links to the country category and Western Europe.
 
-Choose a meaning beside the headword. Select an underlined word to follow its sense. Brown dotted words open grammar guides. Use **+** to expand a tree branch. Prerequisites appear on the left and dependent senses on the right. The **Dependents** menu changes how examples are chosen.
+Choose a meaning beside the headword. Select an underlined word to follow its sense. Brown dotted words open grammar guides. Use **+** to expand a tree branch. Prerequisites appear on the left and dependent senses on the right. The **Dependents** menu opens on **Widest reach**. This puts the direct dependents that support the most other definitions first.
 
 ## Explore the foundations
 
-- [Starting senses](https://jasonkresch.github.io/acyclic-dictionary/dictionary/Acyclic-Dictionary-Shared.html#view-audit) and [grammar forms](https://jasonkresch.github.io/acyclic-dictionary/dictionary/Acyclic-Dictionary-Shared.html#view-audit-grammar) include candidate mathematical readings.
-- [Grammar coverage](https://jasonkresch.github.io/acyclic-dictionary/dictionary/Acyclic-Dictionary-Shared.html#view-audit-inputs) shows how coverage depends on the grammar-only inputs.
+- [Starting senses](https://jasonkresch.github.io/acyclic-dictionary/dictionary/Acyclic-Dictionary-Shared.html#view-notation) and [grammar forms](https://jasonkresch.github.io/acyclic-dictionary/dictionary/Acyclic-Dictionary-Shared.html#view-notation-grammar) include candidate mathematical readings.
+- [Grammar coverage](https://jasonkresch.github.io/acyclic-dictionary/dictionary/Acyclic-Dictionary-Shared.html#view-notation-inputs) shows how coverage depends on the grammar-only inputs.
 - [Data and limitations](results/category/) · [Methods and source credits](reader/category/) · [Release checklist](reader/REGRESSION-CHECKLIST.md) · [Run browser checks](https://jasonkresch.github.io/acyclic-dictionary/dictionary/Reader-Checks.html)
 
 ## Research protocol

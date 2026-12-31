@@ -17,18 +17,21 @@ Use the HTML intended for publication. Check the release at desktop width and ph
 - [ ] Click and tap **to** in `act_s2`, **of** in `group_s1`, and both in `addition_s2`. Each opens the correct grammar form, including in desktop view.
 - [ ] In `have_s2`, **sense** opens `sense_s2`. In `concrete_s4`, **senses** opens `sense_s3`. Inspect sense links distinguishes lookups and prerequisites.
 - [ ] Prerequisites appear left and dependents right. Expand, collapse, change levels, zoom, fit and navigate nodes. Check start, grammar and kernel indicators. The page does not overflow on a phone.
-- [ ] Try all five dependent orderings. The samples use real direct dependents, avoid repeated aliases, and change with the ordering. Check the searchable full list.
+- [ ] Start a fresh session. Check **Widest reach** in both the tree and full list. Try all five dependent orderings. The samples use real direct dependents, avoid repeated aliases, and change with the ordering. Check the searchable full list.
 
 ## Meanings, examples and notation
 
 - [ ] In `beer_s1`, **hops** opens `hops_s1`. Beer is an optional example there, absent from the prerequisite tree. Check the analogous links from `sage_s3` to *Salvia* and from `aquatic_mammal_s1` to the whale example.
 - [ ] In `whole_s2`, **one** is clickable and goes to `one_s8`. The number sense `one_s1` shows successor notation. `not_s1` shows negation and NAND. `unpaired_s1` uses pair notation without a sock prerequisite.
-- [ ] The water entry links to hydrogen and the mathematical kernel. The kernel opens as a selectable node with notation and dependents. Check the electron equations, particle tab, grammar guide and audit filters.
+- [ ] The water entry links to hydrogen and the mathematical kernel. The kernel opens as a selectable node with notation and dependents. Check the electron equations, particle tab, grammar guide and notation filters.
 - [ ] The countries index shows 195 countries and seven continents. France as a state links to country and Europe. Europe links to continent. The author sense stays separate.
+- [ ] Cognac and Armagnac lead to brandy. Chianti leads directly to wine and Tuscany. Each geographical link opens the place sense. The broad categories include the drinks in their list of dependents.
+- [ ] Gregorian calendar links to a general date and to solar calendar, which links to calendar. Confirm the rule gives a leap day in 2000 but not in 1900 or 2100. Check the two other leap-year labels too.
+- [ ] The two meanings of residence link to living somewhere. A prism disperses light by wavelength. Spatial scattering has no direct input from the emotional meaning of *loosely*.
 
 ## Coverage and publication
 
-- [ ] Both tables and the selected definition show ordinary spellings, including spaces and capitalization. Check **human being**, **New Testament**, both **form** links and **have**. Hover for meanings. Search by spelling and by ID. Open the right sense from both tables and confirm exported IDs remain exact.
+- [ ] Both tables and the selected definition show ordinary spellings, including spaces and capitalization. Check **human being**, both **form** links and **have**. Check the capitalization of **Chianti** and **Tuscany** in the reader. Hover for meanings. Search by spelling and by ID. Open the right sense from both tables and confirm exported IDs remain exact.
 - [ ] Entries, grammar forms, the symbols index and its filters use reader-facing descriptions. No internal audit labels or reviewer instructions appear. Check that formulas, limits and examples remain available. Old notation bookmarks must still resolve.
 - [ ] Rank zero explains the supplied model and grammar inputs. Check thresholds, slider, rank box, search, all-terminals toggle, the three percentage measures, exported table and final 100% row. The standalone coverage page agrees.
 - [ ] Check every dependency points to a lower depth, all 38 grammar scenarios agree with independent recomputation, and all start counts match the current graph.

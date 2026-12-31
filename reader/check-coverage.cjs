@@ -32,7 +32,7 @@ for(const den of ['lexical','all']){
    assert(word.includes('href="Acyclic-Dictionary-Shared.html#'+encodeURIComponent(id)+'"'));
    assert(body.includes(word));api.cvFind(id);assert.equal(api.CV.rows[api.CV.k-1][0],i);assert(element('cvNow').innerHTML.includes(word))
  }
- for(const name of ['human being','New Testament','form','human']){
+ for(const name of ['human being','form','human']){
    api.cvFind(name);assert.equal(names[api.CV.rows[api.CV.k-1][0]],name)
  }
  api.cvSave();const t=(await exported.text()).trimEnd().split('\n');assert.equal(t.length,api.CV.max+2);

@@ -74,6 +74,9 @@ async function run(){
  click(pageHTML(),/onclick="(go[(][0-9]+[)])">having</);
  assert.equal(D[cur].l,'have_s2');
  assert(pageHTML().includes('id="treeRank"'));
+ assert.equal(priority,'reach');
+ assert(rankMenu('treeRank').includes('value="reach" selected>Widest reach'));
+ assert(rankMenu('listRank').includes('value="reach" selected>Widest reach'));
  assert(!D[cur].d.length);
  assert(pageHTML().includes('>sense</button>'));
  assert(pageHTML().includes('Lookup only · Contextual reading'));
@@ -100,7 +103,7 @@ async function run(){
  pListing('out');$('pQuery').value='give_s2';pFilter();
  assert.equal(P.found[0],id('give_s2'));assert($('pRows').innerHTML.includes('<mark>have</mark>'));
  setPriority('reach');assert.equal(P.found[0],id('give_s2'));
- assert($('dbody').innerHTML.includes('listRank'));closeModal();setPriority('typical');
+ assert($('dbody').innerHTML.includes('listRank'));closeModal();setPriority('reach');
  details(cur);assert($('dbody').innerHTML.includes('sense_s2')&&$('dbody').innerHTML.includes('Contextual reading'));closeModal();
  click(pageHTML(),/onclick="(go[(][0-9]+[)])">sense</);
  assert.equal(D[cur].l,'sense_s2');walk(-1);assert.equal(D[cur].l,'have_s2');walk(-1);assert.equal(D[cur].l,'alive_s1');
@@ -120,7 +123,9 @@ async function run(){
    for(const [a,b,j,m] of ex)if(j===id(to))matches.push([a,b,[j],1,m]);
    if(from!==to)assert(!ex.some(s=>s[2]===id(from)),l);
    assert(matches.length,l);
-   assert(matches.every(s=>s[4]===(why.startsWith('Uncertain.')?14:12)),l);
+   // The revised reading retains the independently checked sense under a new annotation.
+   const expected=changed.has(l)&&l==='literally_s1'?17:why.startsWith('Uncertain.')?14:12;
+   assert(matches.every(s=>s[4]===expected),l);
    if(from!==to)assert(!def(i)[2].some(([a,b,refs])=>refs.includes(id(from))),l);
  }
  for(const [label,word,to] of [['addition_s2','act','act_s2'],['unicellular_s1','consisting','consist_s4'],['attitude_s1','act','act_s7'],['statute_s1','act','act_s1'],['paul_mccartney_s1','rock star','rock_star_s1'],['paul_mccartney_s1','bass','bass_s9'],['potential_s2','electric charge','electric_charge_s1'],['separate_s16','not','not_s1']]){
@@ -215,7 +220,19 @@ async function run(){
    const packed=s=>s.split('id="dataset">')[1].split('</script>')[0];
    const prior=fs.readFileSync(path.join(work,check.review.category?'source.html':'prior.html'),'utf8');
    if(check.review.category){
-     assert.equal(D.length,206944);
+     assert.equal(D.length,check.senses);
+     for (const [label,inputs] of Object.entries({
+       cognac_s1:['brandy_s1'], armagnac_s1:['brandy_s1'], chianti_s1:['wine_s1','tuscany_s1'],
+       gregorian_calendar_s1:['date_s6','solar_calendar_s1'], solar_calendar_s1:['calendar_s1']
+     })){
+       enter(label);
+       for (const target of inputs){
+         const j=id(target);
+         assert(D[cur].d.includes(j) && D[j].h<D[cur].h,label+' -> '+target);
+         assert(displayTokens(cur).some(t=>t[3]===0 && t[2].includes(j)),target+' must be a linked word');
+         assert(P.reverse[j].includes(cur))
+       }
+     }
      assert.equal(CR.new.size,3);assert(!('review' in CR));assert(!pExtra('categories'));
      assert.equal(CR.geo.length,202);
      for(const {i,j} of CR.geo)assert(D[i].d.includes(j),D[i].l);
@@ -266,7 +283,13 @@ async function run(){
    }
    if(check.review.category){
      const old=JSON.parse(prior.split('const readerNotes=')[1].split(';\\nconst encodedAudit=')[0]);
-     assert.deepEqual(readerNotes.notes,old.notes);
+     const {gregorian_calendar_s1:calendar,...other}=readerNotes.notes;
+     assert(calendar.formula.includes('4 ∣ y')&&calendar.formula.includes('100 ∤ y')&&calendar.formula.includes('400 ∣ y'));
+     assert.deepEqual({...other,gregorian_calendar_s1:old.notes.gregorian_calendar_s1},old.notes);
+     enter('gregorian_calendar_s1');
+     assert(pageHTML().includes('1752')&&pageHTML().includes('400 ∣ y'));
+     assert(!D[cur].d.includes(id('julian_calendar_s1')));
+     enter('leap_year_s1');assert(pageHTML().includes('1900')&&!D[cur].d.includes(id('gregorian_calendar_s1')));
      for(const [key,spans] of Object.entries(old.links))if(!changed.has(key))assert.deepEqual(readerNotes.links[key],spans,key);
      assert.equal(fixed+choices,Object.values(readerNotes.links).flat().length)
    }else{assert.equal(fixed,201);assert.equal(choices,92)}

@@ -26,6 +26,10 @@ b=html.index('const encodedAudit=')
 c=html.index('// The audit uses separate records.')
 notes=json.loads(html[a+len('const readerNotes='):b].strip().rstrip(';'))
 audit=json.loads(gzip.decompress(base64.b64decode(''.join(re.findall("'([A-Za-z0-9=+/]+)'",html[b:c])))))
+# Apply the rule to every year, including those that do not end in 00.
+notes['notes']['gregorian_calendar_s1'].update(
+    formula='Leap(y) ⇔ (4 ∣ y) ∧ ((100 ∤ y) ∨ (400 ∣ y))',
+    note='Here y is the year number. The symbol ∣ means “divides evenly” and ∤ means “does not divide evenly”. Every fourth year is a leap year, except that a century year must also be divisible by 400.')
 plan=load('plan.json')
 rev={};labelids={}
 for i,line in enumerate((w/'source.jsonl').open()):
@@ -57,6 +61,7 @@ html=html[:a]+'const readerNotes='+js(notes)+';\nconst encodedAudit=[\n'+',\n'.j
 swap('const {senses,forms,summary,scope}=await new Response(stream).json();','const {senses,forms,summary,scope,places,extras}=await new Response(stream).json(); Object.assign(CR,{places,extras});categoryInit();')
 swap('const f=GR.rows[n];','const f=GR.by.get(key);')
 swap('MA.words.size!==531','MA.words.size!=='+str(n+31))
+swap("let priority='typical';", "let priority='reach';")
 swap('all 500 starts','all '+str(n)+' starts')
 swap('all 2,495 forms',f'all {len(forms):,} forms')
 swap('the 500 English starts','the '+str(n)+' English starts')
@@ -74,17 +79,28 @@ swap('<h1>How much can you define?</h1>',"""<h1>How much can you define?</h1>${p
 swap("fmt(D.length)+' senses'","fmt(D.length)+' senses · "+str(len(data['extras']))+" editorial additions'")
 swap('${fmt(c.n)} WordNet senses','${fmt(c.n)} senses')
 swap("P.direct.has(i)?'Formula inputs':'Other inputs'","P.direct.has(i)?'Formula inputs':missing.every(j=>CR.cats.has(j))?'Category':'Other inputs'")
-swap('All dictionary data, code and fonts', 'The geographic index uses <a href="https://github.com/mledoze/countries">mledoze/countries</a> under the <a href="https://opendatacommons.org/licenses/odbl/1-0/">Open Database License</a>. The <a href="https://github.com/jasonkresch/acyclic-dictionary/blob/mathematical-kernel/reader/category/countries.tsv">adapted country index</a> is available under the same license. Three modern state senses are editorial additions.</p><p>All dictionary data, code and fonts')
+swap('All dictionary data, code and fonts', 'The geographic index uses <a href="https://github.com/mledoze/countries">mledoze/countries</a> under the <a href="https://opendatacommons.org/licenses/odbl/1-0/">Open Database License</a>. The <a href="https://github.com/jasonkresch/acyclic-dictionary/blob/mathematical-kernel/reader/category/countries.tsv">adapted country index</a> is available under the same license. The dictionary also includes additional entries for countries, regions and other named entities.</p><p>All dictionary data, code and fonts')
 swap('const get=(k,d)=>{try{', "const checking=location.search==='?checks=1';\nconst get=(k,d)=>{if(checking)return d;try{")
 swap('put=(k,v)=>{try{', 'put=(k,v)=>{if(checking)return true;try{')
 swap('Research archive and code ↗','Method and code ↗')
 swap('tree/mathematical-kernel/reader">Method','tree/mathematical-kernel/reader/category">Method')
 swap('The tree and coverage use the original inputs for those entries.','Only required inputs count toward coverage.')
 dest.mkdir(parents=True,exist_ok=True)
-(dest/'Acyclic-Dictionary-Shared.html').write_text(reader_display(html))
+(dest/'Acyclic-Dictionary-Shared.html').write_text(reader_display(html,n,len(forms)))
 with gzip.open(w/'data.gz','rb') as f:
     coverage=json.loads(f.read(struct.unpack('<I',f.read(4))[0]))['coverage']
     names=json.loads(f.read(struct.unpack('<I',f.read(4))[0]))
 table=table[:table.index('CV.all={current:')]+'CV.all={current:'+js(coverage)+'};CV.n='+str(coverage['all'][-1])+';\nconst labels='+js(terms)+';\n'+table[table.index('const cvLabel='):]
 table=coverage_display(table,names)
 (dest/'Acyclic-Dictionary-Shared-Coverage.html').write_text(table.replace('${fmt(c.n)} WordNet senses','${fmt(c.n)} senses'))
+
+# The public test page runs without loading a second copy of the word graph.
+checks = dest/'Reader-Checks.html'
+if checks.exists():
+    expectations = dict(starts=n, total=f"{len(names):,}", at100=f"{coverage['lexical'][100]:,}",
+                        thresholds=[next(k for k,v in enumerate(coverage['lexical'])
+                                         if 100*v>=pct*len(names)) for pct in (50,90,95,99)])
+    text, count = re.subn(r'^const release=.*?;$','const release='+js(expectations)+';',
+                          checks.read_text(), flags=re.M)
+    assert count == 1
+    checks.write_text(text)

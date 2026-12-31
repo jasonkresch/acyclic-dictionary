@@ -40,7 +40,7 @@ def coverage_display(html, names=None):
     return html
 
 
-def reader_display(html):
+def reader_display(html, starts, forms):
     """Keep old bookmarks valid. Present explanations, examples and limits to readers."""
     html = coverage_display(html)
 
@@ -70,8 +70,8 @@ function auditFinding(row){
  <p>Explore how a formula can express a meaning, where it needs context and which details English adds. Select a word to see its definition.</p>
  <nav aria-label="Word groups" class="maTabs">${buttons}</nav>
  <p>${grammar?'Select a form to see examples. A symbol can describe one use of a word even when the word has other meanings. For numbers, the notation gives the value. Context tells you whether it represents a date, a quantity or a label.':
- id==='audit-inputs'?'These 31 meanings share 15 definitions made entirely of words marked as grammar. Coverage normally includes all 31 alongside the 208 English starting senses.':
- 'These 208 starting senses are ordered by how many other meanings depend on them. Downstream counts every dependent sense once. Direct counts only those that use the word in one step.'}</p>
+ id==='audit-inputs'?'These 31 meanings share 15 definitions made entirely of words marked as grammar. Coverage normally includes all 31 alongside the '+fmt(MA.rows.audit.length)+' English starting senses.':
+ 'These '+fmt(MA.rows.audit.length)+' starting senses are ordered by how many other meanings depend on them. Downstream counts every dependent sense once. Direct counts only those that use the word in one step.'}</p>
  ${id==='audit-inputs'?auditSensitivity():''}
  <details class="maLegend"><summary>How to read the table</summary><p>${grammar?
  'A formula applies to the use described in its row. Some uses need a condition, such as a specified group of people. A name or part of a longer expression may also appear among the grammar words.':
@@ -91,8 +91,8 @@ function auditFinding(row){
         ("'Mathematical audit'", "'Words and symbols'"),
         ("'Mathematical audit · '", "'Words and symbols · '"),
         ('Assessment of possible symbolic readings.', 'Explore meanings and their mathematical notation.'),
-        ('Audit all 208 starts ↗', 'Starting words in symbols ↗'),
-        ('Audit all 2,489 forms ↗', 'Grammar in symbols ↗'),
+        (f'Audit all {starts} starts ↗', 'Starting words in symbols ↗'),
+        (f'Audit all {forms:,} forms ↗', 'Grammar in symbols ↗'),
         ('Coverage test ↗', 'Grammar and coverage ↗'),
         ('Test the 31 supplied senses ↗', 'Grammar and coverage ↗'),
         ('Save audit TSV ↓', 'Save grammar table ↓'),

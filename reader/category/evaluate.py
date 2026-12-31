@@ -16,6 +16,8 @@ with gzip.open(w/'data.gz','rb') as f:
 c=read('audit.json')
 log=read('log.json')
 plan={int(i):v for i,v in read('plan.json').items()}
+# The published edition must contain every explicit revision, including new names.
+assert all(not entry.get('records') or entry['status']=='accepted' for entry in log['records'])
 assert len(plan)==len(c['changed'])==log['summary']['accepted']
 subjects=(w/'subjects.txt').read_text().splitlines()
 start=set(subjects)
@@ -79,12 +81,53 @@ tsv('grammar.tsv',['scenario']+ranks,([key]+vals for key,vals in sensitivity.ite
 tsv('coverage.tsv',['rank','label','downstream','direct','covered','fraction'],[[0,'model + grammar','-','-',coverage['lexical'][0],round(coverage['lexical'][0]/N,8)]]+[[rank[i],labels[i],reach,direct,coverage['lexical'][rank[i]],round(coverage['lexical'][rank[i]]/N,8)] for i,reach,direct,k in coverage['terms'] if k==0])
 tsv('starts.tsv',['rank','label','reading','downstream','direct'],([rank[i],labels[i],glosses[i],reach,direct] for i,reach,direct,k in coverage['terms'] if k==0))
 stats={k:c[k] for k in ('senses','edges','starts','models','unlinked','longest','mean','thresholds')}
-stats['at_200']=coverage['lexical'][min(200,n)]
+stats['at_100']=coverage['lexical'][min(100,n)]
 stats['supplement_labels']=labels[206941:]
 stats['grammar_forms']=len(forms)
+stats['start_synonym_groups']=len({groups[i] for i in base})
 assert not any(not ds and h>0 for ds,h in zip(graph,prior))
-stats['selected']={l:{'depth':depth[index[l]],'inputs':[labels[j] for j in graph[index[l]]]} for l in ['sage_s3','rosinweed_s2','france_s1','europe_s1','country_s1','continent_s1']}
-summary={'terms':{i:[labels[i],glosses[i]] for i in term},'forms':sorted(forms),'ranks':ranks,'summary':sensitivity,'extras':list(range(206941,N))}
+# Verify that a specific kind follows its defining category, as a real input.
+requirements = {
+    'cognac_s1': ['brandy_s1','cognac_s2'],
+    'armagnac_s1': ['brandy_s1','armagnac_s2'],
+    'chianti_s1': ['wine_s1', 'tuscany_s1','chianti_s2'],
+    'brandy_s1': ['wine_s1'],
+    'cognac_s2': ['france_s1'],
+    'armagnac_s2': ['gascony_s1'],
+    'chianti_s2': ['tuscany_s1'],
+    'gregorian_calendar_s1': ['solar_calendar_s1', 'date_s6'],
+    'solar_calendar_s1': ['calendar_s1'],
+    'date_s6': ['calendar_s1'],
+    'residence_s3': ['dwell_s3'],
+    'residence_s1': ['dwell_s3'],
+    'color_spectrum_s1': ['disperse_s5'],
+    'visible_spectrum_s1': ['disperse_s5'],
+}
+for label, parents in requirements.items():
+    for parent in parents:
+        i, j = index[label], index[parent]
+        assert j in graph[i] and depth[j] < depth[i], (label, parent)
+for label, excluded in {'residence_s1':'dwell_s1','residence_s3':'dwell_s1',
+                        'scatter_s5':'loosely_s1','disperse_s1':'loosely_s1',
+                        'date_s6':'gregorian_calendar_s1','leap_year_s1':'gregorian_calendar_s1'}.items():
+    assert index[excluded] not in graph[index[label]], (label, excluded)
+# Independently check paths to every edited label and its synonym siblings.
+revised = {index[json.loads(line)['label']] for line in
+           (Path(__file__).parent/'specific.jsonl').read_text().splitlines() if line.strip()}
+group_bit = Counter()
+for k,i in enumerate(sorted(revised)):
+    group_bit[groups[i]] |= 1 << k
+seen = [0] * N
+for i in sorted(range(N),key=depth.__getitem__):
+    ancestors=0
+    for j in graph[i]: ancestors |= seen[j]
+    if i in revised:
+        assert not (ancestors & group_bit[groups[i]]), labels[i]
+        assert graph[i], labels[i]
+    seen[i] = ancestors | group_bit[groups[i]]
+stats['checked_revisions']=len(revised)
+stats['selected']={l:{'depth':depth[index[l]],'inputs':[labels[j] for j in graph[index[l]]]} for l in ['sage_s3','rosinweed_s2','france_s1','europe_s1','country_s1','continent_s1','wine_s1','tuscany_s1','calendar_s1','date_s6',*requirements]}
+summary={'terms':{i:[labels[i],glosses[i]] for i in term},'forms':sorted(forms),'ranks':ranks,'summary':sensitivity,'extras':[index[l] for l in ('serbia_s2','south_sudan_s1','palestine_s3')]}
 places=[]
 rows=list(csv.DictReader((Path(__file__).parent/'countries.tsv').open(),delimiter='\t'))
 assert len(rows)==202 and len({r['label'] for r in rows})==202

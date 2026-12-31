@@ -1,39 +1,49 @@
 {
-  "senses": 206944,
-  "edges": 1140164,
-  "starts": 208,
+  "senses": 206952,
+  "edges": 1140896,
+  "starts": 119,
   "models": 52,
   "unlinked": 31,
-  "longest": 552,
-  "mean": 362.1985271377764,
+  "longest": 568,
+  "mean": 357.7454288917237,
   "thresholds": [
     [
       50,
-      178
+      118
     ],
     [
       90,
-      189
+      119
     ],
     [
       95,
-      191
+      119
     ],
     [
       99,
-      195
+      119
     ]
   ],
-  "at_200": 206928,
+  "at_100": 15788,
   "supplement_labels": [
     "serbia_s2",
     "south_sudan_s1",
-    "palestine_s3"
+    "palestine_s3",
+    "armagnac_s2",
+    "cognac_s2",
+    "chianti_s2",
+    "rioja_s2",
+    "moselle_s2",
+    "pamlico_river_s1",
+    "kongo_s2",
+    "israel_s3"
   ],
   "grammar_forms": 2489,
+  "start_synonym_groups": 116,
+  "checked_revisions": 180,
   "selected": {
     "sage_s3": {
-      "depth": 450,
+      "depth": 456,
       "inputs": [
         "various_s4",
         "plant_s2",
@@ -43,7 +53,7 @@
       ]
     },
     "rosinweed_s2": {
-      "depth": 418,
+      "depth": 447,
       "inputs": [
         "various_s4",
         "western_s5",
@@ -62,7 +72,7 @@
       ]
     },
     "france_s1": {
-      "depth": 362,
+      "depth": 344,
       "inputs": [
         "country_s1",
         "western_s5",
@@ -74,7 +84,7 @@
       ]
     },
     "europe_s1": {
-      "depth": 238,
+      "depth": 221,
       "inputs": [
         "second_s13",
         "small_s3",
@@ -82,7 +92,7 @@
       ]
     },
     "country_s1": {
-      "depth": 150,
+      "depth": 156,
       "inputs": [
         "politically_s2",
         "organized_s1",
@@ -93,11 +103,206 @@
       ]
     },
     "continent_s1": {
-      "depth": 237,
+      "depth": 220,
       "inputs": [
         "large_s2",
         "landmass_s1",
         "earth_s3"
+      ]
+    },
+    "wine_s1": {
+      "depth": 426,
+      "inputs": [
+        "ferment_s6",
+        "juice_s1",
+        "grape_s1",
+        "especially_s1"
+      ]
+    },
+    "tuscany_s1": {
+      "depth": 344,
+      "inputs": [
+        "region_s1",
+        "central_s3",
+        "italy_s1"
+      ]
+    },
+    "calendar_s1": {
+      "depth": 190,
+      "inputs": [
+        "system_s5",
+        "timekeeping_s1",
+        "define_s1",
+        "beginning_s2",
+        "length_s2",
+        "division_s3",
+        "year_s1"
+      ]
+    },
+    "date_s6": {
+      "depth": 213,
+      "inputs": [
+        "day_s1",
+        "month_s1",
+        "year_s1",
+        "event_s1",
+        "record_s9",
+        "calendar_s1"
+      ]
+    },
+    "cognac_s1": {
+      "depth": 429,
+      "inputs": [
+        "brandy_s1",
+        "high_quality_s1",
+        "distil_s2",
+        "twice_s1",
+        "grape_s1",
+        "wine_s1",
+        "cognac_s2",
+        "district_s1",
+        "western_s5",
+        "france_s1"
+      ]
+    },
+    "armagnac_s1": {
+      "depth": 428,
+      "inputs": [
+        "dry_s9",
+        "brandy_s1",
+        "distil_s2",
+        "wine_s1",
+        "armagnac_s2",
+        "district_s1",
+        "southwestern_s2",
+        "france_s1"
+      ]
+    },
+    "chianti_s1": {
+      "depth": 482,
+      "inputs": [
+        "dry_s9",
+        "red_s5",
+        "wine_s1",
+        "chianti_s2",
+        "region_s1",
+        "tuscany_s1",
+        "italy_s1",
+        "usually_s1",
+        "serve_s6",
+        "meal_s1"
+      ]
+    },
+    "brandy_s1": {
+      "depth": 427,
+      "inputs": [
+        "liquor_s1",
+        "distil_s2",
+        "wine_s1",
+        "other_s1",
+        "ferment_s6",
+        "fruit_juice_s1"
+      ]
+    },
+    "cognac_s2": {
+      "depth": 428,
+      "inputs": [
+        "district_s1",
+        "western_s5",
+        "france_s1",
+        "north_s9",
+        "bordeaux_s1"
+      ]
+    },
+    "armagnac_s2": {
+      "depth": 346,
+      "inputs": [
+        "district_s1",
+        "gascony_s1",
+        "southwestern_s2",
+        "france_s1"
+      ]
+    },
+    "chianti_s2": {
+      "depth": 481,
+      "inputs": [
+        "hilly_s1",
+        "region_s1",
+        "tuscany_s1",
+        "south_s7",
+        "florence_s1",
+        "italy_s1"
+      ]
+    },
+    "gregorian_calendar_s1": {
+      "depth": 505,
+      "inputs": [
+        "solar_calendar_s1",
+        "introduce_s2",
+        "gregory_xiii_s1",
+        "calculate_s1",
+        "date_s6",
+        "year_s1",
+        "number_s2",
+        "multiple_s1",
+        "leap_year_s1",
+        "not_s1"
+      ]
+    },
+    "solar_calendar_s1": {
+      "depth": 191,
+      "inputs": [
+        "calendar_s1",
+        "length_s2",
+        "year_s1",
+        "base_s21",
+        "period_of_time_s1",
+        "earth_s1",
+        "take_s4",
+        "orbit_s6",
+        "sun_s1"
+      ]
+    },
+    "residence_s3": {
+      "depth": 45,
+      "inputs": [
+        "act_s2",
+        "dwell_s3",
+        "place_s1"
+      ]
+    },
+    "residence_s1": {
+      "depth": 110,
+      "inputs": [
+        "address_s2",
+        "person_s1",
+        "dwell_s3",
+        "more_s5",
+        "temporarily_s1"
+      ]
+    },
+    "color_spectrum_s1": {
+      "depth": 350,
+      "inputs": [
+        "array_s1",
+        "color_s1",
+        "produce_s4",
+        "prism_s2",
+        "disperse_s5",
+        "light_s1",
+        "wavelength_s1"
+      ]
+    },
+    "visible_spectrum_s1": {
+      "depth": 350,
+      "inputs": [
+        "array_s1",
+        "color_s1",
+        "produce_s4",
+        "prism_s2",
+        "disperse_s5",
+        "light_s1",
+        "wavelength_s1"
       ]
     }
   },
