@@ -1,0 +1,410 @@
+[
+  {
+    "label": "aisle_s1",
+    "reason": "The remaining phrase could describe any corridor. The cave or woods context distinguishes this sense."
+  },
+  {
+    "label": "enlistee_s1",
+    "reason": "The broader phrase “new member or supporter” loses the military context that makes the enlistee sense recognizable."
+  },
+  {
+    "label": "recruit_s2",
+    "reason": "The broader phrase “new member or supporter” loses the military context that makes the enlistee sense recognizable."
+  },
+  {
+    "label": "cloister_s2",
+    "reason": "The institutional setting distinguishes the cloister sense from other courtyards with covered walks."
+  },
+  {
+    "label": "flux_applicator_s1",
+    "reason": "The core repeats “applicator” and “flux” and loses its only indication of which kind of flux is meant."
+  },
+  {
+    "label": "remission_s1",
+    "reason": "The disappearing disease context separates this use of remission from a general decrease in intensity."
+  },
+  {
+    "label": "remittal_s2",
+    "reason": "The disappearing disease context separates this use of remission from a general decrease in intensity."
+  },
+  {
+    "label": "subsidence_s1",
+    "reason": "The disappearing disease context separates this use of remission from a general decrease in intensity."
+  },
+  {
+    "label": "tsk_s1",
+    "reason": "Disapproval distinguishes this utterance from other clicking sounds."
+  },
+  {
+    "label": "tut_s1",
+    "reason": "Disapproval distinguishes this utterance from other clicking sounds."
+  },
+  {
+    "label": "tut-tut_s1",
+    "reason": "Disapproval distinguishes this utterance from other clicking sounds."
+  },
+  {
+    "label": "citronwood_s2",
+    "reason": "The remaining description could fit many fragrant construction woods. The specific building is the sole identifying clue."
+  },
+  {
+    "label": "sandarac_s1",
+    "reason": "The remaining description could fit many fragrant construction woods. The specific building is the sole identifying clue."
+  },
+  {
+    "label": "thereinafter_s1",
+    "reason": "The textual or spoken setting distinguishes references later in a document from general time order."
+  },
+  {
+    "label": "sturm_und_drang_s1",
+    "reason": "The political or social setting separates this sense of turbulence from literal physical disturbance."
+  },
+  {
+    "label": "turbulence_s3",
+    "reason": "The political or social setting separates this sense of turbulence from literal physical disturbance."
+  },
+  {
+    "label": "upheaval_s1",
+    "reason": "The political or social setting separates this sense of turbulence from literal physical disturbance."
+  },
+  {
+    "label": "tacker_s1",
+    "reason": "The core defines tacking by tacking. The aside provides the actual fastening methods."
+  },
+  {
+    "label": "sniffle_s1",
+    "reason": "Congestion distinguishes the nose sound from ordinary heavy breathing."
+  },
+  {
+    "label": "snivel_s2",
+    "reason": "Congestion distinguishes the nose sound from ordinary heavy breathing."
+  },
+  {
+    "label": "snuffle_s1",
+    "reason": "Congestion distinguishes the nose sound from ordinary heavy breathing."
+  },
+  {
+    "label": "connect_s7",
+    "reason": "The transit setting distinguishes connecting services from any uninterrupted service."
+  },
+  {
+    "label": "attest_s2",
+    "reason": "The official capacity helps separate formal attestation from informal affirmation."
+  },
+  {
+    "label": "headword_s2",
+    "reason": "The dictionary context distinguishes a headword from any word that happens to begin a line."
+  },
+  {
+    "label": "accretion_s6",
+    "reason": "Without the co-beneficiary example, the core describes any increase in an estate share and loses the mechanism."
+  },
+  {
+    "label": "escadrille_s2",
+    "reason": "The historical French context distinguishes this squadron from any unit with six aircraft."
+  },
+  {
+    "label": "autochthony_s1",
+    "reason": "The geographical reference establishes what the asserted nativeness is relative to."
+  },
+  {
+    "label": "endemism_s1",
+    "reason": "The geographical reference establishes what the asserted nativeness is relative to."
+  },
+  {
+    "label": "indigenousness_s1",
+    "reason": "The geographical reference establishes what the asserted nativeness is relative to."
+  },
+  {
+    "label": "interrogate_s1",
+    "reason": "The technical setting disambiguates this specialized use of interrogate."
+  },
+  {
+    "label": "tap_s4",
+    "reason": "The dancing context distinguishes a tap from other protective plates fitted to footwear."
+  },
+  {
+    "label": "ethnarch_s1",
+    "reason": "The historical scope attaches to the first of two senses. Its omission allows any provincial ruler."
+  },
+  {
+    "label": "buff_s5",
+    "reason": "The manicure context distinguishes a nail buffer from other polishing implements."
+  },
+  {
+    "label": "buffer_s7",
+    "reason": "The manicure context distinguishes a nail buffer from other polishing implements."
+  },
+  {
+    "label": "stipple_s2",
+    "reason": "The media anchor this use in drawing or painting. The residual wording “make by small short touches” is also unclear."
+  },
+  {
+    "label": "catachresis_s1",
+    "reason": "The examples form a matched pair contrasting error with deliberate use. Detaching only the second obscures that distinction."
+  },
+  {
+    "label": "gerund_s1",
+    "reason": "A noun formed from a verb could be any deverbal noun. The English -ing construction is the only narrower clue."
+  },
+  {
+    "label": "cleave_s1",
+    "reason": "The sharp edge helps distinguish splitting or cleaving from separation using any implement."
+  },
+  {
+    "label": "rive_s2",
+    "reason": "The sharp edge helps distinguish splitting or cleaving from separation using any implement."
+  },
+  {
+    "label": "split_s13",
+    "reason": "The sharp edge helps distinguish splitting or cleaving from separation using any implement."
+  },
+  {
+    "label": "boardroom_s1",
+    "reason": "A room where a committee meets is generic. The board example supplies the distinctive institutional setting."
+  },
+  {
+    "label": "council_chamber_s1",
+    "reason": "A room where a committee meets is generic. The board example supplies the distinctive institutional setting."
+  },
+  {
+    "label": "outdoorswoman_s1",
+    "reason": "Merely spending time outside omits the sense of engaging in outdoor pursuits."
+  },
+  {
+    "label": "outdoorsman_s1",
+    "reason": "Merely spending time outside omits the sense of engaging in outdoor pursuits."
+  },
+  {
+    "label": "yardman_s2",
+    "reason": "The lawn example identifies yard work. The core could apply to any worker employed outdoors."
+  },
+  {
+    "label": "cockade_s1",
+    "reason": "A hat ornament alone gives no indication of the cockade’s ribbon or rosette form."
+  },
+  {
+    "label": "classifying_adjective_s1",
+    "reason": "The core restates “classifying” and loses the instances that identify the grammatical use."
+  },
+  {
+    "label": "relational_adjective_s1",
+    "reason": "The core restates “classifying” and loses the instances that identify the grammatical use."
+  },
+  {
+    "label": "indirect_antonym_s1",
+    "reason": "The aside explains how similarity to a direct antonym mediates the opposition. The bare core leaves that relationship unexplained."
+  },
+  {
+    "label": "unearned_income_s1",
+    "reason": "“Income that you did not earn” is circular and misses the investment-income distinction."
+  },
+  {
+    "label": "unearned_revenue_s1",
+    "reason": "“Income that you did not earn” is circular and misses the investment-income distinction."
+  },
+  {
+    "label": "plate_s14",
+    "reason": "The artillery shield indicates an armor or protective use absent from the broad description of metal sheathing."
+  },
+  {
+    "label": "scale_s9",
+    "reason": "The artillery shield indicates an armor or protective use absent from the broad description of metal sheathing."
+  },
+  {
+    "label": "shell_s9",
+    "reason": "The artillery shield indicates an armor or protective use absent from the broad description of metal sheathing."
+  },
+  {
+    "label": "spirit_lamp_s1",
+    "reason": "The alcohol example distinguishes a spirit lamp from other lamps using volatile liquid fuels."
+  },
+  {
+    "label": "jackpot_s1",
+    "reason": "Poker establishes the pooled-stakes sense of amount. The residual phrase could mean any quantity in a game."
+  },
+  {
+    "label": "kitty_s2",
+    "reason": "Poker establishes the pooled-stakes sense of amount. The residual phrase could mean any quantity in a game."
+  },
+  {
+    "label": "pot_s6",
+    "reason": "Poker establishes the pooled-stakes sense of amount. The residual phrase could mean any quantity in a game."
+  },
+  {
+    "label": "betula_s1",
+    "reason": "Other genera also belong to Betulaceae. Birches identify the intended genus."
+  },
+  {
+    "label": "spirit_stove_s1",
+    "reason": "The alcohol example distinguishes a spirit stove from other stoves burning volatile liquid fuels."
+  },
+  {
+    "label": "bastardise_s1",
+    "reason": "A decline in value could indicate depreciation. Art forms anchor the meaning in degradation of quality."
+  },
+  {
+    "label": "bastardize_s1",
+    "reason": "A decline in value could indicate depreciation. Art forms anchor the meaning in degradation of quality."
+  },
+  {
+    "label": "obsessed_s2",
+    "reason": "Emotion distinguishes this figurative sense from physical control by an external force."
+  },
+  {
+    "label": "possessed_s1",
+    "reason": "Emotion distinguishes this figurative sense from physical control by an external force."
+  },
+  {
+    "label": "assignee_s1",
+    "reason": "A generic assignment can include a task. The transfer of rights or property supplies the legal distinction."
+  },
+  {
+    "label": "aggregate_s7",
+    "reason": "Plant parts are the only evidence that this is the botanical use of aggregate."
+  },
+  {
+    "label": "rock_salmon_s1",
+    "reason": "“Coarse fishes when used as food” does not identify which fish the term designates."
+  },
+  {
+    "label": "nitrite_s1",
+    "reason": "The connection to nitrous acid helps distinguish nitrites from other compounds containing the written group."
+  },
+  {
+    "label": "browse_s1",
+    "reason": "The reference to shoots, twigs and leaves distinguishes browse from edible vegetation in general."
+  },
+  {
+    "label": "looker_s1",
+    "reason": "The reference to watching an exhibition helps distinguish a spectator. “Someone who looks at something” is too broad."
+  },
+  {
+    "label": "spectator_s1",
+    "reason": "The reference to watching an exhibition helps distinguish a spectator. “Someone who looks at something” is too broad."
+  },
+  {
+    "label": "viewer_s1",
+    "reason": "The reference to watching an exhibition helps distinguish a spectator. “Someone who looks at something” is too broad."
+  },
+  {
+    "label": "watcher_s1",
+    "reason": "The reference to watching an exhibition helps distinguish a spectator. “Someone who looks at something” is too broad."
+  },
+  {
+    "label": "witness_s2",
+    "reason": "The reference to watching an exhibition helps distinguish a spectator. “Someone who looks at something” is too broad."
+  },
+  {
+    "label": "carapace_s1",
+    "reason": "Removing the animal groups leaves a generic protective covering with no clear biological referent."
+  },
+  {
+    "label": "cuticle_s3",
+    "reason": "Removing the animal groups leaves a generic protective covering with no clear biological referent."
+  },
+  {
+    "label": "shield_s3",
+    "reason": "Removing the animal groups leaves a generic protective covering with no clear biological referent."
+  },
+  {
+    "label": "stigmatic_s1",
+    "reason": "The wounds of Christ explain the intended meaning of religious stigmata. The remaining definition mostly repeats the term."
+  },
+  {
+    "label": "stigmatist_s1",
+    "reason": "The wounds of Christ explain the intended meaning of religious stigmata. The remaining definition mostly repeats the term."
+  },
+  {
+    "label": "prospect_s7",
+    "reason": "The minerals supply the clue to prospecting. A search for any valuable thing is too broad."
+  },
+  {
+    "label": "recording_s1",
+    "reason": "The media examples distinguish a recording from any encoded signal. The core repeats “recorded”."
+  },
+  {
+    "label": "hazard_insurance_s1",
+    "reason": "The specific perils distinguish hazard insurance from insurance against unspecified risks."
+  },
+  {
+    "label": "allayer_s1",
+    "reason": "“Reduces the intensity” needs an object of concern. Fears identifies the emotional sense."
+  },
+  {
+    "label": "comforter_s2",
+    "reason": "“Reduces the intensity” needs an object of concern. Fears identifies the emotional sense."
+  },
+  {
+    "label": "reliever_s2",
+    "reason": "“Reduces the intensity” needs an object of concern. Fears identifies the emotional sense."
+  },
+  {
+    "label": "demonetisation_s1",
+    "reason": "The residual text “ending something as no longer the legal tender” is too unclear without a monetary referent."
+  },
+  {
+    "label": "demonetization_s1",
+    "reason": "The residual text “ending something as no longer the legal tender” is too unclear without a monetary referent."
+  },
+  {
+    "label": "scend_s1",
+    "reason": "Waves identify the nautical use of scend and surge. The core covers motion under any natural force."
+  },
+  {
+    "label": "surge_s7",
+    "reason": "Waves identify the nautical use of scend and surge. The core covers motion under any natural force."
+  },
+  {
+    "label": "asparagine_s1",
+    "reason": "The remaining broad description fits several amino acids. Asparagus provides the distinguishing association."
+  },
+  {
+    "label": "mao_s1",
+    "reason": "The neurotransmitter examples are the only clues to the kinds of compounds oxidized by this particular enzyme."
+  },
+  {
+    "label": "monoamine_oxidase_s1",
+    "reason": "The neurotransmitter examples are the only clues to the kinds of compounds oxidized by this particular enzyme."
+  },
+  {
+    "label": "department_s2",
+    "reason": "France anchors the specialized territorial meaning. The phrase “division of some countries” covers many kinds of subdivision."
+  },
+  {
+    "label": "linear_regression_s1",
+    "reason": "The bare core defines linear regression by a linear regression equation. The formula supplies the distinguishing form."
+  },
+  {
+    "label": "rectilinear_regression_s1",
+    "reason": "The bare core defines linear regression by a linear regression equation. The formula supplies the distinguishing form."
+  },
+  {
+    "label": "clothes_moth_s1",
+    "reason": "The woolens example distinguishes a clothes moth from the many moths whose larvae eat organic matter."
+  },
+  {
+    "label": "biosystematics_s1",
+    "reason": "The kind of evidence distinguishes biosystematics from other taxonomic research. The core merely refers to data."
+  },
+  {
+    "label": "biosystematy_s1",
+    "reason": "The kind of evidence distinguishes biosystematics from other taxonomic research. The core merely refers to data."
+  },
+  {
+    "label": "utility_s6",
+    "reason": "The listed services distinguish a utility from any facility designed to provide a service."
+  },
+  {
+    "label": "spurious_correlation_s1",
+    "reason": "The following parenthesis still mentions motors and grades. Removing their first mention leaves an unexplained reference."
+  },
+  {
+    "label": "cyclops_s2",
+    "reason": "The trailing example attaches to parasitic worms through a long intervening phrase and could be misread as an example of the defined organism."
+  },
+  {
+    "label": "water_flea_s1",
+    "reason": "The trailing example attaches to parasitic worms through a long intervening phrase and could be misread as an example of the defined organism."
+  }
+]

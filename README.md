@@ -8,7 +8,9 @@ A research project proposed by Jason K. Resch. The initial aim is an ordered dic
 
 ## Read the dictionary
 
-**[Download the offline dictionary](https://github.com/jasonkresch/acyclic-dictionary/raw/refs/heads/mathematical-kernel/dictionary/Acyclic-Dictionary-Shared.html)** · [How the reader works](reader/) · [Ranked starting senses](results/reader/coverage.tsv) · [Sense-link audit](results/links/)
+**[Download the offline dictionary](https://github.com/jasonkresch/acyclic-dictionary/raw/refs/heads/mathematical-kernel/dictionary/Acyclic-Dictionary-Shared.html)** · [How the reader works](reader/) · [Ranked starting senses](results/examples/coverage.tsv) · [Definition and example audit](results/examples/) · [Sense-link audit](results/links/)
+
+[Open the live reader](https://jasonkresch.github.io/acyclic-dictionary/dictionary/Acyclic-Dictionary-Shared.html#hops_s1) to inspect *hops*. Its definition identifies the plant. The use of its flowers in beer is an optional example. The [coverage table](https://jasonkresch.github.io/acyclic-dictionary/dictionary/Acyclic-Dictionary-Shared.html#coverage) now ranks 500 English starting senses. Rank zero supplies 52 model entries and 31 grammar-only entries.
 
 Open the downloaded HTML file in a recent browser. Choose a meaning from the menu beside the headword. Select an underlined word to follow its sense, or use **+** to expand a branch in place. The tree shows prerequisites on the left and words using the selected meaning on the right.
 

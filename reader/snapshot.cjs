@@ -3,7 +3,9 @@ const fs=require('node:fs'),assert=require('node:assert/strict'),path=require('n
 const [file,work]=process.argv.slice(2),html=fs.readFileSync(file,'utf8');
 const script=html.split('<script>\n').at(-1).split('\nboot();')[0];
 const check=null;
-assert.equal(require('node:crypto').createHash('sha256').update(html).digest('hex'),'e2b0afc4fe5af68fbff35a9c9228f79982e4f7c35ae47c5f07956522519bfbe3');
+const prior=process.argv[4]==='--audited';
+assert.equal(require('node:crypto').createHash('sha256').update(html).digest('hex'),prior?
+  'e6bf33683785e27bd91241bd92807b607312eaa9d84203f31b569a792ad0c5c6':'e2b0afc4fe5af68fbff35a9c9228f79982e4f7c35ae47c5f07956522519bfbe3');
 fs.mkdirSync(work,{recursive:true});
 const nodes=new Map(),noop=()=>{};
 function element(id){
@@ -15,6 +17,11 @@ function element(id){
  return nodes.get(id)
 }
 element('dataset').textContent=html.split('id="dataset">')[1].split('</script>')[0];
+if(prior){
+ const bytes=require('node:zlib').gunzipSync(Buffer.from(element('dataset').textContent,'base64'));
+ const info=JSON.parse(bytes.subarray(4,4+bytes.readUInt32LE(0)).toString());
+ fs.writeFileSync(path.join(work,'info.json'),JSON.stringify(info));
+}
 const doc={body:element('body'),getElementById:element,createElement:()=>element('download'),querySelector:element,addEventListener:noop,querySelectorAll:()=>[],fonts:{ready:Promise.resolve()}};
 const win={addEventListener:noop,scrollTo:noop};
 async function run(){

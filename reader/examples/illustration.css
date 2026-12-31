@@ -1,0 +1,9 @@
+.pHeading .examples{margin:13px 0 0;border-left:3px solid #a6bfae;padding:1px 0 1px 14px;color:#43584e;overflow-wrap:anywhere;font:1.03rem/1.5 var(--serif)}
+.exampleTitle{font:normal .78rem/1.3 var(--sans,system-ui);display:flex;align-items:center;gap:.65rem;color:var(--soft);margin-bottom:5px}
+.exampleTitle b{letter-spacing:.1em;text-transform:uppercase;font-size:.72rem;color:var(--teal)}
+.exampleTitle span{border-left:1px solid #c9d6cc;padding-left:.65rem}
+.examples .quote{font-style:italic}
+.examples .illustration+.quote{margin-top:.4rem}
+.examples button.term.lookup{display:inline;font:inherit;color:#355e80;text-decoration:underline dotted #7192aa;text-underline-offset:3px;text-align:left;padding:0}
+.examples button.term.lookup:hover{color:var(--pine);text-decoration-style:solid}
+@media(max-width:680px){.pHeading .examples{font-size:.98rem;margin-top:10px;padding-left:11px}}

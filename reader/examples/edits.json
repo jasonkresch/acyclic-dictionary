@@ -1,0 +1,6424 @@
+[
+ {
+  "label": "hop_s2",
+  "core": "a perennial plant with twining stems, heart-shaped leaves and cone-shaped spikes of bitter female flowers",
+  "links": [
+   [
+    "perennial",
+    "perennial_s2"
+   ],
+   [
+    "plant",
+    "plant_s2"
+   ],
+   [
+    "twining",
+    "twine_s3"
+   ],
+   [
+    "stems",
+    "stem_s2"
+   ],
+   [
+    "heart-shaped",
+    "heart-shaped_s1"
+   ],
+   [
+    "leaves",
+    "leaf_s1"
+   ],
+   [
+    "cone-shaped",
+    "cone-shaped_s1"
+   ],
+   [
+    "spikes",
+    "spike_s4"
+   ],
+   [
+    "bitter",
+    "bitter_s10"
+   ],
+   [
+    "female",
+    "female_s3"
+   ],
+   [
+    "flowers",
+    "flower_s2"
+   ]
+  ],
+  "example": "Brewers use the dried flowers to give beer its bitter taste.",
+  "reason": "The bitter flowers and growth habit identify the plant. Brewing illustrates their use. The spike is the botanical flower structure.",
+  "exampleLinks": [
+   [
+    "beer",
+    "beer_s1"
+   ]
+  ]
+ },
+ {
+  "label": "hops_s1",
+  "core": "a perennial plant with twining stems, heart-shaped leaves and cone-shaped spikes of bitter female flowers",
+  "links": [
+   [
+    "perennial",
+    "perennial_s2"
+   ],
+   [
+    "plant",
+    "plant_s2"
+   ],
+   [
+    "twining",
+    "twine_s3"
+   ],
+   [
+    "stems",
+    "stem_s2"
+   ],
+   [
+    "heart-shaped",
+    "heart-shaped_s1"
+   ],
+   [
+    "leaves",
+    "leaf_s1"
+   ],
+   [
+    "cone-shaped",
+    "cone-shaped_s1"
+   ],
+   [
+    "spikes",
+    "spike_s4"
+   ],
+   [
+    "bitter",
+    "bitter_s10"
+   ],
+   [
+    "female",
+    "female_s3"
+   ],
+   [
+    "flowers",
+    "flower_s2"
+   ]
+  ],
+  "example": "Brewers use the dried flowers to give beer its bitter taste.",
+  "reason": "The bitter flowers and growth habit identify the plant. Brewing illustrates their use. The spike is the botanical flower structure.",
+  "exampleLinks": [
+   [
+    "beer",
+    "beer_s1"
+   ]
+  ]
+ },
+ {
+  "label": "beer_s1",
+  "core": "an alcoholic beverage made by fermenting sugars from grain and usually flavored with hops",
+  "links": [
+   [
+    "alcoholic beverage",
+    "alcoholic_beverage_s1"
+   ],
+   [
+    "made",
+    "make_s8"
+   ],
+   [
+    "fermenting",
+    "ferment_s6"
+   ],
+   [
+    "sugars",
+    "sugar_s2"
+   ],
+   [
+    "grain",
+    "grain_s7"
+   ],
+   [
+    "usually",
+    "usually_s1"
+   ],
+   [
+    "flavored",
+    "flavor_s4"
+   ],
+   [
+    "hops",
+    "hops_s1"
+   ]
+  ],
+  "example": "Barley and wheat can both be used to make beer.",
+  "reason": "Grain supplies the sugars for fermentation. The usual flavoring links to the independently defined plant."
+ },
+ {
+  "label": "act_s1",
+  "core": "a legal document recording a decision of a committee, society or legislative body",
+  "links": [
+   [
+    "legal document",
+    "legal_document_s1"
+   ],
+   [
+    "recording",
+    "record_s9"
+   ],
+   [
+    "decision",
+    "decision_s2"
+   ],
+   [
+    "committee",
+    "committee_s1"
+   ],
+   [
+    "society",
+    "society_s2"
+   ],
+   [
+    "legislative body",
+    "legislative_body_s1"
+   ]
+  ],
+  "example": "The act gave the town the right to hold a weekly market.",
+  "reason": "The decision is the result of deliberation, and society here means a formal association."
+ },
+ {
+  "label": "applecart_s1",
+  "core": "a plan or arrangement that someone disrupts",
+  "links": [
+   [
+    "plan",
+    "plan_s1"
+   ],
+   [
+    "arrangement",
+    "arrangement_s2"
+   ],
+   [
+    "someone",
+    "someone_s1"
+   ],
+   [
+    "disrupts",
+    "disrupt_s2"
+   ]
+  ],
+  "example": "A last-minute change of venue upset the applecart.",
+  "reason": "The familiar idiom illustrates the sense without appearing in its own explanation."
+ },
+ {
+  "label": "attentive_s1",
+  "core": "giving care or attention to someone or something",
+  "links": [
+   [
+    "giving",
+    "give_s6"
+   ],
+   [
+    "care",
+    "care_s1"
+   ],
+   [
+    "attention",
+    "attention_s1"
+   ],
+   [
+    "someone",
+    "someone_s1"
+   ]
+  ],
+  "example": "An attentive listener noticed the change in her voice.",
+  "reason": "Care and mental attention are distinct. The example illustrates the adjective."
+ },
+ {
+  "label": "break_s65",
+  "core": "(of a vowel) become a diphthong",
+  "links": [
+   [
+    "vowel",
+    "vowel_s1"
+   ],
+   [
+    "become",
+    "become_s1"
+   ],
+   [
+    "diphthong",
+    "diphthong_s1"
+   ]
+  ],
+  "example": "",
+  "reason": "The usage specifies a change in vowel sound. The diphthong sense describes how it changes."
+ },
+ {
+  "label": "difficulty_s1",
+  "core": "an effort that is inconvenient",
+  "links": [
+   [
+    "effort",
+    "effort_s2"
+   ],
+   [
+    "is",
+    "be_s2"
+   ],
+   [
+    "inconvenient",
+    "inconvenient_s1"
+   ]
+  ],
+  "example": "We got the sofa through the door with some difficulty.",
+  "reason": "Both the effort and its inconvenience are part of the meaning."
+ },
+ {
+  "label": "firmness_s1",
+  "core": "the muscle tone of healthy tissue",
+  "links": [
+   [
+    "muscle tone",
+    "muscle_tone_s1"
+   ],
+   [
+    "healthy",
+    "healthy_s1"
+   ],
+   [
+    "tissue",
+    "tissue_s1"
+   ]
+  ],
+  "example": "",
+  "reason": "Muscle tone identifies the bodily sense and distinguishes it from determination."
+ },
+ {
+  "label": "single_stitch_s2",
+  "core": "make something with single crochet stitches",
+  "links": [
+   [
+    "make",
+    "make_s19"
+   ],
+   [
+    "single crochet stitches",
+    "single_crochet_s1"
+   ]
+  ],
+  "example": "",
+  "reason": "The crochet stitch is an independently defined noun. The verb describes making something with it."
+ },
+ {
+  "label": "double_stitch_s2",
+  "core": "make something with double crochet stitches",
+  "links": [
+   [
+    "make",
+    "make_s19"
+   ],
+   [
+    "double crochet stitches",
+    "double_crochet_s1"
+   ]
+  ],
+  "example": "",
+  "reason": "The crochet stitch is an independently defined noun. The verb describes making something with it."
+ },
+ {
+  "label": "involve_s1",
+  "core": "connect closely and often incriminatingly",
+  "links": [
+   [
+    "connect",
+    "connect_s2"
+   ],
+   [
+    "closely",
+    "closely_s3"
+   ],
+   [
+    "often",
+    "often_s3"
+   ],
+   [
+    "incriminatingly",
+    "incriminatingly_s1"
+   ]
+  ],
+  "example": "The witness’s account involved him in the theft.",
+  "reason": "The qualification about possible blame is retained."
+ },
+ {
+  "label": "leyte_s1",
+  "core": "the World War II battle that began with the landings of United States troops in the Philippines in October 1944",
+  "links": [
+   [
+    "World War II",
+    "world_war_ii_s1"
+   ],
+   [
+    "battle",
+    "battle_s1"
+   ],
+   [
+    "began",
+    "begin_s7"
+   ],
+   [
+    "landings",
+    "landing_s4"
+   ],
+   [
+    "United States",
+    "united_states_s1"
+   ],
+   [
+    "troops",
+    "troops_s1"
+   ],
+   [
+    "Philippines",
+    "philippines_s2"
+   ],
+   [
+    "October",
+    "october_s1"
+   ]
+  ],
+  "example": "",
+  "reason": "The date, location and participating force identify the battle without using its name. The aircraft detail is incidental."
+ },
+ {
+  "label": "malayo-polynesian_s2",
+  "core": "of or relating to Malayo-Polynesian, a branch of the Austronesian languages",
+  "links": [
+   [
+    "relating",
+    "relate_s2"
+   ],
+   [
+    "Malayo-Polynesian",
+    "malayo-polynesian_s1"
+   ],
+   [
+    "branch",
+    "branch_s1"
+   ],
+   [
+    "Austronesian languages",
+    "austronesian_language_s1"
+   ]
+  ],
+  "example": "",
+  "reason": "The noun independently identifies the language branch by its geographical range."
+ },
+ {
+  "label": "semitic_s2",
+  "core": "of or relating to Semitic, a branch of the Afro-Asiatic language family",
+  "links": [
+   [
+    "relating",
+    "relate_s2"
+   ],
+   [
+    "Semitic",
+    "semitic_s1"
+   ],
+   [
+    "branch",
+    "branch_s1"
+   ],
+   [
+    "Afro-Asiatic",
+    "afroasiatic_s1"
+   ],
+   [
+    "language",
+    "language_s1"
+   ],
+   [
+    "family",
+    "family_s3"
+   ]
+  ],
+  "example": "",
+  "reason": "The language branch has its own noun sense, distinct from the adjective referring to people."
+ },
+ {
+  "label": "cast_away_s1",
+  "core": "abandon something you no longer want to keep",
+  "links": [
+   [
+    "abandon",
+    "abandon_s3"
+   ],
+   [
+    "no longer",
+    "no_longer_s1"
+   ],
+   [
+    "want",
+    "want_s5"
+   ],
+   [
+    "keep",
+    "keep_s6"
+   ]
+  ],
+  "example": "She cast away her doubts and began to sing.",
+  "reason": "The independent sense of leaving something behind explains both physical and figurative uses."
+ },
+ {
+  "label": "throw_away_s1",
+  "core": "abandon something you no longer want to keep",
+  "links": [
+   [
+    "abandon",
+    "abandon_s3"
+   ],
+   [
+    "no longer",
+    "no_longer_s1"
+   ],
+   [
+    "want",
+    "want_s5"
+   ],
+   [
+    "keep",
+    "keep_s6"
+   ]
+  ],
+  "example": "We threw away the broken cups.",
+  "reason": "The independent sense of leaving something behind explains both physical and figurative uses."
+ },
+ {
+  "label": "make_a_point_s1",
+  "core": "make a special effort to do something",
+  "links": [
+   [
+    "make",
+    "make_s3"
+   ],
+   [
+    "special",
+    "special_s6"
+   ],
+   [
+    "effort",
+    "effort_s1"
+   ],
+   [
+    "do",
+    "do_s5"
+   ]
+  ],
+  "example": "He made a point of learning every student’s name.",
+  "reason": "The deliberate effort distinguishes making a point of something from simply doing it."
+ },
+ {
+  "label": "mix_s4",
+  "core": "combine different elements into a whole",
+  "links": [
+   [
+    "combine",
+    "combine_s6"
+   ],
+   [
+    "different",
+    "different_s1"
+   ],
+   [
+    "elements",
+    "element_s1"
+   ],
+   [
+    "whole",
+    "whole_s1"
+   ]
+  ],
+  "example": "The painter mixed blue and yellow to make green.",
+  "reason": "The independent verb for uniting things conveys the result of mixing."
+ },
+ {
+  "label": "ordered_s1",
+  "core": "having a systematic arrangement",
+  "links": [
+   [
+    "having",
+    "have_s2"
+   ],
+   [
+    "systematic",
+    "systematic_s1"
+   ],
+   [
+    "arrangement",
+    "arrangement_s2"
+   ]
+  ],
+  "example": "In an ordered list of dates, the earliest date might come first.",
+  "reason": "A sequence that follows a rule illustrates one kind of systematic arrangement."
+ },
+ {
+  "label": "pinwheel_s1",
+  "core": "a perennial subshrub of Tenerife with leaves in rosettes resembling toy pinwheels",
+  "links": [
+   [
+    "perennial",
+    "perennial_s2"
+   ],
+   [
+    "subshrub",
+    "subshrub_s1"
+   ],
+   [
+    "Tenerife",
+    "tenerife_s1"
+   ],
+   [
+    "leaves",
+    "leaf_s1"
+   ],
+   [
+    "rosettes",
+    "rosette_s3"
+   ],
+   [
+    "resembling",
+    "resemble_s1"
+   ],
+   [
+    "toy",
+    "toy_s1"
+   ],
+   [
+    "pinwheels",
+    "pinwheel_s3"
+   ]
+  ],
+  "example": "",
+  "reason": "The toy is an independent sense that explains the shape of the rosettes."
+ },
+ {
+  "label": "predicate_s2",
+  "core": "one of the two main constituents of a sentence, containing the verb and any complements of the verb",
+  "links": [
+   [
+    "main",
+    "main_s3"
+   ],
+   [
+    "constituents",
+    "constituent_s4"
+   ],
+   [
+    "sentence",
+    "sentence_s1"
+   ],
+   [
+    "containing",
+    "contain_s1"
+   ],
+   [
+    "verb",
+    "verb_s2"
+   ],
+   [
+    "complements",
+    "complement_s1"
+   ],
+   [
+    "verb",
+    "verb_s2"
+   ]
+  ],
+  "example": "In “The sky turned red,” the predicate is “turned red.”",
+  "reason": "The main constituent is identified by its verb. The wording allows for verbs without complements."
+ },
+ {
+  "label": "psilotatae_s1",
+  "core": "the class of whisk ferns comprising the family Psilotaceae, vascular plants without roots and with reduced leaves or no leaves",
+  "links": [
+   [
+    "class",
+    "class_s7"
+   ],
+   [
+    "whisk ferns",
+    "whisk_fern_s1"
+   ],
+   [
+    "comprising",
+    "comprise_s1"
+   ],
+   [
+    "family Psilotaceae",
+    "family_psilotaceae_s1"
+   ],
+   [
+    "vascular plants",
+    "vascular_plant_s1"
+   ],
+   [
+    "roots",
+    "root_s1"
+   ],
+   [
+    "reduced",
+    "reduced_s1"
+   ],
+   [
+    "leaves",
+    "leaf_s1"
+   ],
+   [
+    "leaves",
+    "leaf_s1"
+   ]
+  ],
+  "example": "",
+  "reason": "The class, its family and the identifying traits are supported by separate botanical senses."
+ },
+ {
+  "label": "puddle_s5",
+  "core": "stir molten pig iron in a furnace to produce wrought iron",
+  "links": [
+   [
+    "stir",
+    "stir_s4"
+   ],
+   [
+    "molten",
+    "molten_s1"
+   ],
+   [
+    "pig iron",
+    "pig_iron_s1"
+   ],
+   [
+    "furnace",
+    "furnace_s1"
+   ],
+   [
+    "produce",
+    "produce_s3"
+   ],
+   [
+    "wrought iron",
+    "wrought_iron_s1"
+   ]
+  ],
+  "example": "",
+  "reason": "The iron example selects the metallurgical process. The starting material and product distinguish it from other kinds of stirring."
+ },
+ {
+  "label": "rub_s5",
+  "core": "scrape the skin as if to relieve irritation",
+  "links": [
+   [
+    "scrape",
+    "scrape_s5"
+   ],
+   [
+    "skin",
+    "skin_s1"
+   ],
+   [
+    "relieve",
+    "relieve_s4"
+   ],
+   [
+    "irritation",
+    "irritation_s3"
+   ]
+  ],
+  "example": "He rubbed the spot where a mosquito had bitten him.",
+  "reason": "Skin irritation expresses the motive for scraping without the dependency on the same scratch sense."
+ },
+ {
+  "label": "seat_s10",
+  "core": "assign someone a seat or show them to it",
+  "links": [
+   [
+    "assign",
+    "assign_s4"
+   ],
+   [
+    "someone",
+    "someone_s1"
+   ],
+   [
+    "seat",
+    "seat_s1"
+   ],
+   [
+    "show",
+    "show_s15"
+   ]
+  ],
+  "example": "The usher seated us near the stage.",
+  "reason": "The place to sit has its own noun sense. The wording covers assigning and guiding."
+ },
+ {
+  "label": "sellotape_s2",
+  "core": "fasten something with Sellotape",
+  "links": [
+   [
+    "fasten",
+    "fasten_s1"
+   ],
+   [
+    "Sellotape",
+    "sellotape_s1"
+   ]
+  ],
+  "example": "She sellotaped a note to the fridge.",
+  "reason": "The tape is defined as a material independently of the action."
+ },
+ {
+  "label": "sevens_s1",
+  "core": "a card game in which players play cards of each suit in sequence, starting with the seven. The first player to play all their cards wins",
+  "links": [
+   [
+    "card game",
+    "card_game_s1"
+   ],
+   [
+    "players",
+    "player_s1"
+   ],
+   [
+    "play",
+    "play_s32"
+   ],
+   [
+    "cards",
+    "playing_card_s1"
+   ],
+   [
+    "suit",
+    "suit_s6"
+   ],
+   [
+    "sequence",
+    "sequence_s1"
+   ],
+   [
+    "starting",
+    "start_s12"
+   ],
+   [
+    "seven",
+    "seven_s2"
+   ],
+   [
+    "first",
+    "first_s7"
+   ],
+   [
+    "player",
+    "player_s1"
+   ],
+   [
+    "play",
+    "play_s32"
+   ],
+   [
+    "cards",
+    "playing_card_s1"
+   ],
+   [
+    "wins",
+    "win_s3"
+   ]
+  ],
+  "example": "After the seven of hearts, a player can put down the six or eight of hearts.",
+  "reason": "The seven is a playing card. The suit sequences and winning condition distinguish the game."
+ },
+ {
+  "label": "slashing_s1",
+  "core": "like a sharp, sweeping blow with a blade",
+  "links": [
+   [
+    "sharp",
+    "sharp_s14"
+   ],
+   [
+    "sweeping",
+    "sweeping_s2"
+   ],
+   [
+    "blow",
+    "blow_s1"
+   ],
+   [
+    "blade",
+    "blade_s9"
+   ]
+  ],
+  "example": "The conductor gave a slashing sweep of her arm.",
+  "reason": "The sharp movement of a blade describes the literal comparison behind the figurative adjective."
+ },
+ {
+  "label": "sotho_s3",
+  "core": "of or relating to a group of mutually intelligible southern Bantu languages spoken in Botswana, Lesotho and South Africa",
+  "links": [
+   [
+    "relating",
+    "relate_s2"
+   ],
+   [
+    "group",
+    "group_s1"
+   ],
+   [
+    "mutually",
+    "mutually_s1"
+   ],
+   [
+    "intelligible",
+    "intelligible_s1"
+   ],
+   [
+    "southern",
+    "southern_s3"
+   ],
+   [
+    "Bantu",
+    "bantu_s2"
+   ],
+   [
+    "languages",
+    "language_s1"
+   ],
+   [
+    "spoken",
+    "speak_s3"
+   ],
+   [
+    "Botswana",
+    "botswana_s1"
+   ],
+   [
+    "Lesotho",
+    "lesotho_s1"
+   ],
+   [
+    "South Africa",
+    "south_africa_s1"
+   ]
+  ],
+  "example": "",
+  "reason": "The geographic range and mutual intelligibility come from the language sense. Linking that noun directly would lead back through the people sense."
+ },
+ {
+  "label": "suffering_s3",
+  "core": "an intensely unpleasant psychological feeling",
+  "links": [
+   [
+    "intensely",
+    "intensely_s1"
+   ],
+   [
+    "unpleasant",
+    "unpleasant_s1"
+   ],
+   [
+    "psychological",
+    "psychological_s1"
+   ],
+   [
+    "feeling",
+    "feeling_s1"
+   ]
+  ],
+  "example": "She spoke about the suffering she felt after losing her closest friend.",
+  "reason": "The emotional nature of the experience distinguishes this sense from bodily pain."
+ },
+ {
+  "label": "take_on_s2",
+  "core": "begin to have a rank, office, duty or responsibility",
+  "links": [
+   [
+    "begin",
+    "begin_s2"
+   ],
+   [
+    "have",
+    "have_s2"
+   ],
+   [
+    "rank",
+    "rank_s2"
+   ],
+   [
+    "office",
+    "office_s7"
+   ],
+   [
+    "duty",
+    "duty_s2"
+   ],
+   [
+    "responsibility",
+    "responsibility_s1"
+   ]
+  ],
+  "example": "I took on the responsibility of feeding the animals.",
+  "reason": "The independent senses for rank, office and obligation express what someone begins to hold."
+ },
+ {
+  "label": "think_about_s1",
+  "core": "actively focus your attention on someone or something",
+  "links": [
+   [
+    "actively",
+    "actively_s1"
+   ],
+   [
+    "focus",
+    "focus_s8"
+   ],
+   [
+    "attention",
+    "attention_s1"
+   ],
+   [
+    "someone",
+    "someone_s1"
+   ]
+  ],
+  "example": "On the walk home, I thought about my friends abroad.",
+  "reason": "Mental attention expresses the active sense without repeating the verb."
+ },
+ {
+  "label": "untoughened_s1",
+  "core": "(of a body part) not hardened by use",
+  "links": [
+   [
+    "body part",
+    "body_part_s1"
+   ],
+   [
+    "not",
+    "not_s1"
+   ],
+   [
+    "hardened",
+    "harden_s2"
+   ],
+   [
+    "use",
+    "use_s1"
+   ]
+  ],
+  "example": "The rough path hurt his untoughened feet.",
+  "reason": "The use of a body part can harden it, so both the activity and the absence of hardening matter."
+ },
+ {
+  "label": "samuel_butler_s1",
+  "core": "the English novelist (1835–1902) who described a fictitious land",
+  "links": [
+   [
+    "English",
+    "english_s5"
+   ],
+   [
+    "novelist",
+    "novelist_s1"
+   ],
+   [
+    "described",
+    "describe_s2"
+   ],
+   [
+    "fictitious",
+    "fictitious_s1"
+   ],
+   [
+    "land",
+    "land_s5"
+   ]
+  ],
+  "example": "Samuel Butler called his imaginary country Erewhon.",
+  "reason": "Profession, nationality and dates identify the novelist. The example names his imaginary country."
+ },
+ {
+  "label": "apollo_s1",
+  "core": "the Greek god of light, prophecy, poetry, music and healing",
+  "links": [
+   [
+    "Greek",
+    "greek_s3"
+   ],
+   [
+    "god",
+    "god_s2"
+   ],
+   [
+    "light",
+    "light_s1"
+   ],
+   [
+    "prophecy",
+    "prophecy_s1"
+   ],
+   [
+    "poetry",
+    "poetry_s1"
+   ],
+   [
+    "music",
+    "music_s1"
+   ],
+   [
+    "healing",
+    "healing_s1"
+   ]
+  ],
+  "example": "Apollo was the son of Zeus and Leto and the twin brother of Artemis.",
+  "reason": "His domains identify the deity independently of his family tree.",
+  "exampleLinks": [
+   [
+    "son",
+    "son_s1"
+   ],
+   [
+    "Zeus",
+    "zeus_s1"
+   ],
+   [
+    "Leto",
+    "leto_s1"
+   ],
+   [
+    "twin",
+    "twin_s1"
+   ],
+   [
+    "brother",
+    "brother_s1"
+   ],
+   [
+    "Artemis",
+    "artemis_s1"
+   ]
+  ],
+  "kind": "Context"
+ },
+ {
+  "label": "aquila_s1",
+  "core": "a constellation in the Milky Way near Cygnus",
+  "links": [
+   [
+    "constellation",
+    "constellation_s2"
+   ],
+   [
+    "Milky Way",
+    "milky_way_s1"
+   ],
+   [
+    "near",
+    "near_s2"
+   ],
+   [
+    "Cygnus",
+    "cygnus_s1"
+   ]
+  ],
+  "example": "Altair is the brightest star in Aquila.",
+  "reason": "The location identifies the constellation. Altair is a landmark within it.",
+  "exampleLinks": [
+   [
+    "Altair",
+    "altair_s1"
+   ],
+   [
+    "star",
+    "star_s1"
+   ]
+  ],
+  "kind": "Context"
+ },
+ {
+  "label": "buffalo_s4",
+  "core": "any of several Old World animals resembling oxen",
+  "links": [
+   [
+    "several",
+    "several_s1"
+   ],
+   [
+    "Old World",
+    "old_world_s1"
+   ],
+   [
+    "animals",
+    "animal_s1"
+   ],
+   [
+    "resembling",
+    "resemble_s1"
+   ],
+   [
+    "oxen",
+    "oxen_s1"
+   ]
+  ],
+  "example": "Water buffalo and Cape buffalo are both Old World buffalo.",
+  "reason": "The named examples illustrate the category.",
+  "exampleLinks": [
+   [
+    "Water buffalo",
+    "water_buffalo_s1"
+   ],
+   [
+    "Cape buffalo",
+    "cape_buffalo_s1"
+   ],
+   [
+    "Old World",
+    "old_world_s1"
+   ]
+  ]
+ },
+ {
+  "label": "campania_s1",
+  "core": "a region of southwestern Italy on the Tyrrhenian Sea",
+  "links": [
+   [
+    "region",
+    "region_s1"
+   ],
+   [
+    "southwestern",
+    "southwestern_s2"
+   ],
+   [
+    "Italy",
+    "italy_s1"
+   ],
+   [
+    "Tyrrhenian Sea",
+    "tyrrhenian_sea_s1"
+   ]
+  ],
+  "example": "The islands of Capri and Ischia are part of Campania.",
+  "reason": "The named examples illustrate the category.",
+  "exampleLinks": [
+   [
+    "islands",
+    "island_s1"
+   ],
+   [
+    "Capri",
+    "capri_s1"
+   ],
+   [
+    "Ischia",
+    "ischia_s1"
+   ]
+  ],
+  "kind": "Context"
+ },
+ {
+  "label": "central_intelligence_agency_s1",
+  "core": "an independent agency of the United States government responsible for collecting and coordinating intelligence and counterintelligence activities abroad in the national interest",
+  "links": [
+   [
+    "independent agency",
+    "independent_agency_s1"
+   ],
+   [
+    "United States government",
+    "united_states_government_s1"
+   ],
+   [
+    "responsible",
+    "responsible_s1"
+   ],
+   [
+    "collecting",
+    "collect_s2"
+   ],
+   [
+    "coordinating",
+    "coordinate_s3"
+   ],
+   [
+    "intelligence",
+    "intelligence_s5"
+   ],
+   [
+    "counterintelligence",
+    "counterintelligence_s1"
+   ],
+   [
+    "activities",
+    "activity_s1"
+   ],
+   [
+    "abroad",
+    "abroad_s2"
+   ],
+   [
+    "national",
+    "national_s3"
+   ],
+   [
+    "interest",
+    "interest_s2"
+   ]
+  ],
+  "example": "The Director of Central Intelligence headed the CIA under the supervision of the President and the National Security Council.",
+  "reason": "The agency’s functions distinguish it from other agencies. Its historical leadership belongs in a note.",
+  "exampleLinks": [
+   [
+    "Director of Central Intelligence",
+    "director_of_central_intelligence_s1"
+   ],
+   [
+    "supervision",
+    "supervision_s1"
+   ],
+   [
+    "President",
+    "president_s2"
+   ],
+   [
+    "National Security Council",
+    "national_security_council_s1"
+   ]
+  ],
+  "kind": "Context"
+ },
+ {
+  "label": "dormition_s1",
+  "core": "an Eastern Orthodox Church celebration of the Virgin Mary's being taken up into heaven when her earthly life ended",
+  "links": [
+   [
+    "Eastern Orthodox Church",
+    "eastern_orthodox_church_s1"
+   ],
+   [
+    "celebration",
+    "celebration_s3"
+   ],
+   [
+    "Virgin Mary's",
+    "virgin_mary_s1"
+   ],
+   [
+    "taken",
+    "take_s5"
+   ],
+   [
+    "up",
+    "up_s10"
+   ],
+   [
+    "heaven",
+    "heaven_s2"
+   ],
+   [
+    "earthly",
+    "earthly_s1"
+   ],
+   [
+    "life",
+    "life_s2"
+   ],
+   [
+    "ended",
+    "end_s15"
+   ]
+  ],
+  "example": "The Dormition is celebrated on August 15, the same date as the corresponding Roman Catholic feast of the Assumption.",
+  "reason": "The calendar date and comparison with another feast are supplementary.",
+  "exampleLinks": [
+   [
+    "August",
+    "august_s1"
+   ],
+   [
+    "Assumption",
+    "assumption_s4"
+   ]
+  ],
+  "kind": "Context"
+ },
+ {
+  "label": "elijah_s1",
+  "core": "a Hebrew prophet in the Old Testament who opposed the worship of idols and was taken to heaven in a chariot of fire",
+  "links": [
+   [
+    "Hebrew",
+    "hebrew_s3"
+   ],
+   [
+    "prophet",
+    "prophet_s2"
+   ],
+   [
+    "Old Testament",
+    "old_testament_s1"
+   ],
+   [
+    "opposed",
+    "oppose_s1"
+   ],
+   [
+    "worship",
+    "worship_s1"
+   ],
+   [
+    "idols",
+    "idol_s1"
+   ],
+   [
+    "taken",
+    "take_s5"
+   ],
+   [
+    "heaven",
+    "heaven_s2"
+   ],
+   [
+    "chariot",
+    "chariot_s2"
+   ],
+   [
+    "fire",
+    "fire_s3"
+   ]
+  ],
+  "example": "Elijah was persecuted for rebuking King Ahab and Queen Jezebel of Israel. He is traditionally placed in the ninth century BC.",
+  "reason": "The chariot episode identifies the prophet without naming the royal couple.",
+  "exampleLinks": [
+   [
+    "King Ahab",
+    "ahab_s1"
+   ],
+   [
+    "Queen Jezebel",
+    "jezebel_s1"
+   ],
+   [
+    "Israel",
+    "israel_s2"
+   ],
+   [
+    "century",
+    "century_s1"
+   ]
+  ],
+  "kind": "Context"
+ },
+ {
+  "label": "elmont_s1",
+  "core": "a town on Long Island in New York and the site of Belmont Park",
+  "links": [
+   [
+    "town",
+    "town_s1"
+   ],
+   [
+    "Long Island",
+    "long_island_s1"
+   ],
+   [
+    "New York",
+    "new_york_s2"
+   ],
+   [
+    "site",
+    "site_s1"
+   ],
+   [
+    "Belmont Park",
+    "belmont_park_s1"
+   ]
+  ],
+  "example": "",
+  "reason": "The linked entry now explains the term independently, so the original description can stand.",
+  "exampleLinks": []
+ },
+ {
+  "label": "end_s4",
+  "core": "the state of affairs that a plan is intended to achieve",
+  "links": [
+   [
+    "state of affairs",
+    "state_of_affairs_s1"
+   ],
+   [
+    "plan",
+    "plan_s1"
+   ],
+   [
+    "intended",
+    "intend_s1"
+   ],
+   [
+    "achieve",
+    "achieve_s1"
+   ]
+  ],
+  "example": "Once she achieved her end, she stopped campaigning.",
+  "reason": "Stopping after achieving a goal illustrates the usual consequence of reaching an end.",
+  "exampleLinks": []
+ },
+ {
+  "label": "expression_s3",
+  "core": "the communication of your beliefs or opinions",
+  "links": [
+   [
+    "communication",
+    "communication_s1"
+   ],
+   [
+    "beliefs",
+    "belief_s1"
+   ],
+   [
+    "opinions",
+    "opinion_s1"
+   ]
+  ],
+  "example": "Speech and writing are two means of expressing beliefs or opinions.",
+  "reason": "The named examples illustrate the category.",
+  "exampleLinks": [
+   [
+    "Speech",
+    "speech_s4"
+   ],
+   [
+    "beliefs",
+    "belief_s1"
+   ],
+   [
+    "opinions",
+    "opinion_s1"
+   ]
+  ]
+ },
+ {
+  "label": "genus_bos_s1",
+  "core": "the genus of wild and domestic cattle",
+  "links": [
+   [
+    "genus",
+    "genus_s2"
+   ],
+   [
+    "wild",
+    "wild_s4"
+   ],
+   [
+    "domestic",
+    "domestic_s5"
+   ],
+   [
+    "cattle",
+    "cattle_s1"
+   ]
+  ],
+  "example": "Some classifications place Bos in the subfamily Bovinae or the tribe Bovini.",
+  "reason": "The higher classification is supplementary.",
+  "exampleLinks": [
+   [
+    "classifications",
+    "classification_s1"
+   ],
+   [
+    "subfamily Bovinae",
+    "subfamily_bovinae_s1"
+   ],
+   [
+    "tribe Bovini",
+    "tribe_bovini_s1"
+   ]
+  ],
+  "kind": "Context"
+ },
+ {
+  "label": "genus_monilia_s1",
+  "core": "genus of parasitic yeastlike imperfect fungi having spherical or oval conidia in branched chains",
+  "links": [
+   [
+    "genus",
+    "genus_s2"
+   ],
+   [
+    "parasitic",
+    "parasitic_s3"
+   ],
+   [
+    "yeastlike",
+    "yeastlike_s1"
+   ],
+   [
+    "imperfect",
+    "imperfect_s2"
+   ],
+   [
+    "fungi",
+    "fungus_s1"
+   ],
+   [
+    "having",
+    "have_s2"
+   ],
+   [
+    "spherical",
+    "spherical_s1"
+   ],
+   [
+    "oval",
+    "oval_s2"
+   ],
+   [
+    "conidia",
+    "conidium_s1"
+   ],
+   [
+    "branched",
+    "branched_s2"
+   ],
+   [
+    "chains",
+    "chain_s9"
+   ]
+  ],
+  "example": "Some species assigned to Monilia are usually placed in Candida.",
+  "reason": "The alternate classification is separate from the identifying traits.",
+  "exampleLinks": [
+   [
+    "species",
+    "species_s1"
+   ],
+   [
+    "Candida",
+    "genus_candida_s1"
+   ]
+  ],
+  "kind": "Context"
+ },
+ {
+  "label": "grey_matter_s1",
+  "core": "greyish nervous tissue containing cell bodies and fibers",
+  "links": [
+   [
+    "greyish",
+    "greyish_s1"
+   ],
+   [
+    "nervous tissue",
+    "nervous_tissue_s1"
+   ],
+   [
+    "containing",
+    "contain_s1"
+   ],
+   [
+    "cell",
+    "cell_s2"
+   ],
+   [
+    "bodies",
+    "body_s9"
+   ],
+   [
+    "fibers",
+    "fiber_s3"
+   ]
+  ],
+  "example": "Grey matter forms the cerebral cortex, which contains unmyelinated neurons.",
+  "reason": "The cerebral cortex illustrates where this tissue occurs.",
+  "exampleLinks": [
+   [
+    "cerebral cortex",
+    "cerebral_cortex_s1"
+   ],
+   [
+    "neurons",
+    "neuron_s1"
+   ]
+  ]
+ },
+ {
+  "label": "ishtar_s1",
+  "core": "the Babylonian goddess of love, fertility and war",
+  "links": [
+   [
+    "Babylonian",
+    "babylonian_s3"
+   ],
+   [
+    "goddess",
+    "goddess_s1"
+   ],
+   [
+    "love",
+    "love_s1"
+   ],
+   [
+    "fertility",
+    "fertility_s2"
+   ],
+   [
+    "war",
+    "war_s1"
+   ]
+  ],
+  "example": "Ishtar was also worshipped in Assyria. Her Phoenician counterpart was Astarte.",
+  "reason": "The divine roles identify Ishtar independently of the comparison with Astarte.",
+  "exampleLinks": [
+   [
+    "counterpart",
+    "counterpart_s1"
+   ],
+   [
+    "Astarte",
+    "astarte_s1"
+   ]
+  ],
+  "kind": "Context"
+ },
+ {
+  "label": "jeanne_d'arc_s1",
+  "core": "French heroine and military leader inspired by religious visions to organize French resistance to the English (1412–1431)",
+  "links": [
+   [
+    "French",
+    "french_s5"
+   ],
+   [
+    "heroine",
+    "heroine_s2"
+   ],
+   [
+    "military leader",
+    "military_leader_s1"
+   ],
+   [
+    "inspired",
+    "inspire_s2"
+   ],
+   [
+    "religious",
+    "religious_s2"
+   ],
+   [
+    "visions",
+    "vision_s5"
+   ],
+   [
+    "organize",
+    "organize_s3"
+   ],
+   [
+    "French",
+    "french_s5"
+   ],
+   [
+    "resistance",
+    "resistance_s11"
+   ],
+   [
+    "English",
+    "english_s2"
+   ]
+  ],
+  "example": "Joan of Arc helped bring about the coronation of Charles VII. She was later tried for heresy and burned at the stake in 1431.",
+  "reason": "Her leadership in the resistance identifies her. The coronation and trial add historical context.",
+  "exampleLinks": [
+   [
+    "Charles VII",
+    "charles_vii_s1"
+   ],
+   [
+    "heresy",
+    "heresy_s1"
+   ],
+   [
+    "stake",
+    "stake_s3"
+   ]
+  ],
+  "kind": "Context"
+ },
+ {
+  "label": "lancelot_s1",
+  "core": "in Arthurian legend, a knight of the Round Table who in some versions of the legend became the lover of Guinevere, the wife of King Arthur",
+  "links": [
+   [
+    "Arthurian",
+    "arthurian_s1"
+   ],
+   [
+    "legend",
+    "legend_s1"
+   ],
+   [
+    "knight of the Round Table",
+    "knight_of_the_round_table_s1"
+   ],
+   [
+    "versions",
+    "version_s2"
+   ],
+   [
+    "legend",
+    "legend_s1"
+   ],
+   [
+    "became",
+    "become_s1"
+   ],
+   [
+    "lover",
+    "lover_s1"
+   ],
+   [
+    "Guinevere",
+    "guinevere_s1"
+   ],
+   [
+    "wife",
+    "wife_s1"
+   ],
+   [
+    "King Arthur",
+    "king_arthur_s1"
+   ]
+  ],
+  "example": "In some versions of the legend, Lancelot remained a friend of King Arthur until he became Guinevere’s lover.",
+  "reason": "The relationship to Guinevere distinguishes the knight. The effect on his friendship with Arthur varies by version.",
+  "exampleLinks": [
+   [
+    "versions",
+    "version_s2"
+   ],
+   [
+    "legend",
+    "legend_s1"
+   ],
+   [
+    "friend",
+    "friend_s1"
+   ],
+   [
+    "King Arthur",
+    "king_arthur_s1"
+   ],
+   [
+    "Guinevere",
+    "guinevere_s1"
+   ],
+   [
+    "lover",
+    "lover_s1"
+   ]
+  ],
+  "kind": "Context"
+ },
+ {
+  "label": "linguistic_performance_s1",
+  "core": "(linguistics) a speaker's actual use of language in real situations",
+  "links": [
+   [
+    "linguistics",
+    "linguistics_s1"
+   ],
+   [
+    "speaker's",
+    "speaker_s1"
+   ],
+   [
+    "actual",
+    "actual_s1"
+   ],
+   [
+    "use",
+    "use_s1"
+   ],
+   [
+    "language",
+    "language_s1"
+   ],
+   [
+    "real",
+    "real_s4"
+   ],
+   [
+    "situations",
+    "situation_s1"
+   ]
+  ],
+  "example": "A speaker’s linguistic performance includes grammatical errors, pauses and hesitations. Linguists distinguish it from linguistic competence, the speaker’s knowledge of the language.",
+  "reason": "The examples and contrast clarify what actual language use includes.",
+  "exampleLinks": [
+   [
+    "speaker",
+    "speaker_s1"
+   ],
+   [
+    "errors",
+    "error_s2"
+   ],
+   [
+    "hesitations",
+    "hesitation_s3"
+   ],
+   [
+    "linguistic competence",
+    "linguistic_competence_s1"
+   ],
+   [
+    "speaker",
+    "speaker_s1"
+   ],
+   [
+    "language",
+    "language_s1"
+   ]
+  ]
+ },
+ {
+  "label": "minor_suit_s1",
+  "core": "in bridge, a suit of inferior scoring value",
+  "links": [
+   [
+    "bridge",
+    "bridge_s5"
+   ],
+   [
+    "suit",
+    "suit_s6"
+   ],
+   [
+    "inferior",
+    "inferior_s3"
+   ],
+   [
+    "scoring",
+    "score_s12"
+   ],
+   [
+    "value",
+    "value_s1"
+   ]
+  ],
+  "example": "Diamonds and clubs are the two minor suits in bridge.",
+  "reason": "Scoring value defines a minor suit. The two suit names illustrate the category.",
+  "exampleLinks": [
+   [
+    "Diamonds",
+    "diamond_s4"
+   ],
+   [
+    "clubs",
+    "club_s6"
+   ],
+   [
+    "bridge",
+    "bridge_s5"
+   ]
+  ]
+ },
+ {
+  "label": "oliver_heaviside_s1",
+  "core": "an English physicist and electrical engineer who helped develop telegraphic and telephonic communications and in 1902 suggested the existence of an atmospheric layer that reflects radio waves back to earth (1850–1925)",
+  "links": [
+   [
+    "English",
+    "english_s5"
+   ],
+   [
+    "physicist",
+    "physicist_s1"
+   ],
+   [
+    "electrical engineer",
+    "electrical_engineer_s1"
+   ],
+   [
+    "helped",
+    "help_s5"
+   ],
+   [
+    "develop",
+    "develop_s1"
+   ],
+   [
+    "telegraphic",
+    "telegraphic_s1"
+   ],
+   [
+    "telephonic",
+    "telephonic_s1"
+   ],
+   [
+    "communications",
+    "communication_s1"
+   ],
+   [
+    "suggested",
+    "suggest_s3"
+   ],
+   [
+    "existence",
+    "existence_s1"
+   ],
+   [
+    "atmospheric",
+    "atmospheric_s1"
+   ],
+   [
+    "layer",
+    "layer_s1"
+   ],
+   [
+    "reflects",
+    "reflect_s3"
+   ],
+   [
+    "radio waves",
+    "radio_wave_s1"
+   ],
+   [
+    "back",
+    "back_s23"
+   ],
+   [
+    "earth",
+    "earth_s1"
+   ]
+  ],
+  "example": "Heaviside and A. E. Kennelly proposed the reflecting atmospheric layer independently.",
+  "reason": "The parallel discovery supplements the description of his work.",
+  "exampleLinks": [
+   [
+    "A. E. Kennelly",
+    "a._e._kennelly_s1"
+   ]
+  ],
+  "kind": "Context"
+ },
+ {
+  "label": "order_gentianales_s1",
+  "core": "an order of dicotyledonous plants having gamopetalous flowers, including Gentianaceae and Apocynaceae",
+  "links": [
+   [
+    "order",
+    "order_s12"
+   ],
+   [
+    "dicotyledonous",
+    "dicotyledonous_s1"
+   ],
+   [
+    "plants",
+    "plant_s2"
+   ],
+   [
+    "having",
+    "have_s2"
+   ],
+   [
+    "gamopetalous",
+    "gamopetalous_s1"
+   ],
+   [
+    "flowers",
+    "flower_s2"
+   ],
+   [
+    "including",
+    "include_s1"
+   ],
+   [
+    "Gentianaceae",
+    "gentianaceae_s1"
+   ],
+   [
+    "Apocynaceae",
+    "apocynaceae_s1"
+   ]
+  ],
+  "example": "The other families listed in this classification of Gentianales are Asclepiadaceae, Loganiaceae, Oleaceae and Salvadoraceae.",
+  "reason": "The order retains representative families. Additional placements vary by classification.",
+  "exampleLinks": [
+   [
+    "families",
+    "family_s6"
+   ],
+   [
+    "classification",
+    "classification_s1"
+   ],
+   [
+    "Asclepiadaceae",
+    "asclepiadaceae_s1"
+   ],
+   [
+    "Loganiaceae",
+    "loganiaceae_s1"
+   ],
+   [
+    "Oleaceae",
+    "oleaceae_s1"
+   ],
+   [
+    "Salvadoraceae",
+    "salvadoraceae_s1"
+   ]
+  ],
+  "kind": "Context"
+ },
+ {
+  "label": "pack_animal_s1",
+  "core": "an animal used to carry loads",
+  "links": [
+   [
+    "animal",
+    "animal_s1"
+   ],
+   [
+    "used",
+    "use_s8"
+   ],
+   [
+    "carry",
+    "carry_s2"
+   ],
+   [
+    "loads",
+    "load_s1"
+   ]
+  ],
+  "example": "Mules, burros and horses can serve as pack animals.",
+  "reason": "The named examples illustrate the category.",
+  "exampleLinks": [
+   [
+    "Mules",
+    "mule_s1"
+   ],
+   [
+    "burros",
+    "burro_s1"
+   ],
+   [
+    "horses",
+    "horse_s1"
+   ]
+  ]
+ },
+ {
+  "label": "pegasus_s1",
+  "core": "(Greek mythology) the immortal winged horse that sprang from the blood of the slain Medusa",
+  "links": [
+   [
+    "Greek",
+    "greek_s3"
+   ],
+   [
+    "mythology",
+    "mythology_s1"
+   ],
+   [
+    "immortal",
+    "immortal_s3"
+   ],
+   [
+    "winged",
+    "winged_s1"
+   ],
+   [
+    "horse",
+    "horse_s1"
+   ],
+   [
+    "sprang",
+    "spring_s8"
+   ],
+   [
+    "blood",
+    "blood_s1"
+   ],
+   [
+    "slain",
+    "slain_s2"
+   ],
+   [
+    "Medusa",
+    "medusa_s1"
+   ]
+  ],
+  "example": "Bellerophon tamed Pegasus with a bridle from Athena. As the flying horse of the Muses, Pegasus symbolizes soaring imagination.",
+  "reason": "The origin of the winged horse identifies him independently of his later adventures.",
+  "exampleLinks": [
+   [
+    "Bellerophon",
+    "bellerophon_s1"
+   ],
+   [
+    "bridle",
+    "bridle_s1"
+   ],
+   [
+    "Athena",
+    "athena_s1"
+   ],
+   [
+    "horse",
+    "horse_s1"
+   ],
+   [
+    "Muses",
+    "muse_s1"
+   ],
+   [
+    "imagination",
+    "imagination_s1"
+   ]
+  ],
+  "kind": "Context"
+ },
+ {
+  "label": "pommel_horse_s1",
+  "core": "a gymnastic horse with a cylindrical body covered with leather and two upright handles near the center",
+  "links": [
+   [
+    "gymnastic horse",
+    "gymnastic_horse_s1"
+   ],
+   [
+    "cylindrical",
+    "cylindrical_s1"
+   ],
+   [
+    "body",
+    "body_s9"
+   ],
+   [
+    "covered",
+    "covered_s1"
+   ],
+   [
+    "leather",
+    "leather_s1"
+   ],
+   [
+    "upright",
+    "upright_s3"
+   ],
+   [
+    "handles",
+    "handle_s1"
+   ],
+   [
+    "near",
+    "near_s2"
+   ],
+   [
+    "center",
+    "center_s1"
+   ]
+  ],
+  "example": "A gymnast grips the handles, called pommels. Two steel supports hold the horse upright, one at each end.",
+  "reason": "The handle name and construction detail supplement the distinctive shape.",
+  "exampleLinks": [
+   [
+    "handles",
+    "handle_s1"
+   ],
+   [
+    "pommels",
+    "pommel_s1"
+   ],
+   [
+    "steel",
+    "steel_s1"
+   ],
+   [
+    "supports",
+    "support_s7"
+   ]
+  ]
+ },
+ {
+  "label": "ra_s2",
+  "core": "an ancient Egyptian sun god with the head of a hawk, a universal creator",
+  "links": [
+   [
+    "ancient",
+    "ancient_s3"
+   ],
+   [
+    "Egyptian",
+    "egyptian_s3"
+   ],
+   [
+    "sun god",
+    "sun_god_s1"
+   ],
+   [
+    "head",
+    "head_s1"
+   ],
+   [
+    "hawk",
+    "hawk_s1"
+   ],
+   [
+    "universal",
+    "universal_s5"
+   ],
+   [
+    "creator",
+    "creator_s2"
+   ]
+  ],
+  "example": "Ra merged with Amen as Amen-Ra, king of the gods.",
+  "reason": "The later identification with Amen supplements the god’s distinctive appearance and role.",
+  "exampleLinks": [
+   [
+    "Amen",
+    "amen_s1"
+   ],
+   [
+    "Amen-Ra",
+    "amen-ra_s1"
+   ],
+   [
+    "king",
+    "king_s1"
+   ],
+   [
+    "gods",
+    "god_s2"
+   ]
+  ],
+  "kind": "Context"
+ },
+ {
+  "label": "reptile_s1",
+  "core": "any cold-blooded vertebrate of the class Reptilia",
+  "links": [
+   [
+    "cold-blooded",
+    "cold-blooded_s2"
+   ],
+   [
+    "vertebrate",
+    "vertebrate_s1"
+   ],
+   [
+    "class Reptilia",
+    "class_reptilia_s1"
+   ]
+  ],
+  "example": "Tortoises, turtles, snakes, lizards, alligators and crocodiles are reptiles. The group also includes extinct forms.",
+  "reason": "The named examples illustrate the category.",
+  "exampleLinks": [
+   [
+    "Tortoises",
+    "tortoise_s1"
+   ],
+   [
+    "turtles",
+    "turtle_s2"
+   ],
+   [
+    "snakes",
+    "snake_s1"
+   ],
+   [
+    "lizards",
+    "lizard_s1"
+   ],
+   [
+    "alligators",
+    "alligator_s2"
+   ],
+   [
+    "crocodiles",
+    "crocodile_s1"
+   ],
+   [
+    "group",
+    "group_s1"
+   ]
+  ]
+ },
+ {
+  "label": "saint_paul_s2",
+  "core": "the capital of the state of Minnesota, located in southeastern Minnesota on the Mississippi river",
+  "links": [
+   [
+    "capital",
+    "capital_s3"
+   ],
+   [
+    "state",
+    "state_s1"
+   ],
+   [
+    "Minnesota",
+    "minnesota_s1"
+   ],
+   [
+    "located",
+    "located_s1"
+   ],
+   [
+    "southeastern",
+    "southeastern_s1"
+   ],
+   [
+    "Minnesota",
+    "minnesota_s1"
+   ],
+   [
+    "Mississippi river",
+    "mississippi_river_s1"
+   ]
+  ],
+  "example": "Saint Paul and adjacent Minneapolis are known as the Twin Cities.",
+  "reason": "The city is identified by its status as state capital. Its nickname is supplementary.",
+  "exampleLinks": [
+   [
+    "Minneapolis",
+    "minneapolis_s1"
+   ],
+   [
+    "Twin Cities",
+    "twin_cities_s1"
+   ]
+  ],
+  "kind": "Context"
+ },
+ {
+  "label": "semiformal_s1",
+  "core": "moderately formal",
+  "links": [
+   [
+    "moderately",
+    "moderately_s1"
+   ],
+   [
+    "formal",
+    "formal_s3"
+   ]
+  ],
+  "example": "A semiformal invitation may call for a dinner jacket.",
+  "reason": "The jacket is an example of a dress requirement.",
+  "exampleLinks": [
+   [
+    "dinner jacket",
+    "dinner_jacket_s1"
+   ]
+  ]
+ },
+ {
+  "label": "sun_blocker_s1",
+  "core": "a cream spread on the skin that contains a chemical to filter out ultraviolet light and protect from sunburn",
+  "links": [
+   [
+    "cream",
+    "cream_s3"
+   ],
+   [
+    "spread",
+    "spread_s20"
+   ],
+   [
+    "skin",
+    "skin_s1"
+   ],
+   [
+    "contains",
+    "contain_s1"
+   ],
+   [
+    "chemical",
+    "chemical_s1"
+   ],
+   [
+    "filter out",
+    "filter_out_s1"
+   ],
+   [
+    "ultraviolet light",
+    "ultraviolet_light_s1"
+   ],
+   [
+    "protect",
+    "protect_s1"
+   ],
+   [
+    "sunburn",
+    "sunburn_s2"
+   ]
+  ],
+  "example": "PABA is one chemical that has been used in sun blockers.",
+  "reason": "The named chemical illustrates a possible ingredient.",
+  "exampleLinks": [
+   [
+    "PABA",
+    "paba_s1"
+   ],
+   [
+    "chemical",
+    "chemical_s1"
+   ]
+  ]
+ },
+ {
+  "label": "theory_of_preformation_s1",
+  "core": "a theory (popular in the 18th century and now discredited) that an individual develops by simple enlargement of a tiny fully formed organism that exists in the germ cell",
+  "links": [
+   [
+    "theory",
+    "theory_s2"
+   ],
+   [
+    "popular",
+    "popular_s1"
+   ],
+   [
+    "18th",
+    "18th_s1"
+   ],
+   [
+    "century",
+    "century_s1"
+   ],
+   [
+    "now",
+    "now_s3"
+   ],
+   [
+    "discredited",
+    "discredit_s4"
+   ],
+   [
+    "individual",
+    "individual_s2"
+   ],
+   [
+    "develops",
+    "develop_s10"
+   ],
+   [
+    "simple",
+    "simple_s5"
+   ],
+   [
+    "enlargement",
+    "enlargement_s1"
+   ],
+   [
+    "tiny",
+    "tiny_s1"
+   ],
+   [
+    "fully",
+    "fully_s1"
+   ],
+   [
+    "formed",
+    "formed_s1"
+   ],
+   [
+    "organism",
+    "organism_s1"
+   ],
+   [
+    "exists",
+    "exist_s1"
+   ],
+   [
+    "germ cell",
+    "germ_cell_s1"
+   ]
+  ],
+  "example": "In the theory of preformation, the tiny fully formed individual was called a homunculus.",
+  "reason": "The parenthesis names an organism already described in full.",
+  "exampleLinks": [
+   [
+    "theory",
+    "theory_s2"
+   ],
+   [
+    "individual",
+    "individual_s2"
+   ],
+   [
+    "homunculus",
+    "homunculus_s2"
+   ]
+  ],
+  "kind": "Context"
+ },
+ {
+  "label": "top_fermentation_s1",
+  "core": "a violent kind of alcoholic fermentation at a temperature high enough to carry the yeast cells to the top of the fermenting liquid",
+  "links": [
+   [
+    "violent",
+    "violent_s1"
+   ],
+   [
+    "kind",
+    "kind_s1"
+   ],
+   [
+    "alcoholic",
+    "alcoholic_s2"
+   ],
+   [
+    "fermentation",
+    "fermentation_s2"
+   ],
+   [
+    "temperature",
+    "temperature_s1"
+   ],
+   [
+    "high",
+    "high_s8"
+   ],
+   [
+    "enough",
+    "enough_s3"
+   ],
+   [
+    "carry",
+    "carry_s2"
+   ],
+   [
+    "yeast",
+    "yeast_s2"
+   ],
+   [
+    "cells",
+    "cell_s2"
+   ],
+   [
+    "top",
+    "top_s1"
+   ],
+   [
+    "fermenting",
+    "ferment_s6"
+   ],
+   [
+    "liquid",
+    "liquid_s1"
+   ]
+  ],
+  "example": "Ale is made by top fermentation.",
+  "reason": "The application illustrates what the material is used for.",
+  "exampleLinks": [
+   [
+    "Ale",
+    "ale_s1"
+   ]
+  ]
+ },
+ {
+  "label": "tristan_s1",
+  "core": "in legend, the nephew of the king of Cornwall who fell in love with his uncle’s bride after they mistakenly drank a love potion",
+  "links": [
+   [
+    "legend",
+    "legend_s1"
+   ],
+   [
+    "nephew",
+    "nephew_s1"
+   ],
+   [
+    "king",
+    "king_s1"
+   ],
+   [
+    "Cornwall",
+    "cornwall_s1"
+   ],
+   [
+    "fell in love",
+    "fall_in_love_s1"
+   ],
+   [
+    "uncle’s",
+    "uncle_s1"
+   ],
+   [
+    "bride",
+    "bride_s1"
+   ],
+   [
+    "mistakenly",
+    "mistakenly_s1"
+   ],
+   [
+    "drank",
+    "drink_s6"
+   ],
+   [
+    "love",
+    "love_s1"
+   ],
+   [
+    "potion",
+    "potion_s1"
+   ]
+  ],
+  "example": "In the medieval legend, the potion left Tristan and Iseult, his uncle’s bride, eternally in love.",
+  "reason": "The relationship identifies the bride without her name.",
+  "exampleLinks": [
+   [
+    "legend",
+    "legend_s1"
+   ],
+   [
+    "potion",
+    "potion_s1"
+   ],
+   [
+    "Iseult",
+    "iseult_s1"
+   ],
+   [
+    "uncle",
+    "uncle_s1"
+   ],
+   [
+    "bride",
+    "bride_s1"
+   ],
+   [
+    "love",
+    "love_s1"
+   ]
+  ],
+  "kind": "Context"
+ },
+ {
+  "label": "urobilinogen_s1",
+  "core": "a chromogen formed in the intestine when bilirubin is broken down",
+  "links": [
+   [
+    "chromogen",
+    "chromogen_s1"
+   ],
+   [
+    "formed",
+    "form_s17"
+   ],
+   [
+    "intestine",
+    "intestine_s1"
+   ],
+   [
+    "bilirubin",
+    "bilirubin_s1"
+   ],
+   [
+    "broken down",
+    "break_down_s7"
+   ]
+  ],
+  "example": "Oxidation converts urobilinogen to urobilins. Some urobilinogen leaves the body in feces, and some is reabsorbed and excreted in bile or urine.",
+  "reason": "The substance is identified by its origin. Its later transformations are supplementary.",
+  "exampleLinks": [
+   [
+    "Oxidation",
+    "oxidation_s1"
+   ],
+   [
+    "urobilins",
+    "urobilin_s1"
+   ],
+   [
+    "feces",
+    "feces_s1"
+   ],
+   [
+    "bile",
+    "bile_s1"
+   ],
+   [
+    "urine",
+    "urine_s1"
+   ]
+  ],
+  "kind": "Context"
+ },
+ {
+  "label": "white_goods_s1",
+  "core": "large electrical home appliances that are typically finished in white enamel",
+  "links": [
+   [
+    "large",
+    "large_s2"
+   ],
+   [
+    "electrical",
+    "electrical_s2"
+   ],
+   [
+    "home appliances",
+    "home_appliance_s1"
+   ],
+   [
+    "typically",
+    "typically_s1"
+   ],
+   [
+    "finished",
+    "finish_s13"
+   ],
+   [
+    "white",
+    "white_s14"
+   ],
+   [
+    "enamel",
+    "enamel_s3"
+   ]
+  ],
+  "example": "Refrigerators and washing machines are examples of white goods.",
+  "reason": "The named examples illustrate the category.",
+  "exampleLinks": [
+   [
+    "Refrigerators",
+    "refrigerator_s1"
+   ],
+   [
+    "washing machines",
+    "washing_machine_s1"
+   ]
+  ]
+ },
+ {
+  "label": "william_jennings_bryan_s1",
+  "core": "a United States lawyer and politician who advocated free silver (1860–1925)",
+  "links": [
+   [
+    "United States",
+    "united_states_s1"
+   ],
+   [
+    "lawyer",
+    "lawyer_s1"
+   ],
+   [
+    "politician",
+    "politician_s2"
+   ],
+   [
+    "advocated",
+    "advocate_s4"
+   ],
+   [
+    "free",
+    "free_s22"
+   ],
+   [
+    "silver",
+    "silver_s2"
+   ]
+  ],
+  "example": "In 1925, William Jennings Bryan helped prosecute John Scopes for teaching evolution in a Tennessee high school.",
+  "reason": "The trial is a biographical episode.",
+  "exampleLinks": [
+   [
+    "John Scopes",
+    "john_scopes_s1"
+   ],
+   [
+    "evolution",
+    "evolution_s2"
+   ],
+   [
+    "Tennessee",
+    "tennessee_s1"
+   ],
+   [
+    "high school",
+    "highschool_s1"
+   ]
+  ],
+  "kind": "Context"
+ },
+ {
+  "label": "stone_s6",
+  "core": "the hard, usually woody inner layer of the pericarp of some fruits that contains the seed",
+  "links": [
+   [
+    "hard",
+    "hard_s3"
+   ],
+   [
+    "usually",
+    "usually_s1"
+   ],
+   [
+    "woody",
+    "woody_s1"
+   ],
+   [
+    "inner",
+    "inner_s2"
+   ],
+   [
+    "layer",
+    "layer_s2"
+   ],
+   [
+    "pericarp",
+    "pericarp_s1"
+   ],
+   [
+    "fruits",
+    "fruit_s1"
+   ],
+   [
+    "contains",
+    "contain_s1"
+   ],
+   [
+    "seed",
+    "seed_s2"
+   ]
+  ],
+  "example": "Peaches, plums, cherries and olives all contain stones.",
+  "reason": "The named examples illustrate the category.",
+  "exampleLinks": [
+   [
+    "Peaches",
+    "peach_s3"
+   ],
+   [
+    "plums",
+    "plum_s2"
+   ],
+   [
+    "cherries",
+    "cherry_s3"
+   ],
+   [
+    "olives",
+    "olive_s4"
+   ]
+  ]
+ },
+ {
+  "label": "belmont_park_s1",
+  "core": "a racetrack for thoroughbred racing on Long Island and the site of the Belmont Stakes",
+  "links": [
+   [
+    "racetrack",
+    "racetrack_s1"
+   ],
+   [
+    "thoroughbred racing",
+    "thoroughbred_racing_s1"
+   ],
+   [
+    "Long Island",
+    "long_island_s1"
+   ],
+   [
+    "site",
+    "site_s1"
+   ],
+   [
+    "Belmont Stakes",
+    "belmont_stakes_s1"
+   ]
+  ],
+  "example": "Belmont Park is in Elmont.",
+  "reason": "The event and island identify the racetrack independently of the town.",
+  "exampleLinks": [
+   [
+    "Elmont",
+    "elmont_s1"
+   ]
+  ],
+  "kind": "Context"
+ },
+ {
+  "label": "asbestosis_s1",
+  "core": "lung disease caused by inhaling asbestos particles",
+  "links": [
+   [
+    "lung",
+    "lung_s1"
+   ],
+   [
+    "disease",
+    "disease_s1"
+   ],
+   [
+    "caused",
+    "cause_s6"
+   ],
+   [
+    "inhaling",
+    "inhale_s2"
+   ],
+   [
+    "asbestos",
+    "asbestos_s1"
+   ],
+   [
+    "particles",
+    "particle_s1"
+   ]
+  ],
+  "example": "",
+  "reason": "The linked entry now explains the term independently, so the original description can stand.",
+  "exampleLinks": []
+ },
+ {
+  "label": "asbestos_s1",
+  "core": "a fibrous amphibole used for making fireproof articles",
+  "links": [
+   [
+    "fibrous",
+    "fibrous_s1"
+   ],
+   [
+    "amphibole",
+    "amphibole_s1"
+   ],
+   [
+    "used",
+    "use_s8"
+   ],
+   [
+    "making",
+    "make_s8"
+   ],
+   [
+    "fireproof",
+    "fireproof_s2"
+   ],
+   [
+    "articles",
+    "article_s2"
+   ]
+  ],
+  "example": "Inhaling asbestos fibers can cause asbestosis or lung cancer.",
+  "reason": "The health effects are supplementary to the mineral description and use.",
+  "exampleLinks": [
+   [
+    "asbestosis",
+    "asbestosis_s1"
+   ],
+   [
+    "lung cancer",
+    "lung_cancer_s1"
+   ]
+  ],
+  "kind": "Context"
+ },
+ {
+  "label": "brachiocephalic_vein_s1",
+  "core": "a vein formed by the union of the internal jugular vein and the subclavian vein",
+  "links": [
+   [
+    "vein",
+    "vein_s1"
+   ],
+   [
+    "formed",
+    "form_s17"
+   ],
+   [
+    "union",
+    "union_s9"
+   ],
+   [
+    "internal jugular vein",
+    "internal_jugular_vein_s1"
+   ],
+   [
+    "subclavian vein",
+    "subclavian_vein_s1"
+   ]
+  ],
+  "example": "",
+  "reason": "The linked entry now explains the term independently, so the original description can stand.",
+  "exampleLinks": []
+ },
+ {
+  "label": "internal_jugular_vein_s1",
+  "core": "a continuation of the sigmoid sinus of the dura mater",
+  "links": [
+   [
+    "continuation",
+    "continuation_s4"
+   ],
+   [
+    "sigmoid sinus",
+    "sigmoid_sinus_s1"
+   ],
+   [
+    "dura mater",
+    "dura_mater_s1"
+   ]
+  ],
+  "example": "The internal jugular vein joins the subclavian vein to form the brachiocephalic vein.",
+  "reason": "The vein’s origin identifies it. The junction is described separately.",
+  "exampleLinks": [
+   [
+    "subclavian vein",
+    "subclavian_vein_s1"
+   ],
+   [
+    "brachiocephalic vein",
+    "brachiocephalic_vein_s1"
+   ]
+  ],
+  "kind": "Context"
+ },
+ {
+  "label": "subclavian_vein_s1",
+  "core": "a continuation of the axillary vein",
+  "links": [
+   [
+    "continuation",
+    "continuation_s4"
+   ],
+   [
+    "axillary vein",
+    "axillary_vein_s1"
+   ]
+  ],
+  "example": "The subclavian vein joins the internal jugular vein to form the brachiocephalic vein.",
+  "reason": "The vein’s origin identifies it. The junction is described separately.",
+  "exampleLinks": [
+   [
+    "internal jugular vein",
+    "internal_jugular_vein_s1"
+   ],
+   [
+    "brachiocephalic vein",
+    "brachiocephalic_vein_s1"
+   ]
+  ],
+  "kind": "Context"
+ },
+ {
+  "label": "caloosahatchee_canal_s1",
+  "core": "a canal that connects Lake Okeechobee with the Caloosahatchee River in southern Florida to form part of the Cross-Florida Waterway",
+  "links": [
+   [
+    "canal",
+    "canal_s3"
+   ],
+   [
+    "connects",
+    "connect_s1"
+   ],
+   [
+    "Lake Okeechobee",
+    "lake_okeechobee_s1"
+   ],
+   [
+    "Caloosahatchee River",
+    "caloosahatchee_river_s1"
+   ],
+   [
+    "southern",
+    "southern_s3"
+   ],
+   [
+    "Florida",
+    "florida_s1"
+   ],
+   [
+    "form",
+    "form_s18"
+   ],
+   [
+    "part",
+    "part_s1"
+   ],
+   [
+    "Cross-Florida Waterway",
+    "cross-florida_waterway_s1"
+   ]
+  ],
+  "example": "",
+  "reason": "The linked entry now explains the term independently, so the original description can stand.",
+  "exampleLinks": []
+ },
+ {
+  "label": "caloosahatchee_river_s1",
+  "core": "a river in southern Florida that flows westerly to the Gulf of Mexico",
+  "links": [
+   [
+    "river",
+    "river_s1"
+   ],
+   [
+    "southern",
+    "southern_s3"
+   ],
+   [
+    "Florida",
+    "florida_s1"
+   ],
+   [
+    "flows",
+    "flow_s8"
+   ],
+   [
+    "westerly",
+    "westerly_s4"
+   ],
+   [
+    "Gulf of Mexico",
+    "gulf_of_mexico_s1"
+   ]
+  ],
+  "example": "The Caloosahatchee River forms the western end of the Cross-Florida Waterway. Small boats can travel between the Atlantic Ocean and the Gulf of Mexico by way of Lake Okeechobee, the Caloosahatchee Canal and this river.",
+  "reason": "The route describes travel along the river.",
+  "exampleLinks": [
+   [
+    "Cross-Florida Waterway",
+    "cross-florida_waterway_s1"
+   ],
+   [
+    "boats",
+    "boat_s1"
+   ],
+   [
+    "Atlantic Ocean",
+    "atlantic_ocean_s1"
+   ],
+   [
+    "Gulf of Mexico",
+    "gulf_of_mexico_s1"
+   ],
+   [
+    "Lake Okeechobee",
+    "lake_okeechobee_s1"
+   ],
+   [
+    "Caloosahatchee Canal",
+    "caloosahatchee_canal_s1"
+   ]
+  ],
+  "kind": "Context"
+ },
+ {
+  "label": "cross-florida_waterway_s1",
+  "core": "a waterway used by small boats to travel between the Atlantic Ocean and the Gulf of Mexico through Lake Okeechobee and the Caloosahatchee River",
+  "links": [
+   [
+    "waterway",
+    "waterway_s1"
+   ],
+   [
+    "used",
+    "use_s8"
+   ],
+   [
+    "small",
+    "small_s3"
+   ],
+   [
+    "boats",
+    "boat_s1"
+   ],
+   [
+    "travel",
+    "travel_s4"
+   ],
+   [
+    "Atlantic Ocean",
+    "atlantic_ocean_s1"
+   ],
+   [
+    "Gulf of Mexico",
+    "gulf_of_mexico_s1"
+   ],
+   [
+    "Lake Okeechobee",
+    "lake_okeechobee_s1"
+   ],
+   [
+    "Caloosahatchee River",
+    "caloosahatchee_river_s1"
+   ]
+  ],
+  "example": "The Cross-Florida Waterway follows the Caloosahatchee Canal between Lake Okeechobee and the Caloosahatchee River.",
+  "reason": "The stretch between the lake and river is an itinerary detail.",
+  "exampleLinks": [
+   [
+    "Caloosahatchee Canal",
+    "caloosahatchee_canal_s1"
+   ],
+   [
+    "Lake Okeechobee",
+    "lake_okeechobee_s1"
+   ],
+   [
+    "Caloosahatchee River",
+    "caloosahatchee_river_s1"
+   ]
+  ],
+  "kind": "Context"
+ },
+ {
+  "label": "cedar_chest_s1",
+  "core": "a chest made of cedar",
+  "links": [
+   [
+    "chest",
+    "chest_s2"
+   ],
+   [
+    "made",
+    "make_s14"
+   ],
+   [
+    "cedar",
+    "cedar_s2"
+   ]
+  ],
+  "example": "",
+  "reason": "The linked entry now explains the term independently, so the original description can stand.",
+  "exampleLinks": []
+ },
+ {
+  "label": "cedar_s2",
+  "core": "durable aromatic wood of any of numerous cedar trees",
+  "links": [
+   [
+    "durable",
+    "durable_s3"
+   ],
+   [
+    "aromatic",
+    "aromatic_s2"
+   ],
+   [
+    "wood",
+    "wood_s1"
+   ],
+   [
+    "numerous",
+    "numerous_s1"
+   ],
+   [
+    "cedar trees",
+    "cedar_tree_s1"
+   ]
+  ],
+  "example": "Red cedar wood is often used to make cedar chests.",
+  "reason": "The application illustrates what the material is used for.",
+  "exampleLinks": [
+   [
+    "Red cedar",
+    "red_cedar_s1"
+   ],
+   [
+    "wood",
+    "wood_s1"
+   ],
+   [
+    "cedar chests",
+    "cedar_chest_s1"
+   ]
+  ]
+ },
+ {
+  "label": "concrete_s1",
+  "core": "a strong hard building material composed of sand and gravel and cement and water",
+  "links": [
+   [
+    "strong",
+    "strong_s1"
+   ],
+   [
+    "hard",
+    "hard_s3"
+   ],
+   [
+    "building material",
+    "building_material_s1"
+   ],
+   [
+    "composed",
+    "compose_s1"
+   ],
+   [
+    "sand",
+    "sand_s1"
+   ],
+   [
+    "gravel",
+    "gravel_s1"
+   ],
+   [
+    "cement",
+    "cement_s2"
+   ],
+   [
+    "water",
+    "water_s1"
+   ]
+  ],
+  "example": "",
+  "reason": "The linked entry now explains the term independently, so the original description can stand.",
+  "exampleLinks": []
+ },
+ {
+  "label": "cement_s2",
+  "core": "a building material that is a powder made of a mixture of calcined limestone and clay",
+  "links": [
+   [
+    "building material",
+    "building_material_s1"
+   ],
+   [
+    "is",
+    "be_s2"
+   ],
+   [
+    "powder",
+    "powder_s1"
+   ],
+   [
+    "made",
+    "make_s14"
+   ],
+   [
+    "mixture",
+    "mixture_s1"
+   ],
+   [
+    "calcined",
+    "calcine_s1"
+   ],
+   [
+    "limestone",
+    "limestone_s1"
+   ],
+   [
+    "clay",
+    "clay_s1"
+   ]
+  ],
+  "example": "Cement is mixed with water and sand or gravel to make concrete or mortar.",
+  "reason": "The application illustrates what the material is used for.",
+  "exampleLinks": [
+   [
+    "water",
+    "water_s1"
+   ],
+   [
+    "sand",
+    "sand_s1"
+   ],
+   [
+    "gravel",
+    "gravel_s1"
+   ],
+   [
+    "concrete",
+    "concrete_s1"
+   ],
+   [
+    "mortar",
+    "mortar_s2"
+   ]
+  ]
+ },
+ {
+  "label": "family_asparagaceae_s1",
+  "core": "a family that includes the genus Asparagus and is one of the families into which some classification systems subdivide the Liliaceae",
+  "links": [
+   [
+    "family",
+    "family_s6"
+   ],
+   [
+    "includes",
+    "include_s1"
+   ],
+   [
+    "genus Asparagus",
+    "genus_asparagus_s1"
+   ],
+   [
+    "families",
+    "family_s6"
+   ],
+   [
+    "classification systems",
+    "classification_system_s1"
+   ],
+   [
+    "subdivide",
+    "subdivide_s2"
+   ],
+   [
+    "Liliaceae",
+    "liliaceae_s1"
+   ]
+  ],
+  "example": "Some classifications treat Asparagaceae as a subfamily and some place Ruscus in it.",
+  "reason": "The alternative rank and placement of Ruscus vary.",
+  "exampleLinks": [
+   [
+    "classifications",
+    "classification_s1"
+   ],
+   [
+    "subfamily",
+    "subfamily_s1"
+   ],
+   [
+    "Ruscus",
+    "ruscus_s1"
+   ]
+  ],
+  "kind": "Context"
+ },
+ {
+  "label": "genus_asparagus_s1",
+  "core": "large genus of Old World perennial herbs with erect or spreading or climbing stems and small scalelike leaves and inconspicuous flowers",
+  "links": [
+   [
+    "large",
+    "large_s2"
+   ],
+   [
+    "genus",
+    "genus_s2"
+   ],
+   [
+    "Old World",
+    "old_world_s1"
+   ],
+   [
+    "perennial",
+    "perennial_s2"
+   ],
+   [
+    "herbs",
+    "herb_s1"
+   ],
+   [
+    "erect",
+    "erect_s3"
+   ],
+   [
+    "spreading",
+    "spread_s11"
+   ],
+   [
+    "climbing",
+    "climb_s4"
+   ],
+   [
+    "stems",
+    "stem_s2"
+   ],
+   [
+    "small",
+    "small_s3"
+   ],
+   [
+    "scalelike",
+    "scalelike_s1"
+   ],
+   [
+    "leaves",
+    "leaf_s1"
+   ],
+   [
+    "inconspicuous",
+    "inconspicuous_s1"
+   ],
+   [
+    "flowers",
+    "flower_s2"
+   ]
+  ],
+  "example": "Some classifications place Asparagus in the family Asparagaceae.",
+  "reason": "The alternate classification is separate from the identifying traits.",
+  "exampleLinks": [
+   [
+    "classifications",
+    "classification_s1"
+   ],
+   [
+    "family Asparagaceae",
+    "family_asparagaceae_s1"
+   ]
+  ],
+  "kind": "Context"
+ },
+ {
+  "label": "genus_gentianella_s1",
+  "core": "a genus of herbs with flowers that resemble those of gentians, included in genus Gentiana in some classifications",
+  "links": [
+   [
+    "genus",
+    "genus_s2"
+   ],
+   [
+    "herbs",
+    "herb_s1"
+   ],
+   [
+    "flowers",
+    "flower_s2"
+   ],
+   [
+    "resemble",
+    "resemble_s1"
+   ],
+   [
+    "gentians",
+    "gentian_s1"
+   ],
+   [
+    "included",
+    "include_s1"
+   ],
+   [
+    "genus Gentiana",
+    "genus_gentiana_s1"
+   ],
+   [
+    "classifications",
+    "classification_s1"
+   ]
+  ],
+  "example": "",
+  "reason": "The linked entry now explains the term independently, so the original description can stand.",
+  "exampleLinks": []
+ },
+ {
+  "label": "gentian_s1",
+  "core": "any of various plants of the family Gentianaceae",
+  "links": [
+   [
+    "various",
+    "various_s1"
+   ],
+   [
+    "plants",
+    "plant_s2"
+   ],
+   [
+    "family Gentianaceae",
+    "family_gentianaceae_s1"
+   ]
+  ],
+  "example": "Gentians include plants in the genera Gentiana, Gentianella and Gentianopsis.",
+  "reason": "The genera illustrate the family.",
+  "exampleLinks": [
+   [
+    "plants",
+    "plant_s2"
+   ],
+   [
+    "genera",
+    "genus_s2"
+   ],
+   [
+    "Gentiana",
+    "genus_gentiana_s1"
+   ],
+   [
+    "Gentianella",
+    "genus_gentianella_s1"
+   ],
+   [
+    "Gentianopsis",
+    "genus_gentianopsis_s1"
+   ]
+  ]
+ },
+ {
+  "label": "grand_canyon_s1",
+  "core": "the enormous gorge of the Colorado River in northern Arizona",
+  "links": [
+   [
+    "enormous",
+    "enormous_s1"
+   ],
+   [
+    "gorge",
+    "gorge_s1"
+   ],
+   [
+    "Colorado River",
+    "colorado_river_s2"
+   ],
+   [
+    "northern",
+    "northern_s2"
+   ],
+   [
+    "Arizona",
+    "arizona_s1"
+   ]
+  ],
+  "example": "",
+  "reason": "The linked entry now explains the term independently, so the original description can stand.",
+  "exampleLinks": []
+ },
+ {
+  "label": "arizona_s1",
+  "core": "a state in the southwestern United States with the Colorado River forming its border with California",
+  "links": [
+   [
+    "state",
+    "state_s1"
+   ],
+   [
+    "southwestern United States",
+    "southwestern_united_states_s1"
+   ],
+   [
+    "Colorado River",
+    "colorado_river_s2"
+   ],
+   [
+    "forming",
+    "form_s18"
+   ],
+   [
+    "border",
+    "border_s1"
+   ],
+   [
+    "California",
+    "california_s1"
+   ]
+  ],
+  "example": "The Grand Canyon is in Arizona.",
+  "reason": "The river boundary is given in the description of the Colorado River and identifies the state.",
+  "exampleLinks": [
+   [
+    "Grand Canyon",
+    "grand_canyon_s1"
+   ]
+  ],
+  "kind": "Context"
+ },
+ {
+  "label": "colorado_river_s2",
+  "core": "an important river in the southwestern United States that rises in the Rocky Mountains of northern Colorado and flows southwest through Utah and southward through the southern tip of Nevada to Mexico and the Gulf of California",
+  "links": [
+   [
+    "important",
+    "important_s1"
+   ],
+   [
+    "river",
+    "river_s1"
+   ],
+   [
+    "southwestern United States",
+    "southwestern_united_states_s1"
+   ],
+   [
+    "rises",
+    "rise_s11"
+   ],
+   [
+    "Rocky Mountains",
+    "rocky_mountains_s1"
+   ],
+   [
+    "northern",
+    "northern_s2"
+   ],
+   [
+    "Colorado",
+    "colorado_s1"
+   ],
+   [
+    "flows",
+    "flow_s8"
+   ],
+   [
+    "southwest",
+    "southwest_s7"
+   ],
+   [
+    "Utah",
+    "utah_s1"
+   ],
+   [
+    "southward",
+    "southward_s3"
+   ],
+   [
+    "southern",
+    "southern_s1"
+   ],
+   [
+    "tip",
+    "tip_s1"
+   ],
+   [
+    "Nevada",
+    "nevada_s1"
+   ],
+   [
+    "Mexico",
+    "mexico_s1"
+   ],
+   [
+    "Gulf of California",
+    "gulf_of_california_s1"
+   ]
+  ],
+  "example": "The Colorado River flows through the Grand Canyon in Arizona and forms the border between California and Arizona. It is the main source of water in the southwestern United States.",
+  "reason": "The source and outlet identify the river. The landmark, state boundary and water use are supporting details.",
+  "exampleLinks": [
+   [
+    "Grand Canyon",
+    "grand_canyon_s1"
+   ],
+   [
+    "Arizona",
+    "arizona_s1"
+   ],
+   [
+    "border",
+    "border_s1"
+   ],
+   [
+    "California",
+    "california_s1"
+   ],
+   [
+    "Arizona",
+    "arizona_s1"
+   ],
+   [
+    "source",
+    "source_s1"
+   ],
+   [
+    "water",
+    "water_s1"
+   ],
+   [
+    "southwestern United States",
+    "southwestern_united_states_s1"
+   ]
+  ],
+  "kind": "Context"
+ },
+ {
+  "label": "james_edmund_scripps_s1",
+  "core": "United States newspaper publisher and half-brother of Edward Wyllis Scripps (1835-1908)",
+  "links": [
+   [
+    "United States",
+    "united_states_s1"
+   ],
+   [
+    "newspaper publisher",
+    "newspaper_publisher_s1"
+   ],
+   [
+    "half-brother",
+    "half-brother_s1"
+   ],
+   [
+    "Edward Wyllis Scripps",
+    "edward_wyllis_scripps_s1"
+   ]
+  ],
+  "example": "",
+  "reason": "The linked entry now explains the term independently, so the original description can stand.",
+  "exampleLinks": []
+ },
+ {
+  "label": "edward_wyllis_scripps_s1",
+  "core": "a United States newspaper publisher who founded an important press association (1854–1926)",
+  "links": [
+   [
+    "United States",
+    "united_states_s1"
+   ],
+   [
+    "newspaper publisher",
+    "newspaper_publisher_s1"
+   ],
+   [
+    "founded",
+    "found_s2"
+   ],
+   [
+    "important",
+    "important_s1"
+   ],
+   [
+    "press association",
+    "press_association_s1"
+   ]
+  ],
+  "example": "Edward Wyllis Scripps was the half-brother of James Edmund Scripps.",
+  "reason": "The publisher’s achievement identifies him independently of his family connection.",
+  "exampleLinks": [
+   [
+    "half-brother",
+    "half-brother_s1"
+   ],
+   [
+    "James Edmund Scripps",
+    "james_edmund_scripps_s1"
+   ]
+  ],
+  "kind": "Context"
+ },
+ {
+  "label": "lady_godiva_s1",
+  "core": "according to legend, she rode naked through Coventry to persuade her husband not to tax the townspeople so heavily",
+  "links": [
+   [
+    "legend",
+    "legend_s1"
+   ],
+   [
+    "rode",
+    "ride_s3"
+   ],
+   [
+    "naked",
+    "naked_s1"
+   ],
+   [
+    "Coventry",
+    "coventry_s2"
+   ],
+   [
+    "persuade",
+    "persuade_s2"
+   ],
+   [
+    "husband",
+    "husband_s1"
+   ],
+   [
+    "not",
+    "not_s1"
+   ],
+   [
+    "tax",
+    "tax_s2"
+   ],
+   [
+    "townspeople",
+    "townspeople_s1"
+   ],
+   [
+    "heavily",
+    "heavily_s1"
+   ]
+  ],
+  "example": "Lady Godiva lived around 1040–1080. According to legend, the only person to look at her as she rode by was a man named Tom. The expression “Peeping Tom” became a synonym for a voyeur.",
+  "reason": "The expression has its own story.",
+  "exampleLinks": [
+   [
+    "legend",
+    "legend_s1"
+   ],
+   [
+    "person",
+    "person_s1"
+   ],
+   [
+    "man",
+    "man_s1"
+   ],
+   [
+    "Peeping Tom",
+    "peeping_tom_s1"
+   ],
+   [
+    "synonym",
+    "synonym_s1"
+   ],
+   [
+    "voyeur",
+    "voyeur_s1"
+   ]
+  ],
+  "kind": "Context"
+ },
+ {
+  "label": "coventry_s2",
+  "core": "an industrial city in central England devastated by air raids during World War II",
+  "links": [
+   [
+    "industrial",
+    "industrial_s1"
+   ],
+   [
+    "city",
+    "city_s1"
+   ],
+   [
+    "central",
+    "central_s3"
+   ],
+   [
+    "England",
+    "england_s1"
+   ],
+   [
+    "devastated",
+    "devastate_s1"
+   ],
+   [
+    "air raids",
+    "air_raid_s1"
+   ],
+   [
+    "World War II",
+    "world_war_ii_s1"
+   ]
+  ],
+  "example": "Coventry is remembered as the home of Lady Godiva in the eleventh century.",
+  "reason": "The legend illustrates the city’s history.",
+  "exampleLinks": [
+   [
+    "home",
+    "home_s3"
+   ],
+   [
+    "Lady Godiva",
+    "lady_godiva_s1"
+   ],
+   [
+    "century",
+    "century_s1"
+   ]
+  ],
+  "kind": "Context"
+ },
+ {
+  "label": "puerto_rico_s1",
+  "core": "a self-governing commonwealth associated with the United States occupying the island of Puerto Rico",
+  "links": [
+   [
+    "self-governing",
+    "self-governing_s1"
+   ],
+   [
+    "commonwealth",
+    "commonwealth_s1"
+   ],
+   [
+    "associated",
+    "associate_s8"
+   ],
+   [
+    "United States",
+    "united_states_s1"
+   ],
+   [
+    "occupying",
+    "occupy_s3"
+   ],
+   [
+    "island",
+    "island_s1"
+   ],
+   [
+    "Puerto Rico",
+    "puerto_rico_s2"
+   ]
+  ],
+  "example": "",
+  "reason": "The linked entry now explains the term independently, so the original description can stand.",
+  "exampleLinks": []
+ },
+ {
+  "label": "commonwealth_s1",
+  "core": "the official name of some states in the United States and associated territories",
+  "links": [
+   [
+    "official",
+    "official_s3"
+   ],
+   [
+    "name",
+    "name_s1"
+   ],
+   [
+    "states",
+    "state_s1"
+   ],
+   [
+    "United States",
+    "united_states_s1"
+   ],
+   [
+    "associated",
+    "associate_s6"
+   ],
+   [
+    "territories",
+    "territory_s3"
+   ]
+  ],
+  "example": "Massachusetts, Pennsylvania, Virginia, Kentucky and Puerto Rico use the name Commonwealth.",
+  "reason": "The names illustrate this official designation.",
+  "exampleLinks": [
+   [
+    "Massachusetts",
+    "massachusetts_s1"
+   ],
+   [
+    "Pennsylvania",
+    "pennsylvania_s1"
+   ],
+   [
+    "Virginia",
+    "virginia_s1"
+   ],
+   [
+    "Kentucky",
+    "kentucky_s1"
+   ],
+   [
+    "Puerto Rico",
+    "puerto_rico_s1"
+   ]
+  ]
+ },
+ {
+  "label": "richard_haldane_s1",
+  "core": "a Scottish statesman and brother of Elizabeth Haldane and John Haldane (1856–1928)",
+  "links": [
+   [
+    "Scottish",
+    "scottish_s2"
+   ],
+   [
+    "statesman",
+    "statesman_s1"
+   ],
+   [
+    "brother",
+    "brother_s1"
+   ],
+   [
+    "Elizabeth Haldane",
+    "elizabeth_haldane_s1"
+   ],
+   [
+    "John Haldane",
+    "john_haldane_s1"
+   ]
+  ],
+  "example": "",
+  "reason": "The linked entry now explains the term independently, so the original description can stand.",
+  "exampleLinks": []
+ },
+ {
+  "label": "elizabeth_haldane_s1",
+  "core": "a Scottish writer and sister of John Haldane (1862–1937)",
+  "links": [
+   [
+    "Scottish",
+    "scottish_s2"
+   ],
+   [
+    "writer",
+    "writer_s1"
+   ],
+   [
+    "sister",
+    "sister_s1"
+   ],
+   [
+    "John Haldane",
+    "john_haldane_s1"
+   ]
+  ],
+  "example": "Elizabeth Haldane’s brothers were Richard Haldane, a statesman, and John Haldane, a physiologist known for his work on industrial diseases.",
+  "reason": "The extended family biography is supplementary.",
+  "exampleLinks": [
+   [
+    "Richard Haldane",
+    "richard_haldane_s1"
+   ],
+   [
+    "statesman",
+    "statesman_s1"
+   ],
+   [
+    "John Haldane",
+    "john_haldane_s1"
+   ],
+   [
+    "physiologist",
+    "physiologist_s1"
+   ],
+   [
+    "industrial diseases",
+    "industrial_disease_s1"
+   ]
+  ],
+  "kind": "Context"
+ },
+ {
+  "label": "john_haldane_s1",
+  "core": "a Scottish physiologist noted for research into industrial diseases (1860–1936)",
+  "links": [
+   [
+    "Scottish",
+    "scottish_s2"
+   ],
+   [
+    "physiologist",
+    "physiologist_s1"
+   ],
+   [
+    "noted",
+    "note_s10"
+   ],
+   [
+    "research",
+    "research_s1"
+   ],
+   [
+    "industrial diseases",
+    "industrial_disease_s1"
+   ]
+  ],
+  "example": "John Haldane was the brother of Richard Haldane and Elizabeth Haldane.",
+  "reason": "The physiologist’s research distinguishes him independently of his siblings.",
+  "exampleLinks": [
+   [
+    "brother",
+    "brother_s1"
+   ],
+   [
+    "Richard Haldane",
+    "richard_haldane_s1"
+   ],
+   [
+    "Elizabeth Haldane",
+    "elizabeth_haldane_s1"
+   ]
+  ],
+  "kind": "Context"
+ },
+ {
+  "label": "sonata_form_s1",
+  "core": "a musical form having three sections, exposition, development and recapitulation",
+  "links": [
+   [
+    "musical",
+    "musical_s4"
+   ],
+   [
+    "form",
+    "form_s10"
+   ],
+   [
+    "having",
+    "have_s2"
+   ],
+   [
+    "sections",
+    "section_s1"
+   ],
+   [
+    "exposition",
+    "exposition_s4"
+   ],
+   [
+    "development",
+    "development_s9"
+   ],
+   [
+    "recapitulation",
+    "recapitulation_s2"
+   ]
+  ],
+  "example": "The first movement of a sonata or symphony often follows sonata form.",
+  "reason": "Typical placement is a usage note.",
+  "exampleLinks": [
+   [
+    "movement",
+    "movement_s5"
+   ],
+   [
+    "sonata",
+    "sonata_s1"
+   ],
+   [
+    "symphony",
+    "symphony_s1"
+   ]
+  ]
+ },
+ {
+  "label": "exposition_s4",
+  "core": "(music) the section of a movement where the major musical themes first occur",
+  "links": [
+   [
+    "music",
+    "music_s1"
+   ],
+   [
+    "section",
+    "section_s1"
+   ],
+   [
+    "movement",
+    "movement_s5"
+   ],
+   [
+    "major",
+    "major_s6"
+   ],
+   [
+    "musical themes",
+    "musical_theme_s1"
+   ],
+   [
+    "first",
+    "first_s1"
+   ],
+   [
+    "occur",
+    "occur_s1"
+   ]
+  ],
+  "example": "The exposition introduces the major themes in sonata form.",
+  "reason": "The musical form is a setting in which this section occurs.",
+  "exampleLinks": [
+   [
+    "sonata form",
+    "sonata_form_s1"
+   ]
+  ]
+ },
+ {
+  "label": "development_s9",
+  "core": "(music) the section of a composition or movement where the major musical themes are developed and elaborated",
+  "links": [
+   [
+    "music",
+    "music_s1"
+   ],
+   [
+    "section",
+    "section_s1"
+   ],
+   [
+    "composition",
+    "composition_s4"
+   ],
+   [
+    "movement",
+    "movement_s5"
+   ],
+   [
+    "major",
+    "major_s6"
+   ],
+   [
+    "musical themes",
+    "musical_theme_s1"
+   ],
+   [
+    "developed",
+    "develop_s1"
+   ],
+   [
+    "elaborated",
+    "elaborate_s1"
+   ]
+  ],
+  "example": "In sonata form, the development elaborates on the main themes.",
+  "reason": "The musical form is a setting in which this section occurs.",
+  "exampleLinks": [
+   [
+    "sonata form",
+    "sonata_form_s1"
+   ]
+  ]
+ },
+ {
+  "label": "recapitulation_s2",
+  "core": "(music) the section of a composition or movement in which musical themes that were introduced earlier are repeated",
+  "links": [
+   [
+    "music",
+    "music_s1"
+   ],
+   [
+    "section",
+    "section_s1"
+   ],
+   [
+    "composition",
+    "composition_s4"
+   ],
+   [
+    "movement",
+    "movement_s5"
+   ],
+   [
+    "musical themes",
+    "musical_theme_s1"
+   ],
+   [
+    "introduced",
+    "introduce_s7"
+   ],
+   [
+    "earlier",
+    "early_s1"
+   ],
+   [
+    "repeated",
+    "repeat_s7"
+   ]
+  ],
+  "example": "In sonata form, the recapitulation brings back earlier themes.",
+  "reason": "The musical form is a setting in which this section occurs.",
+  "exampleLinks": [
+   [
+    "sonata form",
+    "sonata_form_s1"
+   ]
+  ]
+ },
+ {
+  "label": "statutory_rape_s1",
+  "core": "sexual intercourse with a person who has not reached the age of consent, even if both participate willingly",
+  "links": [
+   [
+    "sexual intercourse",
+    "sexual_intercourse_s1"
+   ],
+   [
+    "person",
+    "person_s1"
+   ],
+   [
+    "not",
+    "not_s1"
+   ],
+   [
+    "reached",
+    "reach_s6"
+   ],
+   [
+    "age of consent",
+    "age_of_consent_s1"
+   ],
+   [
+    "even",
+    "even_s12"
+   ],
+   [
+    "both",
+    "both_s1"
+   ],
+   [
+    "participate",
+    "participate_s1"
+   ],
+   [
+    "willingly",
+    "willingly_s1"
+   ]
+  ],
+  "example": "The person below the age of consent may be a girl or a boy.",
+  "reason": "The age limit applies to both examples.",
+  "exampleLinks": [
+   [
+    "person",
+    "person_s1"
+   ],
+   [
+    "age of consent",
+    "age_of_consent_s1"
+   ],
+   [
+    "girl",
+    "girl_s2"
+   ],
+   [
+    "boy",
+    "boy_s1"
+   ]
+  ],
+  "kind": "Context"
+ },
+ {
+  "label": "age_of_consent_s1",
+  "core": "the minimum age for marrying without parental consent or the minimum age for consensual sexual relations",
+  "links": [
+   [
+    "minimum",
+    "minimum_s3"
+   ],
+   [
+    "age",
+    "age_s3"
+   ],
+   [
+    "marrying",
+    "marry_s1"
+   ],
+   [
+    "parental",
+    "parental_s2"
+   ],
+   [
+    "consent",
+    "consent_s1"
+   ],
+   [
+    "minimum",
+    "minimum_s3"
+   ],
+   [
+    "age",
+    "age_s3"
+   ],
+   [
+    "consensual",
+    "consensual_s1"
+   ],
+   [
+    "sexual relations",
+    "sexual_relation_s1"
+   ]
+  ],
+  "example": "The age of consent varies among US states. Intercourse with someone below that age can lead to a charge of assault or statutory rape.",
+  "reason": "The legal consequence and regional variation illustrate use of the age threshold.",
+  "exampleLinks": [
+   [
+    "states",
+    "state_s1"
+   ],
+   [
+    "Intercourse",
+    "intercourse_s2"
+   ],
+   [
+    "charge",
+    "charge_s1"
+   ],
+   [
+    "assault",
+    "assault_s4"
+   ],
+   [
+    "statutory rape",
+    "statutory_rape_s1"
+   ]
+  ],
+  "kind": "Context"
+ },
+ {
+  "label": "taj_mahal_s1",
+  "core": "the beautiful mausoleum at Agra built by the Mogul emperor Shah Jahan to commemorate his favorite wife (completed in 1649)",
+  "links": [
+   [
+    "beautiful",
+    "beautiful_s1"
+   ],
+   [
+    "mausoleum",
+    "mausoleum_s1"
+   ],
+   [
+    "Agra",
+    "agra_s1"
+   ],
+   [
+    "built",
+    "build_s3"
+   ],
+   [
+    "Mogul",
+    "mogul_s2"
+   ],
+   [
+    "emperor",
+    "emperor_s1"
+   ],
+   [
+    "Shah Jahan",
+    "shah_jahan_s1"
+   ],
+   [
+    "commemorate",
+    "commemorate_s3"
+   ],
+   [
+    "favorite",
+    "favorite_s5"
+   ],
+   [
+    "wife",
+    "wife_s1"
+   ],
+   [
+    "completed",
+    "complete_s2"
+   ]
+  ],
+  "example": "",
+  "reason": "The linked entry now explains the term independently, so the original description can stand.",
+  "exampleLinks": []
+ },
+ {
+  "label": "agra_s1",
+  "core": "a city in northern India and former capital of the Mogul empire",
+  "links": [
+   [
+    "city",
+    "city_s1"
+   ],
+   [
+    "northern",
+    "northern_s3"
+   ],
+   [
+    "India",
+    "india_s1"
+   ],
+   [
+    "former",
+    "former_s3"
+   ],
+   [
+    "capital",
+    "capital_s3"
+   ],
+   [
+    "Mogul empire",
+    "mogul_empire_s1"
+   ]
+  ],
+  "example": "Agra is the site of the Taj Mahal.",
+  "reason": "The landmark illustrates the city’s history.",
+  "exampleLinks": [
+   [
+    "site",
+    "site_s1"
+   ],
+   [
+    "Taj Mahal",
+    "taj_mahal_s1"
+   ]
+  ],
+  "kind": "Context"
+ },
+ {
+  "label": "shah_jahan_s1",
+  "core": "the Mogul emperor of India during whose reign the finest monuments of Mogul architecture were built (1592–1666)",
+  "links": [
+   [
+    "Mogul",
+    "mogul_s2"
+   ],
+   [
+    "emperor",
+    "emperor_s1"
+   ],
+   [
+    "India",
+    "india_s1"
+   ],
+   [
+    "reign",
+    "reign_s2"
+   ],
+   [
+    "finest",
+    "fine_s6"
+   ],
+   [
+    "monuments",
+    "monument_s1"
+   ],
+   [
+    "Mogul",
+    "mogul_s2"
+   ],
+   [
+    "architecture",
+    "architecture_s1"
+   ],
+   [
+    "built",
+    "build_s3"
+   ]
+  ],
+  "example": "The Taj Mahal at Agra was built during Shah Jahan’s reign.",
+  "reason": "The building is an example of the architecture.",
+  "exampleLinks": [
+   [
+    "Taj Mahal",
+    "taj_mahal_s1"
+   ],
+   [
+    "Agra",
+    "agra_s1"
+   ]
+  ],
+  "kind": "Context"
+ },
+ {
+  "label": "tapa_s1",
+  "core": "the thin fibrous bark of the paper mulberry and Pipturus albidus",
+  "links": [
+   [
+    "thin",
+    "thin_s5"
+   ],
+   [
+    "fibrous",
+    "fibrous_s1"
+   ],
+   [
+    "bark",
+    "bark_s1"
+   ],
+   [
+    "paper mulberry",
+    "paper_mulberry_s1"
+   ],
+   [
+    "Pipturus albidus",
+    "pipturus_albidus_s1"
+   ]
+  ],
+  "example": "",
+  "reason": "The linked entry now explains the term independently, so the original description can stand.",
+  "exampleLinks": []
+ },
+ {
+  "label": "paper_mulberry_s1",
+  "core": "a shrubby Asiatic tree having bark that resembles cloth",
+  "links": [
+   [
+    "shrubby",
+    "shrubby_s1"
+   ],
+   [
+    "Asiatic",
+    "asiatic_s2"
+   ],
+   [
+    "tree",
+    "tree_s1"
+   ],
+   [
+    "having",
+    "have_s2"
+   ],
+   [
+    "bark",
+    "bark_s1"
+   ],
+   [
+    "resembles",
+    "resemble_s1"
+   ],
+   [
+    "cloth",
+    "cloth_s1"
+   ]
+  ],
+  "example": "The bark of the paper mulberry is called tapa. Grown for shade in Europe and America, the tree bears hanging male catkins and urn-shaped female flowers followed by small orange-red berries.",
+  "reason": "The bark name, cultivation and flowering details supplement the identifying comparison.",
+  "exampleLinks": [
+   [
+    "bark",
+    "bark_s1"
+   ],
+   [
+    "tapa",
+    "tapa_s1"
+   ],
+   [
+    "Europe",
+    "europe_s1"
+   ],
+   [
+    "America",
+    "america_s2"
+   ],
+   [
+    "tree",
+    "tree_s1"
+   ],
+   [
+    "catkins",
+    "catkin_s1"
+   ],
+   [
+    "flowers",
+    "flower_s2"
+   ],
+   [
+    "berries",
+    "berry_s2"
+   ]
+  ],
+  "kind": "Context"
+ },
+ {
+  "label": "pipturus_albidus_s1",
+  "core": "a Hawaiian tree of genus Pipturus having bark from which cloth is made",
+  "links": [
+   [
+    "Hawaiian",
+    "hawaiian_s3"
+   ],
+   [
+    "tree",
+    "tree_s1"
+   ],
+   [
+    "genus Pipturus",
+    "genus_pipturus_s1"
+   ],
+   [
+    "having",
+    "have_s2"
+   ],
+   [
+    "bark",
+    "bark_s1"
+   ],
+   [
+    "cloth",
+    "cloth_s1"
+   ],
+   [
+    "made",
+    "make_s17"
+   ]
+  ],
+  "example": "The bark of Pipturus albidus is called tapa and is used to make tapa cloth.",
+  "reason": "The repeated name of the bark illustrates its use.",
+  "exampleLinks": [
+   [
+    "bark",
+    "bark_s1"
+   ],
+   [
+    "tapa",
+    "tapa_s1"
+   ],
+   [
+    "tapa",
+    "tapa_s1"
+   ],
+   [
+    "cloth",
+    "cloth_s1"
+   ]
+  ],
+  "kind": "Context"
+ },
+ {
+  "label": "wild_pansy_s1",
+  "core": "a common and long cultivated European herb from which most common garden pansies are derived",
+  "links": [
+   [
+    "common",
+    "common_s5"
+   ],
+   [
+    "long",
+    "long_s11"
+   ],
+   [
+    "cultivated",
+    "cultivated_s2"
+   ],
+   [
+    "European",
+    "european_s2"
+   ],
+   [
+    "herb",
+    "herb_s1"
+   ],
+   [
+    "common",
+    "common_s5"
+   ],
+   [
+    "garden",
+    "garden_s1"
+   ],
+   [
+    "pansies",
+    "pansy_s1"
+   ],
+   [
+    "derived",
+    "derive_s3"
+   ]
+  ],
+  "example": "",
+  "reason": "The linked entry now explains the term independently, so the original description can stand.",
+  "exampleLinks": []
+ },
+ {
+  "label": "pansy_s1",
+  "core": "a large-flowered garden plant having velvety petals of various colors",
+  "links": [
+   [
+    "large",
+    "large_s2"
+   ],
+   [
+    "flowered",
+    "flowered_s1"
+   ],
+   [
+    "garden plant",
+    "garden_plant_s1"
+   ],
+   [
+    "having",
+    "have_s2"
+   ],
+   [
+    "velvety",
+    "velvety_s2"
+   ],
+   [
+    "petals",
+    "petal_s1"
+   ],
+   [
+    "various",
+    "various_s1"
+   ],
+   [
+    "colors",
+    "color_s1"
+   ]
+  ],
+  "example": "Garden pansies are derived chiefly from the wild pansy of Europe.",
+  "reason": "The plant’s ancestry supplements its observable features.",
+  "exampleLinks": [
+   [
+    "wild pansy",
+    "wild_pansy_s1"
+   ],
+   [
+    "Europe",
+    "europe_s1"
+   ]
+  ],
+  "kind": "Context"
+ },
+ {
+  "label": "wintergreen_oil_s1",
+  "core": "an oil or flavoring obtained from the creeping wintergreen plant",
+  "links": [
+   [
+    "oil",
+    "oil_s4"
+   ],
+   [
+    "flavoring",
+    "flavoring_s1"
+   ],
+   [
+    "obtained",
+    "obtain_s1"
+   ],
+   [
+    "creeping wintergreen",
+    "creeping_wintergreen_s1"
+   ],
+   [
+    "plant",
+    "plant_s2"
+   ]
+  ],
+  "example": "Creeping wintergreen, the source of wintergreen oil, is also called teaberry.",
+  "reason": "The alternate name refers to the same plant.",
+  "exampleLinks": [
+   [
+    "Creeping wintergreen",
+    "creeping_wintergreen_s1"
+   ],
+   [
+    "source",
+    "source_s1"
+   ],
+   [
+    "teaberry",
+    "teaberry_s1"
+   ]
+  ],
+  "kind": "Context"
+ },
+ {
+  "label": "creeping_wintergreen_s1",
+  "core": "creeping shrub of eastern North America having white bell-shaped flowers followed by spicy red berrylike fruit and shiny aromatic leaves",
+  "links": [
+   [
+    "creeping",
+    "creeping_s1"
+   ],
+   [
+    "shrub",
+    "shrub_s1"
+   ],
+   [
+    "eastern",
+    "eastern_s1"
+   ],
+   [
+    "North America",
+    "north_america_s1"
+   ],
+   [
+    "having",
+    "have_s2"
+   ],
+   [
+    "white",
+    "white_s14"
+   ],
+   [
+    "bell-shaped",
+    "bell-shaped_s1"
+   ],
+   [
+    "flowers",
+    "flower_s2"
+   ],
+   [
+    "followed",
+    "follow_s2"
+   ],
+   [
+    "spicy",
+    "spicy_s1"
+   ],
+   [
+    "red",
+    "red_s5"
+   ],
+   [
+    "berrylike",
+    "berrylike_s1"
+   ],
+   [
+    "fruit",
+    "fruit_s1"
+   ],
+   [
+    "shiny",
+    "shiny_s1"
+   ],
+   [
+    "aromatic",
+    "aromatic_s2"
+   ],
+   [
+    "leaves",
+    "leaf_s1"
+   ]
+  ],
+  "example": "The aromatic leaves of creeping wintergreen yield wintergreen oil.",
+  "reason": "The product derived from the leaves is supplementary.",
+  "exampleLinks": [
+   [
+    "leaves",
+    "leaf_s1"
+   ],
+   [
+    "wintergreen oil",
+    "wintergreen_oil_s1"
+   ]
+  ],
+  "kind": "Context"
+ },
+ {
+  "label": "belmont_stakes_s1",
+  "core": "an annual race for three-year-old horses held on Long Island, New York",
+  "links": [
+   [
+    "annual",
+    "annual_s3"
+   ],
+   [
+    "race",
+    "race_s2"
+   ],
+   [
+    "three-year-old horses",
+    "three-year-old_horse_s1"
+   ],
+   [
+    "held",
+    "hold_s12"
+   ],
+   [
+    "Long Island",
+    "long_island_s1"
+   ],
+   [
+    "New York",
+    "new_york_s2"
+   ]
+  ],
+  "example": "The Belmont Stakes has been held at Elmont, New York.",
+  "reason": "The town refines the race location.",
+  "exampleLinks": [
+   [
+    "Elmont",
+    "elmont_s1"
+   ],
+   [
+    "New York",
+    "new_york_s2"
+   ]
+  ],
+  "kind": "Context"
+ },
+ {
+  "label": "guinevere_s1",
+  "core": "(Arthurian legend) wife of King Arthur",
+  "links": [
+   [
+    "Arthurian",
+    "arthurian_s1"
+   ],
+   [
+    "legend",
+    "legend_s1"
+   ],
+   [
+    "wife",
+    "wife_s1"
+   ],
+   [
+    "King Arthur",
+    "king_arthur_s1"
+   ]
+  ],
+  "example": "In some versions of the legend, Guinevere became Lancelot’s lover, which led to the end of the Knights of the Round Table.",
+  "reason": "Her marriage identifies her independently of the disputed story.",
+  "exampleLinks": [
+   [
+    "versions",
+    "version_s2"
+   ],
+   [
+    "legend",
+    "legend_s1"
+   ],
+   [
+    "Lancelot",
+    "lancelot_s1"
+   ],
+   [
+    "lover",
+    "lover_s1"
+   ],
+   [
+    "Knights of the Round Table",
+    "knight_of_the_round_table_s1"
+   ]
+  ],
+  "kind": "Context"
+ },
+ {
+  "label": "catherine_de_medicis_s1",
+  "core": "queen of France as the wife of Henry II and regent during the minority of her son Charles IX (1519-1589)",
+  "links": [
+   [
+    "queen",
+    "queen_s3"
+   ],
+   [
+    "France",
+    "france_s1"
+   ],
+   [
+    "wife",
+    "wife_s1"
+   ],
+   [
+    "Henry II",
+    "henry_ii_s1"
+   ],
+   [
+    "regent",
+    "regent_s2"
+   ],
+   [
+    "minority",
+    "minority_s3"
+   ],
+   [
+    "son",
+    "son_s1"
+   ],
+   [
+    "Charles IX",
+    "charles_ix_s1"
+   ]
+  ],
+  "example": "",
+  "reason": "The linked entry now explains the term independently, so the original description can stand.",
+  "exampleLinks": []
+ },
+ {
+  "label": "henry_ii_s1",
+  "core": "King of France from 1547 to 1559 and father of Charles IX (1519–1559)",
+  "links": [
+   [
+    "King",
+    "king_s1"
+   ],
+   [
+    "France",
+    "france_s1"
+   ],
+   [
+    "father",
+    "father_s1"
+   ],
+   [
+    "Charles IX",
+    "charles_ix_s1"
+   ]
+  ],
+  "example": "Henry II was married to Catherine de Medicis.",
+  "reason": "The reign dates uniquely identify the king.",
+  "exampleLinks": [
+   [
+    "Catherine de Medicis",
+    "catherine_de_medicis_s1"
+   ]
+  ],
+  "kind": "Context"
+ },
+ {
+  "label": "charles_ix_s1",
+  "core": "King of France from 1560 to 1574 (1550–1574)",
+  "links": [
+   [
+    "King of France",
+    "king_of_france_s1"
+   ]
+  ],
+  "example": "His mother, Catherine de Medicis, dominated the reign of Charles IX.",
+  "reason": "The reign dates identify the king independently of his mother.",
+  "exampleLinks": [
+   [
+    "mother",
+    "mother_s1"
+   ],
+   [
+    "Catherine de Medicis",
+    "catherine_de_medicis_s1"
+   ]
+  ],
+  "kind": "Context"
+ },
+ {
+  "label": "premolar_s1",
+  "core": "a tooth with two cusps located between the incisors and the molars",
+  "links": [
+   [
+    "tooth",
+    "tooth_s1"
+   ],
+   [
+    "cusps",
+    "cusp_s3"
+   ],
+   [
+    "located",
+    "located_s1"
+   ],
+   [
+    "incisors",
+    "incisor_s1"
+   ],
+   [
+    "molars",
+    "molar_s1"
+   ]
+  ],
+  "example": "",
+  "reason": "The linked entry now explains the term independently, so the original description can stand.",
+  "exampleLinks": []
+ },
+ {
+  "label": "molar_s1",
+  "core": "grinding tooth with a broad crown",
+  "links": [
+   [
+    "grinding",
+    "grind_s6"
+   ],
+   [
+    "tooth",
+    "tooth_s1"
+   ],
+   [
+    "broad",
+    "broad_s2"
+   ],
+   [
+    "crown",
+    "crown_s2"
+   ]
+  ],
+  "example": "The molars are behind the premolars.",
+  "reason": "The function and crown shape identify a molar independently of its neighboring teeth.",
+  "exampleLinks": [
+   [
+    "premolars",
+    "premolar_s1"
+   ]
+  ],
+  "kind": "Context"
+ },
+ {
+  "label": "promote_s5",
+  "core": "change a pawn for a better piece by advancing it to the eighth row, or change a checker for a more valuable piece by moving it to the row closest to your opponent",
+  "links": [
+   [
+    "change",
+    "change_s16"
+   ],
+   [
+    "pawn",
+    "pawn_s3"
+   ],
+   [
+    "better",
+    "better_s8"
+   ],
+   [
+    "piece",
+    "piece_s13"
+   ],
+   [
+    "advancing",
+    "advance_s11"
+   ],
+   [
+    "eighth",
+    "eighth_s3"
+   ],
+   [
+    "row",
+    "row_s1"
+   ],
+   [
+    "change",
+    "change_s16"
+   ],
+   [
+    "checker",
+    "checker_s3"
+   ],
+   [
+    "more",
+    "more_s4"
+   ],
+   [
+    "valuable",
+    "valuable_s3"
+   ],
+   [
+    "piece",
+    "piece_s13"
+   ],
+   [
+    "moving",
+    "move_s7"
+   ],
+   [
+    "row",
+    "row_s1"
+   ],
+   [
+    "closest",
+    "close_s21"
+   ],
+   [
+    "opponent",
+    "opponent_s1"
+   ]
+  ],
+  "example": "",
+  "reason": "The linked entry now explains the term independently, so the original description can stand.",
+  "exampleLinks": []
+ },
+ {
+  "label": "pawn_s3",
+  "core": "in chess, the least powerful piece, which moves only forward and captures diagonally",
+  "links": [
+   [
+    "chess",
+    "chess_s2"
+   ],
+   [
+    "least",
+    "little_s10"
+   ],
+   [
+    "powerful",
+    "powerful_s1"
+   ],
+   [
+    "piece",
+    "piece_s13"
+   ],
+   [
+    "moves",
+    "move_s6"
+   ],
+   [
+    "only",
+    "only_s3"
+   ],
+   [
+    "forward",
+    "forward_s8"
+   ],
+   [
+    "captures",
+    "capture_s10"
+   ],
+   [
+    "diagonally",
+    "diagonally_s1"
+   ]
+  ],
+  "example": "A pawn that reaches the eighth rank can be promoted to a more powerful piece.",
+  "reason": "The promotion rule illustrates what can happen to a pawn.",
+  "exampleLinks": [
+   [
+    "piece",
+    "piece_s13"
+   ]
+  ]
+ },
+ {
+  "label": "little_dipper_s1",
+  "core": "a cluster of seven stars in Ursa Minor with Polaris at the end of the handle",
+  "links": [
+   [
+    "cluster",
+    "cluster_s1"
+   ],
+   [
+    "stars",
+    "star_s1"
+   ],
+   [
+    "Ursa Minor",
+    "ursa_minor_s1"
+   ],
+   [
+    "Polaris",
+    "polaris_s1"
+   ],
+   [
+    "end",
+    "end_s1"
+   ],
+   [
+    "handle",
+    "handle_s1"
+   ]
+  ],
+  "example": "",
+  "reason": "The linked entry now explains the term independently, so the original description can stand.",
+  "exampleLinks": []
+ },
+ {
+  "label": "ursa_minor_s1",
+  "core": "a constellation outside the zodiac that rotates around its brightest star, toward which the northern axis of the earth points",
+  "links": [
+   [
+    "constellation",
+    "constellation_s2"
+   ],
+   [
+    "zodiac",
+    "zodiac_s1"
+   ],
+   [
+    "rotates",
+    "rotate_s1"
+   ],
+   [
+    "brightest",
+    "bright_s1"
+   ],
+   [
+    "star",
+    "star_s1"
+   ],
+   [
+    "northern",
+    "northern_s3"
+   ],
+   [
+    "axis",
+    "axis_s1"
+   ],
+   [
+    "earth",
+    "earth_s1"
+   ],
+   [
+    "points",
+    "point_s28"
+   ]
+  ],
+  "example": "The North Star, the brightest star in Ursa Minor, marks the end of the Little Dipper’s handle.",
+  "reason": "The asterism supplies an additional way to locate the star.",
+  "exampleLinks": [
+   [
+    "Star",
+    "star_s1"
+   ],
+   [
+    "star",
+    "star_s1"
+   ],
+   [
+    "Little Dipper",
+    "little_dipper_s1"
+   ],
+   [
+    "handle",
+    "handle_s1"
+   ]
+  ],
+  "kind": "Context"
+ },
+ {
+  "label": "polaris_s1",
+  "core": "the brightest star in Ursa Minor, toward which the northern axis of the earth points",
+  "links": [
+   [
+    "brightest",
+    "bright_s1"
+   ],
+   [
+    "star",
+    "star_s1"
+   ],
+   [
+    "Ursa Minor",
+    "ursa_minor_s1"
+   ],
+   [
+    "northern",
+    "northern_s3"
+   ],
+   [
+    "axis",
+    "axis_s1"
+   ],
+   [
+    "earth",
+    "earth_s1"
+   ],
+   [
+    "points",
+    "point_s28"
+   ]
+  ],
+  "example": "Polaris marks the end of the Little Dipper’s handle.",
+  "reason": "The asterism gives an extra visual cue to finding Polaris.",
+  "exampleLinks": [
+   [
+    "Little Dipper",
+    "little_dipper_s1"
+   ],
+   [
+    "handle",
+    "handle_s1"
+   ]
+  ],
+  "kind": "Context"
+ },
+ {
+  "label": "grape_s1",
+  "core": "a juicy fruit of the genus Vitis that grows in clusters and has green or purple skin",
+  "links": [
+   [
+    "juicy",
+    "juicy_s1"
+   ],
+   [
+    "fruit",
+    "fruit_s1"
+   ],
+   [
+    "genus Vitis",
+    "genus_vitis_s1"
+   ],
+   [
+    "grows",
+    "grow_s3"
+   ],
+   [
+    "clusters",
+    "cluster_s1"
+   ],
+   [
+    "has",
+    "have_s2"
+   ],
+   [
+    "green",
+    "green_s10"
+   ],
+   [
+    "purple",
+    "purple_s5"
+   ],
+   [
+    "skin",
+    "skin_s5"
+   ]
+  ],
+  "example": "",
+  "reason": "The linked entry now explains the term independently, so the original description can stand.",
+  "exampleLinks": []
+ },
+ {
+  "label": "genus_vitis_s1",
+  "core": "the type genus of the family Vitaceae, comprising woody vines with simple leaves and small flowers",
+  "links": [
+   [
+    "type genus",
+    "type_genus_s1"
+   ],
+   [
+    "family Vitaceae",
+    "family_vitaceae_s1"
+   ],
+   [
+    "comprising",
+    "comprise_s1"
+   ],
+   [
+    "woody",
+    "woody_s1"
+   ],
+   [
+    "vines",
+    "vine_s1"
+   ],
+   [
+    "simple leaves",
+    "simple_leaf_s1"
+   ],
+   [
+    "small",
+    "small_s3"
+   ],
+   [
+    "flowers",
+    "flower_s2"
+   ]
+  ],
+  "example": "The genus Vitis includes a wide variety of grapes.",
+  "reason": "The fruits illustrate what the vines produce.",
+  "exampleLinks": [
+   [
+    "genus",
+    "genus_s2"
+   ],
+   [
+    "variety",
+    "variety_s1"
+   ],
+   [
+    "grapes",
+    "grape_s1"
+   ]
+  ]
+ },
+ {
+  "label": "saxifrage_s1",
+  "core": "any of various plants of the genus Saxifraga",
+  "links": [
+   [
+    "various",
+    "various_s4"
+   ],
+   [
+    "plants",
+    "plant_s2"
+   ],
+   [
+    "genus Saxifraga",
+    "genus_saxifraga_s1"
+   ]
+  ],
+  "example": "",
+  "reason": "The linked entry now explains the term independently, so the original description can stand.",
+  "exampleLinks": []
+ },
+ {
+  "label": "genus_saxifraga_s1",
+  "core": "the type genus of the Saxifragaceae, a large genus of usually perennial herbs of Arctic and cool regions of the northern hemisphere",
+  "links": [
+   [
+    "type genus",
+    "type_genus_s1"
+   ],
+   [
+    "Saxifragaceae",
+    "saxifragaceae_s1"
+   ],
+   [
+    "large",
+    "large_s2"
+   ],
+   [
+    "genus",
+    "genus_s2"
+   ],
+   [
+    "usually",
+    "usually_s1"
+   ],
+   [
+    "perennial",
+    "perennial_s2"
+   ],
+   [
+    "herbs",
+    "herb_s1"
+   ],
+   [
+    "Arctic",
+    "arctic_s1"
+   ],
+   [
+    "cool",
+    "cool_s6"
+   ],
+   [
+    "regions",
+    "region_s1"
+   ],
+   [
+    "northern hemisphere",
+    "northern_hemisphere_s1"
+   ]
+  ],
+  "example": "Saxifrages belong to the genus Saxifraga.",
+  "reason": "The common name supplements the genus’s taxonomic role and range.",
+  "exampleLinks": [
+   [
+    "Saxifrages",
+    "saxifrage_s1"
+   ],
+   [
+    "genus",
+    "genus_s2"
+   ]
+  ]
+ },
+ {
+  "label": "lilac_s1",
+  "core": "any of various plants of the genus Syringa having large panicles of usually fragrant flowers",
+  "links": [
+   [
+    "various",
+    "various_s4"
+   ],
+   [
+    "plants",
+    "plant_s2"
+   ],
+   [
+    "genus Syringa",
+    "genus_syringa_s1"
+   ],
+   [
+    "having",
+    "have_s2"
+   ],
+   [
+    "large",
+    "large_s2"
+   ],
+   [
+    "panicles",
+    "panicle_s1"
+   ],
+   [
+    "usually",
+    "usually_s1"
+   ],
+   [
+    "fragrant",
+    "fragrant_s1"
+   ],
+   [
+    "flowers",
+    "flower_s2"
+   ]
+  ],
+  "example": "",
+  "reason": "The linked entry now explains the term independently, so the original description can stand.",
+  "exampleLinks": []
+ },
+ {
+  "label": "genus_syringa_s1",
+  "core": "a genus of Old World shrubs or low trees having fragrant flowers in showy panicles",
+  "links": [
+   [
+    "genus",
+    "genus_s2"
+   ],
+   [
+    "Old World",
+    "old_world_s1"
+   ],
+   [
+    "shrubs",
+    "shrub_s1"
+   ],
+   [
+    "low",
+    "low_s6"
+   ],
+   [
+    "trees",
+    "tree_s1"
+   ],
+   [
+    "having",
+    "have_s2"
+   ],
+   [
+    "fragrant",
+    "fragrant_s1"
+   ],
+   [
+    "flowers",
+    "flower_s2"
+   ],
+   [
+    "showy",
+    "showy_s3"
+   ],
+   [
+    "panicles",
+    "panicle_s1"
+   ]
+  ],
+  "example": "Lilacs belong to the genus Syringa.",
+  "reason": "The common name illustrates a genus identified by its habit and flowers.",
+  "exampleLinks": [
+   [
+    "Lilacs",
+    "lilac_s1"
+   ],
+   [
+    "genus",
+    "genus_s2"
+   ]
+  ]
+ },
+ {
+  "label": "milkwort_s1",
+  "core": "any of various plants of the genus Polygala",
+  "links": [
+   [
+    "various",
+    "various_s4"
+   ],
+   [
+    "plants",
+    "plant_s2"
+   ],
+   [
+    "genus Polygala",
+    "genus_polygala_s1"
+   ]
+  ],
+  "example": "",
+  "reason": "The linked entry now explains the term independently, so the original description can stand.",
+  "exampleLinks": []
+ },
+ {
+  "label": "genus_polygala_s1",
+  "core": "the type genus of the Polygalaceae, including senega",
+  "links": [
+   [
+    "type genus",
+    "type_genus_s1"
+   ],
+   [
+    "Polygalaceae",
+    "polygalaceae_s1"
+   ],
+   [
+    "including",
+    "include_s1"
+   ],
+   [
+    "senega",
+    "senega_s2"
+   ]
+  ],
+  "example": "Milkwort and snakeroot are names for plants in the genus Polygala.",
+  "reason": "Common names illustrate the genus.",
+  "exampleLinks": [
+   [
+    "Milkwort",
+    "milkwort_s1"
+   ],
+   [
+    "plants",
+    "plant_s2"
+   ],
+   [
+    "genus",
+    "genus_s2"
+   ]
+  ]
+ },
+ {
+  "label": "mallow_s1",
+  "core": "any of various plants of the family Malvaceae",
+  "links": [
+   [
+    "various",
+    "various_s4"
+   ],
+   [
+    "plants",
+    "plant_s2"
+   ],
+   [
+    "family Malvaceae",
+    "family_malvaceae_s1"
+   ]
+  ],
+  "example": "",
+  "reason": "The linked entry now explains the term independently, so the original description can stand.",
+  "exampleLinks": []
+ },
+ {
+  "label": "family_malvaceae_s1",
+  "core": "a family of herbs, shrubs and some trees including cotton and okra",
+  "links": [
+   [
+    "family",
+    "family_s6"
+   ],
+   [
+    "herbs",
+    "herb_s1"
+   ],
+   [
+    "shrubs",
+    "shrub_s1"
+   ],
+   [
+    "trees",
+    "tree_s1"
+   ],
+   [
+    "including",
+    "include_s1"
+   ],
+   [
+    "cotton",
+    "cotton_s3"
+   ],
+   [
+    "okra",
+    "okra_s2"
+   ]
+  ],
+  "example": "Mallows belong to the same family as cotton and okra.",
+  "reason": "The remaining members identify the family independently.",
+  "exampleLinks": [
+   [
+    "Mallows",
+    "mallow_s1"
+   ],
+   [
+    "family",
+    "family_s6"
+   ],
+   [
+    "cotton",
+    "cotton_s3"
+   ],
+   [
+    "okra",
+    "okra_s2"
+   ]
+  ]
+ },
+ {
+  "label": "perch_s7",
+  "core": "any of numerous spiny-finned fishes of various families of the order Perciformes",
+  "links": [
+   [
+    "numerous",
+    "numerous_s1"
+   ],
+   [
+    "spiny-finned fishes",
+    "spiny-finned_fish_s1"
+   ],
+   [
+    "various",
+    "various_s4"
+   ],
+   [
+    "families",
+    "family_s6"
+   ],
+   [
+    "order Perciformes",
+    "order_perciformes_s1"
+   ]
+  ],
+  "example": "",
+  "reason": "The linked entry now explains the term independently, so the original description can stand.",
+  "exampleLinks": []
+ },
+ {
+  "label": "order_perciformes_s1",
+  "core": "one of the largest natural groups of fishes of both marine and fresh water, including basses and tuna",
+  "links": [
+   [
+    "largest",
+    "large_s2"
+   ],
+   [
+    "natural",
+    "natural_s4"
+   ],
+   [
+    "groups",
+    "group_s1"
+   ],
+   [
+    "fishes",
+    "fish_s1"
+   ],
+   [
+    "both",
+    "both_s1"
+   ],
+   [
+    "marine",
+    "marine_s7"
+   ],
+   [
+    "fresh water",
+    "freshwater_s1"
+   ],
+   [
+    "including",
+    "include_s1"
+   ],
+   [
+    "basses",
+    "bass_s8"
+   ],
+   [
+    "tuna",
+    "tuna_s3"
+   ]
+  ],
+  "example": "True perches belong to the order Perciformes.",
+  "reason": "The other examples and the description of the order are retained.",
+  "exampleLinks": [
+   [
+    "True perches",
+    "perch_s7"
+   ],
+   [
+    "order",
+    "order_s12"
+   ]
+  ]
+ },
+ {
+  "label": "genus_gentiana_s1",
+  "core": "the type genus of the Gentianaceae, a genus of herbs nearly cosmopolitan in cool temperate regions",
+  "links": [
+   [
+    "type genus",
+    "type_genus_s1"
+   ],
+   [
+    "Gentianaceae",
+    "gentianaceae_s1"
+   ],
+   [
+    "genus",
+    "genus_s2"
+   ],
+   [
+    "herbs",
+    "herb_s1"
+   ],
+   [
+    "nearly",
+    "nearly_s1"
+   ],
+   [
+    "cosmopolitan",
+    "cosmopolitan_s2"
+   ],
+   [
+    "cool",
+    "cool_s6"
+   ],
+   [
+    "temperate",
+    "temperate_s1"
+   ],
+   [
+    "regions",
+    "region_s3"
+   ]
+  ],
+  "example": "Some classifications include Gentianopsis and Gentianella in Gentiana.",
+  "reason": "The alternate classification is supplementary.",
+  "exampleLinks": [
+   [
+    "classifications",
+    "classification_s1"
+   ],
+   [
+    "Gentianopsis",
+    "genus_gentianopsis_s1"
+   ],
+   [
+    "Gentianella",
+    "genus_gentianella_s1"
+   ]
+  ],
+  "kind": "Context"
+ },
+ {
+  "label": "genus_betula_s1",
+  "core": "a genus of trees of the family Betulaceae with thin peeling bark",
+  "links": [
+   [
+    "genus",
+    "genus_s2"
+   ],
+   [
+    "trees",
+    "tree_s1"
+   ],
+   [
+    "family Betulaceae",
+    "family_betulaceae_s1"
+   ],
+   [
+    "thin",
+    "thin_s5"
+   ],
+   [
+    "peeling",
+    "peel_s4"
+   ],
+   [
+    "bark",
+    "bark_s1"
+   ]
+  ],
+  "example": "Birches belong to the genus Betula.",
+  "reason": "The bark described in the birch entry supplies the identifying trait.",
+  "exampleLinks": [
+   [
+    "Birches",
+    "birch_s2"
+   ],
+   [
+    "genus",
+    "genus_s2"
+   ]
+  ]
+ },
+ {
+  "label": "family_betulaceae_s1",
+  "core": "a family of monoecious trees and shrubs including Alnus, Carpinus, Corylus, Ostrya and Ostryopsis",
+  "links": [
+   [
+    "family",
+    "family_s6"
+   ],
+   [
+    "monoecious",
+    "monoecious_s1"
+   ],
+   [
+    "trees",
+    "tree_s1"
+   ],
+   [
+    "shrubs",
+    "shrub_s1"
+   ],
+   [
+    "including",
+    "include_s1"
+   ],
+   [
+    "Alnus",
+    "genus_alnus_s1"
+   ],
+   [
+    "Carpinus",
+    "carpinus_s1"
+   ],
+   [
+    "Corylus",
+    "corylus_s1"
+   ],
+   [
+    "Ostrya",
+    "ostrya_s1"
+   ],
+   [
+    "Ostryopsis",
+    "ostryopsis_s1"
+   ]
+  ],
+  "example": "Betula is another genus in Betulaceae.",
+  "reason": "The other members still identify the family.",
+  "exampleLinks": [
+   [
+    "Betula",
+    "genus_betula_s1"
+   ],
+   [
+    "genus",
+    "genus_s2"
+   ]
+  ]
+ },
+ {
+  "label": "cotton_s3",
+  "core": "an erect bushy plant or small tree bearing bolls containing seeds with many long hairy fibers",
+  "links": [
+   [
+    "erect",
+    "erect_s3"
+   ],
+   [
+    "bushy",
+    "bushy_s2"
+   ],
+   [
+    "plant",
+    "plant_s2"
+   ],
+   [
+    "small",
+    "small_s3"
+   ],
+   [
+    "tree",
+    "tree_s1"
+   ],
+   [
+    "bearing",
+    "bear_s7"
+   ],
+   [
+    "bolls",
+    "boll_s1"
+   ],
+   [
+    "containing",
+    "contain_s1"
+   ],
+   [
+    "seeds",
+    "seed_s2"
+   ],
+   [
+    "long",
+    "long_s3"
+   ],
+   [
+    "hairy",
+    "hairy_s1"
+   ],
+   [
+    "fibers",
+    "fiber_s1"
+   ]
+  ],
+  "example": "Cotton is a mallow plant.",
+  "reason": "The distinctive bolls and fibers identify the plant. Its family is supplementary.",
+  "exampleLinks": [
+   [
+    "mallow",
+    "mallow_s1"
+   ],
+   [
+    "plant",
+    "plant_s2"
+   ]
+  ]
+ },
+ {
+  "label": "division_bryophyta_s1",
+  "core": "a division of nonflowering plants with rhizoids rather than true roots, little or no organized vascular tissue and alternation of generations between gamete-bearing forms and spore-bearing forms",
+  "links": [
+   [
+    "division",
+    "division_s8"
+   ],
+   [
+    "nonflowering",
+    "nonflowering_s1"
+   ],
+   [
+    "plants",
+    "plant_s2"
+   ],
+   [
+    "rhizoids",
+    "rhizoid_s1"
+   ],
+   [
+    "true",
+    "true_s7"
+   ],
+   [
+    "roots",
+    "root_s1"
+   ],
+   [
+    "little",
+    "little_s2"
+   ],
+   [
+    "no",
+    "no_s3"
+   ],
+   [
+    "organized",
+    "organized_s1"
+   ],
+   [
+    "vascular tissue",
+    "vascular_tissue_s1"
+   ],
+   [
+    "alternation of generations",
+    "alternation_of_generations_s1"
+   ],
+   [
+    "gamete",
+    "gamete_s1"
+   ],
+   [
+    "bearing",
+    "bear_s7"
+   ],
+   [
+    "forms",
+    "form_s11"
+   ],
+   [
+    "spore-bearing",
+    "spore-bearing_s1"
+   ],
+   [
+    "forms",
+    "form_s11"
+   ]
+  ],
+  "example": "In this classification, Bryophyta comprises true mosses (Bryopsida), liverworts (Hepaticopsida) and hornworts (Anthoceropsida).",
+  "reason": "The combination of traits identifies the division without listing its members.",
+  "exampleLinks": [
+   [
+    "classification",
+    "classification_s1"
+   ],
+   [
+    "mosses",
+    "moss_s1"
+   ],
+   [
+    "Bryopsida",
+    "bryopsida_s1"
+   ],
+   [
+    "liverworts",
+    "liverwort_s1"
+   ],
+   [
+    "Hepaticopsida",
+    "hepaticopsida_s1"
+   ],
+   [
+    "hornworts",
+    "hornwort_s2"
+   ],
+   [
+    "Anthoceropsida",
+    "anthoceropsida_s1"
+   ]
+  ],
+  "kind": "Context"
+ }
+]

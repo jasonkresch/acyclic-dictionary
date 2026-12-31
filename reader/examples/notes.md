@@ -1,0 +1,9 @@
+# Detaching illustrations from dictionary glosses
+
+Run `python3 split.py source.jsonl splits.json`. The result contains one record per accepted sense, in source order. For the original gloss `d`, store `d[start:end]` verbatim as the illustration and use `(d[:start] + d[end:]).strip()` as the core. These are Python Unicode character offsets. The removed slice includes the marker, punctuation, and any space needed to avoid a doubled space. Keep the original usage quote separately.
+
+- Match one explicit marker in a top-level parenthesis or after punctuation. Allow bare “such as” and “e.g.” only after a tagged noun with a short list of nouns and modifiers. Comma- or semicolon-separated tails require at least two separators and noun-list checks.
+- Require a descriptive core, at least two distinct active targets, at least one surviving required input, and a linked illustration. Reject cut spans, dangling endings, competing markers, weak or defective phrases identified during review, and core collisions across synonym groups. Skip supplied senses, notation, and both protected synonym groups.
+- This is a selective heuristic. Part-of-speech links and word counts cannot guarantee semantic independence. Nested or repeated examples and most mid-sentence comma asides are deliberately left intact. Review context-dependent “as in” cases before wider use.
+
+The supplied dataset produced 905 candidate senses in 604 groups. Before the [second review](holds.json), every candidate passed independent checks of exclusions, bounds, linked spans, and active-input preservation. In “aquatic mammal” the core is “a mammal adapted to life in water”. In “oyster bar” it is “a bar that specializes in oysters prepared in different ways”. Cases such as “wash” with “, such as soap, and water” were left intact.

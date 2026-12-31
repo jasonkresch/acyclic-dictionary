@@ -3,7 +3,8 @@ from itertools import combinations
 from pathlib import Path
 import csv, gzip, json, struct, sys
 
-work,table_folder=map(Path,sys.argv[1:])
+work,table_folder=map(Path,sys.argv[1:3])
+snapshot=sys.argv[3:]==['--audited']
 base=Path(__file__).resolve().parent
 with gzip.open(work/'data.gz','rb') as data:
     read=lambda: data.read(struct.unpack('<I',data.read(4))[0])
@@ -13,56 +14,66 @@ rows=[json.loads(line) for line in (work/'input.jsonl').open()]
 labels=[r[0] for r in rows]
 assert [r[1] for r in rows]==names
 index={l:i for i,l in enumerate(labels)}
-changes=[r for f in ('pairs','self','resolve') for r in json.loads((base/(f+'.json')).read_text())]
-for record in changes:
-    for label in record['labels']:
-        row=rows[index[label]]
-        assert all(word in record['text'] for word,k in record['spans'])
-        if row[7]:
-            assert record['formula']==row[7]['formula']
-        row[4]=record['text']
-        row[5]=[index[k] for word,k in record['spans']]
-        row[6]=False
+changes=[]
+if not snapshot:
+    changes=[r for f in ('pairs','self','resolve') for r in json.loads((base/(f+'.json')).read_text())]
+    for record in changes:
+        for label in record['labels']:
+            row=rows[index[label]]
+            assert all(word in record['text'] for word,k in record['spans'])
+            if row[7]:
+                assert record['formula']==row[7]['formula']
+            row[4]=record['text']
+            row[5]=[index[k] for word,k in record['spans']]
+            row[6]=False
 
-# Reconstruct the intended graph from the edit tables, independently of
-# display alignment. Every edited edge and every index are checked below.
-with (base/'sense-review.tsv').open() as f:
-    review=list(csv.DictReader(f, delimiter='\t'))
-assert len({r['label'] for r in review})==268
-for edit in review:
-    row=rows[index[edit['label']]]
-    old,new=index[edit['old']],index[edit['new']]
-    row[5]=[new if j==old else j for j in row[5]]
-slots=set()
-with (base/'perfect.tsv').open() as f:
-    for r in csv.DictReader(f,delimiter='\t'):
-        slots.add((rows[index[r['witness']]][4],int(r['offset'])))
-assert len(slots)==605
-for row in rows:
-    if not row[8]:
-        continue
-    remove=set()
-    keep=set()
-    for a,b,refs,method,*_ in row[8]:
-        if (row[4],a) in slots and method==2 and len(refs)==1 and rows[refs[0]][1:3]==['have','verb']:
-            remove.add(refs[0])
-        else:
-            keep.update(refs)
-    if remove:
-        row[5]=[j for j in row[5] if j not in remove-keep]
+    # Reconstruct the intended graph from the edit tables, independently of
+    # display alignment. Every edited edge and every index are checked below.
+    with (base/'sense-review.tsv').open() as f:
+        review=list(csv.DictReader(f, delimiter='\t'))
+    assert len({r['label'] for r in review})==268
+    for edit in review:
+        row=rows[index[edit['label']]]
+        old,new=index[edit['old']],index[edit['new']]
+        row[5]=[new if j==old else j for j in row[5]]
+    slots=set()
+    with (base/'perfect.tsv').open() as f:
+        for r in csv.DictReader(f,delimiter='\t'):
+            slots.add((rows[index[r['witness']]][4],int(r['offset'])))
+    assert len(slots)==605
+    for row in rows:
+        if not row[8]:
+            continue
+        remove=set()
+        keep=set()
+        for a,b,refs,method,*_ in row[8]:
+            if (row[4],a) in slots and method==2 and len(refs)==1 and rows[refs[0]][1:3]==['have','verb']:
+                remove.add(refs[0])
+            else:
+                keep.update(refs)
+        if remove:
+            row[5]=[j for j in row[5] if j not in remove-keep]
 
 plan=json.loads((work/'plan.json').read_text())
-with (work/'live.jsonl').open() as snapshot:
-    for i,line in enumerate(snapshot):
+with (work/'live.jsonl').open() as stream:
+    for i,line in enumerate(stream):
         old=json.loads(line)
         assert rows[i][:7]==old[:7],old[0]
         if str(i) in plan:
             text,inputs,spans=plan[str(i)]
-            assert bool(inputs)==bool(rows[i][5])
+            if snapshot:
+                assert inputs and not rows[i][7]
+                rows[i][6]=False
+            else:
+                assert bool(inputs)==bool(rows[i][5])
             assert len(set(inputs))==len(inputs)
             rows[i][4]=text
             rows[i][5]=inputs
 assert i+1==len(rows)
+
+if snapshot:
+    assert info['illustrations']==json.loads((work/'illustrations.json').read_text())
+    assert all(str(i) in plan for i in info['illustrations'])
 
 def closure(i,adj):
     seen=set()
@@ -110,9 +121,9 @@ with gzip.open(work/'data.gz','rb') as f:
     col=lambda: f.read(struct.unpack('<I',f.read(4))[0])
     for _ in range(4): col()
     gloss_ids=first(packed(col()))
-    col()
+    flags=col()
     glosses=json.loads(col())
-    col()
+    examples=json.loads(col())
     counts=packed(col())
     col(); col()
     code=packed(col())
@@ -136,6 +147,9 @@ for count in counts:
 assert len(reaches)==len(labels)
 for i,g in enumerate(gloss_ids):
     assert glosses[g]==rows[i][4],labels[i]
+    if snapshot:
+        assert bool(flags[i]&4)==bool(rows[i][6]),labels[i]
+        assert examples.get(str(g),'')==rows[i][9],labels[i]
     assert overrides.get(str(i),inline[g])==deps[i],labels[i]
     assert next(reuse)==len({rows[u][3] for u in rev[i]}),labels[i]
 for l in ['have_s2','sense_s1','sense_s2','sense_s3','sense_s4','sense_s5','organism_s1','water_s1','electricity_s1','unpaired_s1','body_s1','give_s2','good_s5']:

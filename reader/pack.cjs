@@ -5,8 +5,15 @@ const rows=fs.readFileSync(to('input.jsonl'),'utf8').trimEnd().split('\n').map(s
 const index=new Map(rows.map((r,i)=>[r[0],i])),info=JSON.parse(fs.readFileSync(to('info.json')));
 const id=l=>{assert(index.has(l),l);return index.get(l)};
 const n=rows.length;assert.equal(index.size,n);
+const snapshot=process.argv[3]==='--audited';
+const patches=new Map(),review=new Map(),touched=new Set(),sources={};
+let report={};
+if(snapshot){
+ // This snapshot already includes the preceding edition's corrections.
+ for(const r of rows)r.plan=r[8];
+}else{
 const changes=['pairs.json','self.json','resolve.json'].flatMap(file=>JSON.parse(fs.readFileSync(path.join(__dirname,file))));
-const patches=new Map();info.usage={};
+info.usage={};
 for(const edit of changes)for(const label of edit.labels){
  const i=id(label),r=rows[i];
  assert(!patches.has(i));patches.set(i,edit);
@@ -18,8 +25,7 @@ for(const edit of changes)for(const label of edit.labels){
 }
 // Retarget only the reviewed sense tokens. A lookup stays a lookup. Change
 // the actual lexical edge whenever a token was a required input.
-const review=new Map(),touched=new Set(),sources={};
-const report={entries:0,changed:0,active:0,lookups:0,uncertain:0,auxiliary_tokens:0,auxiliary_entries:0,auxiliary_edges_removed:0};
+report={entries:0,changed:0,active:0,lookups:0,uncertain:0,auxiliary_tokens:0,auxiliary_entries:0,auxiliary_edges_removed:0};
 const lines=fs.readFileSync(path.join(__dirname,'sense-review.tsv'),'utf8').trimEnd().split('\n');
 for(const line of lines.slice(1)){
  const [l,from,to,reason]=line.split('\t'),i=id(l),r=rows[i],a=id(from),b=id(to);
@@ -78,15 +84,23 @@ for(const [i,r] of rows.entries()){
  r.aux=tags
 }
 assert.equal(slots.size,605);
+}
 // Apply the reviewed reading to the graph before computing any rankings.
 const overlay=JSON.parse(fs.readFileSync(to('plan.json')));
 for(const [sid,[text,inputs,spans]] of Object.entries(overlay)){
  const i=Number(sid),r=rows[i];
- assert.equal(Boolean(r[5].length),Boolean(inputs.length),r[0]);
+ if(snapshot){
+   assert(inputs.length>0 && !r[7],r[0]);
+   r[6]=false;
+ }else assert.equal(Boolean(r[5].length),Boolean(inputs.length),r[0]);
  r[4]=text;r[5]=inputs;r.plan=spans;touched.add(i);
- if(r[0]==='electric_potential_s1'){
+ if(!snapshot&&r[0]==='electric_potential_s1'){
    r[7].note='For an electrostatic field, choose zero at the reference point. The integral gives the change in potential from a to b in volts.'
  }
+}
+if(snapshot){
+ info.illustrations=JSON.parse(fs.readFileSync(to('illustrations.json')));
+ report=JSON.parse(fs.readFileSync(to('summary.json')));
 }
 const rev=Array.from({length:n},()=>[]),deg=new Uint16Array(n),order=[],terms=[],depth=new Uint16Array(n);
 let edges=0;
@@ -128,6 +142,7 @@ for(const [i] of patches){
  const s=upstream(i);for(const j of s)assert(rows[i][3]!==rows[j][3],rows[i][0]+' returns to '+rows[j][0]);
 }
 for(const [i] of terms)assert(!patches.has(i),'no new stops');
+if(snapshot)for(const i of touched)assert(rows[i][5].length,'empty definition');
 // Exact reach, one bit per zero-input sense. Count each distinct user once.
 const reach=Array(n).fill(0n);
 terms.forEach(([i],k)=>reach[i]=1n<<BigInt(k));
@@ -162,7 +177,7 @@ info.coverage={terms,lexical:cumulative(false),all:cumulative(true)};
 const audit={senses:n,edges,starts:terms.filter(r=>!r[3]).length,models:terms.filter(r=>r[3]===1).length,unlinked:terms.filter(r=>r[3]===2).length,
  longest:depth.reduce((a,b)=>Math.max(a,b)),mean:depth.reduce((a,b)=>a+b)/n,
  thresholds:[50,90,95,99].map(p=>[p,info.coverage.lexical.findIndex(x=>100*x>=p*n)]),changed:[...new Set([...patches.keys(),...touched])].map(i=>rows[i][0]),review:report,examples:sample.size,sources,checks:{}};
-for(const l of ['act_s1','act_s2','consist_s1','consist_s4','sexual_s2','involve_s5','have_s2','sense_s1','sense_s2','sense_s3','sense_s4','sense_s5','unpaired_s1','paired_s1','pair_s1','sock_s1','hosiery_s1','gamete_s1','organism_s1','pour_out_s2']){
+for(const l of [...(snapshot?['hops_s1','hop_s2','beer_s1']:[]),'act_s1','act_s2','consist_s1','consist_s4','sexual_s2','involve_s5','have_s2','sense_s1','sense_s2','sense_s3','sense_s4','sense_s5','unpaired_s1','paired_s1','pair_s1','sock_s1','hosiery_s1','gamete_s1','organism_s1','pour_out_s2']){
  const i=id(l),s=new Set(rev[i]);for(const j of s)for(const k of rev[j])s.add(k);
  const up=upstream(i);
  audit.checks[l]={inputs:rows[i][5].map(j=>rows[j][0]),downstream:s.size,depth:depth[i],requires_sock:up.has(id('sock_s1')),requires_hosiery:up.has(id('hosiery_s1'))}

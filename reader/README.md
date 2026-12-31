@@ -2,6 +2,10 @@
 
 [Download the reader](https://github.com/jasonkresch/acyclic-dictionary/raw/refs/heads/mathematical-kernel/dictionary/Acyclic-Dictionary-Shared.html) and open the file in a recent browser. Everything needed for reading is included in the HTML. Use the menu beside the headword to switch senses. The top search accepts a spelling, a sense label or many common inflected forms.
 
+## Definitions and examples
+
+Try [hops](https://jasonkresch.github.io/acyclic-dictionary/dictionary/Acyclic-Dictionary-Shared.html#hops_s1), [cement](https://jasonkresch.github.io/acyclic-dictionary/dictionary/Acyclic-Dictionary-Shared.html#cement_s2) and [aquatic mammal](https://jasonkresch.github.io/acyclic-dictionary/dictionary/Acyclic-Dictionary-Shared.html#aquatic_mammal_s1). The indented **Example** and **Context** sections are optional. Follow a dotted link there to see a related sense. Even if a term occurs in both fields, only a required use within the definition can add it to the tree. **Inspect sense links** reports each role separately. See the [edit table](../results/examples/changes.tsv) and [coverage](../results/examples/coverage.tsv).
+
 ## What the reader follows
 
 - The graph and the text share one set of word inputs. Select *living* under **organism** to visit `alive_s1`. Its two inputs are `have_s2` and `life_s4`. Use **Labeled** to see sense identifiers alongside the prose.
@@ -24,36 +28,6 @@ The tree takes up to four direct users with different spellings and WordNet syno
 
 ## Rebuilding
 
-This is a packaging and evaluation project. The input is the [archived reader](../dictionary/archive/Acyclic-Dictionary-Shared.html), verified by SHA-256 before executing its export routines. The embedded datasets in that file are used at build time only. `extract.cjs` selects one reading. `pack.cjs` applies the accepted records and recomputes graph order, reach and coverage. `build.py` reuses the archived fonts, credits, tree and subject guides, and assembles them with the current reader code. The archived source spans in the build script are pinned to the verified input bytes.
+Follow the [current instructions](examples/README.md) to reproduce this edition from the pinned prior reader. The [earlier instructions](https://github.com/jasonkresch/acyclic-dictionary/tree/86ae5304997101db21f63515e52ef48cbf227fe8/reader) reproduce the input at that revision.
 
-The [sense-link review](../results/links/) uses the exact [prior distribution](https://github.com/jasonkresch/acyclic-dictionary/tree/9ce8482e7015e6d4e39d431b49695c716597ecbc/dictionary/) as a second input. `snapshot.cjs` verifies its hash before reading the displayed glosses, tags and graph. `screen.py` records possible competing readings without modifying the graph. `plan.py` projects occurrence decisions onto the prior edges. Its optional first pass records paths blocked before the last nine rewrites. `impact.py` compares downstream use, counts changed input sets and recomputes depths.
-
-Run from the repository root with the prior commit in local history. The reference build used Node 24.24 and Python 3.12. The packer invokes `python3` for exact downstream reach. Compression can vary with the Node and zlib versions.
-
-```sh
-D=dictionary/Acyclic-Dictionary-Shared.html
-A=dictionary/archive/Acyclic-Dictionary-Shared.html
-W=work/current
-node --max-old-space-size=4700 reader/extract.cjs "$A" "$W"
-git show 9ce8482e7015e6d4e39d431b49695c716597ecbc:dictionary/Acyclic-Dictionary-Shared.html > "$W/pre.html"
-node --max-old-space-size=4700 reader/snapshot.cjs "$W/pre.html" "$W"
-python3 -B reader/screen.py "$W" "$W/review"
-python3 -B reader/plan.py "$W" "$W/before" --before-repairs
-cmp "$W/before/cycles.tsv" results/links/before-repairs.tsv
-python3 -B reader/plan.py "$W" "$W/review"
-node --max-old-space-size=4700 reader/pack.cjs "$W"
-python3 -B reader/impact.py "$W" "$W/review"
-for f in "$W"/review/*; do cmp "$f" "results/links/${f##*/}"; done
-python3 reader/build.py "$A" "$W" "$W/$D"
-node --max-old-space-size=4700 reader/test.cjs "$W/$D" "$W"
-python3 reader/verify.py "$W" "$W/results"
-cmp "$W/$D" "$D"
-cmp "$W/dictionary/Acyclic-Dictionary-Shared-Coverage.html" dictionary/Acyclic-Dictionary-Shared-Coverage.html
-cmp "$W/results/coverage.tsv" results/reader/coverage.tsv
-cmp "$W/audit.json" results/reader/audit.json
-sha256sum -c results/reader/SHA256SUMS
-```
-
-`test.cjs` runs the bundled script using a small DOM fixture. It invokes the handlers emitted by the reader and checks text, links, ordering, sense choices, auxiliary pages and coverage. `verify.py` reconstructs the graph from the edit records, compares every input and direct reuse count with the packed data, counts every terminal's downstream users again by traversal, derives the dictionary incrementally and checks the pair relations on a four-item universe. For a separate desktop and mobile layout check with Playwright and Chromium installed, use `node reader/browser.cjs dictionary/Acyclic-Dictionary-Shared.html`. Set `CHROME_BIN` to use a local Chromium executable.
-
-See the [evaluation record](../results/reader/) for limitations and [source credits](../dictionary/SOURCES.md) for Princeton WordNet 3.0 and the Princeton WordNet Gloss Corpus.
+See the [evaluation record](../results/examples/) for limitations and [source credits](../dictionary/SOURCES.md) for Princeton WordNet 3.0 and the Princeton WordNet Gloss Corpus.

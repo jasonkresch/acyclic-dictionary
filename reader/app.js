@@ -1,5 +1,5 @@
 // One graph serves the definition, autocomplete, sense chooser, map and coverage.
-let notices,usage,K={},R={order:[],found:new Set()},annotations;
+let notices,usage,illustrations={},K={},R={order:[],found:new Set()},annotations;
 const rRead=i=>annotations[i],rDeps=i=>D[i].d,displayTokens=i=>def(i)[2];
 const CV={key:'current',den:'lexical',measure:'known',k:0};
 const cvMetrics={known:'Known + derived',derived:'Derived only',nonterminal:'Of nonterminals'};
@@ -11,7 +11,7 @@ function readCurrent(bytes){
  const packed=()=>{let col=next(),j=0;return ()=>{let x=0,b,s=0;do{b=col[j++];x|=(b&127)<<s;s+=7}while(b&128);return x}};
  const first=()=>{const read=packed();let fresh=0;return ()=>{const a=read();return a?a-1:fresh++}};
  const info=obj(),names=obj(),seq=packed(),group=first(),reading=first(),flags=next();
- notices=info.notices;usage=info.usage;K.modules=info.modules;CV.all={current:info.coverage};CV.n=names.length;
+ notices=info.notices;usage=info.usage;illustrations=info.illustrations||{};K.modules=info.modules;CV.all={current:info.coverage};CV.n=names.length;
  const texts=obj(),examples=obj(),count=packed(),gap=packed(),width=packed(),code=packed(),multi=obj(),inputs=obj();
  annotations=obj();let m=0,mi=0;
  const method=next(),usageCount=packed(),exampleFrequency=packed(),reachCount=packed();
@@ -158,6 +158,8 @@ function details(i){
    return `<div class="linkOrigin"><b>${esc(text.slice(a,b))}</b> · ${role} · ${sourceLabel(method)}</div>${row(j)}`
  }));
  for(const j of missing)rows.push('<div class="linkOrigin">Additional prerequisite</div>'+row(j));
+ const note=illustrations[i];
+ if(note)for(const [a,b,j,m] of note[1])rows.push('<div class="linkOrigin"><b>'+esc(note[0].slice(a,b))+'</b> · '+note[2]+' only · '+sourceLabel(m)+'</div>'+row(j));
  modal('Sense links in '+d.l,`<p class="meta">Select a meaning to open it. A lookup is optional. Inferred links and context rules are estimates. A project review can also be mistaken.</p>
  ${rows.join('')||'<p>Only grammar is linked in this entry.</p>'}`)
 }
@@ -179,6 +181,25 @@ function formula(i){
  ${f.anchors?.length?'<p>Further assumptions include '+f.anchors.map(esc).join(' · ')+'</p>':''}
  <div class="pShortcuts">${pLink('math','∑ Kernel')}${f.modules.map(m=>pLink('part-'+m)).join('')}</div></details></div>`
 }
+// Example links are deliberately outside the dictionary's word graph.
+function examplePanel(i,quote){
+ const note=illustrations[i];
+ if(mode===2||(!quote&&!note))return '';
+ const parts=[];
+ if(note){
+   const [text,spans]=note;
+   let at=0,html='';
+   for(const [a,b,j,m] of spans){
+     html+=esc(text.slice(at,a));
+     html+='<button class="term lookup" data-tip="'+j+'" data-method="'+note[2]+' only · '+sourceLabel(m)+'" onclick="go('+j+')">'+esc(text.slice(a,b))+'</button>';
+     at=b
+   }
+   parts.push('<div class="illustration">'+html+esc(text.slice(at))+'</div>')
+ }
+ if(quote)parts.push('<div class="quote">“'+esc(quote)+'”</div>');
+ return '<aside class="examples" aria-label="Examples and context"><div class="exampleTitle"><b>'+
+   (note?.[2]==='Context'?quote?'Context and usage':'Context':parts.length>1?'Examples':'Example')+'</b><span>Optional</span></div>'+parts.join('')+'</aside>'
+}
 function entry(){
  const i=cur,d=D[i],{html,missing,reference}=linked(i),ex=def(i)[1];
  const syn=synonyms.get(d.g).filter(j=>j!==i);
@@ -192,7 +213,7 @@ function entry(){
  ${missing.length?`<div class="pShortcuts"><small>${P.direct.has(i)?'Formula inputs':'Other inputs'}</small>${missing.map(j=>pLink(j,D[j].l)).join('')}</div>`:''}
  ${mode!==2&&displayTokens(i).some(t=>t[2].length)?`<div class="pNote checkLinks"><button class="kText" onclick="details(${i})">Inspect sense links ↗</button> ${note}</div>`:''}${formula(i)}${mode!==2&&usage[i]?`<p class="pNote">${esc(usage[i])}</p>`:''}
  ${mode===1?`<div class="pShortcuts">${d.d.map(j=>pLink(j,D[j].l)).join('')}</div>`:''}
- ${mode!==2&&ex?`<div class="usage">“${esc(ex)}”</div>`:''}</div></div>
+ ${examplePanel(i,ex)}</div></div>
  ${mapShell()}${pRoutes(i)}${fieldNote(i)}
  <div class="wordNotes">${mode===2?'':`${syn.length?`<div class="pShortcuts"><span class="caption">Synonyms</span>${syn.map(chip).join('')}</div>`:''}${gWord(i)}${gSmallProbe(i)}`}
  <div class="pShortcuts"><button onclick="pListing('in')">All prerequisites · ${fmt(d.d.length)} word senses</button><button onclick="pListing('out')">All direct dependents · ${fmt(P.reverse[i].length)}</button>
@@ -201,7 +222,7 @@ function entry(){
 }
 function about(){
  modal('Acyclic Dictionary',`<p>Look up a word or its exact sense label. Use the menu beside the part of speech to switch meanings. Ordinary underlines lead to the senses used here. Dotted underlines are optional lookups. Brown dotted words open a grammar guide for that form.</p>
- <p>Each word in the graph depends only on earlier senses. Examples and optional lookups add no requirements. A starting sense can have an English gloss without requiring the reader to derive it from that gloss.</p>
+ <p>Each word in the graph depends only on earlier senses. Examples illustrate a meaning or a use. Their links are optional and never enter the tree or the coverage calculation. A starting sense can have an English gloss without requiring the reader to derive it from that gloss.</p>
  <p>Only recorded links are counted. Choose Inspect sense links to see how each word was annotated. Inferred senses can be wrong even when the graph has no cycles. Glosses, sense choices and mathematical readings are experimental. Some words have no aligned span. Their inputs are available beside the definition and in the tree.</p>
  <p>Jason K. Resch · Based on Princeton WordNet 3.0 and the Princeton WordNet Gloss Corpus.</p>
  <p><button class="kText" onclick="licenses()">Sources and licenses ↗</button> · <a href="https://github.com/jasonkresch/acyclic-dictionary/tree/mathematical-kernel/reader">Research archive and code ↗</a></p>`)

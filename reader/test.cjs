@@ -21,6 +21,18 @@ async function run(){
  await boot();
  assert(ready,'Reader failed to initialize');
  const changed=new Set(check.changed);
+ if(check.review.combined){
+   assert.deepEqual(illustrations,JSON.parse(fs.readFileSync(path.join(work,'illustrations.json'))));
+   for(const [k,[text,links,kind]] of Object.entries(illustrations)){
+     assert(['Example','Context'].includes(kind));
+     let at=0;
+     for(const [a,b,j,m] of links){
+       assert(a>=at && b>a && b<=text.length && D[j] && Number.isInteger(m),D[k].l);
+       at=b
+     }
+     assert(examplePanel(+k,'').includes('Optional'))
+   }
+ }
  const plan=JSON.parse(fs.readFileSync(path.join(work,'plan.json')));
  for(const [index,[t,ds,spans]] of Object.entries(plan)){
    const i=Number(index),[text,,ts]=def(i);
@@ -102,6 +114,10 @@ async function run(){
  for(const line of review){
    const [l,from,to,why]=line.split('\\t'),i=id(l);
    const matches=def(i)[2].filter(([a,b,refs])=>refs.includes(id(to)));
+   // The example may have moved but must still link to the reviewed reading.
+   const ex=illustrations[i]?.[1]||[];
+   for(const [a,b,j,m] of ex)if(j===id(to))matches.push([a,b,[j],1,m]);
+   if(from!==to)assert(!ex.some(s=>s[2]===id(from)),l);
    assert(matches.length,l);
    assert(matches.every(s=>s[4]===(why.startsWith('Uncertain.')?14:12)),l);
    if(from!==to)assert(!def(i)[2].some(([a,b,refs])=>refs.includes(id(from))),l);
@@ -133,6 +149,24 @@ async function run(){
  enter('irrigation_s1');assert(pageHTML().includes('>dry land</button>'));
  enter('sensation_s1');assert(!D[cur].d.length);assert(pageHTML().includes('term lookup'));
  click(pageHTML(),/onclick="(go[(][0-9]+[)])">awareness</);assert.equal(D[cur].l,'awareness_s2');
+ if(check.review.combined){
+   enter('beer_s1');assert(!D[cur].s && D[cur].d.includes(id('hops_s1')));
+   click(pageHTML(),/onclick="(go[(][0-9]+[)])">hops</);assert.equal(D[cur].l,'hops_s1');
+   for(const l of ['hops_s1','hop_s2']){
+     enter(l);
+     assert(!D[cur].d.includes(id('beer_s1')));
+     assert(!linked(cur).html.includes('beer'));
+     assert(P.reverse[cur].includes(id('beer_s1'))===(l==='hops_s1'));
+     assert(pageHTML().includes('Example only') && pageHTML().includes('>beer</button>'));
+     assert(!graph.nodes.some(n=>n.side<0 && n.x===id('beer_s1')));
+     details(cur);assert($('dbody').innerHTML.includes('Example only'));closeModal();
+     click(pageHTML(),/onclick="(go[(][0-9]+[)])">beer</);assert.equal(D[cur].l,'beer_s1')
+   }
+   enter('aquatic_mammal_s1');
+   assert.equal(def(cur)[0],'a mammal adapted to life in water');
+   assert.deepEqual(D[cur].d.map(j=>D[j].l),['mammal_s1','adapt_s1','life_s4','water_s1']);
+   click(pageHTML(),/onclick="(go[(][0-9]+[)])">whale</);assert.equal(D[cur].l,'whale_s2')
+ }
  enter('unpaired_s1');
  assert(!pageHTML().includes('sock_s1'));assert(pageHTML().includes('∖'));
  click(pageHTML(),/onclick="(go[(][0-9]+[)])">pair</);assert.equal(D[cur].l,'pair_s1');
