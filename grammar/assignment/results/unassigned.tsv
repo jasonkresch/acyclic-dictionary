@@ -1,0 +1,230 @@
+record	start	word	entry	context	tier	reason
+366	10	to	cause_s6	give rise [to]; cause to happen or occur, not always intentionally	phrase	foundation
+510	24	with	consistent_s1	(sometimes followed by `[with]') in agreement or consistent or reliable	mention	editorial
+592	43	on	day_s1	time for Earth to make a complete rotation [on] its axis	missing	foundation
+807	12	in	face_s16	be oriented [in] a certain direction, often with respect to another reference point; be opposite to	missing	foundation
+821	93	of	family_cactaceae_s1	A family of succulent plants usually having fleshy stems bearing clusters of spines in place [of] leaves.	phrase	editorial
+901	0	to	follow_s1	[to] travel behind, go after, come after	missing	foundation
+904	0	in	for_the_most_part_s1	[in] large part	phrase	foundation
+1345	0	to	inhabit_s1	[to] live in a certain place	missing	foundation
+1939	5	in	orient_s3	face [in] a specified direction	missing	foundation
+2260	71	of	puck_s2	a vulcanized rubber disk three inches in diameter used on ice in place [of] a ball by players with curved sticks	phrase	editorial
+2330	0	to	reach_s10	[to] extend as far as	missing	foundation
+2365	93	to	relative_s4	properly related in size or degree or other measurable characteristics; usually followed by `[to]'	mention	editorial
+2366	15	that	relative_pronoun_s1	a pronoun (as `[that]' or `which' or `who') that introduces a clause referring to some antecedent	mention	editorial
+2366	25	which	relative_pronoun_s1	a pronoun (as `that' or `[which]' or `who') that introduces a clause referring to some antecedent	mention	editorial
+2366	36	who	relative_pronoun_s1	a pronoun (as `that' or `which' or `[who]') that introduces a clause referring to some antecedent	mention	editorial
+2460	5	on	rotate_s1	turn [on] or around an axis or a center	missing	foundation
+2714	0	to	span_s7	[to] cover or extend over an area or time period	missing	foundation
+2721	24	to	specific_s3	(sometimes followed by `[to]') applying to or characterized by or distinguishing something particular or special or unique	mention	editorial
+2772	5	the	stay_s6	stay [the] same; remain in a certain state	phrase	foundation
+3246	78	of	weather_s1	the atmospheric conditions that comprise the state of the atmosphere in terms [of] temperature and wind and clouds and precipitation	phrase	editorial
+3379	0	in	accordingly_s2	[in] accordance with	phrase	foundation
+3635	0	with	cognitively_s1	[with] regard to cognition	phrase	foundation
+3635	12	to	cognitively_s1	with regard [to] cognition	phrase	foundation
+3641	9	of	come_forth_s1	come out [of]	phrase	foundation
+3660	3	on	concern_s7	be [on] the mind of	phrase	foundation
+3772	3	in	direct_s4	be [in] charge of	phrase	foundation
+3772	13	of	direct_s4	be in charge [of]	phrase	foundation
+3785	9	of	dislocate_s1	move out [of] position	phrase	foundation
+4338	0	in	largely_s1	[in] large part; mainly or chiefly	phrase	foundation
+4464	0	as	namely_s1	[as] follows	phrase	foundation
+4507	11	with	numerically_s1	in number; [with] regard to numbers	phrase	foundation
+4507	23	to	numerically_s1	in number; with regard [to] numbers	phrase	foundation
+4611	5	to	come_about_s1	come [to] pass	phrase	foundation
+5951	17	of	admonish_s1	counsel in terms [of] someone's behavior	phrase	editorial
+6133	64	of	ballot_s2	a choice that is made by counting the number of people in favor [of] each alternative	phrase	editorial
+7606	61	many	quantifier_s2	(grammar) a word that expresses a quantity (as `fifteen' or `[many]')	mention	editorial
+8467	14	to	devoted_s2	(followed by `[to]') dedicated exclusively to a purpose or use	mention	editorial
+8539	34	with	along_s4	in addition (usually followed by `[with]')	mention	editorial
+8540	22	to	apt_s1	(usually followed by `[to]') naturally disposed toward	mention	editorial
+8552	22	to	credited_s1	(usually followed by `[to]') given credit for	mention	editorial
+8561	43	the	full_treatment_s1	everything available; usually preceded by `[the]'	mention	editorial
+8571	22	to	immune_s5	(usually followed by `[to]') not affected by a given influence	mention	editorial
+8685	22	that	so_s8	(usually followed by `[that]') to an extent or degree as expressed	mention	editorial
+8718	20	to	unbeknown_s1	(usually used with `[to]') occurring or existing without the knowledge of	mention	editorial
+8965	13	of	anti_s2	not in favor [of] (an action or proposal etc.)	phrase	editorial
+8999	9	of	pro_s3	in favor [of] (an action or proposal etc.)	phrase	editorial
+9662	14	of	incapable_s1	(followed by `[of]') lacking capacity or ability	mention	editorial
+9727	22	to	fit_s15	(usually followed by `[to]' or `for') on the point of or strongly disposed	mention	editorial
+9727	30	for	fit_s15	(usually followed by `to' or `[for]') on the point of or strongly disposed	mention	editorial
+10373	22	with	filled_s1	(usually followed by `[with]' or used as a combining form) generously supplied with	mention	editorial
+10917	39	as	as_s3	to the same degree (often followed by `[as]')	mention	editorial
+10918	20	of	batch_s2	(often followed by `[of]') a large number or amount or extent	mention	editorial
+10956	20	from	distinct_s1	(often followed by `[from]') not alike; different in nature or quality	mention	editorial
+11052	20	for	in_return_s1	(often followed by `[for]') in exchange or in reciprocation	mention	editorial
+11127	22	with	in_league_s1	(usually followed by `[with]') united in effort as if in a league	mention	editorial
+11161	20	to	liable_s3	(often followed by `[to]') likely to be affected with	mention	editorial
+11416	14	of	conscious_s3	(followed by `[of]') showing realization or recognition of something	mention	editorial
+11450	20	to	sacred_s5	(often followed by `[to]') devoted exclusively to a single use or purpose or person	mention	editorial
+12108	20	to	superior_s13	(often followed by `[to]') above being affected or influenced by	mention	editorial
+12350	50	with	accordant_s1	being in agreement or harmony; often followed by `[with]'	mention	editorial
+12351	14	to	according_s1	(followed by `[to]') in agreement with or accordant with	mention	editorial
+12720	22	to	unable_s2	(usually followed by `[to]') lacking necessary physical or mental ability	mention	editorial
+13153	51	with	dealings_s1	social or verbal interchange (usually followed by `[with]')	mention	editorial
+13678	19	of	criterion_s2	the ideal in terms [of] which something can be judged	phrase	editorial
+14052	30	of	parametric_s1	of or relating to or in terms [of] a parameter	phrase	editorial
+14204	22	to	deaf_s4	(usually followed by `[to]') unwilling or refusing to pay heed	mention	editorial
+14817	22	of	indicative_s3	(usually followed by `[of]') pointing out or revealing clearly	mention	editorial
+15042	53	a	nary_s1	(used with singular count nouns) colloquial for `not [a]' or `not one' or `never a'	mention	agreement
+15042	79	a	nary_s1	(used with singular count nouns) colloquial for `not a' or `not one' or `never [a]'	mention	editorial
+15242	9	of	psychologically_s2	in terms [of] psychology	phrase	editorial
+15258	14	with	instinct_s2	(followed by `[with]')deeply filled or permeated	mention	editorial
+15504	56	of	anthropocentricity_s1	an inclination to evaluate reality exclusively in terms [of] human values	phrase	editorial
+15505	14	of	capable_s3	(followed by `[of]') having the temperament or inclination for	mention	editorial
+15511	14	of	incapable_s3	(followed by `[of]') not having the temperament or inclination for	mention	editorial
+16260	20	with	riddled_s1	(often followed by `[with]') damaged throughout by numerous perforations or holes	mention	editorial
+16397	55	by	along_s5	in line with a length or direction (often followed by `[by]' or `beside')	mention	editorial
+16397	63	beside	along_s5	in line with a length or direction (often followed by `by' or `[beside]')	mention	editorial
+16762	10	out	rambling_s1	spreading [out] in different directions	phrase	editorial
+17352	14	some	partitive_s1	word (such a `[some]' or `less') that is used to indicate a part as distinct from a whole	mention	editorial
+18056	21	of	superficiality_s2	shallowness in terms [of] affecting only surface layers of something	phrase	editorial
+18079	28	of	far_cry_s1	distance estimated in terms [of] the audibility of a cry	phrase	editorial
+18117	14	to	according_s2	(followed by `[to]') as reported or stated by	mention	editorial
+18256	18	about	unpromising_s1	unlikely to bring [about] favorable results or enjoyment	phrase	editorial
+18562	20	of	susceptible_s1	(often followed by `[of]' or `to') yielding readily to or capable of	mention	editorial
+18562	28	to	susceptible_s1	(often followed by `of' or `[to]') yielding readily to or capable of	mention	editorial
+18569	73	of	incapable_s2	not being susceptible to or admitting of something (usually followed by `[of]')	mention	editorial
+18586	23	up	intolerable_s1	incapable of being put [up] with	phrase	editorial
+18859	26	up	supplemental_s2	added to complete or make [up] a deficiency	phrase	editorial
+18928	12	of	redolent_s2	(used with `[of]' or `with') noticeably odorous	mention	editorial
+18928	20	with	redolent_s2	(used with `of' or `[with]') noticeably odorous	mention	editorial
+19532	26	of	celebrate_s1	behave as expected during [of] holidays or rites	other	editorial
+19721	20	to	accustomed_s1	(often followed by `[to]') in the habit of or adapted to	mention	editorial
+20418	20	for	avid_s1	(often followed by `[for]') ardently or excessively desirous	mention	editorial
+20495	9	of	pro_s4	in favor [of] a proposition, opinion, etc.	phrase	editorial
+21184	5	up	compose_s6	make [up] plans or basic details for	phrase	editorial
+21244	9	of	digitally_s2	in terms [of] integers	phrase	editorial
+21364	22	in	regard_s1	(usually preceded by `[in]') a detail or point	mention	editorial
+21417	22	for	athirst_s1	(usually followed by `[for]') extremely desirous	mention	editorial
+21957	30	of	complex_s2	a compound described in terms [of] the central atom to which other atoms are bound or coordinated	phrase	editorial
+22150	26	of	orientation_s4	a predisposition in favor [of] something	phrase	editorial
+22151	14	of	fond_s3	(followed by `[of]' or `to') having a strong preference or liking for	mention	editorial
+22151	22	to	fond_s3	(followed by `of' or `[to]') having a strong preference or liking for	mention	editorial
+22155	20	to	inclined_s1	(often followed by `[to]') having a preference, disposition, or tendency	mention	editorial
+22990	21	of	pro_s2	an argument in favor [of] a proposal	phrase	editorial
+23079	22	to	bound_s12	(usually followed by `[to]') governed by fate	mention	editorial
+24072	37	of	pricing_s1	the evaluation of something in terms [of] its price	phrase	editorial
+24184	32	of	advocate_s4	speak, plead, or argue in favor [of]	phrase	editorial
+24432	26	out	unextended_s1	not extended or stretched [out]	phrase	editorial
+24471	14	to	unique_s2	(followed by `[to]') applying exclusively to a given category or condition or locality	mention	editorial
+25582	46	up	dietary_supplement_s1	something added to complete a diet or to make [up] for a dietary deficiency	phrase	editorial
+27083	97	a	little_s3	(quantifier used with mass nouns) small in quantity or degree; not much or almost none or (with `[a]') at least some	mention	editorial
+27223	24	of	aware_s1	(sometimes followed by `[of]') having or showing knowledge or understanding or realization or perception	mention	editorial
+27224	14	to	alive_s4	(followed by `[to]' or `of') aware of	mention	editorial
+27224	22	of	alive_s4	(followed by `to' or `[of]') aware of	mention	editorial
+27240	24	to	damaging_s1	(sometimes followed by `[to]') causing harm or injury	mention	editorial
+27301	20	of	incognizant_s1	(often followed by `[of]') not aware	mention	editorial
+27529	14	to	privy_s4	(followed by `[to]') informed about something secret or not generally known	mention	editorial
+28497	22	to	able_s1	(usually followed by `[to]') having the necessary means or skill or know-how or authority to do something	mention	editorial
+28683	22	to	traceable_s1	(usually followed by `[to]') able to be traced to	mention	editorial
+28714	22	to	unable_s1	(usually followed by `[to]') not having the necessary means or skill or know-how	mention	editorial
+29196	17	few	fewer_s1	(comparative of `[few]' used with count nouns) quantifier meaning a smaller number of	mention	editorial
+29197	89	the	least_s2	the superlative of `little' that can be used with mass nouns and is usually preceded by `[the]'; a quantifier meaning smallest in amount or extent or degree	mention	editorial
+29198	17	many	more_s3	(comparative of `[many]' used with count nouns) quantifier meaning greater in number	mention	editorial
+29199	87	the	most_s2	the superlative of `much' that can be used with mass nouns and is usually preceded by `[the]'; a quantifier meaning the greatest in amount or extent or degree	mention	editorial
+29735	35	such	sphere_s6	a three-dimensional closed surface [such] that every point on the surface is equidistant from the center	phrase	foundation
+29735	40	that	sphere_s6	a three-dimensional closed surface such [that] every point on the surface is equidistant from the center	phrase	foundation
+29854	14	of	unconscious_s4	(followed by `[of]') not knowing or perceiving	mention	editorial
+30042	63	of	generative_grammar_s1	(linguistics) a type of grammar that describes syntax in terms [of] a set of logical rules that can generate all and only the infinite number of grammatical sentences in a language and assigns them all the correct structural description	phrase	editorial
+30125	20	of	unsuspecting_s2	(often followed by `[of]') not knowing or expecting; not thinking likely	mention	editorial
+30534	14	to	pursuant_s1	(followed by `[to]') in conformance to or agreement with	mention	editorial
+31319	10	out	flat_s11	stretched [out] and lying at full length along the ground	phrase	editorial
+31633	20	to	immaterial_s5	(often followed by `[to]') lacking importance; not mattering one way or the other	mention	editorial
+31720	25	of	money_s2	wealth reckoned in terms [of] money	phrase	editorial
+32063	24	to	incident_s4	(sometimes followed by `[to]') minor or casual or subordinate in significance or nature or occurring as a chance concomitant or consequence	mention	editorial
+32225	116	for	gravity_s1	(physics) the force of attraction between all masses in the universe; especially the attraction of the earth's mass [for] bodies near its surface	missing	foundation
+32260	19	of	mechanistic_s1	explained in terms [of] physical forces	phrase	editorial
+32633	54	and	ampersand_s1	a punctuation mark (&) used to represent conjunction ([and])	mention	editorial
+32635	21	and	coordinating_conjunction_s2	a conjunction (like `[and]' or `or') that connects two identically constructed grammatical constituents	mention	editorial
+32635	30	or	coordinating_conjunction_s2	a conjunction (like `and' or `[or]') that connects two identically constructed grammatical constituents	mention	editorial
+32679	37	as	weight_s1	the vertical force exerted by a mass [as] a result of gravity	phrase	foundation
+33193	8	out	unaided_s1	carried [out] without aid or assistance	phrase	editorial
+35089	78	of	atmospheric_condition_s1	the atmospheric conditions that comprise the state of the atmosphere in terms [of] temperature and wind and clouds and precipitation	phrase	editorial
+35563	179	in	work_s5	(physics) a manifestation of energy; the transfer of energy from one physical system to another expressed as the product of a force and the distance through which it moves a body [in] the direction of that force	missing	foundation
+35951	7	out	distributed_s1	spread [out] or scattered about or divided up	phrase	editorial
+36065	37	of	standard_of_life_s1	a level of material comfort in terms [of] goods and services available to someone or some group	phrase	editorial
+36827	86	of	motion_study_s1	an analysis of a specific job in an effort to find the most efficient method in terms [of] time and effort	phrase	editorial
+36858	22	of	careless_s3	(usually followed by `[of]') without due thought or consideration	mention	editorial
+38130	48	of	ardor_s1	a feeling of strong eagerness (usually in favor [of] a person or cause)	phrase	editorial
+38197	22	to	impatient_s2	(usually followed by `[to]') full of eagerness	mention	editorial
+39302	52	of	game_theory_s1	(economics) a theory of competition stated in terms [of] gains and losses among opposing players	phrase	editorial
+39347	20	of	military_capability_s1	capability in terms [of] personnel and materiel that affect the capacity to fight a war	phrase	editorial
+39379	22	to	antipathetic_s1	(usually followed by `[to]') strongly opposed	mention	editorial
+39466	55	of	quantisation_s1	the act of dividing into quanta or expressing in terms [of] quantum theory	phrase	editorial
+39785	20	with	alive_s2	(often followed by `[with]') full of life and spirit	mention	editorial
+42313	22	on	up_s6	(usually followed by `[on]' or `for') in readiness	mention	editorial
+42313	30	for	up_s6	(usually followed by `on' or `[for]') in readiness	mention	editorial
+42792	24	of	able-bodiedism_s1	discrimination in favor [of] the able-bodied	phrase	editorial
+42799	24	of	heterosexism_s1	discrimination in favor [of] heterosexual and against homosexual people	phrase	editorial
+43190	40	about	contribution_s1	the part played by a person in bringing [about] a result	phrase	editorial
+43514	70	of	spillikins_s1	a game in which players try to pick each jackstraw (or spillikin) off [of] a pile without moving any of the others	phrase	editorial
+45860	56	of	peace_march_s1	a protest march against (a particular) war and in favor [of] peace	phrase	editorial
+46101	24	to	superior_s9	(sometimes followed by `[to]') not subject to or influenced by	mention	editorial
+46921	5	up	carry_s21	keep [up] with financial support	phrase	editorial
+47428	89	of	corvee_s1	unpaid labor (as for the maintenance of roads) required by a lord of his vassals in lieu [of] taxes	phrase	editorial
+48652	22	to	doomed_s5	(usually followed by `[to]') determined by tragic fate	mention	editorial
+49770	72	of	reductionism_s1	a theory that all complex systems can be completely understood in terms [of] their components	phrase	editorial
+50674	27	of	light_time_s1	distance measured in terms [of] the speed of light (or radio waves)	phrase	editorial
+51140	80	of	regionalism_s2	a foreign policy that defines the international interests of a country in terms [of] particular geographic areas	phrase	editorial
+52471	103	of	apostasy_s1	the state of having rejected your religious beliefs or your political party or a cause (often in favor [of] opposing beliefs or causes)	phrase	editorial
+52592	122	of	apophatism_s1	the religious belief that God cannot be known but is completely `other' and must be described in negative terms (in terms [of] what God is not)	phrase	editorial
+53346	95	i	ohm's_law_s1	electric current is directly proportional to voltage and inversely proportional to resistance; [I] = E/R	symbol	editorial
+53850	22	with	conversant_s1	(usually followed by `[with]') well informed about or knowing thoroughly	mention	editorial
+55464	14	to	oblivious_s1	(followed by `[to]' or `of') lacking conscious awareness of	mention	editorial
+55464	22	of	oblivious_s1	(followed by `to' or `[of]') lacking conscious awareness of	mention	editorial
+55821	21	since	subordinate_conjunction_s1	a conjunction (like `[since]' or `that' or `who') that introduces a dependent clause	mention	editorial
+55821	32	that	subordinate_conjunction_s1	a conjunction (like `since' or `[that]' or `who') that introduces a dependent clause	mention	editorial
+55821	42	who	subordinate_conjunction_s1	a conjunction (like `since' or `that' or `[who]') that introduces a dependent clause	mention	editorial
+55855	114	as	simile_s1	a figure of speech that expresses a resemblance between things of different kinds (usually formed with `like' or `[as]')	mention	editorial
+58255	58	of	eadwig_s1	King of England who was renounced by Northumbria in favor [of] his brother Edgar (died in 959)	phrase	editorial
+58784	60	of	hydrostatic_head_s1	the pressure at a given point in a liquid measured in terms [of] the vertical height of a column of the liquid needed to produce the same pressure	phrase	editorial
+59079	40	of	palaetiology_s1	the explanation of past events in terms [of] scientific causes (as geological causes)	phrase	editorial
+59507	110	of	developmental_age_s1	a measure of a child's development (in body size or motor skill or psychological function) expressed in terms [of] age norms	phrase	editorial
+59638	53	i	i-beam_s1	girder having a cross section resembling the letter `[I]'	symbol	editorial
+60730	58	your	excellency_s1	a title used to address dignitaries; usually preceded by `[Your]' or `His' or `Her'	mention	editorial
+60730	68	his	excellency_s1	a title used to address dignitaries; usually preceded by `Your' or `[His]' or `Her'	mention	editorial
+60730	77	her	excellency_s1	a title used to address dignitaries; usually preceded by `Your' or `His' or `[Her]'	mention	editorial
+61120	7	in	custody_s3	(with `[in]') guardianship over; in divorce cases it is the right to house and care for and discipline a child	mention	editorial
+61229	28	of	non_pros_s1	a judgment entered in favor [of] the defendant when the plaintiff has not continued his action	phrase	editorial
+61537	73	of	alternative_birth_s1	a method of childbirth that avoids intrusive high-tech medicine in favor [of] more natural and homely settings	phrase	editorial
+61716	82	of	valence_s2	(chemistry) a property of atoms or radicals; their combining power given in terms [of] the number of hydrogen atoms (or the equivalent)	phrase	editorial
+62169	28	of	default_judgement_s1	a judgment entered in favor [of] the plaintiff when the defendant defaults (fails to appear in court)	phrase	editorial
+66084	64	of	field_theory_s1	(physics) a theory that explains a physical phenomenon in terms [of] a field and the manner in which it interacts with matter or with other fields	phrase	editorial
+67207	97	of	asdic_s1	a measuring instrument that sends out an acoustic pulse in water and measures distances in terms [of] the time for the echo of the pulse to return	phrase	editorial
+70667	55	of	genomics_s1	the branch of genetics that studies organisms in terms [of] their genomes (their full DNA sequences)	phrase	editorial
+72767	79	of	jointure_s1	(law) an estate secured to a prospective wife as a marriage settlement in lieu [of] a dower	phrase	editorial
+72993	67	provided	beveridge_s1	British economist (born in India) whose report on social insurance [provided] the basis for most of the social legislation on which the welfare state in the United Kingdom is based (1879-1963)	other	editorial
+73089	18	the	definite_article_s1	a determiner (as `[the]' in English) that indicates specificity of reference	mention	editorial
+73177	18	a	indefinite_article_s1	a determiner (as `[a]' or `some' in English) that indicates nonspecific reference	mention	editorial
+73177	25	some	indefinite_article_s1	a determiner (as `a' or `[some]' in English) that indicates nonspecific reference	mention	editorial
+73195	61	provided	jonathan_trumbull_s1	American Revolutionary leader who as governor of Connecticut [provided] supplies for the Continental Army (1710-1785)	other	editorial
+76395	32	of	mythicise_s1	interpret as a myth or in terms [of] mythology	phrase	editorial
+76659	38	to	split_infinitive_s1	an infinitive with an adverb between `[to]' and the verb	mention	editorial
+79515	64	of	color_s8	the appearance of objects (or light sources) described in terms [of] a person's perception of their hue and lightness (or brightness) and saturation	phrase	editorial
+81388	63	out	spread-eagle_s3	execute a spread eagle on skates, with arms and legs stretched [out]	phrase	editorial
+86168	22	of	protective_s3	(usually followed by `[of]') solicitously caring or mindful	mention	editorial
+87066	14	to	dead_s8	(followed by `[to]') not showing human feeling or sensitivity; unresponsive	mention	editorial
+89387	129	of	dynamism_s1	any of the various theories or doctrines or philosophical systems that attempt to explain the phenomena of the universe in terms [of] some immanent force or energy	phrase	editorial
+89432	83	of	mechanism_s4	(philosophy) the philosophical theory that all phenomena can be explained in terms [of] physical or biological causes	phrase	editorial
+90081	17	few	fewest_s1	(superlative of `[few]' used with count nouns and usually preceded by `the') quantifier meaning the smallest in number	mention	editorial
+90081	69	the	fewest_s1	(superlative of `few' used with count nouns and usually preceded by `[the]') quantifier meaning the smallest in number	mention	editorial
+90083	17	many	most_s1	(superlative of `[many]' used with count nouns and often preceded by `the') quantifier meaning the greatest in number	mention	editorial
+90083	68	the	most_s1	(superlative of `many' used with count nouns and often preceded by `[the]') quantifier meaning the greatest in number	mention	editorial
+90141	44	of	abnegation_s2	renunciation of your own interests in favor [of] the interests of others	phrase	editorial
+90743	73	provided	articles_of_confederation_s1	a written agreement ratified in 1781 by the thirteen original states; it [provided] a legal symbol of their union by giving the central government no coercive power over the states or their citizens	other	editorial
+92036	61	of	arrhenius_theory_of_dissociation_s1	(chemistry) theory that describes aqueous solutions in terms [of] acids (which dissociate to give hydrogen ions) and bases (which dissociate to give hydroxyl ions); the product of an acid and a base is a salt and water	phrase	editorial
+94390	17	in	hedge_s6	enclose or bound [in] with or as it with a hedge or hedges	phrase	agreement
+97552	14	of	opportunity_cost_s1	cost in terms [of] foregoing alternatives	phrase	editorial
+103426	92	until	aphaeresis_s1	(linguistics) omission at the beginning of a word as in `coon' for `raccoon' or `till' for `[until]'	mention	editorial
+103602	87	of	mary_queen_of_scots_s1	queen of Scotland from 1542 to 1567; as a Catholic she was forced to abdicate in favor [of] her son and fled to England where she was imprisoned by Elizabeth I; when Catholic supporters plotted to put her on the English throne she was tried and executed for sedition (1542-1587)	phrase	editorial
+105254	8	up	conjuration_s2	calling [up] a spirit or devil	phrase	editorial
+105618	114	of	principle_s6	(law) an explanation of the fundamental reasons (especially an explanation of the working of some device in terms [of] laws of nature)	phrase	editorial
+106102	75	of	apophatic_s1	of or relating to the belief that God can be known to humans only in terms [of] what He is not (such as `God is unknowable')	phrase	editorial
+106294	79	some	quantification_s1	a limitation imposed on the variables of a proposition (as by the quantifiers `[some]' or `all' or `no')	mention	editorial
+109737	61	of	neo-darwinism_s1	a modern Darwinian theory that explains new species in terms [of] genetic mutations	phrase	editorial
+115386	62	provided	alfred_krupp_s1	German arms manufacturer and son of Friedrich Krupp; his firm [provided] ordnance for German armies from the 1840s through World War II (1812-1887)	other	editorial
+117393	52	provided	brahe_s1	Danish astronomer whose observations of the planets [provided] the basis for Kepler's laws of planetary motion (1546-1601)	other	editorial
+117858	161	i	atomic_number_55_s1	a soft silver-white ductile metallic element (liquid at normal temperatures); the most electropositive and alkaline metal (any of the monovalent metals of group [I] of the periodic table (lithium or sodium or potassium or rubidium or this liquid or francium))	symbol	editorial
+117860	38	i	alkali_metal_s1	any of the monovalent metals of group [I] of the periodic table (lithium or sodium or potassium or rubidium or cesium or francium)	symbol	editorial
+118867	165	provided	dialog_box_s1	(computer science) a small temporary window in a graphical user interface that appears in order to request information from the user; after the information has been [provided] the user dismisses the box with `okay' or `cancel'	other	editorial

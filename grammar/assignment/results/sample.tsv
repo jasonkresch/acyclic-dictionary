@@ -1,0 +1,301 @@
+part	n	record	start	form	entry	context	previous	proposal	tier	reason	primary	alternate	second	agreement
+A	1	50744	63	another	jump_s18	start (a car engine whose battery is dead) by connecting it to [another] car's battery		another_g2	tentative	additional_or_distinct	another_g2	-	another_g2	primary
+A	2	112224	60	in	parotid_gland_s1	a large salivary gland that produces 50% of daytime saliva; [in] human beings it is located in front of and below each ear		in_g6	tentative	field	in_g6	in_g1	in_g6	primary
+A	3	84934	78	with	white_camas_s1	plant of eastern and central North America having creamy white flowers tinged [with] brown or purple; poisonous especially to grazing animals	with_g6	with_g6	cue	archive	with_g6	with_g2	with_g6	primary
+A	4	449	15	and	cleopatra_s1	queen of Egypt [and] mistress of Julius Caesar who killed herself to avoid capture by Octavian, 69–30 BC	and_g1	and_g1	cue	archive	and_g1	-	and_g1	primary
+A	5	113869	11	for	actifed_s1	trade name [for] a drug containing an antihistamine and a decongestant; used to treat upper respiratory conditions and minor allergies		for_g9	cue	representation	for_g9	-	for_g9	primary
+A	6	41348	42	under	color_constancy_s1	the tendency for a color to look the same [under] widely different viewing conditions		under_g3	tentative	governing_condition	under_g3	-	under_g3	primary
+A	7	58844	41	some	pyramiding_s1	a fraudulent business practice involving [some] form of pyramid scheme e.g., the chain of distribution is artificially expanded by an excessive number of distributors selling to other distributors at progressively higher wholesale prices until retail prices are unnecessarily inflated	some_g2	some_g2	cue	archive	some_g2	-	some_g2	primary
+A	8	106044	26	of	crucible_steel_s1	steel made by the mixture [of] molten wrought iron, charcoal, and other substances in a crucible	of_g17	of_g17	cue	archive	of_g8	of_g4	of_g17	different
+A	9	114527	22	to	lepton_s1	a monetary unit equal [to] 1/100 of a drachma in Greece	to_g6	to_g6	cue	comparison	to_g6	-	to_g6	primary
+A	10	119115	108	and	abies_balsamea_s1	medium-sized fir of northeastern North America; leaves smell of balsam when crushed; much used for pulpwood [and] Christmas trees	and_g1	and_g1	cue	archive	and_g1	-	and_g1	primary
+A	11	77836	20	the	cunnilinctus_s1	oral stimulation of [the] vulva or clitoris		the_g1	tentative	contextual_unique	the_g4	the_g1	the_g4	alternate
+A	12	112101	41	or	division_spermatophyta_s1	seed plants; comprises the Angiospermae ([or] Magnoliophyta) and Gymnospermae (or Gymnospermophyta); in some classification systems Spermatophyta is coordinate with Pteridophyta (spore producing plants having vascular tissue and roots) and Bryophyta (spore producing plants lacking vascular tissue and roots)		or_g1	tentative	alternative	or_g3	-	or_g3	different
+A	13	208	150	either	bell_s4	(nautical) each of the eight half-hour units of nautical time signaled by strokes of a ship's bell; eight bells signals 4:00, 8:00, or 12:00 o'clock, [either] a.m. or p.m.	either_g1	either_g1	cue	archive	either_g1	-	either_g1	primary
+A	14	107690	35	from	pork_butcher_s1	a vendor of pork and products made [from] pork	from_g5	from_g5	cue	archive	from_g5	-	from_g5	primary
+A	15	105092	14	to	robust_s3	strong enough [to] withstand or overcome intellectual challenges or adversity		to_g3	tentative	complement	to_g3	-	to_g3	primary
+A	16	107162	11	of	pin-tailed_grouse_s1	sandgrouse [of] Europe and Africa having elongated middle tail feathers		of_g10	tentative	origin	of_g10	-	of_g10	primary
+A	17	40734	8	in	capsulate_s1	enclose [in] a capsule	in_g1	in_g1	cue	archive	in_g1	in_g14	in_g1	primary
+A	18	73977	69	or	withdrawer_s5	a student who withdraws from the educational institution in which he [or] she was enrolled		or_g1	tentative	alternative	or_g2	or_g1	or_g2	alternate
+A	19	6888	25	per	pay_rate_s1	amount of money received [per] unit time	per_g1	per_g1	cue	archive	per_g1	-	per_g1	primary
+A	20	76987	0	a	carcinosarcoma_s1	[a] malignant neoplasm composed of carcinoma and sarcoma extensively intermixed	a_g3	a_g3	cue	archive	a_g3	-	a_g3	primary
+A	21	94390	17	in	hedge_s6	enclose or bound [in] with or as it with a hedge or hedges		in_g1	tentative	location	-	-	-	different
+A	22	107136	104	and	maghreb_s1	the region of northwest Africa comprising the Atlas Mountains and the coastlands of Morocco and Algeria [and] Tunisia	and_g1	and_g1	cue	archive	and_g1	-	and_g1	primary
+A	23	5776	9	who	freedman_s1	a person [who] has been freed from slavery	who_g1	who_g1	cue	archive	who_g1	-	who_g1	primary
+A	24	68727	0	a	anomalopidae_s1	[a] family of fish including: flashlight fishes	a_g3	a_g3	cue	archive	a_g3	-	a_g3	primary
+A	25	104527	19	and	shaky_s2	vibrating slightly [and] irregularly; as e.g. with fear or cold or like the leaves of an aspen in a breeze	and_g1	and_g1	cue	archive	and_g1	-	and_g1	primary
+A	26	11703	25	or	great_grandchild_s1	a child of your grandson [or] granddaughter		or_g1	tentative	alternative	or_g1	-	or_g2	primary
+A	27	1708	19	or	mesquite_s1	a small spiny tree [or] shrub having small flowers in axillary cylindrical spikes followed by large pods rich in sugar		or_g1	tentative	alternative	or_g1	-	or_g1	primary
+A	28	43193	42	which	court_s4	a specially marked horizontal area within [which] a game is played	which_g1	which_g1	cue	archive	which_g1	-	which_g1	primary
+A	29	22003	46	and	controlled_substance_s1	a drug or chemical substance whose possession [and] use are controlled by law	and_g1	and_g1	cue	archive	and_g1	-	and_g1	primary
+A	30	86483	38	from	callosity_s1	an area of skin that is thick or hard [from] continual pressure or friction (as the sole of the foot)		from_g1	tentative	origin	from_g4	-	from_g4	different
+A	31	98130	40	of	family_saturniidae_s1	important and widely distributed family [of] moths including some of the largest insects known	of_g17	of_g17	cue	archive	of_g17	-	of_g17	primary
+A	32	70476	9	of	mucor_s1	any mold [of] the genus Mucor		of_g2	cue	taxonomy	of_g2	-	of_g2	primary
+A	33	61837	20	a	flume_s1	a narrow gorge with [a] stream running through it	a_g1	a_g1	cue	archive	a_g1	-	a_g1	primary
+A	34	100629	30	which	frame_s11	one of the ten divisions into [which] bowling is divided	which_g1	which_g1	cue	archive	which_g1	-	which_g1	primary
+A	35	82165	9	of	cetacea_s1	an order [of] Eutheria	of_g17	of_g17	cue	archive	of_g2	-	of_g2	different
+A	36	46435	34	or	guru_s3	a recognized leader in some field [or] of some movement		or_g1	tentative	alternative	or_g1	-	or_g1	primary
+A	37	52721	0	of	noble_s3	[of] or belonging to or constituting the hereditary aristocracy especially as derived from feudal times		of_g19	cue	domain	of_g19	of_g2	of_g19	primary
+A	38	29242	41	a	dooryard_s1	a yard outside the front or rear door of [a] house		a_g1	tentative	indefinite_member	a_g1	a_g2	a_g2	primary
+A	39	106442	50	to	digest_s8	soften or disintegrate, as by undergoing exposure [to] heat or moisture		to_g8	cue	relation	to_g8	-	to_g8	primary
+A	40	29731	25	the	simple_harmonic_motion_s1	periodic motion in which [the] restoring force is proportional to the displacement		the_g1	tentative	contextual_unique	the_g1	-	the_g1	primary
+A	41	111662	150	a	osmotic_pressure_s1	(physical chemistry) the pressure exerted by a solution necessary to prevent osmosis into that solution when it is separated from the pure solvent by [a] semipermeable membrane		a_g1	tentative	indefinite_member	a_g1	-	a_g1	primary
+A	42	70431	4	a	monocotyledonous_s1	(of [a] flowering plant) having a single cotyledon in the seed as in grasses and lilies		a_g2	tentative	representative_kind	a_g2	-	a_g2	primary
+A	43	61256	0	something	secret_s1	[something] that should remain hidden from others (especially information that is not to be passed on)	something_g1	something_g1	cue	archive	something_g1	-	something_g1	primary
+A	44	69417	19	who	maurice_hugh_frederick_wilkins_s1	English biochemist [who] helped discover the structure of DNA (1916-2004)	who_g1	who_g1	cue	archive	who_g1	who_g2	who_g1	primary
+A	45	34466	61	of	epidemiologist_s1	a medical scientist who studies the transmission and control [of] epidemic diseases		of_g8	cue	patient	of_g8	-	of_g8	primary
+A	46	39883	22	an	pounce_s2	move down on as if in [an] attack		an_g1	tentative	indefinite_member	an_g1	-	an_g1	primary
+A	47	76068	33	the	dramatic_irony_s1	(theater) irony that occurs when [the] meaning of the situation is understood by the audience but not by the characters in the play		the_g1	cue	specified_referent	the_g1	-	the_g1	primary
+A	48	95396	32	and	salvia_verbenaca_s1	Eurasian sage with blue flowers [and] foliage like verbena; naturalized in United States		and_g1	tentative	coordination	and_g1	-	and_g1	primary
+A	49	61015	13	that	semiweekly_s1	a periodical [that] is published twice each week (or 104 issues per year)	that_g1	that_g1	cue	archive	that_g1	-	that_g1	primary
+A	50	28377	94	it	hopscotch_s1	a game in which a child tosses a stone into an area drawn on the ground and then hops through [it] and back to regain the stone	it_g1	it_g1	cue	archive	it_g1	-	it_g1	primary
+A	51	65852	27	in	al-hasan_ibn_al-haytham_s1	an Egyptian polymath (born [in] Iraq) whose research in geometry and optics was influential into the 17th century; established experiments as the norm of proof in physics (died in 1040)	in_g2	in_g2	cue	archive	in_g2	-	in_g2	primary
+A	52	68154	0	an	paintball_gun_s1	[an] air gun used in the game of paintball; designed to simulate a semiautomatic	an_g3	an_g3	cue	archive	an_g3	-	an_g3	primary
+A	53	73252	50	a	earl_s1	a British peer ranking below a marquess and above [a] viscount		a_g1	tentative	indefinite_member	a_g2	-	a_g2	different
+A	54	113655	0	an	acylglycerol_s1	[an] ester of glycerol and fatty acids that occurs naturally as fats and fatty oils	an_g3	an_g3	cue	archive	an_g3	-	an_g3	primary
+A	55	24463	72	or	leak_s1	an accidental hole that allows something (fluid or light etc.) to enter [or] escape		or_g1	tentative	alternative	or_g1	-	or_g1	primary
+A	56	16505	23	and	george_westinghouse_s1	United States inventor [and] manufacturer (1846-1914)	and_g1	and_g1	cue	archive	and_g1	-	and_g1	primary
+A	57	81997	15	a	condemnation_s5	(criminal law) [a] final judgment of guilty in a criminal case and the punishment that is imposed	a_g3	a_g3	cue	archive	a_g3	-	a_g3	primary
+A	58	33559	13	the	admirable_s1	deserving of [the] highest esteem or admiration	the_g1	the_g1	cue	archive	the_g1	-	the_g1	primary
+A	59	13280	38	from	umbra_s1	a region of complete shadow resulting [from] total obstruction of light	from_g4	from_g4	cue	archive	from_g4	-	from_g4	primary
+A	60	35195	18	the	winter_solstice_s1	December 22, when [the] sun is at its southernmost point		the_g1	cue	unique_name	the_g1	-	the_g1	primary
+A	61	118974	0	a	wyomingite_s1	[a] native or resident of Wyoming	a_g3	a_g3	cue	archive	a_g3	-	a_g3	primary
+A	62	13673	14	or	inconsequent_s1	lacking worth [or] importance		or_g1	tentative	alternative	or_g1	or_g3	or_g1	primary
+A	63	33613	9	to	dulcet_s2	pleasing [to] the ear		to_g11	tentative	experiencer	to_g11	-	to_g11	primary
+A	64	115534	17	and	jan_swammerdam_s1	Dutch naturalist [and] microscopist who proposed a classification of insects and who was among the first to recognize cells in animals and was the first to see red blood cells (1637-1680)	and_g1	and_g1	cue	archive	and_g1	-	and_g1	primary
+A	65	109329	44	a	wulfenite_s1	a yellow to orange or brown mineral used as [a] molybdenum ore	a_g3	a_g3	cue	archive	a_g3	-	a_g3	primary
+A	66	4643	10	a	come_off_s2	happen in [a] particular manner		a_g1	cue	individual	a_g1	-	a_g1	primary
+A	67	1373	32	of	iraq_s1	a country in western Asia south [of] Turkey and west of Iran	of_g25	of_g25	cue	archive	of_g25	-	of_g25	primary
+A	68	14824	0	in	nebulously_s1	[in] a nebulous and indefinite manner	in_g16	in_g16	cue	manner	in_g16	-	in_g16	primary
+A	69	92930	64	a	stele_s1	the usually cylindrical central vascular portion of the axis of [a] vascular plant		a_g1	tentative	indefinite_member	a_g2	a_g1	a_g2	alternate
+A	70	63452	21	to	lock_s15	build locks in order [to] facilitate the navigation of vessels	to_g4	to_g4	cue	goal	to_g4	-	to_g4	primary
+A	71	74171	38	the	fin_s5	a stabilizer on a ship that resembles [the] fin of a fish		the_g1	tentative	contextual_unique	the_g4	-	the_g4	different
+A	72	4942	28	or	rational_s2	consistent with or based on [or] using reason		or_g1	tentative	alternative	or_g1	-	or_g1	primary
+A	73	75179	27	a	play_back_s1	reproduce (a recording) on [a] recorder		a_g1	tentative	indefinite_member	a_g1	-	a_g1	primary
+A	74	50714	7	of	j_s1	a unit [of] electrical energy equal to the work done when a current of one ampere passes through a resistance of one ohm for one second	of_g24	of_g24	cue	archive	of_g24	-	of_g24	primary
+A	75	70070	46	the	maelstrom_s1	a powerful circular current of water (usually [the] result of conflicting tides)		the_g1	cue	specified_referent	the_g1	-	the_g1	primary
+A	76	38573	0	an	neutrino_s1	[an] elementary particle with zero charge and zero mass	an_g3	an_g3	cue	archive	an_g3	-	an_g3	primary
+A	77	41358	8	or	coloring_s3	the act [or] process of changing the color of something		or_g1	tentative	alternative	or_g1	or_g3	or_g1	primary
+A	78	60770	0	any	sennenhunde_s1	[any] of four Swiss breeds	any_g2	any_g2	cue	archive	any_g2	-	any_g2	primary
+A	79	27659	35	with	astrometry_s1	the branch of astronomy that deals [with] the measurement of the position and motion of celestial bodies	with_g8	with_g8	cue	archive	with_g8	-	with_g8	primary
+A	80	106074	15	of	black_ice_s1	a thin coating [of] ice (as from freezing mist) on a road or sidewalk; nearly invisible but very hazardous		of_g8	tentative	nominalization	of_g4	-	of_g4	different
+A	81	34189	40	of	stigma_s4	a skin lesion that is a diagnostic sign [of] some disease		of_g9	tentative	topic	of_g16	of_g9	of_g16	alternate
+A	82	108408	10	which	leaded_bronze_s1	bronze to [which] 1-4% lead is added	which_g1	which_g1	cue	archive	which_g1	-	which_g1	primary
+A	83	88541	44	the	black_belt_s1	a person who attained the rank of expert in [the] martial arts (judo or karate)	the_g3	the_g3	cue	archive	the_g3	the_g4	the_g3	primary
+A	84	33894	18	after	postmortal_s1	occurring or done [after] death	after_g1	after_g1	cue	archive	after_g1	-	after_g1	primary
+A	85	78091	0	a	pudding-face_s1	[a] large fat human face	a_g3	a_g3	cue	archive	a_g3	-	a_g3	primary
+A	86	13335	0	a	enragement_s1	[a] feeling of intense anger	a_g3	a_g3	cue	archive	a_g3	-	a_g3	primary
+A	87	114536	0	the	lira_s1	[the] basic unit of money on Malta; equal to 100 cents		the_g1	tentative	contextual_unique	the_g1	-	the_g1	primary
+A	88	53547	26	with	charcoal_s5	draw, trace, or represent [with] charcoal		with_g1	tentative	accompaniment	with_g3	with_g6	with_g3	different
+A	89	18434	27	and	resolute_s2	characterized by quickness [and] firmness	and_g1	and_g1	cue	archive	and_g1	-	and_g1	primary
+A	90	90892	27	in	walloon_s2	a dialect of French spoken [in] Belgium and adjacent parts of France	in_g2	in_g2	cue	geography	in_g2	-	in_g2	primary
+A	91	118669	83	the	kola_peninsula_s1	a peninsula in northwestern Russia projecting eastward between the Barents Sea and [the] White Sea		the_g1	tentative	contextual_unique	the_g1	-	the_g1	primary
+A	92	106285	15	to	botulinal_s1	of or relating [to] or produced by the botulinus	to_g8	to_g8	cue	relation	to_g8	-	to_g8	primary
+A	93	116803	98	to	nauru_s2	a small island in the central Pacific Ocean 2,800 miles to the southwest of Hawaii; in Micronesia [to] the west of the Gilbert Islands	to_g7	to_g7	cue	archive	to_g7	-	to_g7	primary
+A	94	36054	12	and	capital_of_poland_s1	the capital [and] largest city of Poland; located in central Poland	and_g1	and_g1	cue	archive	and_g1	-	and_g1	primary
+A	95	6725	30	or	following_s4	immediately following in time [or] order		or_g1	tentative	alternative	or_g1	-	or_g1	primary
+A	96	118464	0	a	torres_strait_s1	[a] strait between northeastern Australia and southern New Guinea that connects the Coral Sea with the Arafura Sea	a_g3	a_g3	cue	archive	a_g3	-	a_g3	primary
+A	97	71703	73	it	barrage_balloon_s1	an elongated tethered balloon or blimp with cables or net suspended from [it] to deter enemy planes that are flying low	it_g1	it_g1	cue	archive	it_g1	-	it_g1	primary
+A	98	112313	39	a	structural_gene_s1	a gene that controls the production of [a] specific protein or peptide		a_g1	cue	individual	a_g1	-	a_g1	primary
+A	99	44154	20	or	wash_out_s5	deplete of strength [or] vitality		or_g1	tentative	alternative	or_g1	or_g3	or_g1	primary
+A	100	99108	145	and	sphenoid_fontanel_s1	the irregularly shaped area on either side of the cranium where the frontal bone and the anterior tip of the parietal bone and the temporal bone [and] the greater wing of the sphenoid bone meet; corresponds to the pterion (the craniometric point in the region of this area) when bones have ossified		and_g1	tentative	coordination	and_g2	-	and_g2	different
+A	101	118212	87	by	glengarry_s1	a Scottish cap with straight sides and a crease along the top from front to back; worn [by] Highlanders as part of military dress	by_g1	by_g1	cue	archive	by_g1	-	by_g1	primary
+A	102	82366	70	by	eolithic_s2	of or relating to the earliest period of the Stone Age (characterized [by] the use of eoliths)	by_g13	by_g13	tentative	attribute	by_g13	-	by_g13	primary
+A	103	96910	21	by	akhbari_s1	a religious movement [by] Arab Shiite Muslims in 17th century Iraq that is opposed to the Usuli		by_g1	tentative	agent	by_g1	-	by_g1	primary
+A	104	65482	111	in	gerhard_herzberg_s1	Canadian physicist (born in Germany) noted for contributions to understanding the structure of molecules (born [in] 1904)	in_g4	in_g4	cue	archive	in_g4	-	in_g4	primary
+A	105	22437	40	and	corrugation_s2	the act of shaping into parallel ridges [and] grooves	and_g1	and_g1	cue	archive	and_g1	and_g2	and_g2	primary
+A	106	72087	96	on	louvar_s1	large silvery fish found worldwide in warm seas but nowhere common; resembles a whale and feeds [on] plankton	on_g14	on_g14	tentative	resource	on_g14	-	on_g14	primary
+A	107	107479	135	the	sky_wave_s1	a radio wave that is reflected back to earth by the ionosphere or a communications satellite; permits transmission around the curve of [the] earth's surface	the_g3	the_g1	cue	unique_name	the_g1	-	the_g1	primary
+A	108	23092	0	a	rhetorical_question_s1	[a] statement that is formulated as a question but that is not supposed to be answered	a_g3	a_g3	cue	archive	a_g3	-	a_g3	primary
+A	109	117960	63	into	resuscitator_s1	a breathing apparatus used for resuscitation by forcing oxygen [into] the lungs of a person who has undergone asphyxia or arrest of respiration		into_g1	tentative	entry	into_g1	-	into_g1	primary
+A	110	4556	18	who	organisation_s2	a group of people [who] work together	who_g1	who_g1	cue	archive	who_g1	-	who_g1	primary
+A	111	119239	35	that	great_bear_s1	a constellation outside the zodiac [that] rotates around the North Star	that_g1	that_g1	cue	archive	that_g1	-	that_g1	primary
+A	112	71916	4	of	candida_s1	any [of] the yeastlike imperfect fungi of the genus Candida	of_g2	of_g2	cue	archive	of_g2	-	of_g2	primary
+A	113	69153	14	the	order_arms_s1	a position in [the] manual of arms; the rifle is held vertically on the right side with the butt on the ground; often used as a command		the_g1	tentative	contextual_unique	the_g1	-	the_g1	primary
+A	114	113684	106	and	seal_oil_s1	a pale yellow to red-brown fatty oil obtained from seal blubber; used in making soap and dressing leather [and] as a lubricant		and_g1	tentative	coordination	and_g1	-	and_g1	primary
+A	115	37286	74	as	distribution_cost_s1	any cost incurred by a producer or wholesaler or retailer or distributor ([as] for advertising and shipping etc)		as_g6	tentative	illustration	as_g6	-	as_g6	primary
+A	116	117508	27	is	label_s3	a radioactive isotope that [is] used in a compound in order to trace the mechanism of a chemical reaction	is_g4	is_g4	cue	archive	is_g4	-	is_g4	primary
+A	117	116130	20	and	michelangelo_s1	Florentine sculptor [and] painter and architect; one of the outstanding figures of the Renaissance (1475-1564)	and_g1	and_g1	cue	archive	and_g1	-	and_g1	primary
+A	118	77208	10	especially	sex_symbol_s1	a person ([especially] a celebrity) who is well-known for their sexual attractiveness	especially_g2	especially_g2	cue	archive	especially_g2	-	especially_g2	primary
+A	119	84758	0	a	startle_reaction_s1	[a] complicated involuntary reaction to a sudden unexpected stimulus (especially a loud noise); involves flexion of most skeletal muscles and a variety of visceral reactions	a_g3	a_g3	cue	archive	a_g3	-	a_g3	primary
+A	120	71846	12	with	calochortus_elegans_s1	small plant [with] slender bent stems bearing branched clusters of a few white star-shaped flowers with petals shaped like cat's ears; southeastern Washington and northeastern Oregon to Montana	with_g2	with_g2	cue	archive	with_g2	-	with_g2	primary
+A	121	109173	73	of	subartesian_s1	(of water) rising naturally in a well to a height appreciably above that [of] the surrounding water table but not flowing out of the well		of_g2	cue	partitive	of_g6	-	of_g6	different
+A	122	97834	30	a	cab_s1	a compartment at the front of [a] motor vehicle or locomotive where driver sits		a_g2	tentative	representative_kind	a_g1	a_g2	a_g2	alternate
+A	123	79673	22	in	chamaeleonidae_s1	Old World chameleons; [in] some classifications they are considered a superfamily of Sauria		in_g6	tentative	respect	in_g6	-	in_g6	primary
+A	124	40170	44	or	antique_s2	any piece of furniture or decorative object [or] the like produced in a former period and valuable because of its beauty or rarity		or_g1	tentative	alternative	or_g1	-	or_g1	primary
+A	125	76929	5	or	decoy_s3	lure [or] entrap with or as if with a decoy		or_g1	tentative	alternative	or_g1	-	or_g1	primary
+A	126	65809	12	or	occidentalism_s2	the quality [or] customs or mannerisms characteristic of Western civilizations		or_g1	tentative	alternative	or_g1	-	or_g1	primary
+A	127	56089	8	the	cephalalgia_s1	pain in [the] head caused by dilation of cerebral arteries or muscle contractions or a reaction to drugs		the_g1	tentative	contextual_unique	the_g1	the_g4	the_g1	primary
+A	128	93053	9	that	abele_s1	a poplar [that] is widely cultivated in the United States; has white bark and leaves with whitish undersurfaces	that_g1	that_g1	cue	archive	that_g1	-	that_g1	primary
+A	129	68297	30	the	core_bit_s1	a hollow drilling bit that is [the] cutting part of a core drill; allows core samples to be taken		the_g1	tentative	contextual_unique	the_g1	-	the_g1	primary
+A	130	77499	85	to	coal_tar_s1	a tar formed from distillation of bituminous coal; this tar can be further distilled [to] give various aromatic compounds		to_g3	tentative	infinitive	to_g4	to_g3	to_g4	alternate
+A	131	65341	44	who	beckett_s1	a playwright and novelist (born in Ireland) [who] lived in France; wrote plays for the theater of the absurd (1906-1989)		who_g1	cue	relative_continuation	who_g2	who_g1	who_g1	alternate
+A	132	94094	3	or	fruticose_s1	of [or] relating to or resembling a shrub	or_g1	or_g1	cue	archive	or_g1	-	or_g1	primary
+A	133	104742	300	a	seattle_s1	a major port of entry and the largest city in Washington; located in west central Washington on the protected waters of Puget Sound with the snow-capped peaks of the Cascade Range and Mount Ranier visible to the south and east; an aerospace and computer center; site of the University of Washington ([a] university in this city, Washington)		a_g1	tentative	indefinite_member	a_g3	-	a_g3	different
+A	134	108799	72	than	mansard_s2	(of a roof) having two slopes on all sides with the lower slope steeper [than] the upper		than_g1	tentative	comparison	than_g1	-	than_g1	primary
+A	135	59094	105	of	atrium_s1	any chamber that is connected to other chambers or passageways (especially one of the two upper chambers [of] the heart)		of_g1	tentative	possible_part	of_g1	-	of_g1	primary
+A	136	93740	26	that	araguaia_s1	a river in central Brazil [that] flows generally northward (with many falls) to join the Tocantins River	that_g1	that_g1	cue	archive	that_g1	-	that_g1	primary
+A	137	74377	76	and	downy_mildew_s1	any of various fungi of the family Peronosporaceae parasitic on e.g. grapes [and] potatoes and melons	and_g1	and_g1	cue	archive	and_g1	-	and_g1	primary
+A	138	72904	74	by	accordion_s1	a portable box-shaped free-reed instrument; the reeds are made to vibrate [by] air from the bellows controlled by the player	by_g2	by_g2	cue	archive	by_g12	by_g2	by_g12	alternate
+A	139	30624	0	the	bank_failure_s1	[the] inability of a bank to meet its credit obligations		the_g1	tentative	contextual_unique	the_g1	-	the_g1	primary
+A	140	74401	25	on	righteye_flounder_s1	flounders with both eyes [on] the right side of the head		on_g11	tentative	border	on_g1	-	on_g1	different
+A	141	38692	51	the	implicit_s1	implied though not directly expressed; inherent in [the] nature of something		the_g1	tentative	contextual_unique	the_g1	-	the_g1	primary
+A	142	15042	53	a	nary_s1	(used with singular count nouns) colloquial for `not [a]' or `not one' or `never a'		a_g1	tentative	indefinite_member	-	a_g1	-	alternate
+A	143	112608	37	at	snuff_s2	a pinch of smokeless tobacco inhaled [at] a single time		at_g2	tentative	time	at_g2	-	at_g2	primary
+A	144	79639	40	the	innominate_artery_s1	a large artery arising from the arch of [the] aorta and divides into the right subclavian artery and the right common carotid artery; supplies the right side of the neck and head and the right shoulder and arm		the_g1	tentative	contextual_unique	the_g1	the_g4	the_g1	primary
+A	145	60135	0	any	tetrahedron_s1	[any] polyhedron having four plane faces	any_g2	any_g2	cue	archive	any_g2	-	any_g2	primary
+A	146	35108	30	the	fresh_gale_s1	wind moving 39-46 knots; 8 on [the] Beaufort scale		the_g1	tentative	contextual_unique	the_g1	-	the_g1	primary
+A	147	38305	49	by	mishpachah_s1	(Yiddish) the entire family network of relatives [by] blood or marriage (and sometimes close friends)		by_g2	tentative	method	by_g7	by_g2	by_g7	alternate
+A	148	112741	109	because	anti-tnf_compound_s1	a class of drugs that block the action of tumor necrosis factor (TNF); used in cases of rheumatoid arthritis [because] TNF instigates inflammation of the joints		because_g1	tentative	causal_explanation	because_g2	-	because_g2	different
+A	149	64478	93	after	ventricular_aneurysm_s1	a localized dilation or protrusion on the wall of the left ventricle of the heart (occurring [after] a myocardial infarction)		after_g1	tentative	temporal_sequence	after_g1	-	after_g1	primary
+A	150	26165	45	into	smooth_s7	of the margin of a leaf shape; not broken up [into] teeth		into_g3	tentative	division	into_g3	-	into_g3	primary
+B	1	94620	0	an	bacchanalia_s1	[an] orgiastic festival in ancient Greece in honor of Dionysus (= Bacchus)	an_g3	an_g3	cue	archive	an_g3	-	an_g3	primary
+B	2	14359	22	of	hereinbefore_s1	in the preceding part [of] the current text	of_g1	of_g1	cue	archive	of_g1	-	of_g1	primary
+B	3	94836	46	of	quercus_michauxii_s1	medium to large deciduous tree of moist areas [of] southeastern United States similar to the basket oak		of_g1	cue	region	of_g1	-	of_g1	primary
+B	4	26167	0	a	spherometer_s1	[a] measuring instrument for measuring the curvature of a surface	a_g3	a_g3	cue	archive	a_g3	-	a_g3	primary
+B	5	98824	96	as	calcium_lactate_s1	a white crystalline salt made by the action of lactic acid on calcium carbonate; used in foods ([as] a baking powder) and given medically as a source of calcium		as_g6	tentative	illustration	as_g1	-	as_g1	different
+B	6	28031	36	who	herbert_spencer_s1	English philosopher and sociologist [who] applied the theory of natural selection to human societies (1820-1903)	who_g1	who_g1	cue	archive	who_g1	-	who_g1	primary
+B	7	113918	112	and	family_monotropaceae_s1	used in some classification for saprophytic herbs sometimes included in the family Pyrolaceae: genera Monotropa [and] Sarcodes	and_g1	and_g1	cue	archive	and_g2	and_g1	and_g2	alternate
+B	8	117184	26	on	dagestani_s1	an ethnic minority living [on] the Caspian Sea in southwestern Russia and Azerbaijan		on_g14	tentative	resource	on_g11	-	on_g11	different
+B	9	72866	51	in	wilderness_campaign_s1	American Civil War; a series of indecisive battles [in] Grant's campaign (1864) against Lee in which both armies suffered terrible losses		in_g2	tentative	area	in_g8	in_g15	in_g3	different
+B	10	110117	20	and	angelica_s1	any of various tall [and] stout herbs of the genus Angelica having pinnately compound leaves and small white or greenish flowers in compound umbels	and_g1	and_g1	cue	archive	and_g1	-	and_g1	primary
+B	11	76670	0	a	histrion_s1	[a] theatrical performer	a_g3	a_g3	cue	archive	a_g3	-	a_g3	primary
+B	12	103611	24	of	guy_fawkes_day_s1	day for the celebration [of] the discovery of the Gunpowder Plot		of_g8	tentative	nominalization	of_g8	-	of_g8	primary
+B	13	90896	115	to	commonwealth_s3	a world organization of autonomous states that are united in allegiance to a central power but are not subordinate [to] it or to one another		to_g8	tentative	relation	to_g8	-	to_g8	primary
+B	14	84466	22	the	up-bow_s1	an upward stroke from [the] tip to the heel of the bow		the_g1	tentative	contextual_unique	the_g1	-	the_g1	primary
+B	15	116378	12	the	micmac_s1	a member of [the] Algonquian people inhabiting the Maritime Provinces of Canada		the_g3	cue	plural_head	the_g1	-	the_g1	different
+B	16	79290	11	the	deamination_s1	removal of [the] amino radical from an amino acid or other amino compound		the_g1	tentative	contextual_unique	the_g1	-	the_g4	primary
+B	17	38966	22	in	engine_room_s1	a room (as on a ship) [in] which the engine is located		in_g6	tentative	relative_domain	in_g1	-	in_g1	different
+B	18	93321	44	for	corkscrew_flower_s1	perennial tropical American vine cultivated [for] its racemes of showy yellow and purple flowers having the corolla keel coiled like a snail shell; sometimes placed in genus Phaseolus	for_g1	for_g1	cue	archive	for_g5	for_g1	for_g5	alternate
+B	19	116247	99	and	collinsia_parviflora_s1	small widely branching western plant with tiny blue-and-white flowers; British Columbia to Ontario [and] south to California and Colorado	and_g1	and_g1	cue	archive	and_g1	-	and_g1	primary
+B	20	53264	62	of	hood_s4	a tubular attachment used to keep stray light out of the lens [of] a camera		of_g1	tentative	possible_part	of_g1	-	of_g1	primary
+B	21	97563	23	the	pantropic_s1	distributed throughout [the] tropics		the_g3	cue	plural_head	the_g3	the_g1	the_g3	primary
+B	22	56626	18	the	genus_ophioglossum_s1	the type genus of [the] fern family Ophioglossaceae		the_g1	tentative	contextual_unique	the_g1	-	the_g1	primary
+B	23	97154	22	the	alms_dish_s1	a tray for collecting [the] offering from a congregation		the_g1	tentative	contextual_unique	the_g1	the_g3	the_g1	primary
+B	24	8469	0	without	drugless_s1	[without] the use of drugs		without_g3	tentative	absent_resource	without_g3	without_g4	without_g3	primary
+B	25	64549	49	at	nor'-west_s1	the compass point midway between north and west; [at] 315 degrees		at_g4	tentative	scale	at_g4	-	at_g4	primary
+B	26	51106	51	the	party_liner_s1	a member of a political party who follows strictly [the] party line		the_g1	tentative	contextual_unique	the_g2	the_g1	the_g2	alternate
+B	27	99380	23	or	financial_organisation_s1	an institution (public [or] private) that collects funds (from the public or other institutions) and invests them in financial assets		or_g1	tentative	alternative	or_g2	or_g1	or_g2	alternate
+B	28	102479	14	in	cockfighting_s1	participation [in] the sport of matching gamecocks in a cockfight		in_g1	tentative	location	in_g8	-	in_g8	different
+B	29	70776	0	a	langbeinite_s1	[a] mineral consisting of potassium magnesium double sulphate; used as a fertilizer	a_g3	a_g3	cue	archive	a_g3	-	a_g3	primary
+B	30	52360	18	the	comminuted_fracture_s1	fracture in which [the] bone is splintered or crushed		the_g1	tentative	contextual_unique	the_g2	-	the_g2	different
+B	31	59192	103	the	flatfish_s2	any of several families of fishes having flattened bodies that swim along the sea floor on one side of [the] body with both eyes on the upper side		the_g1	tentative	contextual_unique	the_g2	the_g1	the_g2	alternate
+B	32	75986	0	the	old_latin_s1	[the] oldest recorded Latin (dating back at early as the 6th century B.C.)	the_g1	the_g1	cue	archive	the_g1	-	the_g1	primary
+B	33	97266	31	at	crib_s4	the cards discarded by players [at] cribbage		at_g1	tentative	location	at_g5	-	at_g5	different
+B	34	91133	71	that	great_revolt_s1	a widespread rebellion in 1381 against poll taxes and other inequities [that] oppressed the poorer people of England; suppressed by Richard II	that_g1	that_g1	cue	archive	that_g1	-	that_g1	primary
+B	35	81089	28	of	musical_mode_s1	any of various fixed orders [of] the various diatonic notes within an octave		of_g17	tentative	makeup	of_g17	-	of_g17	primary
+B	36	83545	0	the	apex_s2	[the] point on the celestial sphere toward which the sun and solar system appear to be moving relative to the fixed stars		the_g1	tentative	contextual_unique	the_g1	-	the_g1	primary
+B	37	84735	57	in	omphalocele_s1	protrusion of the intestine and omentum through a hernia [in] the abdominal wall near the navel; usually self correcting after birth		in_g1	tentative	location	in_g1	-	in_g1	primary
+B	38	59871	17	over	mattress_pad_s1	a protective pad [over] a mattress to protect it		over_g1	tentative	higher_position	over_g2	-	over_g2	different
+B	39	16353	72	in	caliper_s1	an instrument for measuring the distance between two points (often used [in] the plural)		in_g6	tentative	field	in_g7	in_g5	in_g7	different
+B	40	70723	0	the	muton_s1	[the] smallest unit of DNA where a mutation can occur	the_g1	the_g1	cue	archive	the_g1	-	the_g1	primary
+B	41	47165	40	the	elegist_s1	the author of a mournful poem lamenting [the] dead		the_g3	cue	plural_head	the_g3	-	the_g3	primary
+B	42	36589	8	who	admonisher_s1	someone [who] gives a warning so that a mistake can be avoided	who_g1	who_g1	cue	archive	who_g1	-	who_g1	primary
+B	43	38751	67	a	acrostic_s2	verse in which certain letters such as the first in each line form [a] word or message		a_g1	tentative	indefinite_member	a_g1	-	a_g1	primary
+B	44	110102	65	and	furfural_s1	a liquid aldehyde with a penetrating odor; made from plant hulls [and] corncobs; used in making furan and as a solvent		and_g1	tentative	coordination	and_g1	and_g2	and_g1	primary
+B	45	23642	12	of	dangerousness_s1	the quality [of] not being safe		of_g23	cue	specification	of_g23	-	of_g23	primary
+B	46	54277	23	by	statutory_s1	relating to or created [by] statutes	by_g1	by_g1	cue	archive	by_g12	by_g1	by_g2	alternate
+B	47	63396	169	to	john_l._lewis_s1	United States labor leader who was president of the United Mine Workers of America from 1920 to 1960 and president of the Congress of Industrial Organizations from 1935 [to] 1940 (1880-1969)	to_g5	to_g5	tentative	span_endpoint	to_g5	-	to_g5	primary
+B	48	60739	0	the	chief_justice_s1	[the] judge who presides over a supreme court		the_g1	tentative	contextual_unique	the_g1	-	the_g1	primary
+B	49	96071	0	a	calico_cat_s1	[a] cat having black and cream-colored and yellowish markings	a_g3	a_g3	cue	archive	a_g3	-	a_g3	primary
+B	50	100602	52	in	antiadrenergic_s1	relating to blocking or reducing adrenergic effects [in] the body		in_g1	tentative	interior	in_g1	-	in_g1	primary
+B	51	100737	78	the	icing_s3	(ice hockey) the act of shooting the puck from within your own defensive area [the] length of the rink beyond the opponent's goal		the_g1	cue	specified_referent	the_g1	-	the_g1	primary
+B	52	95727	59	an	fitch_s1	dark brown mustelid of woodlands of Eurasia that gives off [an] unpleasant odor when threatened		an_g1	tentative	indefinite_member	an_g1	-	an_g1	primary
+B	53	103526	0	the	genus_tupaia_s1	[the] type genus of the Tupaia: chief genus of tree shrews	the_g1	the_g1	cue	archive	the_g1	-	the_g1	primary
+B	54	97195	6	to	catholicise_s1	cause [to] adopt Catholicism	to_g3	to_g3	cue	archive	to_g3	-	to_g3	primary
+B	55	100527	42	a	basket_s3	horizontal circular metal hoop supporting [a] net through which players try to throw the basketball		a_g1	tentative	indefinite_member	a_g1	-	a_g1	primary
+B	56	101111	9	of	football_league_s1	a league [of] football teams		of_g16	tentative	relational_noun	of_g17	-	of_g17	different
+B	57	19467	9	a	level_s17	being on [a] precise horizontal plane		a_g1	tentative	indefinite_member	a_g1	-	a_g1	primary
+B	58	52594	0	of	cataphatic_s1	[of] or relating to the religious belief that God can be known to humans positively or affirmatively	of_g19	of_g19	cue	domain	of_g19	-	of_g19	primary
+B	59	52063	69	to	aid_station_s1	(military) a station located near a combat area for giving first aid [to] the wounded		to_g2	tentative	recipient	to_g2	-	to_g2	primary
+B	60	106486	8	in	devilish_s2	playful [in] an appealingly bold way	in_g16	in_g16	cue	manner	in_g16	-	in_g16	primary
+B	61	31625	10	an	embryonic_cell_s1	a cell of [an] embryo		an_g1	tentative	indefinite_member	an_g1	-	an_g2	primary
+B	62	93524	40	the	cotton_stainer_s1	a true bug: bug that damages and stains [the] lint of developing cotton		the_g1	tentative	contextual_unique	the_g3	-	the_g3	different
+B	63	81249	24	which	contra_danse_s1	a type of folk dance in [which] couples are arranged in sets or face one another in a line	which_g1	which_g1	cue	archive	which_g1	-	which_g1	primary
+B	64	42490	13	or	busy_s5	crowded with [or] characterized by much activity		or_g1	cue	compatible_properties	or_g1	or_g3	or_g1	primary
+B	65	47327	22	as	felony_s1	a serious crime (such [as] murder or arson)	as_g6	as_g6	cue	example	as_g6	-	as_g6	primary
+B	66	24415	12	by	nonsubjective_s1	undistorted [by] emotion or personal bias; based on observable phenomena		by_g1	tentative	agent	by_g12	-	by_g12	different
+B	67	41313	43	a	action_s7	the operating part that transmits power to [a] mechanism		a_g1	tentative	indefinite_member	a_g1	-	a_g1	primary
+B	68	56949	66	by	geodesic_dome_s1	a lightweight dome constructed of interlocking polygons; invented [by] R. Buckminster Fuller (United States architect who invented this dome (1895-1983))	by_g1	by_g1	cue	archive	by_g1	-	by_g1	primary
+B	69	43192	13	who	canvasser_s1	a petitioner [who] solicits contributions or trade or votes	who_g1	who_g1	cue	archive	who_g1	-	who_g1	primary
+B	70	116347	131	of	algonquian_s1	a member of any of the North American Indian groups speaking an Algonquian language and originally living in the subarctic regions [of] eastern Canada; many Algonquian tribes migrated south into the woodlands from the Mississippi River to the Atlantic coast		of_g1	cue	region	of_g1	-	of_g1	primary
+B	71	15408	21	or	affixation_s3	the act of attaching [or] affixing something		or_g1	tentative	alternative	or_g3	-	or_g3	different
+B	72	117339	67	and	bitok_s1	a Russian dish made with patties of ground meat (mixed with onions [and] bread and milk) and served with a sauce of sour cream		and_g2	tentative	joint_arguments	and_g2	and_g1	and_g2	primary
+B	73	2592	62	the	shamanism_s2	an animistic religion of northern Asia having the belief that [the] mediation between the visible and the spirit worlds is effected by shamans		the_g1	tentative	contextual_unique	the_g1	-	the_g1	primary
+B	74	50620	8	to	optical_opacity_s1	opacity [to] light		to_g9	tentative	result	to_g8	-	to_g8	different
+B	75	87709	9	or	alligatored_s1	of paint [or] varnish; having the appearance of alligator hide		or_g1	tentative	alternative	or_g1	-	or_g1	primary
+B	76	32	111	in	adenosine_s1	(biochemistry) a nucleoside that is a structural component of nucleic acids; it is present in all living cells [in] a combined form as a constituent of DNA and RNA and ADP (an ester of this nucleoside that is converted to ATP for energy storage) and ATP and AMP		in_g1	tentative	location	in_g5	-	in_g5	different
+B	77	119295	0	a	pamlico_river_s1	[a] river in eastern North Carolina that flows into a wide sound to the west of Cape Hatteras	a_g3	a_g3	cue	archive	a_g3	-	a_g3	primary
+B	78	52178	163	did	survivor_guilt_s1	a deep feeling of guilt often experienced by those who have survived some catastrophe that took the lives of many others; derives in part from a feeling that they [did] not do enough to save the others who perished and in part from feelings of being unworthy relative to those who died	did_g1	did_g1	cue	archive	did_g1	-	did_g1	primary
+B	79	84708	95	or	spinnbarkeit_s1	the capacity of a viscous liquid (especially the cervical mucus) to be drawn out into a strand [or] blown up into a bubble		or_g1	tentative	alternative	or_g1	-	or_g1	primary
+B	80	79852	9	with	boletus_roxanae_s1	a fungus [with] a rusty red cap and a white pore surface that becomes yellow with age and a pale yellow stalk	with_g2	with_g2	cue	archive	with_g2	-	with_g2	primary
+B	81	91380	146	the	accessory_vertebral_vein_s1	a vein that accompanies the vertebral vein but passes through the foramen of the transverse process of the 7th cervical vertebra and empties into [the] brachiocephalic vein		the_g1	tentative	contextual_unique	the_g1	-	the_g1	primary
+B	82	71367	8	or	invective_s1	abusive [or] venomous language used to express blame or censure or bitter deep-seated ill will		or_g1	tentative	alternative	or_g1	-	or_g1	primary
+B	83	104658	37	of	legless_lizard_s1	degenerate wormlike burrowing lizard [of] California closely related to alligator lizards		of_g10	cue	habitat	of_g10	-	of_g10	primary
+B	84	82933	36	which	skim_s10	used of milk and milk products from [which] the cream has been removed	which_g1	which_g1	cue	archive	which_g1	-	which_g1	primary
+B	85	43945	0	an	oil_business_s1	[an] industry that produces and delivers oil and oil products	an_g3	an_g3	cue	archive	an_g3	-	an_g3	primary
+B	86	88766	40	a	by-line_s1	a line giving the name of the writer of [a] story or article		a_g1	tentative	indefinite_member	a_g1	-	a_g1	primary
+B	87	29748	36	when	solstice_s1	either of the two times of the year [when] the sun is at its greatest distance from the celestial equator	when_g1	when_g1	cue	archive	when_g1	-	when_g1	primary
+B	88	91169	0	a	annamese_s1	[a] native or inhabitant of Vietnam	a_g3	a_g3	cue	archive	a_g3	-	a_g3	primary
+B	89	759	45	the	equilibrium_s4	a sensory system deep in the ear that senses [the] orientation of the head		the_g1	tentative	contextual_unique	the_g1	-	the_g1	primary
+B	90	37027	22	for	nominate_s2	put forward; nominate [for] appointment to an office or for an honor or position		for_g1	tentative	function	for_g1	-	for_g1	primary
+B	91	97032	138	this	publius_cornelius_scipio_s1	Roman general who commanded the invasion of Carthage in the second Punic War and defeated Hannibal at Zama (the battle in 202 BC in which [this] general decisively defeated Hannibal at the end of the second Punic War) (circa 237-183 BC)		this_g2	tentative	discourse_reference	this_g2	-	this_g2	primary
+B	92	31596	25	to	spectrographic_analysis_s1	the use of spectroscopes [to] analyze spectra		to_g3	tentative	infinitive	to_g4	-	to_g4	different
+B	93	71386	15	of	expostulation_s2	an exclamation [of] protest or remonstrance or reproof		of_g8	tentative	nominalization	of_g23	-	of_g23	different
+B	94	27778	40	of	generic_s3	relating to or common to or descriptive [of] all members of a genus		of_g16	tentative	governed	of_g9	of_g16	of_g16	alternate
+B	95	104273	84	that	contract_s2	(contract bridge) the highest bid becomes the contract setting the number of tricks [that] the bidder must make		that_g1	tentative	gloss_relative	that_g1	-	that_g1	primary
+B	96	116940	81	in	battle_of_ravenna_s1	a battle between the French and an alliance of Spaniards and Swiss and Venetians [in] 1512	in_g4	in_g4	cue	archive	in_g4	-	in_g4	primary
+B	97	22470	0	the	axiology_s1	[the] study of values and value judgments		the_g1	cue	specified_referent	the_g1	-	the_g1	primary
+B	98	116116	15	to	genoese_s2	of or relating [to] or characteristic of Genoa or its inhabitants	to_g8	to_g8	cue	relation	to_g8	-	to_g8	primary
+B	99	26193	89	of	edge_s6	the outside limit of an object or area or surface; a place farthest away from the center [of] something	of_g1	of_g1	cue	archive	of_g1	-	of_g1	primary
+B	100	49148	64	of	ossification_s3	the process of becoming rigidly fixed in a conventional pattern [of] thought or behavior		of_g6	cue	bearer	of_g23	of_g16	of_g19	different
+B	101	33450	25	in	palilalia_s1	a pathological condition [in] which a word is rapidly and involuntarily repeated		in_g15	tentative	circumstance_antecedent	in_g15	-	in_g15	primary
+B	102	37569	43	and	station_s1	a facility equipped with special equipment [and] personnel for a particular purpose		and_g1	tentative	coordination	and_g1	and_g2	and_g1	primary
+B	103	73722	0	a	bordeaux_s1	[a] port city in southwestern France; a major center of the wine trade	a_g3	a_g3	cue	archive	a_g3	-	a_g3	primary
+B	104	88319	32	or	gyration_s2	the act of rotating in a circle [or] spiral		or_g1	tentative	alternative	or_g2	or_g1	or_g2	alternate
+B	105	105731	0	a	writing_desk_s2	[a] desk for writing (usually with a sloping top)	a_g3	a_g3	cue	archive	a_g3	-	a_g3	primary
+B	106	112285	20	of	sour_bread_s1	made with a starter [of] a small amount of dough in which fermentation is active		of_g1	tentative	possible_part	of_g4	-	of_g4	different
+B	107	48332	0	a	oncologist_s1	[a] specialist in oncology	a_g3	a_g3	cue	archive	a_g3	-	a_g3	primary
+B	108	86314	20	a	club_car_s1	railroad car having [a] bar and tables and lounge chairs	a_g1	a_g1	cue	archive	a_g1	-	a_g1	primary
+B	109	25585	32	to	digestive_s2	relating to or having the power [to] cause or promote digestion	to_g3	to_g3	cue	archive	to_g3	-	to_g3	primary
+B	110	72239	7	in	hyderabad_s1	a city [in] southern Pakistan on the Indus River	in_g2	in_g2	cue	geography	in_g2	-	in_g2	primary
+B	111	99898	11	the	finger_s1	a digit of [the] hand, sometimes excluding the thumb		the_g1	tentative	contextual_unique	the_g4	the_g1	the_g4	alternate
+B	112	116315	69	the	penstemon_whippleanus_s1	wine and lavender to purple and black flowers in several clusters on [the] upper half of leafy stems; Montana south through the Rocky Mountains to Arizona and New Mexico		the_g1	cue	situated_reference	the_g1	-	the_g1	primary
+B	113	56711	13	of	coronation_s1	the ceremony [of] installing a new monarch		of_g23	tentative	specification	of_g23	-	of_g23	primary
+B	114	87429	36	in	forensics_s1	scientific tests or techniques used [in] the investigation of crimes		in_g6	tentative	field	in_g8	-	in_g8	different
+B	115	65285	15	in	balearic_islands_s1	an archipelago [in] the western Mediterranean off the eastern coast of Spain		in_g2	tentative	area	in_g2	-	in_g2	primary
+B	116	662	76	it	dislike_s2	a negative feeling toward someone or something that makes one want to avoid [it]	it_g1	it_g1	cue	archive	it_g1	-	it_g1	primary
+B	117	76619	48	those	counterculture_s1	a culture with lifestyles and values opposed to [those] of the established culture	those_g2	those_g2	cue	archive	those_g2	-	those_g2	primary
+B	118	55067	33	an	imitation_s2	something copied or derived from [an] original		an_g1	tentative	indefinite_member	an_g1	-	an_g1	primary
+B	119	113829	21	which	icteric_s1	affected by jaundice [which] causes yellowing of skin etc	which_g1	which_g1	cue	archive	which_g2	-	which_g2	different
+B	120	24815	5	into	apprehend_s2	take [into] custody		into_g1	tentative	entry	into_g2	-	into_g2	different
+B	121	68912	16	which	scintillation_counter_s1	counter tube in [which] light flashes when exposed to ionizing radiation	which_g1	which_g1	cue	archive	which_g1	-	which_g1	primary
+B	122	92637	6	for	chilean_firebush_s1	grown [for] outstanding display of brilliant usually scarlet-crimson flowers; Andes		for_g1	cue	purpose	for_g1	for_g5	for_g1	primary
+B	123	96066	26	the	brown_rice_s1	unpolished rice retaining [the] yellowish-brown outer layer		the_g1	tentative	contextual_unique	the_g1	-	the_g1	primary
+B	124	90053	76	on	computer_mouse_s1	a hand-operated electronic device that controls the coordinates of a cursor [on] your computer screen as you move it around on a pad; on the bottom of the device is a ball that rolls on the surface of the pad		on_g8	tentative	channel	on_g1	on_g8	on_g1	alternate
+B	125	13853	14	of	intensity_s2	a high degree [of] a quality		of_g20	tentative	quality	of_g24	-	of_g24	different
+B	126	19553	91	as	comprehension_s1	an ability to understand the meaning or importance of something (or the knowledge acquired [as] a result)		as_g1	tentative	role	as_g1	-	-	primary
+B	127	87978	72	on	teiid_s1	tropical New World lizard with a long tail and large rectangular scales [on] the belly and a long tail		on_g1	tentative	surface	on_g1	-	on_g1	primary
+B	128	52096	58	of	airbrake_s1	a small parachute or articulated flap to reduce the speed [of] an aircraft		of_g6	cue	bearer	of_g6	-	of_g6	primary
+B	129	50330	50	or	stabilizer_s1	a chemical that is added to a solution or mixture [or] suspension to maintain it in a stable or unchanging state		or_g1	tentative	alternative	or_g1	-	or_g1	primary
+B	130	52240	95	any	completeness_s2	(logic) an attribute of a logical system that is so constituted that a contradiction arises if [any] proposition is introduced that cannot be derived from the axioms of the system	any_g1	any_g1	cue	archive	any_g1	-	any_g1	primary
+B	131	62589	37	a	cirque_s1	a steep-walled semicircular basin in [a] mountain; may contain a lake		a_g1	tentative	indefinite_member	a_g1	-	a_g1	primary
+B	132	10334	0	an	scene_s2	[an] incident (real or imaginary)	an_g3	an_g3	cue	archive	an_g3	-	an_g3	primary
+B	133	64125	0	a	swale_s1	[a] low area (especially a marshy area between ridges)	a_g3	a_g3	cue	archive	a_g3	-	a_g3	primary
+B	134	16782	30	or	centrally_s1	in or near or toward a center [or] according to a central role or function		or_g1	tentative	alternative	or_g1	-	or_g1	primary
+B	135	70229	9	in	definitive_host_s1	the host [in] which the sexual reproduction of a parasite takes place		in_g6	tentative	relative_domain	in_g1	-	in_g1	different
+B	136	114848	42	a	omerta_s1	a code of silence practiced by the Mafia; [a] refusal to give evidence to the police about criminal activities		a_g3	tentative	second_class	a_g3	-	a_g3	primary
+B	137	86705	26	from	arteria_celiaca_s1	an artery that originates [from] the abdominal aorta just below the diaphragm and branches into the left gastric artery (a branch of this artery that supplies the lesser curvature of the stomach and the abdominal part of the esophagus) and the common hepatic artery and the splenic artery	from_g1	from_g1	cue	archive	from_g1	-	from_g1	primary
+B	138	20697	14	in	blind_date_s1	a participant [in] a blind date (someone you meet for the first time when you have a date with them)		in_g1	tentative	location	in_g8	-	in_g8	different
+B	139	55782	28	of	categorematic_s1	of a term or phrase capable [of] standing as the subject or (especially) the predicate of a proposition	of_g16	of_g16	cue	archive	of_g16	-	of_g16	primary
+B	140	78494	0	a	prickling_s1	[a] somatic sensation as from many tiny prickles	a_g3	a_g3	cue	archive	a_g3	-	a_g3	primary
+B	141	32204	8	that	drift_s1	a force [that] moves something along	that_g1	that_g1	cue	archive	that_g1	-	that_g1	primary
+B	142	23148	19	or	experience_s7	undergo an emotion [or] be in a particular state of mind		or_g1	tentative	alternative	or_g1	-	or_g1	primary
+B	143	102440	27	a	spanish_paprika_s1	a mild seasoning made from [a] variety of pimiento grown in Spain		a_g1	tentative	indefinite_member	a_g1	-	a_g1	primary
+B	144	108190	8	of	rock_s6	a genre [of] popular music originating in the 1950s; a blend of black rhythm-and-blues with white country-and-western		of_g16	tentative	relational_noun	of_g11	-	of_g11	different
+B	145	70087	30	of	tidal_river_s1	a stream in which the effects [of] the tide extend far upstream	of_g12	of_g12	cue	archive	of_g12	-	of_g12	primary
+B	146	60161	48	and	corticipetal_s1	of a nerve fiber or impulse originating outside [and] passing toward the cerebral cortex		and_g1	tentative	coordination	and_g1	and_g3	and_g1	primary
+B	147	110942	0	a	acetone_body_s1	[a] ketone that is an intermediate product of the breakdown of fats in the body; any of three compounds (acetoacetic acid, acetone, and/or beta-hydroxybutyric acid) found in excess in blood and urine of persons with metabolic disorders	a_g3	a_g3	cue	archive	a_g3	-	a_g3	primary
+B	148	16659	18	of	erosion_s3	a gradual decline [of] something		of_g16	tentative	relational_noun	of_g8	-	of_g8	different
+B	149	6158	12	of	singularity_s1	the quality [of] being one of a kind	of_g23	of_g23	cue	specification	of_g23	-	of_g23	primary
+B	150	63403	0	a	fifth_s1	[a] quantity of liquor equal to one fifth of a United States gallon	a_g3	a_g3	cue	archive	a_g3	-	a_g3	primary

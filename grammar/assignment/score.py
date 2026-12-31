@@ -1,6 +1,6 @@
 """Compare the frozen system with independent readings. Never train on these rows."""
-from assign import read, write, dump, HERE, G
 from sample import main as sample
+from assign import read, write, dump, HERE, G
 from collections import Counter,defaultdict
 from pathlib import Path
 import sys

@@ -1,0 +1,40 @@
+id	expression	reading	definition	example	occurrences
+on_g16	on	axis of rotation	Identify the line or point around which something turns.	The wheel turns on its axis.	592:43 2460:5
+in_g18	in	direction	Specify which way something faces or moves.	The two boats sailed in opposite directions.	807:12 1939:5 35563:179
+to_g17	to	independent infinitive	Introduce a verb in its infinitive form to name an action or state on its own.	To hesitate or delay.	901:0 1345:0 2330:0 2714:0
+for_g19	for	object of attraction	Identify the object on which an attractive force acts.	The magnet has a strong attraction for iron.	32225:116
+give_rise_to_p1	give rise to	cause	Cause something to happen or come into existence.	Heavy rain can give rise to flooding.	366:10
+in_place_of_p1	in place of	substitution	Identify what someone or something replaces.	We used a crate in place of a chair.	821:93 2260:71
+in_large_part_p1	in large part	extent	Indicate that something holds to a great extent.	The delay was due in large part to fog.	904:0 4338:0
+the_same_p1	the same	unchanged state	Indicate that a thing or property has undergone no change in the relevant respect.	The price stayed the same all winter.	2772:5
+in_terms_of_p1	in terms of	respect or topic	Identify the aspect of a subject under consideration.	The routes differ in terms of safety.	5951:17 15242:9 18056:21 51140:80 70667:55 97552:14
+in_terms_of_p2	in terms of	basis of description	Identify the concepts or features used to describe or interpret something.	The guide describes the climate in terms of rainfall and temperature.	3246:78 14052:30 21244:9 21957:30 30042:63 35089:78 39302:52 39466:55 49770:72 52592:122 76395:32 79515:64 92036:61 106102:75
+in_terms_of_p3	in terms of	standard of assessment	Identify the criterion, scale or quantity used to judge or measure something.	We measured the trip in terms of travel time.	13678:19 15504:56 18079:28 24072:37 31720:25 36065:37 36827:86 39347:20 50674:27 58784:60 59507:110 61716:82 67207:97
+in_terms_of_p4	in terms of	basis of explanation	Identify the causes, laws or processes proposed to account for something.	The theory explains tides in terms of gravity.	32260:19 59079:40 66084:64 89387:129 89432:83 105618:114 109737:61
+in_accordance_with_p1	in accordance with	conformity	Indicate that something follows a rule, plan or standard.	We voted in accordance with the rules.	3379:0
+with_regard_to_p1	with regard to	topic	Identify the matter being discussed or considered.	I have a question with regard to your proposal.	3635:0 3635:12 4507:11 4507:23
+come_out_of_p1	come out of	emergence	Move from the inside of a place into the open.	We saw a fox come out of its den.	3641:9
+on_the_mind_of_p1	on the mind of	preoccupation	Occupy someone's thoughts or cause them concern.	The drought was on the mind of every farmer.	3660:3
+in_charge_of_p1	in charge of	responsibility	Have authority over or responsibility for someone or something.	Jo is in charge of the kitchen.	3772:3 3772:13
+out_of_position_p1	out of position	displacement	Away from the proper or usual location or alignment.	The impact knocked the lens out of position.	3785:9
+as_follows_p1	as follows	introduction of details	Introduce the precise wording or details that come next.	The final tally was as follows—six in favor and two opposed.	4464:0
+come_to_pass_p1	come to pass	occurrence	Happen or become a reality.	Few of her predictions will come to pass.	4611:5
+in_favor_of_p1	in favor of	support	Indicate approval of or support for a person, cause or proposal.	Most members voted in favor of the motion.	6133:64 8965:13 8999:9 20495:9 22150:26 22990:21 24184:32 38130:48 45860:56
+in_favor_of_p2	in favor of	preferential treatment	Identify who receives an advantage over others.	The hiring rules discriminate in favor of local applicants.	42792:24 42799:24
+in_favor_of_p3	in favor of	preference or succession	Identify the alternative chosen or the person who takes another's place.	She gave up her seat in favor of a younger candidate.	52471:103 58255:58 61537:73 90141:44 103602:87
+in_favor_of_p4	in favor of	legal outcome	Identify the party who wins a judgment or ruling.	The court ruled in favor of the tenant.	61229:28 62169:28
+spread_out_p1	spread out	dispersion	Extend or distribute over a wider area.	The searchers spread out across the field.	16762:10 35951:7
+bring_about_p1	bring about	causation	Cause a change or event to occur.	A new road can bring about rapid growth.	18256:18 43190:40
+put_up_with_p1	put up with	tolerance	Endure something unpleasant or annoying.	We had to put up with the noise.	18586:23
+make_up_p1	make up	supply a shortfall	Supply the amount needed to complete a total.	Donations will make up the shortfall.	18859:26
+make_up_p2	make up	invention	Devise a plan, story or set of details.	We had to make up a story for the play.	21184:5
+stretch_out_p1	stretch out	extension	Extend something to its full length or reach.	Stretch out your arms as far as you can.	24432:26 31319:10 81388:63
+make_up_for_p1	make up for	compensation	Offset a loss, lack or disadvantage.	Extra practice can make up for lost time.	25582:46
+such_that_p1	such that	defining condition	Introduce a condition that the thing described must satisfy.	Choose a number such that its square is nine.	29735:35 29735:40
+as_a_result_of_p1	as a result of	cause	Identify what produced the stated outcome.	The bridge closed as a result of flooding.	32679:37
+carry_out_p1	carry out	performance	Perform a task or put a plan into effect.	The team will carry out a survey.	33193:8
+off_of_p1	off of	separation	Indicate the surface or support from which something is removed.	Take the books off of the table.	43514:70
+keep_up_p1	keep up	maintenance	Provide what is needed to sustain something over time.	Their donations help keep up the old theater.	46921:5
+in_lieu_of_p1	in lieu of	substitution	Identify what a substitute takes the place of.	The owner accepted labor in lieu of rent.	47428:89 72767:79
+bound_in_p1	bound in	enclosure	Confine within a surrounding boundary.	The courtyard was bound in by high walls.	94390:17
+call_up_p1	call up	summoning	Summon a spirit to appear.	The sorcerer tried to call up a spirit.	105254:8

@@ -1,0 +1,980 @@
+id	level	requires	route
+absolutely_s2	0		seed
+action_s1	0		seed
+agree_s2	0		seed
+along_g4	0		seed
+angle_s1	0		input
+antiparticle_s1	0		input
+area_s6	0		input
+arrange_s1	0		seed
+artifact_s1	0		input
+associate_s6	0		seed
+augend_s1	0		input
+be_born_s1	0		seed
+be_s2	0		input
+been_g6	0		seed
+behavior_s1	0		seed
+behind_g1	0		seed
+beneath_g3	0		seed
+building_s1	0		seed
+can_g4	0		seed
+capability_s1	0		seed
+cell_s2	0		input
+certainty_s1	0		seed
+character_s3	0		seed
+choose_s1	0		seed
+cognition_s1	0		seed
+come_into_s1	0		seed
+connect_s1	0		seed
+consistent_s1	0		seed
+contrary_s3	0		input
+degree_s1	0		seed
+desirable_s1	0		seed
+determine_s1	0		seed
+develop_s10	0		seed
+difference_s5	0		input
+differentiation_s2	0		input
+difficulty_s3	0		seed
+division_s11	0		input
+down_quark_s1	0		input
+effort_s2	0		seed
+electron_s1	0		input
+enterprise_s1	0		seed
+entity_s1	0		seed
+entropy_s2	0		input
+establish_s3	0		seed
+explicit_s1	0		seed
+favorable_s1	0		seed
+feeling_s1	0		seed
+fixed_s1	0		input
+floating-point_representation_system_s1	0		input
+for_g11	0		seed
+for_g4	0		seed
+force_s11	0		seed
+formal_s3	0		seed
+foundation_s1	0		seed
+fourth_s1	0		input
+frustum_s1	0		input
+function_s1	0		input
+gluon_s1	0		input
+goal_s1	0		seed
+grasping_s2	0		seed
+harmony_s3	0		seed
+have_g9	0		seed
+have_in_mind_s1	0		seed
+have_s2	0		seed
+he_g1	0		seed
+hold_s14	0		seed
+human_s1	0		seed
+i_g1	0		seed
+important_s1	0		seed
+in_g11	0		seed
+independent_s3	0		seed
+integral_s1	0		input
+judgment_s1	0		seed
+knowledge_s1	0		seed
+large_s2	0		seed
+less_g4	0		seed
+life_s4	0		seed
+live_s1	0		seed
+logical_s1	0		seed
+magnitude_s2	0		input
+mantissa_s1	0		input
+may_g4	0		seed
+might_g2	0		seed
+might_g4	0		seed
+might_g5	0		seed
+mind_s1	0		seed
+modifier_s1	0		seed
+mole_s1	0		input
+moment_s6	0		input
+money_s1	0		seed
+morse_code_s1	0		input
+multiplication_s3	0		input
+multiplier_s1	0		input
+must_g2	0		seed
+normal_s2	0		seed
+not_s1	0		seed
+number_s1	0		seed
+off_g6	0		seed
+offspring_s1	0		seed
+on_g13	0		seed
+opinion_s2	0		seed
+opposed_s1	0		seed
+orbit_s1	0		input
+order_of_magnitude_s2	0		input
+out_g3	0		seed
+out_g5	0		seed
+own_s1	0		seed
+parallel_s7	0		input
+parity_s2	0		input
+part_s1	0		seed
+perceive_s2	0		seed
+phenomenon_s1	0		seed
+physically_s1	0		seed
+point_in_time_s1	0		input
+point_s1	0		input
+power_s1	0		seed
+precise_s1	0		seed
+predicate_s1	0		input
+previous_s1	0		seed
+principle_s1	0		seed
+principle_s3	0		seed
+problem_s2	0		seed
+quantum_theory_s1	0		input
+rational_number_s1	0		input
+real_number_s1	0		input
+real_s4	0		seed
+reciprocal_s2	0		input
+reference_s1	0		seed
+relevant_s1	0		seed
+return_s1	0		seed
+right_angle_s1	0		input
+right_s1	0		seed
+rule_s1	0		seed
+same_s3	0		input
+satisfy_s3	0		seed
+second_s1	0		input
+sensation_s1	0		seed
+sense_s1	0		seed
+she_g1	0		seed
+signal_s3	0		input
+skill_s1	0		seed
+space_s1	0		input
+statement_s1	0		seed
+stimulus_s1	0		input
+subtrahend_s1	0		input
+take_s6	0		seed
+thing_s8	0		seed
+this_g1	0		seed
+thread_s4	0		input
+time_s5	0		seed
+toroidal_s1	0		input
+under_g2	0		seed
+understand_s1	0		seed
+unit_s1	0		input
+unsymmetrical_s2	0		input
+up_quark_s1	0		input
+value_s1	0		seed
+wave_s7	0		input
+way_s6	0		seed
+well_s10	0		seed
+which_g3	0		seed
+will_g4	0		seed
+will_g5	0		seed
+worthy_s2	0		seed
+would_g4	0		seed
+you_g1	0		seed
+do_g4	1	action_s1	meanings:143
+may_g2	1	agree_s2 action_s1	meanings:169
+will_g2	1	agree_s2 action_s1	meanings:159
+volume_s1	1	area_s6	reader
+in_g13	1	arrange_s1	meanings:198
+be_g1	1	be_s2	senses:1
+before_g3	1	behind_g1	senses:2
+to_g13	1	connect_s1	senses:1
+with_g11	1	consistent_s1	senses:1
+to_g6	1	degree_s1	meanings:206
+less_g3	1	difference_s5	senses:1
+on_g6	1	foundation_s1	meanings:232
+for_g1	1	goal_s1	meanings:210
+for_g16	1	goal_s1	senses:1
+to_g4	1	goal_s1	meanings:204
+having_g9	1	have_g9	senses:1
+have_g1	1	have_s2	senses:1
+of_g6	1	have_s2	meanings:178
+with_g2	1	have_s2	meanings:228
+him_g1	1	he_g1	senses:1
+from_g10	1	judgment_s1	meanings:243
+to_g11	1	judgment_s1	senses:2
+much_g2	1	large_s2 degree_s1	senses:1
+so_g3	1	large_s2 degree_s1	meanings:15
+by_g10	1	multiplication_s3	senses:1
+off_g8	1	difference_s5 normal_s2	meanings:294
+will_g3	1	normal_s2 behavior_s1	meanings:160
+not_g1	1	not_s1	senses:1
+many_g1	1	large_s2 number_s1	senses:1
+against_g1	1	opposed_s1	senses:2
+of_g5	1	own_s1	senses:2
+have_g6	1	have_s2 part_s1	meanings:119
+of_g1	1	part_s1	meanings:175
+at_g2	1	point_in_time_s1	senses:1
+interval_s1	1	point_in_time_s1	reader
+precede_s1	1	point_in_time_s1	reader
+now_s2	1	point_in_time_s1	reader
+distance_s5	1	point_in_time_s1	reader
+up_g7	1	choose_s1 power_s1	meanings:291
+of_g16	1	predicate_s1	meanings:185
+to_g3	1	predicate_s1	meanings:203
+before_g2	1	previous_s1	meanings:251
+exist_s1	1	be_s2 real_s4	reader
+in_g6	1	relevant_s1	meanings:193
+by_g7	1	rule_s1	meanings:225
+should_g1	1	desirable_s1 rule_s1	senses:1
+be_g2	1	same_s3	senses:1
+do_g1	1	same_s3	meanings:140
+do_g2	1	same_s3	meanings:141
+himself_g1	1	he_g1 same_s3	senses:1
+of_g14	1	same_s3	meanings:183
+or_g3	1	same_s3	meanings:5
+the_g2	1	same_s3 have_in_mind_s1	meanings:42
+meter_s1	1	second_s1	reader
+her_g1	1	she_g1	senses:1
+herself_g1	1	she_g1 same_s3	senses:1
+location_s1	1	point_s1 space_s1	reader
+that_g2	1	statement_s1	meanings:64
+at_g6	1	stimulus_s1	senses:2
+this_g3	1	this_g1 degree_s1	senses:1
+beneath_g2	1	under_g2	senses:2
+over_g6	1	under_g2	senses:2
+of_g24	1	unit_s1	meanings:261
+proton_s1	1	down_quark_s1 gluon_s1 up_quark_s1	reader
+neutron_s1	1	down_quark_s1 gluon_s1 up_quark_s1	reader
+at_g4	1	degree_s1 value_s1	meanings:236
+of_g13	1	value_s1	meanings:182
+yourself_g1	1	you_g1 same_s3	senses:1
+by_g1	2	do_g4	meanings:222
+of_g7	2	do_g4	meanings:179
+of_g8	2	do_g4 same_s3	meanings:180
+can_g3	2	may_g2	senses:2
+a_g3	2	be_g1	meanings:39
+as_g1	2	be_g1	meanings:281
+as_g8	2	be_g1 judgment_s1	senses:1
+be_g4	2	be_g1 same_s3	meanings:84
+been_g1	2	be_g1	senses:1
+being_g1	2	be_g1	meanings:86
+being_g5	2	be_g1 behavior_s1	senses:1
+in_g16	2	action_s1 be_g1	meanings:200
+in_g5	2	be_g1	meanings:192
+it_g2	2	be_g1	meanings:53
+per_g2	2	with_g11	senses:2
+than_g1	2	to_g6	senses:2
+with_g13	2	to_g6	senses:1
+off_g4	2	less_g3	senses:1
+on_g14	2	on_g6	senses:2
+upon_g3	2	on_g6	senses:1
+toward_g4	2	for_g1 part_s1	senses:1
+after_g5	2	for_g16	senses:1
+so_g2	2	to_g4	senses:1
+that_g7	2	to_g4	senses:2
+can_g1	2	have_g1 capability_s1	senses:1
+having_g1	2	have_g1	senses:1
+by_g13	2	with_g2	senses:2
+of_g20	2	with_g2	senses:1
+most_g3	2	so_g3	senses:1
+such_g3	2	so_g3	senses:1
+against_g6	2	not_g1 consistent_s1	senses:1
+beside_g3	2	not_g1 relevant_s1	senses:1
+must_g1	2	not_g1 may_g2	senses:3
+off_g2	2	not_g1 on_g13	senses:2
+other_g1	2	not_g1 same_s3	senses:1
+should_g2	2	normal_s2 judgment_s1 not_g1 certainty_s1	meanings:174
+than_g2	2	choose_s1 not_g1	meanings:280
+underneath_g2	2	not_g1 perceive_s2	meanings:270
+without_g1	2	not_g1 with_g2	senses:1
+for_g8	2	not_g1 against_g1	senses:2
+having_g6	2	have_g6	senses:1
+present_moment_s1	2	at_g2 this_g1 time_s5	reader
+in_g4	2	interval_s1 at_g2	meanings:191
+cause_s6	2	interval_s1	reader
+present_s17	2	interval_s1	reader
+continuing_s1	2	interval_s1	reader
+duration_s1	2	interval_s1	reader
+beginning_s1	2	interval_s1	reader
+later_s3	2	precede_s1	reader
+past_s4	2	interval_s1 precede_s1	reader
+her_g2	2	she_g1 of_g16	senses:1
+his_g1	2	he_g1 of_g16	senses:1
+my_g1	2	i_g1 of_g16	senses:1
+of_g15	2	of_g16 human_s1	meanings:184
+to_g8	2	of_g16	meanings:207
+your_g1	2	you_g1 of_g16	senses:1
+for_g13	2	to_g3 same_s3	meanings:220
+above_g3	2	before_g2	senses:1
+after_g2	2	before_g2	senses:2
+be_g3	2	exist_s1	senses:1
+some_g1	2	exist_s1	meanings:18
+at_g7	2	in_g6	senses:1
+for_g10	2	in_g6 normal_s2	meanings:218
+of_g19	2	in_g6	senses:2
+ought_g1	2	should_g1	senses:1
+been_g2	2	be_g2	senses:1
+being_g2	2	be_g2	meanings:87
+of_g23	2	be_g2	meanings:260
+it_g1	2	the_g2 entity_s1	senses:1
+they_g2	2	the_g2 human_s1	meanings:55
+kilogram_s1	2	meter_s1 second_s1	reader
+speed_of_light_s1	2	meter_s1 second_s1	reader
+be_g7	2	location_s1	senses:1
+direction_s2	2	location_s1	reader
+surround_s2	2	location_s1	reader
+place_s1	2	location_s1	reader
+distance_s1	2	location_s1	reader
+position_s1	2	location_s1	reader
+it_g3	2	that_g2	senses:1
+above_g4	2	over_g6	senses:2
+electric_charge_s1	2	electron_s1 proton_s1	reader
+nucleus_s2	2	neutron_s1 proton_s1	reader
+behind_g3	3	by_g1	senses:1
+from_g8	3	statement_s1 by_g1	meanings:241
+an_g3	3	a_g3	senses:1
+in_g3	3	a_g3	meanings:190
+of_g2	3	a_g3	meanings:176
+include_s1	3	a_g3 as_g1 have_s2 part_s1	reader
+been_g4	3	be_g4	senses:1
+being_g4	3	be_g4	senses:1
+with_g4	3	in_g16	senses:2
+on_g5	3	in_g5	senses:1
+under_g3	3	in_g5	senses:1
+against_g5	3	with_g13	senses:1
+beside_g2	3	with_g13	senses:1
+towards_g4	3	toward_g4	senses:1
+be_g6	3	must_g1	senses:3
+have_g3	3	must_g1	senses:1
+to_g14	3	must_g1	senses:2
+against_g4	3	other_g1 perceive_s2	meanings:277
+against_g8	3	opposed_s1 other_g1	meanings:279
+for_g9	3	do_g4 other_g1	meanings:217
+from_g6	3	other_g1 in_g6	meanings:239
+ought_g2	3	should_g2	senses:1
+rather_g1	3	than_g2	senses:2
+behind_g4	3	for_g8	senses:1
+by_g9	3	in_g4	senses:2
+during_g1	3	in_g4	senses:1
+of_g18	3	in_g4	senses:1
+on_g4	3	in_g4	senses:1
+because_g1	3	cause_s6	meanings:14
+have_g4	3	cause_s6 do_g4	meanings:117
+of_g21	3	cause_s6 not_g1 have_g1	meanings:188
+out_g8	3	cause_s6 action_s1 feeling_s1	meanings:287
+are_g1	3	be_g1 present_s17	meanings:95
+are_g2	3	be_g2 present_s17	meanings:96
+are_g4	3	be_g4 present_s17	meanings:98
+does_g1	3	do_g1 present_s17	meanings:144
+does_g2	3	do_g2 present_s17	meanings:145
+does_g4	3	do_g4 present_s17	meanings:147
+has_g1	3	have_g1 present_s17	meanings:122
+has_g6	3	have_g6 present_s17	meanings:127
+has_g9	3	have_g9 present_s17	meanings:130
+is_g1	3	be_g1 present_s17	meanings:88
+is_g2	3	be_g2 present_s17	meanings:89
+is_g4	3	be_g4 present_s17	meanings:91
+for_g3	3	duration_s1	senses:1
+end_s3	3	duration_s1	reader
+time_s2	3	duration_s1	reader
+frequency_s1	3	duration_s1	reader
+from_g1	3	beginning_s1 location_s1	meanings:237
+from_g2	3	beginning_s1 time_s5	meanings:238
+after_g1	3	later_s3	senses:1
+behind_g2	3	later_s3 normal_s2	meanings:267
+behind_g5	3	past_s4	meanings:268
+could_g1	3	can_g1 past_s4	meanings:153
+could_g3	3	can_g3 past_s4	meanings:155
+did_g1	3	do_g1 past_s4	meanings:148
+did_g2	3	do_g2 past_s4	meanings:149
+did_g4	3	do_g4 past_s4	meanings:151
+had_g1	3	have_g1 past_s4	meanings:131
+had_g6	3	have_g6 past_s4	meanings:136
+had_g9	3	have_g9 past_s4	meanings:139
+past_g5	3	past_s4	senses:2
+was_g1	3	be_g1 past_s4	meanings:102
+was_g2	3	be_g2 past_s4	meanings:103
+was_g4	3	be_g4 past_s4	meanings:105
+were_g1	3	be_g1 past_s4	meanings:109
+were_g2	3	be_g2 past_s4	meanings:110
+were_g4	3	be_g4 past_s4	meanings:112
+would_g2	3	will_g2 past_s4	meanings:162
+would_g3	3	will_g3 past_s4	meanings:164
+have_g8	3	of_g15	senses:2
+on_g7	3	to_g8	senses:1
+toward_g2	3	to_g8	senses:1
+with_g8	3	to_g8	senses:2
+pertain_s1	3	be_s2 relevant_s1 to_g8	reader
+relate_s2	3	be_s2 relevant_s1 to_g8	reader
+below_g3	3	after_g2	senses:1
+are_g3	3	be_g3 present_s17	meanings:97
+been_g3	3	be_g3	senses:1
+being_g3	3	be_g3	senses:1
+is_g3	3	be_g3 present_s17	meanings:90
+was_g3	3	be_g3 past_s4	meanings:104
+were_g3	3	be_g3 past_s4	meanings:111
+a_g1	3	some_g1	meanings:37
+any_g3	3	some_g1 degree_s1	senses:1
+like_g1	3	some_g1 same_s3 relevant_s1	meanings:284
+no_g1	3	not_g1 some_g1	senses:1
+or_g1	3	some_g1	meanings:4
+others_g1	3	other_g1 some_g1	meanings:33
+rather_g2	3	some_g1 degree_s1	senses:2
+something_g1	3	some_g1 entity_s1	senses:1
+something_g2	3	some_g1 degree_s1	senses:1
+they_g3	3	some_g1 human_s1	meanings:56
+when_g4	3	time_s5 same_s3 some_g1	meanings:81
+its_g1	3	it_g1 of_g16	senses:1
+itself_g1	3	it_g1 same_s3	senses:1
+their_g2	3	they_g2 of_g16	senses:1
+them_g2	3	they_g2	senses:1
+themselves_g3	3	they_g2 same_s3	senses:1
+newton_s2	3	kilogram_s1 meter_s1 second_s1	reader
+are_g7	3	be_g7 present_s17	meanings:101
+at_g1	3	be_g7	senses:2
+been_g7	3	be_g7	senses:1
+being_g7	3	be_g7	senses:1
+is_g7	3	be_g7 present_s17	meanings:94
+was_g7	3	be_g7 past_s4	meanings:108
+were_g7	3	be_g7 past_s4	meanings:115
+to_g7	3	direction_s2	senses:1
+toward_g1	3	direction_s2	senses:1
+around_g1	3	surround_s2	senses:1
+move_s6	3	distance_s1 interval_s1	reader
+farther_s4	3	distance_s1 distance_s5	reader
+enclose_s2	3	distance_s1 surround_s2	reader
+go_s5	3	distance_s1 interval_s1	reader
+speed_s1	3	distance_s1 point_in_time_s1	reader
+surface_s2	3	position_s1	reader
+abut_s1	3	position_s1	reader
+dimension_s1	3	direction_s2 position_s1	reader
+below_g4	3	above_g4	senses:2
+atom_s1	3	electron_s1 nucleus_s2 proton_s1	reader
+among_g2	4	in_g3	senses:1
+inside_g3	4	in_g3	senses:1
+on_g9	4	in_g3	senses:1
+outside_g2	4	not_g1 in_g3	senses:1
+such_g2	4	in_g3	meanings:301
+under_g5	4	in_g3	meanings:254
+within_g3	4	in_g3	senses:1
+in_g12	4	of_g2 number_s1	meanings:197
+out_g9	4	of_g2	senses:1
+exclude_s3	4	include_s1 not_s1	reader
+off_g7	4	not_g1 on_g5	senses:1
+in_g15	4	under_g3	senses:1
+versus_g2	4	against_g5	senses:1
+are_g6	4	be_g6 present_s17	meanings:100
+is_g6	4	be_g6 present_s17	meanings:93
+was_g6	4	be_g6 past_s4	meanings:107
+were_g6	4	be_g6 past_s4	meanings:114
+had_g3	4	have_g3 past_s4	meanings:133
+has_g3	4	have_g3 present_s17	meanings:124
+having_g3	4	have_g3	senses:1
+versus_g1	4	against_g8	senses:1
+be_g5	4	during_g1 action_s1	senses:1
+outside_g4	4	not_g1 during_g1	senses:1
+over_g5	4	during_g1	senses:1
+under_g6	4	during_g1 under_g2	senses:1
+while_g1	4	during_g1	senses:1
+by_g12	4	because_g1	senses:2
+from_g4	4	because_g1	senses:1
+of_g12	4	because_g1	senses:1
+since_g2	4	because_g1	senses:2
+through_g6	4	because_g1	senses:1
+with_g5	4	because_g1	senses:1
+had_g4	4	have_g4 past_s4	meanings:134
+has_g4	4	have_g4 present_s17	meanings:125
+having_g4	4	have_g4	senses:1
+in_g9	4	duration_s1 end_s3	meanings:195
+over_g9	4	end_s3 past_s4	meanings:255
+to_g1	4	location_s1 end_s3	meanings:201
+of_g10	4	from_g1	senses:1
+before_g1	4	after_g1	senses:2
+beyond_g2	4	after_g1	senses:1
+in_g10	4	after_g1 duration_s1	senses:1
+into_g7	4	after_g1 beginning_s1 during_g1	meanings:248
+on_g10	4	after_g1 previous_s1	meanings:233
+past_g2	4	after_g1	senses:1
+past_g4	4	after_g1 interval_s1	senses:1
+would_g1	4	after_g1 past_s4	meanings:161
+had_g8	4	have_g8 past_s4	meanings:138
+has_g8	4	have_g8 present_s17	meanings:129
+having_g8	4	have_g8	senses:1
+upon_g4	4	on_g7	senses:1
+towards_g2	4	toward_g2	senses:1
+about_g1	4	pertain_s1	meanings:253
+a_g2	4	a_g1 normal_s2	meanings:38
+a_g4	4	a_g1 unit_s1	meanings:40
+an_g1	4	a_g1	senses:1
+another_g2	4	a_g1 other_g1	senses:1
+no_g3	4	not_g1 any_g3	senses:1
+after_g4	4	like_g1	senses:2
+as_g3	4	like_g1 in_g16	meanings:282
+all_g1	4	no_g1 not_g1	senses:2
+all_g2	4	no_g1 not_g1 part_s1	meanings:17
+but_g3	4	no_g1 other_g1	senses:1
+each_g1	4	no_g1 not_g1	meanings:20
+every_g1	4	no_g1 not_g1	senses:1
+if_g1	4	no_g1 not_g1	meanings:10
+nothing_g1	4	no_g1 entity_s1	senses:1
+and_g1	4	not_g1 or_g1	senses:1
+either_g1	4	or_g1 a_g1 other_g1	meanings:8
+nor_g1	4	not_g1 or_g1	senses:1
+anything_g1	4	something_g1	senses:2
+as_g4	4	when_g4	senses:1
+with_g9	4	when_g4	senses:1
+joule_s1	4	meter_s1 newton_s2	reader
+from_g11	4	distance_s1 at_g1	meanings:244
+out_g10	4	not_g1 at_g1	senses:2
+of_g25	4	to_g7	senses:2
+at_g3	4	toward_g1	senses:2
+towards_g1	4	toward_g1	senses:1
+about_g3	4	around_g1	senses:1
+around_g4	4	around_g1 move_s6	meanings:263
+off_g5	4	beginning_s1 move_s6 from_g1	meanings:292
+follow_s1	4	direction_s2 move_s6	reader
+reach_s5	4	move_s6	reader
+beyond_g1	4	farther_s4 location_s1	meanings:266
+in_g1	4	enclose_s2	meanings:189
+acceleration_s3	4	direction_s2 speed_s1	reader
+touch_s13	4	abut_s1 interval_s1	reader
+height_s1	4	dimension_s1	reader
+length_s1	4	dimension_s1	reader
+oxygen_s1	4	atom_s1 nucleus_s2 proton_s1	reader
+helium_s1	4	atom_s1 nucleus_s2 proton_s1	reader
+hydrogen_s1	4	atom_s1 nucleus_s2 proton_s1	reader
+out_g2	5	outside_g2	senses:1
+as_g6	5	such_g2	senses:1
+like_g2	5	such_g2	senses:1
+except_g1	5	exclude_s3	senses:1
+with_g10	5	in_g15	senses:1
+are_g5	5	be_g5 present_s17	meanings:99
+been_g5	5	be_g5	senses:1
+is_g5	5	be_g5 present_s17	meanings:92
+under_g7	5	be_g4 be_g5	senses:1
+was_g5	5	be_g5 past_s4	meanings:106
+were_g5	5	be_g5 past_s4	meanings:113
+as_g5	5	since_g2	senses:1
+because_g2	5	since_g2	senses:2
+across_g1	5	from_g1 to_g1 location_s1 other_g1	meanings:265
+onto_g3	5	to_g1 toward_g1	senses:1
+by_g4	5	at_g2 or_g1 before_g1	senses:1
+to_g10	5	before_g1 interval_s1	senses:1
+until_g2	5	not_g1 before_g1	senses:1
+upon_g2	5	on_g10	senses:1
+into_g5	5	about_g1	meanings:247
+of_g9	5	about_g1	senses:2
+on_g3	5	about_g1	senses:1
+over_g7	5	about_g1	senses:1
+an_g2	5	a_g2	senses:1
+an_g4	5	a_g4	senses:1
+nothing_g2	5	no_g3	senses:1
+like_g3	5	as_g3	senses:1
+all_g3	5	all_g2 degree_s1	senses:1
+any_g1	5	some_g1 all_g2	meanings:22
+during_g2	5	all_g2 in_g4	senses:2
+the_g3	5	all_g2 relevant_s1	senses:1
+throughout_g1	5	during_g1 all_g2	senses:1
+any_g2	5	each_g1 choose_s1	senses:2
+both_g1	5	each_g1 a_g1 other_g1	meanings:24
+each_g2	5	each_g1 other_g1	meanings:21
+per_g1	5	each_g1 unit_s1	senses:1
+of_g11	5	a_g3 every_g1	meanings:181
+the_g1	5	some_g1 every_g1 same_s3 relevant_s1	meanings:41
+whenever_g1	5	every_g1 at_g2	meanings:83
+as_g11	5	as_g3 if_g1	senses:2
+could_g4	5	can_g4 if_g1 choose_s1	meanings:157
+could_g5	5	can_g1 if_g1	senses:1
+if_g4	5	as_g3 if_g1	senses:1
+or_g5	5	if_g1 not_g1	senses:1
+unless_g1	5	if_g1 not_g1	senses:1
+were_g8	5	be_g1 if_g1	meanings:116
+where_g3	5	if_g1	senses:1
+would_g5	5	if_g1	meanings:165
+would_g6	5	will_g5 if_g1	meanings:166
+and_g3	5	and_g1 after_g1	senses:1
+between_g2	5	after_g1 and_g1 before_g1	senses:1
+but_g1	5	and_g1 not_g1 normal_s2	meanings:6
+but_g4	5	and_g1 not_g1	meanings:7
+or_g2	5	or_g1 not_g1 and_g1	senses:1
+so_g5	5	and_g1 same_s3 other_g1	meanings:16
+that_g1	5	and_g1 same_s3	senses:1
+though_g1	5	and_g1 normal_s2 not_g1	meanings:13
+which_g1	5	and_g1 same_s3	senses:1
+which_g2	5	and_g1 same_s3	meanings:79
+who_g2	5	and_g1 same_s3 human_s1	meanings:77
+whose_g3	5	and_g1 same_s3 of_g16	senses:1
+without_g4	5	and_g1 not_g1	senses:2
+definite_s1	5	and_g1 explicit_s1 precise_s1	reader
+neither_g1	5	not_g1 either_g1	senses:2
+after_g3	5	follow_s1 move_s6	meanings:252
+across_g3	5	beyond_g1	senses:1
+between_g1	5	from_g1 to_g1 location_s1 in_g1	meanings:258
+in_g14	5	to_g1 in_g1	senses:2
+inside_g1	5	in_g1	senses:2
+into_g1	5	to_g1 in_g1	senses:1
+throughout_g2	5	in_g1 every_g1 part_s1	senses:1
+within_g1	5	in_g1	senses:2
+mass_s1	5	acceleration_s3 kilogram_s1	reader
+into_g4	5	to_g1 touch_s13	meanings:246
+on_g1	5	touch_s13 surface_s2	meanings:230
+along_g1	5	length_s1 direction_s2	meanings:272
+for_g12	5	length_s1	meanings:219
+star_s1	5	helium_s1 hydrogen_s1	reader
+besides_g2	6	except_g1	senses:1
+but_g2	6	except_g1	senses:1
+other_g2	6	all_g2 except_g1	senses:1
+outside_g3	6	except_g1	senses:1
+for_g14	6	because_g2	senses:1
+for_g5	6	because_g2	senses:1
+within_g2	6	by_g4 interval_s1	senses:1
+of_g22	6	to_g10	senses:1
+awareness_s1	6	have_s2 knowledge_s1 of_g9	reader
+first_s13	6	before_g1 before_g2 all_g1 the_g3 others_g1	ordinary:77
+since_g1	6	from_g2 throughout_g1	senses:2
+through_g2	6	throughout_g1	senses:1
+until_g1	6	before_g1 throughout_g1	senses:2
+anything_g2	6	any_g2 entity_s1	senses:1
+you_g2	6	any_g2 human_s1	meanings:47
+either_g2	6	both_g1	senses:1
+whether_g2	6	both_g1 if_g1 not_g1	senses:1
+between_g4	6	each_g2	meanings:259
+other_g3	6	other_g1 each_g2	senses:1
+a_g5	6	per_g1	senses:1
+an_g5	6	per_g1	senses:2
+by_g8	6	per_g1 unit_s1	senses:1
+to_g16	6	per_g1 unit_s1	senses:1
+extent_s1	6	the_g1 distance_s1 duration_s1 or_g1 degree_s1 reach_s5	ordinary:22
+how_g3	6	the_g1 in_g16	meanings:82
+that_g3	6	the_g1 i_g1 farther_s4	meanings:65
+the_g4	6	the_g1 a_g2	meanings:43
+now_s5	6	at_g2 present_moment_s1 the_g1	reader
+recognize_s4	6	be_s2 perceive_s2 same_s3 the_g1 to_g3	reader
+when_g3	6	whenever_g1	senses:1
+like_g4	6	as_g11	senses:1
+except_g2	6	unless_g1	senses:1
+if_g5	6	if_g1 not_g1 real_s4 would_g5	senses:1
+except_g3	6	but_g1	senses:1
+though_g2	6	but_g1	senses:1
+while_g2	6	but_g1	senses:2
+between_g5	6	or_g2 choose_s1	senses:1
+those_g2	6	the_g3 that_g1	meanings:70
+what_g1	6	the_g1 that_g1 entity_s1	senses:1
+who_g1	6	human_s1 that_g1	meanings:76
+whose_g1	6	that_g1 of_g16	senses:1
+person_s4	6	a_g1 an_g3 entity_s1 have_s2 mind_s1 that_g1	reader
+although_g1	6	though_g1	senses:2
+as_g7	6	though_g1	senses:1
+if_g3	6	though_g1	senses:1
+while_g3	6	though_g1	senses:1
+when_g1	6	at_g2 which_g1	senses:1
+where_g1	6	at_g1 which_g1	senses:2
+wherein_g1	6	in_g1 which_g1	senses:1
+whom_g2	6	who_g2	senses:1
+alone_s5	6	include_s1 or_g1 without_g4	reader
+outside_g1	6	not_g1 inside_g1	senses:2
+enter_s1	6	a_g1 into_g1 move_s6 place_s1	reader
+across_g2	6	throughout_g2	senses:1
+over_g10	6	throughout_g2	senses:1
+matter_s3	6	mass_s1 volume_s1	reader
+gravity_s1	6	direction_s2 distance_s1 mass_s1	reader
+kinetic_energy_s1	6	mass_s1 speed_s1	reader
+momentum_s2	6	direction_s2 mass_s1 speed_s1	reader
+onto_g1	6	to_g1 on_g1	senses:1
+upon_g1	6	on_g1	senses:1
+up_g5	6	along_g1 direction_s2	senses:1
+sun_s1	6	star_s1	reader
+others_g2	7	other_g2 the_g3	meanings:34
+why_g2	7	for_g5 which_g1	senses:1
+inside_g2	7	within_g2	senses:1
+from_g9	7	first_s13	meanings:242
+have_g7	7	since_g1 be_g1	meanings:120
+to_g5	7	until_g1	senses:2
+oneself_g1	7	you_g2 same_s3	senses:2
+your_g2	7	you_g2 of_g16	senses:1
+yourself_g3	7	you_g2 same_s3	senses:1
+with_g7	7	between_g4	senses:2
+much_g1	7	large_s2 extent_s1	meanings:31
+mental_s2	7	mind_s1 of_g19 or_g1 relate_s2 the_g4 to_g8	reader
+will_g1	7	after_g1 now_s5	meanings:158
+whereas_g1	7	while_g2	senses:2
+they_g1	7	those_g2	senses:2
+whatever_g1	7	any_g2 what_g1	senses:1
+become_s1	7	be_s2 not_s1 now_s5 what_g1	reader
+who_g4	7	the_g1 who_g1	senses:1
+whoever_g1	7	who_g1 any_g2	senses:1
+whom_g1	7	who_g1	senses:1
+human_being_s1	7	a_g3 be_s2 human_s1 person_s4 who_g1	reader
+despite_g1	7	although_g1	senses:1
+whenever_g2	7	any_g2 when_g1	senses:1
+out_g1	7	from_g1 inside_g1 to_g1 outside_g1	senses:1
+without_g5	7	outside_g1	senses:1
+over_g2	7	on_g1 across_g2	senses:2
+substance_s1	7	matter_s3	reader
+weight_s1	7	gravity_s1	reader
+force_s2	7	momentum_s2	reader
+earth_s1	7	orbit_s1 sun_s1	reader
+had_g7	8	have_g7 past_s4	meanings:137
+has_g7	8	have_g7 present_s17	meanings:128
+having_g7	8	have_g7	senses:1
+through_g4	8	to_g5 and_g1 in_g4	senses:1
+through_g5	8	to_g5 end_s3	meanings:256
+ones_g1	8	your_g2	senses:2
+some_g4	8	much_g1	senses:1
+will_g6	8	will_g1 must_g1	senses:1
+where_g4	8	whereas_g1	senses:1
+their_g1	8	they_g1 of_g16	senses:1
+them_g1	8	they_g1	senses:1
+themselves_g1	8	they_g1 same_s3	senses:1
+as_g10	8	as_g4 degree_s1 become_s1	meanings:283
+by_g6	8	difference_s5 become_s1	meanings:224
+into_g2	8	become_s1	meanings:245
+to_g9	8	become_s1	meanings:208
+happen_s1	8	at_g2 become_s1 point_in_time_s1 real_s4	reader
+make_s5	8	be_s2 become_s1 cause_s6 or_g1 to_g3	reader
+create_s1	8	be_s2 become_s1 cause_s6 or_g1 to_g3	reader
+whom_g4	8	who_g4	senses:1
+someone_s1	8	a_g3 human_being_s1	reader
+person_s1	8	a_g3 human_being_s1	reader
+after_g6	8	despite_g1	senses:1
+for_g18	8	despite_g1	senses:1
+through_g1	8	into_g1 out_g1 in_g1	senses:1
+material_s1	8	substance_s1	reader
+against_g2	8	on_g1 weight_s1	meanings:275
+on_g2	8	on_g1 weight_s1	meanings:231
+work_s5	8	force_s2	reader
+electric_field_s1	8	electric_charge_s1 force_s2	reader
+area_s1	8	a_g3 part_s1 of_g1 the_g1 surface_s2 earth_s1 with_g2 no_g1 precise_s1 extent_s1	ordinary:8
+up_g3	9	through_g5	senses:1
+the_g5	9	as_g10 degree_s1	meanings:44
+into_g3	9	into_g2 part_s1	senses:1
+into_g6	9	into_g2 in_g3	senses:1
+can_g2	9	capability_s1 happen_s1	meanings:152
+from_g7	9	cause_s6 not_g1 happen_s1	meanings:240
+to_g15	9	after_g1 happen_s1	meanings:209
+form_s17	9	an_g3 as_g1 create_s1 entity_s1	reader
+give_s2	9	cause_s6 have_s2 or_g1 someone_s1 to_g3	reader
+before_g5	9	at_g1 person_s1	senses:1
+identify_s1	9	establish_s3 is_g2 or_g1 person_s1 thing_s8 which_g3	reader
+around_g5	9	move_s6 not_g1 through_g1 goal_s1	meanings:264
+via_g1	9	through_g1	senses:2
+pass_s17	9	across_g1 go_s5 or_g1 through_g1	reader
+of_g4	9	material_s1	senses:1
+on_g15	9	in_g1 or_g1 on_g2	meanings:235
+potential_energy_s1	9	work_s5	reader
+magnetic_field_s1	9	electric_charge_s1 electric_field_s1 force_s2	reader
+in_g2	9	in_g1 area_s1	senses:1
+between_g6	10	into_g3 each_g1	senses:1
+against_g7	10	for_g1 can_g2	meanings:278
+could_g2	10	can_g2 not_g1 certainty_s1	meanings:154
+may_g1	10	can_g2	senses:2
+must_g3	10	not_g1 can_g2	senses:2
+out_g11	10	not_g1 can_g2	meanings:288
+whatever_g2	10	every_g1 if_g1 can_g2	meanings:71
+against_g3	10	for_g1 from_g7	meanings:276
+by_g11	10	by_g1 form_s17	meanings:226
+to_g2	10	give_s2	meanings:202
+it_g4	10	the_g1 identify_s1	senses:1
+some_g2	10	a_g1 not_g1 identify_s1	meanings:19
+what_g2	10	identify_s1 entity_s1	meanings:74
+certain_s1	10	definite_s1 identify_s1 not_s1	reader
+by_g5	10	via_g1	senses:1
+undergo_s1	10	pass_s17 through_g1	reader
+from_g5	10	of_g4	senses:2
+out_g7	10	of_g4	senses:2
+energy_s1	10	joule_s1 kinetic_energy_s1 potential_energy_s1	reader
+electromagnetic_radiation_s1	10	electric_field_s1 frequency_s1 magnetic_field_s1 speed_of_light_s1	reader
+around_g3	10	in_g2 location_s1 other_g1	meanings:262
+may_g3	11	may_g1 though_g1	senses:1
+might_g1	11	may_g1 not_g1 certainty_s1	meanings:171
+should_g3	11	if_g1 may_g1	senses:1
+whoever_g2	11	whatever_g2 person_s1	senses:1
+onto_g2	11	to_g2 must_g1	meanings:250
+result_s1	11	a_g3 and_g1 by_g12 cause_s6 follow_s1 is_g4 phenomenon_s1 previous_s1 some_g2 that_g1	reader
+effect_s1	11	a_g3 and_g1 by_g12 cause_s6 follow_s1 is_g4 phenomenon_s1 previous_s1 some_g2 that_g1	reader
+outcome_s2	11	a_g3 and_g1 by_g12 cause_s6 follow_s1 is_g4 phenomenon_s1 previous_s1 some_g2 that_g1	reader
+how_g2	11	what_g2 degree_s1	senses:1
+if_g2	11	what_g2 or_g1 not_g1	meanings:11
+when_g2	11	what_g2 time_s5	senses:1
+where_g2	11	what_g2 location_s1	senses:1
+wherein_g2	11	in_g6 what_g2	senses:1
+who_g3	11	what_g2 person_s1	senses:1
+whose_g2	11	what_g2 of_g16	meanings:78
+why_g1	11	what_g2 because_g1	senses:2
+experience_s8	11	undergo_s1	reader
+temperature_s1	11	energy_s1 entropy_s2 volume_s1	reader
+intensity_s1	11	area_s6 energy_s1	reader
+chemical_bond_s1	11	atom_s1 energy_s1	reader
+about_g5	11	around_g3	senses:1
+might_g3	12	might_g1 though_g1	senses:1
+and_g4	12	and_g1 result_s1	senses:1
+as_g9	12	so_g3 result_s1	senses:2
+by_g2	12	cause_s6 result_s1	meanings:223
+in_g17	12	while_g1 result_s1	senses:2
+so_g1	12	and_g1 result_s1	senses:1
+that_g6	12	that_g2 result_s1	senses:1
+to_g12	12	degree_s1 result_s1	senses:1
+benefit_s2	12	a_g1 effect_s1 favorable_s1 have_s2 on_g7 person_s1 that_g1	reader
+whether_g1	12	if_g2	senses:2
+whom_g3	12	who_g3	senses:1
+have_g5	12	experience_s8	meanings:118
+heat_s1	12	energy_s1 temperature_s1	reader
+light_s1	12	electromagnetic_radiation_s1 intensity_s1	reader
+chemical_reaction_s1	12	atom_s1 chemical_bond_s1	reader
+how_g1	13	what_g2 by_g2	senses:2
+through_g3	13	by_g2	senses:1
+via_g2	13	by_g2	senses:1
+whereby_g1	13	by_g2 which_g1	senses:1
+with_g3	13	by_g2	senses:2
+deem_s1	13	be_s2 form_s17 judgment_s1 so_g1 something_g1 that_g1 the_g1	reader
+for_g2	13	benefit_s2 to_g2	meanings:211
+had_g5	13	have_g5 past_s4	meanings:135
+has_g5	13	have_g5 present_s17	meanings:126
+having_g5	13	have_g5	senses:1
+combustion_s1	13	chemical_reaction_s1 heat_s1 light_s1 oxygen_s1	reader
+on_g8	14	via_g2	senses:1
+in_g7	14	with_g3	senses:2
+without_g3	14	not_g1 with_g3	senses:1
+regard_s8	14	be_s2 deem_s1 to_g3	reader
+consider_s1	14	be_s2 deem_s1 to_g3	reader
+burn_s8	14	combustion_s1 undergo_s1	reader
+by_g15	15	without_g3	senses:2
+whole_s2	15	as_g8 entity_s1 part_s1 regard_s8	reader
+out_g4	15	past_s4 not_g1 burn_s8	meanings:285
+and_g2	16	whole_s2	meanings:2
+form_s18	16	be_g2 all_g2 the_g3 part_s1 of_g1 a_g1 whole_s2	ordinary:11
+both_g2	17	and_g2 a_g1 other_g1	meanings:26
+we_g2	17	i_g1 and_g2 you_g1	senses:1
+of_g17	17	form_s18	meanings:186
+of_g3	17	form_s18	meanings:177
+us_g2	18	we_g2	senses:1
+with_g6	18	of_g3	senses:1
+group_s1	18	a_g3 as_g8 consider_s1 entity_s1 number_s1 of_g3 whole_s2	reader
+period_s1	18	an_g3 interval_s1 of_g3 time_s5	reader
+among_g1	19	in_g1 group_s1	senses:1
+among_g3	19	between_g6 group_s1	meanings:257
+among_g4	19	between_g4 group_s1	senses:1
+these_g1	19	this_g1 group_s1	meanings:67
+those_g1	19	that_g3 group_s1	meanings:69
+we_g1	19	i_g1 in_g3 group_s1	senses:1
+characteristic_s5	19	a_g1 be_g4 by_g2 can_g2 group_s1 or_g1 person_s1 recognize_s4 thing_s8 which_g1	reader
+every_g2	19	each_g1 period_s1	senses:1
+up_g8	19	over_g9 period_s1	senses:1
+presently_s2	19	at_g2 now_s2 or_g1 period_s1 this_g1 time_s2	reader
+our_g1	20	we_g1 of_g16	senses:1
+us_g1	20	we_g1	senses:1
+specific_s3	20	characteristic_s5 of_g6 a_g1 person_s1 thing_s8 or_g1 group_s1 alone_s5	ordinary:3
+existing_s1	20	exist_s1 presently_s2	reader
+especially_g3	21	for_g1 specific_s3	senses:1
+activity_s1	21	any_g2 behavior_s1 specific_s3	reader
+add_s2	21	cause_s6 something_g1 to_g3 become_s1 part_s1 of_g1 an_g1 existing_s1 whole_s2	ordinary:6
+in_g8	22	activity_s1 part_s1	meanings:194
+on_g12	22	after_g1 activity_s1	senses:1
+undertake_s1	22	activity_s1 an_g1 enter_s1 enterprise_s1 or_g1 upon_g1	reader
+take_part_s1	22	action_s1 activity_s1 an_g2 be_s2 form_s18 of_g1 of_g2 part_s1 whose_g1	reader
+and_g5	22	add_s2 number_s1	meanings:3
+another_g1	22	a_g1 add_s2	meanings:32
+more_g1	22	add_s2 some_g1 extent_s1	meanings:27
+more_g3	22	add_s2	meanings:29
+with_g14	22	and_g2 add_s2	senses:1
+at_g5	23	in_g8	senses:1
+purpose_s1	23	action_s1 an_g1 for_g1 outcome_s2 the_g1 undertake_s1 which_g1	reader
+engage_s1	23	activity_s1 an_g1 in_g6 in_g8 it_g1 of_g1 or_g1 part_s1 take_part_s1	reader
+upon_g5	23	after_g2 another_g1	senses:1
+above_g1	23	height_s1 more_g1	senses:1
+above_g2	23	more_g1	senses:1
+less_g1	23	more_g1	senses:1
+more_g2	23	degree_s1 more_g1	meanings:28
+most_g1	23	more_g1 not_g1	senses:1
+most_g4	23	no_g1 other_g1 more_g1	senses:1
+over_g4	23	more_g1	senses:1
+up_g2	23	become_s1 more_g1	meanings:290
+up_g6	23	not_g1 more_g1	senses:1
+within_g4	23	not_g1 more_g1 difference_s5	senses:1
+besides_g1	23	with_g14	senses:2
+intend_s1	24	a_g3 as_g1 have_in_mind_s1 purpose_s1	reader
+do_s4	24	engage_s1 in_g8	reader
+below_g1	24	above_g1	senses:3
+over_g1	24	above_g1	senses:1
+over_g3	24	across_g1 above_g1	senses:1
+up_g1	24	toward_g1 above_g1	senses:1
+below_g2	24	less_g1	senses:1
+few_g1	24	less_g1 number_s1 normal_s2	meanings:30
+little_g1	24	less_g1 normal_s2 extent_s1	meanings:35
+under_g4	24	less_g1	senses:1
+attention_s1	24	mental_s2 activity_s1 that_g1 cause_s6 more_g2 awareness_s1 of_g9 some_g1 thing_s8 than_g1 others_g1	ordinary:15
+before_g4	24	more_g2 important_s1	senses:2
+especially_g1	24	more_g2 other_g1	senses:1
+less_g2	24	more_g2	senses:1
+most_g2	24	no_g1 other_g1 more_g2	senses:1
+rather_g3	24	will_g2 more_g2	meanings:302
+rather_g4	24	or_g3 more_g2 precise_s1	senses:1
+past_g3	24	over_g4	senses:2
+within_g5	24	within_g4 distance_s1	meanings:271
+beyond_g4	24	besides_g1	senses:1
+for_g6	25	to_g2 intend_s1	meanings:214
+for_g7	25	to_g1 intend_s1	meanings:215
+direct_s2	25	a_g1 certain_s1 goal_s1 intend_s1 move_s6 something_g1 to_g3 towards_g1	reader
+beneath_g1	25	below_g1	senses:1
+under_g1	25	below_g1	senses:1
+between_g3	25	above_g2 and_g1 below_g2	senses:1
+few_g2	25	some_g1 few_g1	senses:1
+little_g2	25	some_g1 little_g1	senses:1
+near_g1	25	little_g1 distance_s1	meanings:296
+near_g2	25	little_g1 interval_s1	meanings:297
+near_g3	25	little_g1 difference_s5	meanings:298
+do_g3	25	attention_s1 statement_s1 not_g1	meanings:142
+especially_g2	25	in_g3 important_s1 attention_s1	meanings:299
+herself_g2	25	she_g1 attention_s1	meanings:60
+himself_g2	25	he_g1 attention_s1	meanings:59
+into_g8	25	about_g1 attention_s1 favorable_s1	meanings:249
+itself_g2	25	it_g1 attention_s1	meanings:61
+oneself_g2	25	you_g2 attention_s1	meanings:57
+that_g4	25	same_s3 attention_s1	meanings:66
+themselves_g2	25	they_g1 attention_s1	meanings:62
+this_g2	25	attention_s1 same_s3	meanings:63
+what_g3	25	so_g3 attention_s1 feeling_s1	meanings:75
+whatever_g3	25	any_g1 attention_s1	meanings:72
+yourself_g2	25	you_g1 attention_s1	meanings:58
+as_g2	25	not_g1 less_g2	senses:1
+little_g3	25	less_g2 normal_s2	meanings:36
+beyond_g3	25	past_g3	senses:2
+work_s1	26	activity_s1 direct_s2 do_s4 make_s5 or_g1 something_g1 toward_g1	reader
+underneath_g1	26	beneath_g1	senses:2
+around_g6	26	near_g1	senses:1
+beside_g1	26	near_g1 abut_s1	meanings:269
+by_g3	26	near_g1	senses:2
+off_g3	26	near_g1 not_g1 on_g1	senses:1
+up_g4	26	to_g1 near_g1	senses:1
+about_g4	26	after_g1 near_g2	senses:1
+toward_g3	26	before_g1 near_g2	senses:1
+about_g2	26	near_g3	senses:2
+did_g3	26	do_g3 past_s4	meanings:150
+does_g3	26	do_g3 present_s17	meanings:146
+either_g3	26	and_g1 not_g1 that_g4	meanings:9
+no_g2	26	not_g1 that_g4	senses:1
+since_g3	26	during_g1 after_g1 that_g4	senses:1
+so_g4	26	that_g4	senses:1
+such_g1	26	that_g4 a_g3	meanings:300
+such_g4	26	as_g1 that_g4	senses:1
+that_g5	26	that_g4 degree_s1	senses:1
+these_g2	26	this_g2 group_s1	meanings:68
+particular_s4	26	alone_s5 characteristic_s5 group_s1 of_g16 or_g1 person_s1 thing_s8 this_g2	reader
+how_g4	26	what_g3	senses:1
+task_s1	27	someone_s1 that_g1 undertake_s1 work_s1	reader
+along_g2	27	length_s1 by_g3	meanings:273
+on_g11	27	by_g3 surface_s2	meanings:234
+past_g1	27	move_s6 by_g3 beyond_g1	meanings:295
+near_g4	27	about_g4	senses:1
+towards_g3	27	toward_g3	senses:1
+around_g2	27	about_g2	senses:1
+or_g4	27	or_g1 about_g2	senses:1
+some_g3	27	about_g2	senses:1
+event_s1	27	a_g1 and_g1 at_g2 happen_s1 particular_s4 place_s1 that_g1 time_s5	reader
+away_s4	27	a_g1 from_g1 or_g1 particular_s4 place_s1 position_s1 thing_s8	reader
+assign_s1	28	give_s2 someone_s1 a_g1 task_s1 or_g1 continuing_s1 work_s1 to_g3 do_s4	ordinary:30
+by_g14	28	past_g1	senses:1
+at_g8	28	event_s1 at_g1	senses:1
+for_g17	28	for_g1 event_s1	senses:1
+have_g2	28	before_g1 event_s1 relevant_s1	senses:1
+over_g8	28	another_g1 event_s1	senses:1
+with_g1	28	and_g2 event_s1	meanings:227
+from_g3	28	away_s4	senses:2
+off_g1	28	away_s4	senses:2
+had_g2	29	have_g2 past_s4	meanings:132
+has_g2	29	have_g2 present_s17	meanings:123
+having_g2	29	have_g2	senses:1
+along_g3	29	with_g1	senses:1
+without_g2	29	not_g1 with_g1	senses:1
+out_g6	29	from_g3	senses:1
+with_g12	29	from_g3	senses:1
+essential_s2	30	exist_s1 happen_s1 it_g1 not_s1 or_g1 that_g1 without_g2	reader
+necessary_s2	31	absolutely_s2 essential_s2	reader
+require_s1	32	consider_s1 necessary_s2 for_g1 a_g1 purpose_s1 or_g1 by_g7 rule_s1	ordinary:32
+for_g15	33	satisfy_s3 require_s1	meanings:221
+provided_g1	33	if_g1 require_s1	senses:1

@@ -1,0 +1,27 @@
+{
+  "changed": 1185,
+  "counts": {
+    "cue": 221216,
+    "mention": 111,
+    "missing": 10,
+    "other": 7,
+    "outside": 19013,
+    "phrase": 97,
+    "review": 1096,
+    "symbol": 4,
+    "tentative": 250147
+  },
+  "ledger_sha256": "eb08f81147b5aca740c5dd254ba566c76f1e549e9222682e37f9c750e72cb5de",
+  "listed": 472688,
+  "outside": {
+    "notation": 263,
+    "number": 16181,
+    "review": 2569
+  },
+  "previous": 188825,
+  "proposed": 472459,
+  "records_all_listed_predicted": 112322,
+  "records_with_listed": 112528,
+  "total": 491701,
+  "used_readings": 510
+}

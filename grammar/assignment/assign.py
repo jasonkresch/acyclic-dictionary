@@ -25,7 +25,7 @@ def fingerprint(path):
     with path.open('rb') as f:
         return hashlib.file_digest(f,'sha256').hexdigest()
 
-def main(src,out):
+def main(src,out,edits=None):
     from determiners import choose as det
     from prepositions import choose as prep
     from remaining import choose as rest
@@ -39,6 +39,15 @@ def main(src,out):
         for r in read(HERE/(name+'.tsv')):
             key=int(r['record']),int(r['start'])
             assert key not in priority
+            priority[key]=r
+    if edits:
+        updated=set()
+        for r in read(edits):
+            key=int(r['record']),int(r['start'])
+            assert key not in updated
+            updated.add(key)
+            if key in priority:
+                assert r['context']==priority[key]['context'] and priority[key]['tier']=='tentative'
             priority[key]=r
     inv=defaultdict(list)
     for r in read(G/'senses.tsv'):
@@ -72,7 +81,7 @@ def main(src,out):
                 if key in priority:
                     item=priority.pop(key)
                     assert item['word']==form and item['context']==text[:a]+'['+text[a:b]+']'+text[b:]
-                    reading,tier,why=item['reading'],item['tier'],'editorial'
+                    reading,tier,why=item['reading'],item['tier'],item.get('source','editorial')
                 elif form not in inv:
                     reading,tier,why='','outside',kinds[form]
                 else:

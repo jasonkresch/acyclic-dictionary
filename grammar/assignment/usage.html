@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Grammar in context · Acyclic Dictionary</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;max-width:1140px;padding:25px 28px;background:#f7f6ef;color:#19382f;font:16px/1.48 system-ui,sans-serif}header,.nav,.meta{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}header{border-bottom:1px solid #d5ded7;padding-bottom:18px;font:23px Georgia}header small,.meta,footer,label,p{font:14px/1.55 system-ui;color:#50655d}h1,h2{font:normal clamp(34px,5vw,52px) Georgia;margin:23px 0 6px;letter-spacing:-1px}h2{font-size:30px;margin-top:2px}p{margin:7px 0 14px}a{color:#14634d;text-underline-offset:3px}.fields{display:grid;grid-template-columns:1fr 1.25fr 1.25fr 2fr;gap:10px;margin:22px 0}label{display:block;min-width:0}select,input,button{font:inherit;color:inherit;background:white;border:1px solid #c9d5ce;border-radius:8px;padding:9px;min-height:42px;cursor:pointer}input,select{display:block;width:100%;font-size:16px;margin-top:4px;color:#173b30}button:hover,select:hover{background:#e6f2e9}button:disabled{opacity:.4}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #c2912e}.nav{margin-bottom:15px}#status{font-size:14px}main{display:grid;grid-template-columns:minmax(0,1.85fr) minmax(240px,1fr);gap:18px;align-items:start}section,aside{background:white;border:1px solid #d7e0d9;border-radius:14px;overflow-wrap:anywhere}aside{position:sticky;top:16px;padding:20px;max-height:92vh;overflow:auto}article{padding:18px;border-bottom:1px solid #dfe5df}article:last-child{border:none}article.selected{background:#edf5ee;box-shadow:inset 4px 0 #22785b}article div.line,blockquote{font:21px/1.5 Georgia,serif;margin:9px 0}blockquote{border-left:3px solid #99b7a1;padding-left:14px;font-style:italic}button.word{font:inherit;display:inline;padding:0;min-height:0;background:transparent;border:0;border-radius:0;text-decoration:underline;text-underline-offset:4px;color:#12634c}button.word.weak{color:#8a5119;text-decoration-style:dotted}button.word.open{color:#706c67;text-decoration-style:dashed}button.word.match{background:#fff0b8}.meta{font-size:13px}aside button{width:100%;text-align:left;font-size:14px;margin:3px 0;padding:9px}aside button.active{background:#155943;color:white}aside button small{display:block;opacity:.87}footer{padding:18px 0}pre{white-space:pre-wrap}#jump{display:inline-block;width:90px;margin:0;font-size:14px}summary{cursor:pointer}.tag{font-size:12px;letter-spacing:.5px;text-transform:uppercase;color:#26684d}.meta strong{font-weight:600}
+@media(max-width:760px){body{padding:14px}.fields{grid-template-columns:1fr 1fr}main{display:flex;flex-direction:column}section,aside{width:100%}aside{order:-1;max-height:44vh;position:static}article{padding:14px}header{font-size:20px}}
+</style></head><body>
+<header>Acyclic Dictionary <small>English · Jason K. Resch</small></header>
+<h1>Grammar in context</h1>
+<p>Find a word in dictionary definitions. Select an underlined use to compare its possible meanings. Solid lines show a contextual cue or an editorial choice, dotted lines mark tentative readings and dashed lines mark cases without an individual grammar reading. Choose a phrase or missing sense to see a proposed addition.</p>
+<div class="fields"><label>Grammar word<select id="form"></select></label><label>Meaning<select id="sense"></select></label><label>Evidence<select id="tier"></select></label><label>Entry or phrase<input id="query" placeholder="Try present moment" type="search"></label></div>
+<div class="nav"><span id="status" aria-live="polite">Opening the dictionary…</span><div><button id="back">← Back</button> <input id="jump" type="number" min="1" aria-label="First result"> <button id="next">Next →</button></div></div>
+<main><section id="list"></section><aside id="reading">Select a word to see its uses.</aside></main>
+<footer><p>Examples count once per stored definition. A single definition can serve several entries. The entry link opens the online dictionary. This independent study proposes readings and leaves the original dictionary intact.</p><details><summary>Credits and licenses</summary><pre id="license"></pre></details></footer>
+<script id="data" type="application/octet-stream">@@DATA@@</script>
+<script>
+'use strict';
+const $=k=>document.getElementById(k),esc=t=>String(t).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;'),fmt=n=>n.toLocaleString('en-US');
+const option=(i,t)=>'<option value="'+esc(i)+'">'+esc(t)+'</option>';
+let db,subset,offset,selected,byForm=new Map(),limit=15,timer;
+const names=['Editorial choice','Contextual cue','Tentative','Outside vocabulary','Unassigned','Word mentioned','Symbol','Part of a phrase','Missing sense','Other use'];
+const chars=i=>Array.from(db.records[i][1]);
+function formAt(i,z){let a=db.records[i][2];return chars(i).slice(a[z],a[z+1]).join('').toLowerCase()}
+function senses(){let form=$('form').value; $('sense').innerHTML=option('','All meanings')+(byForm.get(form)||[]).map(n=>option(n,db.senses[n][2])).join('');$('sense').value=''}
+function search(){
+ let word=$('form').value,q=$('query').value.trim().toLowerCase().replaceAll('_',' '),id=+$('sense').value,t=$('tier').value;
+ subset=[];offset=0;
+ for(let i=0;i<db.records.length;i++){
+  const [keys,s,a]=db.records[i];
+  if(q&&!s.toLowerCase().includes(q)&&!keys.some(k=>k.toLowerCase().replaceAll('_',' ').includes(q)))continue;
+  if(word&&!s.toLowerCase().includes(word))continue;
+  let hit=[];
+  for(let z=0;z<a.length;z+=5){
+   if((!id||id===a[z+2])&&(!word||formAt(i,z)===word)&&(t===''||t==='open'&&a[z+3]>=3||+t===a[z+3]))hit.push(z)
+  }
+  if(hit.length)subset.push([i,hit])
+ }
+ render()
+}
+function render(){
+ const page=subset.slice(offset,offset+limit);
+ $('back').disabled=offset===0;$('next').disabled=offset+limit>=subset.length;$('jump').max=subset.length||1;$('jump').value=offset+1;
+ $('status').textContent=subset.length?fmt(offset+1)+'–'+fmt(offset+page.length)+' of '+fmt(subset.length)+' definitions':'No matching definitions';
+ $('list').innerHTML=page.map(([i,hit])=>{
+   const [keys,txt,a]=db.records[i],s=chars(i);let b='',x=0;
+   for(let z=0;z<a.length;z+=5){
+    b+=esc(s.slice(x,a[z]).join(''))+'<button class="word '+(a[z+3]>=3?'open':a[z+3]===2?'weak':'')+(hit.includes(z)?' match':'')+'" data-i="'+i+'" data-z="'+z+'">'+esc(s.slice(a[z],a[z+1]).join(''))+'</button>';x=a[z+1]
+   }
+   const k=keys[0];
+   return '<article id="r'+i+'"><div class="meta"><strong>'+esc(k.replace(/_s\d+$/,'').replaceAll('_',' '))+(keys.length>1?' + '+(keys.length-1):'')+'</strong><a target="_blank" rel="noopener" href="https://jasonkresch.github.io/acyclic-dictionary/dictionary/Acyclic-Dictionary-Shared.html#'+encodeURIComponent(k)+'">'+esc(k)+' ↗</a></div><div class="line">'+b+esc(s.slice(x).join(''))+'</div></article>'
+ }).join('')||'<article>Try a different word or clear a filter.</article>';
+ if(page.length)show(page[0][0],page[0][1][0]);else $('reading').textContent='No selection.'
+}
+function show(i,z){
+ if(selected!==undefined&&$('r'+selected))$('r'+selected).className='';
+ selected=i;$('r'+i).className='selected';
+ const w=formAt(i,z),a=db.records[i][2],n=a[z+2],t=a[z+3],extra=db.supplemental[db.records[i][0][0]+'#'+a[z]],s=extra||db.senses[n];
+ const meaning=s?(extra?'<p>Proposed addition · '+esc(extra[0])+'</p>':'')+'<b>'+esc(s[2])+'</b><p>'+esc(s[3])+'</p><blockquote>'+esc(s[4])+'</blockquote>':'<p>This occurrence has no separate reading in the current grammar inventory.</p>';
+ $('reading').innerHTML='<span class="tag">'+names[t]+'</span><h2>'+esc(extra?extra[1]:w)+'</h2>'+meaning+'<p>'+esc(db.records[i][0].slice(0,6).join(' · '))+'</p>'+
+ (byForm.has(w)?'<details><summary>Compare '+byForm.get(w).length+' readings</summary>'+byForm.get(w).map(k=>'<button data-id="'+k+'" class="'+(n===k?'active':'')+'">'+esc(db.senses[k][2])+'<small>'+esc(db.senses[k][4])+'</small></button>').join('')+'</details>':'');
+ $('reading').scrollTop=0
+}
+async function boot(){
+ try{
+ const bytes=Uint8Array.from(atob($('data').textContent.trim()),c=>c.charCodeAt(0));$('data').remove();
+ db=JSON.parse(await new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'))).text());
+ db.senses.forEach((s,i)=>{if(!i)return;if(!byForm.has(s[1]))byForm.set(s[1],[]);byForm.get(s[1]).push(i)});
+ $('license').textContent=Object.values(db.notices).join('\n\n');
+ $('form').innerHTML=option('','All words')+db.forms.slice().sort((a,b)=>a[0].localeCompare(b[0])).map(([w,n])=>option(w,w+' · '+fmt(n))).join('');
+ $('form').value='';$('tier').innerHTML=option('','All uses')+option('open','No individual reading')+names.map((v,k)=>k===4?'':option(k,v)).join('');
+ $('tier').value='';$('query').value='present moment';senses();search();
+ $('form').onchange=()=>{$('query').value='';senses();search()};
+ $('sense').onchange=$('tier').onchange=search;
+ $('query').oninput=()=>{clearTimeout(timer);timer=setTimeout(search,210)};
+ $('list').onclick=e=>{if(e.target.dataset.i!==undefined){show(+e.target.dataset.i,+e.target.dataset.z);if(innerWidth<=760)$('reading').scrollIntoView({block:'nearest'})}};
+ $('reading').onclick=e=>{let btn=e.target.closest('[data-id]');if(btn){const n=+btn.dataset.id;$('form').value=db.senses[n][1];senses();$('sense').value=n;$('query').value='';$('tier').value='';search();$('form').scrollIntoView({block:'nearest'})}};
+ $('back').onclick=()=>{offset=Math.max(0,offset-limit);render()};$('next').onclick=()=>{if(offset+limit<subset.length)offset+=limit;render()};
+ $('jump').onchange=()=>{offset=Math.max(0,Math.min(subset.length-1,Math.trunc(+$('jump').value)-1));render()}
+ }catch(e){$('status').textContent='Use a browser with gzip support. '+e.message;throw e}
+}
+boot();
+</script></body></html>

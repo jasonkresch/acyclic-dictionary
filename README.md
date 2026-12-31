@@ -6,7 +6,13 @@
 
 A research project proposed by Jason K. Resch. The dictionary links words to the meanings used in each definition. Required links form an acyclic graph.
 
-## Explore the English kernel
+## Grammar in context
+
+[Read the coverage study](grammar/assignment/README.md) · [Explore the 137 starting meanings](grammar/assignment/results/cues/Course.md) · [Download Usage.html](https://github.com/jasonkresch/acyclic-dictionary/raw/refs/heads/grammar-senses/grammar/assignment/results/Usage.html)
+
+Look up a grammar word in the definitions that use it. The reader distinguishes contextual and editorial choices from tentative interpretations. The main course excludes tentative readings.
+
+## Original joint experiment
 
 [Read the joint experiment](grammar/kernel/README.md) · [Browse the starting meanings](grammar/kernel/results/Guide.md#english-starts) · [Look up a grammar word](grammar/kernel/results/Guide.md#grammar-index) · [Download Kernel.html](https://github.com/jasonkresch/acyclic-dictionary/raw/refs/heads/grammar-senses/grammar/kernel/results/Kernel.html)
 

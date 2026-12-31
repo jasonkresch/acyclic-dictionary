@@ -1,5 +1,7 @@
 # Learning grammar by meaning
 
+**[Explore grammar in context](assignment/README.md)** for the latest usage study, independently reviewed examples and the revised 137-start course.
+
 **[Explore the joint English kernel](kernel/README.md)** to see the results when the ordinary starting set can change too. The study below holds those 93 meanings fixed.
 
 What must a reader know in advance to learn the other uses of a word? Each proposed reading has a stable ID, a definition, an example and one or more possible routes from earlier meanings. We keep the original dictionary intact. This branch explores the meanings of grammar words. Sentence order is a separate question.
