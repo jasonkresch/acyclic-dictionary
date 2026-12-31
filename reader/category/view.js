@@ -1,5 +1,10 @@
 // The index links to active sense IDs and adds no graph edges.
 const CR={tab:'all',query:'',start:0};
+// Prefer the everyday reading for an exact spelling. Preserve WordNet order
+// in the sense picker, deep links, explicit ID searches and all stored links.
+const ordinaryReadings=new Map([
+ ['attack','attack_s5'],['fight','fight_s2'],['anxiety','anxiety_s2'],['orderly','orderly_s4']
+]);
 function categoryInit(){
  pRegister('countries','Countries and continents','Geography','Browse places by category.','');
  CR.geo=CR.places.map(([i,name,j])=>({i,name,j}));

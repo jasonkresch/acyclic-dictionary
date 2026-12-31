@@ -28,6 +28,10 @@ Use the HTML intended for publication. Check the release at desktop width and ph
 - [ ] Cognac and Armagnac lead to brandy. Chianti leads directly to wine and Tuscany. Each geographical link opens the place sense. The broad categories include the drinks in their list of dependents.
 - [ ] Gregorian calendar links to a general date and to solar calendar, which links to calendar. Confirm the rule gives a leap day in 2000 but not in 1900 or 2100. Check the two other leap-year labels too.
 - [ ] The two meanings of residence link to living somewhere. A prism disperses light by wavelength. Spatial scattering has no direct input from the emotional meaning of *loosely*.
+- [ ] Follow **put** and **print** in `print_s8`. Both are prerequisites. Follow **written** and **symbol** in `written_symbol_s1`. Neither needs a printing process or a publication. **Prints** in the computer printer entry opens the physical process sense.
+- [ ] Fleeing and fighting appear as optional context for `fear_s1`. Clicking **fight** there opens the ordinary verb. No path from the core definition reaches a battle or military service. In `catch_s14`, **so** opens its grammar guide.
+- [ ] Search for **attack**, **fight**, **anxiety** and **orderly** by spelling. The general senses come first. Explicit IDs and the numbered dropdown still reach the military and clinical senses. In `attack_s1`, **attack** opens the general act and **military force** opens the unit.
+- [ ] A branch of the armed forces, feudal tenure and duty in the armed forces are three separate meanings of *military service*. Check the link from *conscription*. Verify **position** in *orient* opens a location.
 
 ## Coverage and publication
 

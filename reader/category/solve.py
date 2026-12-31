@@ -119,22 +119,42 @@ def resolve_list(value):
 def compose(i,records,original):
     label,g,d,_,start,_,_,p=original
     require(i in bits or i not in zero,"fixed source root")
-    cmds=[]; edits=[]; add=[]; opt=set()
+    edits=[]; add=[]; opt=set(); relink={}
     for record in records:
-        require(set(record)<=set('label text optional extra add reason'.split()),'unknown field')
+        require(set(record)<=set('label text optional extra add relink reason'.split()),'unknown field')
         require(record['reason'].strip(),'missing reason')
-        keys=set(record)&{'text','optional','add'}
+        keys=set(record)&{'text','optional','add','relink'}
         require(len(keys)==1,'need one action')
         k=keys.pop()
         require('extra' not in record or k=='text','extra needs text')
         if k=='text':edits.append(record)
+        elif k=='relink':
+            require(not start and not relink and isinstance(record[k],dict) and record[k], 'invalid relink')
+            relink={index[a]:index[b] if b is not None else None for a,b in record[k].items()}
         elif k=='add':
             require(not start,'add requires a nonstart')
             add.extend(resolve_list(record[k]))
         else:
             require(not start,'cannot restore partial start reading')
             opt.update(resolve_list(record[k]))
-    if edits:
+    if relink:
+        # Change a reviewed reading in place, preserving the exact words, offsets,
+        # other senses, optional lookups and any nonverbal prerequisites.
+        require(not (edits or opt or add),'conflicting relink')
+        before=links(p,0)
+        require(set(relink)<=set(before),'expected active reading absent')
+        for span in p:
+            a,z,refs,role,_=span
+            if role or not set(refs).intersection(relink):continue
+            targets=list(dict.fromkeys(relink.get(j,j) for j in refs))
+            if None in targets:
+                require(len(refs)==1 and g[a:z].lower()=='so' and labels[refs[0]]=='so_s1',
+                        'only the reviewed grammatical so can be retagged')
+                span[2:]=[[],3,3]
+            else:
+                span[2:]=[targets,0,17]
+        d=links(p,0)+[x for x in d if x not in before]
+    elif edits:
         require(len(set(x['text'] for x in edits))==1,'conflicting rewrites')
         # Preserve structural prerequisites not represented by any of the original spans.
         old=[x for x in d if x not in links(p,0)]
@@ -197,7 +217,7 @@ def choose(candidates,notes):
     guards={}
     for i,(_,d,_) in candidates.items():
         if i in bits:continue
-        guards[i]=d if notes[i]['action']=='text' else [x for x in d if x not in G[i]]
+        guards[i]=d if notes[i]['action'] in ('text','relink') else [x for x in d if x not in G[i]]
         G[i]=d
     while True:
         changed=False
@@ -272,7 +292,9 @@ def run(paths):
         hastext=any('text' in r for r in commands)
         superseded=[r for r in commands if hastext and 'optional' in r]
         commands=[r for r in commands if r not in superseded]
-        notes[i]=dict(label=labels[i],start=i in bits,action='text' if hastext else 'adjust' if commands else 'restore',
+        action='text' if hastext else 'adjust' if commands else 'restore'
+        if any('relink' in r for r in commands):action='relink'
+        notes[i]=dict(label=labels[i],start=i in bits,action=action,
                       status='accepted',records=commands,superseded=superseded)
         try:
             candidates[i]=compose(i,commands,original[i])

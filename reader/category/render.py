@@ -62,6 +62,8 @@ swap('const {senses,forms,summary,scope}=await new Response(stream).json();','co
 swap('const f=GR.rows[n];','const f=GR.by.get(key);')
 swap('MA.words.size!==531','MA.words.size!=='+str(n+31))
 swap("let priority='typical';", "let priority='reach';")
+swap('if(byLabel.has(v))ids.add(byLabel.get(v));for(const i of byName.get(k)||[])',
+     'if(byLabel.has(v))ids.add(byLabel.get(v));else if(ordinaryReadings.has(k))ids.add(byLabel.get(ordinaryReadings.get(k)));for(const i of byName.get(k)||[])')
 swap('all 500 starts','all '+str(n)+' starts')
 swap('all 2,495 forms',f'all {len(forms):,} forms')
 swap('the 500 English starts','the '+str(n)+' English starts')
@@ -85,6 +87,7 @@ swap('put=(k,v)=>{try{', 'put=(k,v)=>{if(checking)return true;try{')
 swap('Research archive and code ↗','Method and code ↗')
 swap('tree/mathematical-kernel/reader">Method','tree/mathematical-kernel/reader/category">Method')
 swap('The tree and coverage use the original inputs for those entries.','Only required inputs count toward coverage.')
+swap("const note=reference?'Dotted underlines", "const note=d.s?'Starting senses have no prerequisites. Dotted underlines let you look up related meanings.':reference?'Dotted underlines")
 dest.mkdir(parents=True,exist_ok=True)
 (dest/'Acyclic-Dictionary-Shared.html').write_text(reader_display(html,n,len(forms)))
 with gzip.open(w/'data.gz','rb') as f:

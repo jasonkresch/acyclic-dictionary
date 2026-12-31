@@ -1,0 +1,402 @@
+{"label": "implicitly_s2", "relink": {"so_s1": null}, "reason": "The word so has a grammatical role here. The fifth note of the scale is unrelated."}
+{"label": "yea_s2", "relink": {"so_s1": null}, "reason": "The word so has a grammatical role here. The fifth note of the scale is unrelated."}
+{"label": "yeah_s1", "relink": {"so_s1": null}, "reason": "The word so has a grammatical role here. The fifth note of the scale is unrelated."}
+{"label": "blacklist_s2", "relink": {"so_s1": null}, "reason": "The word so has a grammatical role here. The fifth note of the scale is unrelated."}
+{"label": "hang_s17", "relink": {"so_s1": null}, "reason": "The word so has a grammatical role here. The fifth note of the scale is unrelated."}
+{"label": "catch_s14", "relink": {"so_s1": null}, "reason": "The word so has a grammatical role here. The fifth note of the scale is unrelated."}
+{"label": "grab_s3", "relink": {"so_s1": null}, "reason": "The word so has a grammatical role here. The fifth note of the scale is unrelated."}
+{"label": "take_hold_of_s1", "relink": {"so_s1": null}, "reason": "The word so has a grammatical role here. The fifth note of the scale is unrelated."}
+{"label": "circumscribe_s3", "relink": {"so_s1": null}, "reason": "The word so has a grammatical role here. The fifth note of the scale is unrelated."}
+{"label": "inscribe_s3", "relink": {"so_s1": null}, "reason": "The word so has a grammatical role here. The fifth note of the scale is unrelated."}
+{"label": "crane_s6", "relink": {"so_s1": null}, "reason": "The word so has a grammatical role here. The fifth note of the scale is unrelated."}
+{"label": "stretch_out_s5", "relink": {"so_s1": null}, "reason": "The word so has a grammatical role here. The fifth note of the scale is unrelated."}
+{"label": "foreshorten_s2", "relink": {"so_s1": null}, "reason": "The word so has a grammatical role here. The fifth note of the scale is unrelated."}
+{"label": "unblock_s2", "relink": {"so_s1": null}, "reason": "The word so has a grammatical role here. The fifth note of the scale is unrelated."}
+{"label": "concord_s9", "relink": {"so_s1": null}, "reason": "The word so has a grammatical role here. The fifth note of the scale is unrelated."}
+{"label": "commutate_s1", "relink": {"so_s1": null}, "reason": "The word so has a grammatical role here. The fifth note of the scale is unrelated."}
+{"label": "clog_s9", "relink": {"so_s1": null}, "reason": "The word so has a grammatical role here. The fifth note of the scale is unrelated."}
+{"label": "overload_s4", "relink": {"so_s1": null}, "reason": "The word so has a grammatical role here. The fifth note of the scale is unrelated."}
+{"label": "superpose_s1", "relink": {"so_s1": null}, "reason": "The word so has a grammatical role here. The fifth note of the scale is unrelated."}
+{"label": "aquaplane_s2", "relink": {"so_s1": null}, "reason": "The word so has a grammatical role here. The fifth note of the scale is unrelated."}
+{"label": "heterodyne_s1", "relink": {"so_s1": null}, "reason": "The word so has a grammatical role here. The fifth note of the scale is unrelated."}
+{"label": "dynamic_balance_s1", "relink": {"so_s1": null}, "reason": "The word so has a grammatical role here. The fifth note of the scale is unrelated."}
+{"label": "fire_s12", "relink": {"so_s1": null}, "reason": "The word so has a grammatical role here. The fifth note of the scale is unrelated."}
+{"label": "wrap_s7", "relink": {"so_s1": null}, "reason": "The word so has a grammatical role here. The fifth note of the scale is unrelated."}
+{"label": "collect_s8", "relink": {"so_s1": null}, "reason": "The word so has a grammatical role here. The fifth note of the scale is unrelated."}
+{"label": "astigmatic_s1", "relink": {"so_s1": null}, "reason": "The word so has a grammatical role here. The fifth note of the scale is unrelated."}
+{"label": "endonuclease_s1", "relink": {"so_s1": null}, "reason": "The word so has a grammatical role here. The fifth note of the scale is unrelated."}
+{"label": "stock_buyback_s1", "relink": {"so_s1": null}, "reason": "The word so has a grammatical role here. The fifth note of the scale is unrelated."}
+{"label": "military_service_s3", "text": "[[work|work_s1]] a [[person|person_s1]] [[does|do_s4]] as a [[member|member_s1]] of a [[country|country_s1]]’s [[armed forces|armed_forces_s1]]", "reason": "Distinguish performing duties from an organizational branch and from a form of land tenure.", "name": "military service"}
+{"label": "discharge_s19", "text": "[[formally|formally_s1]] [[end|end_s16]] a [[person|person_s1]]’s [[military service|military_service_s3]]", "reason": "Release here ends a period of service."}
+{"label": "muster_out_s1", "text": "[[formally|formally_s1]] [[end|end_s16]] a [[person|person_s1]]’s [[military service|military_service_s3]]", "reason": "Release here ends a period of service."}
+{"label": "serve_s14", "text": "[[perform|perform_s1]] [[military service|military_service_s3]]", "reason": "Use the activity sense of service."}
+{"label": "selective_service_s1", "relink": {"military_service_s1": "military_service_s3"}, "reason": "The phrase refers to serving in the armed forces."}
+{"label": "selective_service_system_s1", "relink": {"military_service_s1": "military_service_s3"}, "reason": "The phrase refers to serving in the armed forces."}
+{"label": "sss_s1", "relink": {"military_service_s1": "military_service_s3"}, "reason": "The phrase refers to serving in the armed forces."}
+{"label": "duty_tour_s1", "relink": {"military_service_s1": "military_service_s3"}, "reason": "The phrase refers to serving in the armed forces."}
+{"label": "enlistment_s1", "relink": {"military_service_s1": "military_service_s3"}, "reason": "The phrase refers to serving in the armed forces."}
+{"label": "hitch_s1", "relink": {"military_service_s1": "military_service_s3"}, "reason": "The phrase refers to serving in the armed forces."}
+{"label": "term_of_enlistment_s1", "relink": {"military_service_s1": "military_service_s3"}, "reason": "The phrase refers to serving in the armed forces."}
+{"label": "tour_s3", "relink": {"military_service_s1": "military_service_s3"}, "reason": "The phrase refers to serving in the armed forces."}
+{"label": "tour_of_duty_s1", "relink": {"military_service_s1": "military_service_s3"}, "reason": "The phrase refers to serving in the armed forces."}
+{"label": "militia_s2", "relink": {"military_service_s1": "military_service_s3"}, "reason": "The phrase refers to serving in the armed forces."}
+{"label": "demob_s1", "relink": {"military_service_s1": "military_service_s3"}, "reason": "The phrase refers to serving in the armed forces."}
+{"label": "demobilise_s2", "relink": {"military_service_s1": "military_service_s3"}, "reason": "The phrase refers to serving in the armed forces."}
+{"label": "demobilize_s2", "relink": {"military_service_s1": "military_service_s3"}, "reason": "The phrase refers to serving in the armed forces."}
+{"label": "draft_board_s1", "relink": {"military_service_s1": "military_service_s3"}, "reason": "The phrase refers to serving in the armed forces."}
+{"label": "terminal_leave_s1", "relink": {"military_service_s1": "military_service_s3", "discharge_s1": "discharge_s7"}, "reason": "The phrase refers to serving in the armed forces."}
+{"label": "shirker_s1", "text": "a [[person|person_s1]] who [[avoids|avoid_s3]] [[work|work_s1]] or [[duty|duty_s2]]", "reason": "Evasion of wartime service is one particular example of avoiding a duty."}
+{"label": "slacker_s1", "text": "a [[person|person_s1]] who [[avoids|avoid_s3]] [[work|work_s1]] or [[duty|duty_s2]]", "reason": "Evasion of wartime service is one particular example of avoiding a duty."}
+{"label": "conscript_s1", "relink": {"military_service_s1": "military_service_s3"}, "reason": "The phrase refers to serving in the armed forces."}
+{"label": "draftee_s1", "relink": {"military_service_s1": "military_service_s3"}, "reason": "The phrase refers to serving in the armed forces."}
+{"label": "inductee_s2", "relink": {"military_service_s1": "military_service_s3"}, "reason": "The phrase refers to serving in the armed forces."}
+{"label": "levy_s2", "relink": {"military_service_s1": "military_service_s3"}, "reason": "The phrase refers to serving in the armed forces."}
+{"label": "levy_en_masse_s1", "relink": {"military_service_s1": "military_service_s3"}, "reason": "The phrase refers to serving in the armed forces."}
+{"label": "recruiter_s2", "relink": {"military_service_s1": "military_service_s3"}, "reason": "The phrase refers to serving in the armed forces."}
+{"label": "demobilise_s1", "text": "[[end|end_s16]] a [[person|person_s1]]’s [[military service|military_service_s3]] or [[remove|remove_s2]] that [[person|person_s1]] from the [[list|list_s1]] of those on [[active|active_s5]] [[duty|duty_s2]]", "reason": "Retain both leaving the military altogether and leaving active duty."}
+{"label": "demobilize_s1", "text": "[[end|end_s16]] a [[person|person_s1]]’s [[military service|military_service_s3]] or [[remove|remove_s2]] that [[person|person_s1]] from the [[list|list_s1]] of those on [[active|active_s5]] [[duty|duty_s2]]", "reason": "Retain both leaving the military altogether and leaving active duty."}
+{"label": "inactivate_s1", "text": "[[end|end_s16]] a [[person|person_s1]]’s [[military service|military_service_s3]] or [[remove|remove_s2]] that [[person|person_s1]] from the [[list|list_s1]] of those on [[active|active_s5]] [[duty|duty_s2]]", "reason": "Retain both leaving the military altogether and leaving active duty."}
+{"label": "section_eight_s1", "relink": {"military_service_s1": "military_service_s3", "discharge_s1": "discharge_s7"}, "reason": "The phrase refers to serving in the armed forces."}
+{"label": "thane_s2", "text": "a [[man|man_s1]] in [[Anglo-Saxon|anglo-saxon_s4]] [[England|england_s1]] who [[ranked|rank_s6]] above an [[ordinary|ordinary_s7]] [[freeman|freeman_s1]] and below a [[noble|noble_s1]]", "reason": "The rank is the defining distinction. A grant of land is contextual."}
+{"label": "muster_s4", "text": "[[call|call_s18]] [[people|people_s1]] [[together|together_s2]] for [[duty|duty_s2]]", "reason": "Military and jury duty are possible uses of a general call to duty."}
+{"label": "church_of_the_brethren_s1", "relink": {"military_service_s1": "military_service_s3"}, "reason": "The phrase refers to serving in the armed forces."}
+{"label": "dippers_s1", "relink": {"military_service_s1": "military_service_s3"}, "reason": "The phrase refers to serving in the armed forces."}
+{"label": "dunkers_s1", "relink": {"military_service_s1": "military_service_s3"}, "reason": "The phrase refers to serving in the armed forces."}
+{"label": "chevron_s1", "relink": {"military_service_s1": "military_service_s3"}, "reason": "The phrase refers to serving in the armed forces."}
+{"label": "grade_insignia_s1", "relink": {"military_service_s1": "military_service_s3"}, "reason": "The phrase refers to serving in the armed forces."}
+{"label": "stripe_s3", "relink": {"military_service_s1": "military_service_s3"}, "reason": "The phrase refers to serving in the armed forces."}
+{"label": "stripes_s1", "relink": {"military_service_s1": "military_service_s3"}, "reason": "The phrase refers to serving in the armed forces."}
+{"label": "conscription_s1", "relink": {"military_service_s2": "military_service_s3"}, "reason": "The phrase refers to serving in the armed forces."}
+{"label": "draft_s9", "relink": {"military_service_s2": "military_service_s3"}, "reason": "The phrase refers to serving in the armed forces."}
+{"label": "muster_s2", "relink": {"military_service_s2": "military_service_s3"}, "reason": "The phrase refers to serving in the armed forces."}
+{"label": "selective_service_s2", "relink": {"military_service_s2": "military_service_s3"}, "reason": "The phrase refers to serving in the armed forces."}
+{"label": "inter-service_support_s1", "text": "[[help|help_s1]] that one [[military service|military_service_s1]] [[gives|give_s2]] another with [[logistics|logistics_s1]] or [[administration|administration_s1]]", "reason": "Both participants are branches of the armed forces."}
+{"label": "divinity_s1", "text": "a [[supernatural|supernatural_s2]] [[entity|entity_s1]] that [[people|people_s1]] [[believe|believe_s1]] [[controls|control_s12]] some [[part|part_s1]] of the [[world|world_s1]] or of [[life|life_s2]], or that [[personifies|personify_s1]] a [[force|force_s1]]", "reason": "A power personified is an influence. Using a military unit here makes an unrelated institution a prerequisite."}
+{"label": "immortal_s2", "text": "a [[supernatural|supernatural_s2]] [[entity|entity_s1]] that [[people|people_s1]] [[believe|believe_s1]] [[controls|control_s12]] some [[part|part_s1]] of the [[world|world_s1]] or of [[life|life_s2]], or that [[personifies|personify_s1]] a [[force|force_s1]]", "reason": "A power personified is an influence. Using a military unit here makes an unrelated institution a prerequisite."}
+{"label": "markup_s2", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "signature_s5", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "in_writing_s2", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "on_paper_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "photography_s1", "relink": {"print_s8": "print_s10"}, "reason": "The image is produced on photographic paper."}
+{"label": "picture_taking_s1", "relink": {"print_s8": "print_s10"}, "reason": "The image is produced on photographic paper."}
+{"label": "page-at-a-time_printer_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "page_printer_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "black_and_white_s1", "text": "[[communication|communication_s2]] through [[written symbols|written_symbol_s1]]", "reason": "The message can be handwritten or printed. Neither production method is required."}
+{"label": "typewriter_keyboard_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "art_s4", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "artwork_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "graphics_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "nontextual_matter_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "print_s4", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "line_feed_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "footer_s3", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "footnote_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "sic_s2", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "adscript_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "inferior_s5", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "subscript_s2", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "superior_s10", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "superscript_s2", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "written_communication_s1", "text": "[[communication|communication_s2]] through [[written symbols|written_symbol_s1]]", "reason": "The message can be handwritten or printed. Neither production method is required."}
+{"label": "written_language_s1", "text": "[[communication|communication_s2]] through [[written symbols|written_symbol_s1]]", "reason": "The message can be handwritten or printed. Neither production method is required."}
+{"label": "carriage_return_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "new_line_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "sheet_music_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "inscribe_s4", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "arrange_s4", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "format_s3", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "print_media_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "printing_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "presentation_s3", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "rotary_press_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "read_s2", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "legible_s1", "relink": {"print_s8": "print_s1"}, "reason": "Print is the noun for text that can be read."}
+{"label": "illegible_s1", "relink": {"print_s8": "print_s1"}, "reason": "Print is the noun for text that can be read."}
+{"label": "calling_card_s2", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "card_s7", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "visiting_card_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "impact_printer_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "erratum_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "literal_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "literal_error_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "misprint_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "read_s4", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "typo_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "typographical_error_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "blank_s6", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "clean_s23", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "offset_s9", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "form_s8", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "deletion_s4", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "offprint_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "reprint_s2", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "separate_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "printing_s2", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "publication_s4", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "published_s1", "relink": {"print_s8": "print_s11", "distribution_s1": "distribution_s3"}, "reason": "Distinguish physical printing and distribution to readers from statistical distribution."}
+{"label": "fascicle_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "fascicule_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "publishing_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "character-at-a-time_printer_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "character_printer_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "serial_printer_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "superior_s6", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "superscript_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "type_s4", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "composition_s7", "relink": {"print_s8": "printing_s3"}, "reason": "Printing names the physical process."}
+{"label": "fine_print_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "small_print_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "type_family_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "typography_s2", "relink": {"print_s8": "printing_s3"}, "reason": "Printing names the physical process."}
+{"label": "music_rack_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "music_stand_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "white_s21", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "whole-word_method_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "copyedit_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "copyread_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "subedit_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "circularisation_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "circularization_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "card_s3", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "planographic_printing_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "planography_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "drawing_ink_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "india_ink_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "typewriter_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "libel_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "apostrophe_s2", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "challis_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "fine_print_s2", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "issue_s11", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "linage_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "lineage_s3", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "crosshead_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "crossheading_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "publication_s2", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "small_print_s2", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "book_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "bill_s5", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "broadsheet_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "broadside_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "circular_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "flier_s3", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "flyer_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "handbill_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "catchword_s2", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "guide_word_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "guideword_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "running_head_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "running_headline_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "line-at-a-time_printer_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "line_printer_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "printer_s2", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "photography_s3", "relink": {"print_s8": "print_s10"}, "reason": "The image is produced on photographic paper."}
+{"label": "photocopy_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "throwaway_s2", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "edition_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "folio_s2", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "leaf_s2", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "novel_s2", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "photographic_material_s1", "relink": {"print_s8": "print_s10"}, "reason": "The image is produced on photographic paper."}
+{"label": "photographic_paper_s1", "relink": {"print_s8": "print_s10"}, "reason": "The image is produced on photographic paper."}
+{"label": "punchboard_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "type_s6", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "rubric_s5", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "adhesion_contract_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "contract_of_adhesion_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "printout_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "slag_code_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "glossy_s2", "relink": {"print_s8": "print_s10"}, "reason": "The image is produced on photographic paper."}
+{"label": "braille_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "louis_braille_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "stet_s1", "relink": {"print_s8": "printing_s3"}, "reason": "Printing names the physical process."}
+{"label": "joker_s4", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "chase_s3", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "photogravure_s3", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "impression_s5", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "print_s2", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "john_mercer_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "mercer_s2", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "engraver_s2", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "process_printing_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "newspaper_ad_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "newspaper_advertisement_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "rotogravure_s3", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "snellen_chart_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "solarise_s1", "relink": {"print_s8": "print_s7"}, "reason": "Here a print is a photographic picture."}
+{"label": "solarize_s1", "relink": {"print_s8": "print_s7"}, "reason": "Here a print is a photographic picture."}
+{"label": "folding_money_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "paper_currency_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "paper_money_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "stamp_s3", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "engraving_s3", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "etching_s3", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "rotogravure_s2", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "stencil_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "tag_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "james_ives_s1", "text": "a [[lithographer|lithographer_s1]] from the [[United States|united_states_s1]] who [[produced|produce_s3]] [[thousands|thousand_s1]] of [[lithographs|lithograph_s1]] with his [[partner|partner_s2]] [[Nathaniel Currier|nathaniel_currier_s1]] (1824–1895)", "reason": "The objects are lithographs. The business name belongs in context because it repeats the surname."}
+{"label": "james_merritt_ives_s1", "text": "a [[lithographer|lithographer_s1]] from the [[United States|united_states_s1]] who [[produced|produce_s3]] [[thousands|thousand_s1]] of [[lithographs|lithograph_s1]] with his [[partner|partner_s2]] [[Nathaniel Currier|nathaniel_currier_s1]] (1824–1895)", "reason": "The objects are lithographs. The business name belongs in context because it repeats the surname."}
+{"label": "art_editor_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "flag_s2", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "glossy_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "masthead_s2", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "masthead_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "copy_s3", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "form_letter_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "hard_copy_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "impression_s6", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "mackle_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "order_book_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "order_paper_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "gutenberg_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "johann_gutenberg_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "johannes_gutenberg_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "printing_s4", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "galley_proof_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "pulp_s4", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "pulp_magazine_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "benday_process_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "slick_s2", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "slick_magazine_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "ticket_s2", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "colophon_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "imprint_s3", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "desktop_publishing_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "newspaper_s4", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "newsprint_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "cretonne_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "addressing_machine_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "addressograph_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "letterhead_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "monogram_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "third-class_mail_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "third_class_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "inferior_s2", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "subscript_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "white_pages_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "written_matter_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "lithograph_s2", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "lithograph_machine_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "mimeo_s2", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "mimeograph_s2", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "wysiwyg_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "microcopy_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "chintz_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "foulard_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "yellow_pages_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "rubric_s3", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "colour_supplement_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "bond_s7", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "bond_paper_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "printer's_ink_s1", "relink": {"print_s8": "printing_s3"}, "reason": "Printing names the physical process."}
+{"label": "printing_ink_s1", "relink": {"print_s8": "printing_s3"}, "reason": "Printing names the physical process."}
+{"label": "bar_code_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "universal_product_code_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "carbon_process_s1", "relink": {"print_s8": "print_s10"}, "reason": "The image is produced on photographic paper."}
+{"label": "civil_censorship_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "business_card_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "lavalava_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "stock_ticker_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "ticker_s3", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "book_jacket_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "dust_cover_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "dust_jacket_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "dust_wrapper_s1", "relink": {"print_s8": "print_s11"}, "reason": "Printing refers to reproducing marks on a surface."}
+{"label": "character_set_s1", "text": "an [[ordered|ordered_s1]] [[set|set_s1]] of [[characters|character_s8]] [[used|use_s8]] for [[writing|writing_s5]]", "reason": "A writing system can have a character set without printing technology."}
+{"label": "work_s2", "text": "something a [[person|person_s1]] or [[thing|thing_s8]] [[produces|produce_s3]] by [[effort|effort_s2]] or [[activity|activity_s1]]", "reason": "Use work as the result of an activity. The original linked agency to an administrative office."}
+{"label": "piece_of_work_s1", "text": "something a [[person|person_s1]] or [[thing|thing_s8]] [[produces|produce_s3]] by [[effort|effort_s2]] or [[activity|activity_s1]]", "reason": "Use work as the result of an activity. The original linked agency to an administrative office."}
+{"label": "message_s2", "text": "what a [[person|person_s1]] [[expresses|express_s4]] in a [[communication|communication_s2]]", "reason": "Clarify the content of a communication."}
+{"label": "stand_up_s2", "text": "[[remain|remain_s1]] [[firm|firm_s4]] under [[criticism|criticism_s1]] or [[attack|attack_s5]]", "reason": "Remaining firm under pressure need not involve a military offensive."}
+{"label": "print_s10", "text": "[[reproduce|reproduce_s1]] on [[paper|paper_s1]] an [[image|image_s3]] [[recorded|record_s9]] by a [[camera|camera_s1]]", "reason": "Distinguish a photographic print from publishing. Recording an image does not presuppose the profession of photography."}
+{"label": "etch_s5", "text": "[[selectively|selectively_s1]] [[dissolve|dissolve_s8]] the [[surface|surface_s1]] of a [[semiconductor|semiconductor_s1]] or [[printed circuit|printed_circuit_s1]] with a [[solvent|solvent_s1]], [[laser|laser_s1]], or [[stream|stream_s6]] of [[electrons|electron_s1]]", "reason": "Link the whole name of the component. Printing a text is unrelated."}
+{"label": "logic_bomb_s1", "relink": {"print_s8": "print_s11"}, "reason": "A computer producing output does not publish a work."}
+{"label": "orient_s4", "text": "[[determine|determine_s1]] one's [[position|position_s1]] in [[relation|relation_s1]] to another [[point|point_s2]]", "reason": "Orientation concerns spatial location. A tactical position is a special case."}
+{"label": "orientate_s1", "text": "[[determine|determine_s1]] one's [[position|position_s1]] in [[relation|relation_s1]] to another [[point|point_s2]]", "reason": "Orientation concerns spatial location. A tactical position is a special case."}
+{"label": "cursor_s1", "relink": {"position_s2": "position_s1"}, "reason": "Position here means location in space."}
+{"label": "pointer_s3", "relink": {"position_s2": "position_s1"}, "reason": "Position here means location in space."}
+{"label": "bench_mark_s1", "relink": {"position_s2": "position_s1"}, "reason": "Position here means location in space."}
+{"label": "benchmark_s2", "relink": {"position_s2": "position_s1"}, "reason": "Position here means location in space."}
+{"label": "centre_of_mass_s1", "relink": {"position_s2": "position_s1"}, "reason": "Position here means location in space."}
+{"label": "triangulation_s1", "relink": {"position_s2": "position_s1"}, "reason": "Position here means location in space."}
+{"label": "remove_s6", "relink": {"position_s2": "position_s1"}, "reason": "Position here means location in space."}
+{"label": "transfer_s14", "relink": {"position_s2": "position_s1"}, "reason": "Position here means location in space."}
+{"label": "salute_s9", "relink": {"position_s2": "position_s4"}, "reason": "It is the posture of the person giving the salute."}
+{"label": "present_s16", "relink": {"position_s2": "position_s4"}, "reason": "It is the posture of the person giving the salute."}
+{"label": "arrest_s4", "text": "[[hold back|hold_back_s2]] something or [[stop|stop_s13]] its [[expansion|expansion_s1]] or [[influence|influence_s1]]", "reason": "This action can halt a process. The enemy in the old example is just one possible object."}
+{"label": "check_s31", "text": "[[hold back|hold_back_s2]] something or [[stop|stop_s13]] its [[expansion|expansion_s1]] or [[influence|influence_s1]]", "reason": "This action can halt a process. The enemy in the old example is just one possible object."}
+{"label": "contain_s6", "text": "[[hold back|hold_back_s2]] something or [[stop|stop_s13]] its [[expansion|expansion_s1]] or [[influence|influence_s1]]", "reason": "This action can halt a process. The enemy in the old example is just one possible object."}
+{"label": "hold_back_s1", "text": "[[hold back|hold_back_s2]] something or [[stop|stop_s13]] its [[expansion|expansion_s1]] or [[influence|influence_s1]]", "reason": "This action can halt a process. The enemy in the old example is just one possible object."}
+{"label": "stop_s18", "text": "[[hold back|hold_back_s2]] something or [[stop|stop_s13]] its [[expansion|expansion_s1]] or [[influence|influence_s1]]", "reason": "This action can halt a process. The enemy in the old example is just one possible object."}
+{"label": "turn_back_s4", "text": "[[hold back|hold_back_s2]] something or [[stop|stop_s13]] its [[expansion|expansion_s1]] or [[influence|influence_s1]]", "reason": "This action can halt a process. The enemy in the old example is just one possible object."}
+{"label": "army_s1", "text": "the [[permanent|permanent_s2]] [[part|part_s1]] of a [[nation|nation_s1]]’s [[armed forces|armed_forces_s1]] [[trained|train_s10]] to [[fight|fight_s6]] on [[land|land_s4]]", "reason": "Define land forces by the ground they fight on. A member of an army can then be defined through the army."}
+{"label": "regular_army_s1", "text": "the [[permanent|permanent_s2]] [[part|part_s1]] of a [[nation|nation_s1]]’s [[armed forces|armed_forces_s1]] [[trained|train_s10]] to [[fight|fight_s6]] on [[land|land_s4]]", "reason": "Define land forces by the ground they fight on. A member of an army can then be defined through the army."}
+{"label": "ground_forces_s1", "text": "the [[permanent|permanent_s2]] [[part|part_s1]] of a [[nation|nation_s1]]’s [[armed forces|armed_forces_s1]] [[trained|train_s10]] to [[fight|fight_s6]] on [[land|land_s4]]", "reason": "Define land forces by the ground they fight on. A member of an army can then be defined through the army."}
+{"label": "soldier_s1", "text": "a [[person|person_s1]] [[enlisted|enlist_s1]] in an [[army|army_s1]]", "reason": "The general meaning here concerns membership in the land forces."}
+{"label": "defect_s3", "text": "an [[imperfection|imperfection_s1]] in an [[object|object_s1]]", "reason": "A machine is only one possible object with a defect."}
+{"label": "flaw_s1", "text": "an [[imperfection|imperfection_s1]] in an [[object|object_s1]]", "reason": "A machine is only one possible object with a defect."}
+{"label": "fault_s2", "text": "an [[imperfection|imperfection_s1]] in an [[object|object_s1]]", "reason": "A machine is only one possible object with a defect."}
+{"label": "perfect_s3", "text": "without any [[imperfection|imperfection_s1]]", "reason": "The general quality applies to more than machines and physical marks."}
+{"label": "perfection_s1", "text": "the [[state|state_s2]] of being [[perfect|perfect_s3]]", "reason": "The state does not require a particular kind of object."}
+{"label": "ne_plus_ultra_s1", "text": "the [[state|state_s2]] of being [[perfect|perfect_s3]]", "reason": "The state does not require a particular kind of object."}
+{"label": "flawlessness_s1", "text": "the [[state|state_s2]] of being [[perfect|perfect_s3]]", "reason": "The state does not require a particular kind of object."}
+{"label": "importance_s1", "text": "the [[quality|quality_s1]] of being [[important|important_s1]] and [[worthy|worthy_s2]] of [[attention|attention_s1]]", "reason": "Worthy of note means deserving attention. It does not require a written annotation."}
+{"label": "unimportance_s2", "text": "the [[quality|quality_s1]] of [[not|not_s1]] being [[important|important_s1]] or [[worthy|worthy_s2]] of [[attention|attention_s1]]", "reason": "Use the same reading of worthy of note as for importance."}
+{"label": "inferior_s4", "text": "of [[low|low_s6]] [[quality|quality_s2]]", "reason": "This meaning concerns quality, independently of social status."}
+{"label": "danger_s3", "text": "something that can [[cause|cause_s6]] [[pain|pain_s3]], [[injury|injury_s1]], or [[loss|loss_s1]]", "reason": "A source of possible harm, distinguished from the condition of being in danger."}
+{"label": "lose_s1", "text": "[[no longer|no_longer_s1]] [[have|have_s2]] something one [[previously|previously_s1]] [[had|have_s2]]", "reason": "An end to possession is a change in time. The spatial end of an object is unrelated."}
+{"label": "emotion_s1", "text": "an [[intense|intense_s1]] [[feeling|feeling_s1]]", "reason": "Strong refers to the intensity of the feeling."}
+{"label": "pleasure_s1", "text": "a [[fundamental|fundamental_s3]] [[feeling|feeling_s1]] that [[people|people_s1]] [[desire|desire_s4]] to [[experience|experience_s4]]", "reason": "A remark about how difficult the word is to define is not part of its meaning."}
+{"label": "pleasance_s2", "text": "a [[fundamental|fundamental_s3]] [[feeling|feeling_s1]] that [[people|people_s1]] [[desire|desire_s4]] to [[experience|experience_s4]]", "reason": "A remark about how difficult the word is to define is not part of its meaning."}
+{"label": "fear_s4", "text": "[[feel|feel_s5]] [[fear|fear_s1]] or [[anxiety|anxiety_s2]] about something that may [[happen|happen_s1]]", "reason": "Use the general feelings and an anticipated event."}
+{"label": "ives_s2", "text": "a [[lithographer|lithographer_s1]] from the [[United States|united_states_s1]] who [[produced|produce_s3]] [[thousands|thousand_s1]] of [[lithographs|lithograph_s1]] with his [[partner|partner_s2]] [[Nathaniel Currier|nathaniel_currier_s1]] (1824–1895)", "reason": "The objects are lithographs. The business name belongs in context because it repeats the surname."}
+{"label": "currier_s1", "text": "a [[lithographer|lithographer_s1]] from the [[United States|united_states_s1]] who [[produced|produce_s3]] [[thousands|thousand_s1]] of [[lithographs|lithograph_s1]] with a [[partner|partner_s2]] (1813–1888)", "reason": "The business partner is identified separately. Neither the spouse sense nor the photographic print sense applies."}
+{"label": "nathaniel_currier_s1", "text": "a [[lithographer|lithographer_s1]] from the [[United States|united_states_s1]] who [[produced|produce_s3]] [[thousands|thousand_s1]] of [[lithographs|lithograph_s1]] with a [[partner|partner_s2]] (1813–1888)", "reason": "The business partner is identified separately. Neither the spouse sense nor the photographic print sense applies."}
+{"label": "lithograph_s1", "text": "an [[image|image_s3]] [[printed|print_s11]] by [[lithography|lithography_s1]]", "reason": "Lithography does not require the specific process of engraving."}
+{"label": "orderly_s4", "text": "[[arranged|arrange_s1]] in a [[definite|definite_s1]] [[order|order_s4]], with each [[part|part_s1]] in its [[place|place_s1]]", "reason": "The adjective describes an arrangement with the parts in place."}
+{"label": "neat_s1", "text": "[[arranged|arrange_s1]] in a [[definite|definite_s1]] [[order|order_s4]], with each [[part|part_s1]] in its [[place|place_s1]]", "reason": "The adjective describes an arrangement with the parts in place."}
+{"label": "orderly_s1", "text": "a [[soldier|soldier_s1]] [[assigned|assign_s1]] to [[serve|serve_s2]] as an [[attendant|attendant_s1]] to a [[superior|superior_s12]] [[officer|officer_s1]]", "reason": "The attendant is a specialized military role."}
+{"label": "coherent_s1", "relink": {"orderly_s1": "orderly_s4"}, "reason": "The arrangement of parts is orderly. The noun for an attendant is unrelated."}
+{"label": "consistent_s3", "relink": {"orderly_s1": "orderly_s4"}, "reason": "The arrangement of parts is orderly. The noun for an attendant is unrelated."}
+{"label": "logical_s3", "relink": {"orderly_s1": "orderly_s4"}, "reason": "The arrangement of parts is orderly. The noun for an attendant is unrelated."}
+{"label": "ordered_s3", "relink": {"orderly_s1": "orderly_s4"}, "reason": "The arrangement of parts is orderly. The noun for an attendant is unrelated."}
+{"label": "arrangement_s2", "relink": {"orderly_s3": "orderly_s4"}, "reason": "The adjective refers to arrangement or sequence rather than the absence of violence."}
+{"label": "array_s1", "relink": {"orderly_s3": "orderly_s4"}, "reason": "The adjective refers to arrangement or sequence rather than the absence of violence."}
+{"label": "array_s5", "relink": {"orderly_s3": "orderly_s4"}, "reason": "The adjective refers to arrangement or sequence rather than the absence of violence."}
+{"label": "confused_s2", "relink": {"orderly_s3": "orderly_s4"}, "reason": "The adjective refers to arrangement or sequence rather than the absence of violence."}
+{"label": "confusedness_s1", "relink": {"orderly_s3": "orderly_s4"}, "reason": "The adjective refers to arrangement or sequence rather than the absence of violence."}
+{"label": "confusion_s2", "relink": {"orderly_s3": "orderly_s4"}, "reason": "The adjective refers to arrangement or sequence rather than the absence of violence."}
+{"label": "disarray_s1", "relink": {"orderly_s3": "orderly_s4"}, "reason": "The adjective refers to arrangement or sequence rather than the absence of violence."}
+{"label": "disconnected_s5", "relink": {"orderly_s3": "orderly_s4"}, "reason": "The adjective refers to arrangement or sequence rather than the absence of violence."}
+{"label": "disjointed_s1", "relink": {"orderly_s3": "orderly_s4"}, "reason": "The adjective refers to arrangement or sequence rather than the absence of violence."}
+{"label": "disordered_s2", "relink": {"orderly_s3": "orderly_s4"}, "reason": "The adjective refers to arrangement or sequence rather than the absence of violence."}
+{"label": "formulated_s1", "relink": {"orderly_s3": "orderly_s4"}, "reason": "The adjective refers to arrangement or sequence rather than the absence of violence."}
+{"label": "garbled_s1", "relink": {"orderly_s3": "orderly_s4"}, "reason": "The adjective refers to arrangement or sequence rather than the absence of violence."}
+{"label": "illogical_s2", "relink": {"orderly_s3": "orderly_s4"}, "reason": "The adjective refers to arrangement or sequence rather than the absence of violence."}
+{"label": "lay_out_s1", "relink": {"orderly_s3": "orderly_s4"}, "reason": "The adjective refers to arrangement or sequence rather than the absence of violence."}
+{"label": "mental_confusion_s1", "relink": {"orderly_s3": "orderly_s4"}, "reason": "The adjective refers to arrangement or sequence rather than the absence of violence."}
+{"label": "muddiness_s2", "relink": {"orderly_s3": "orderly_s4"}, "reason": "The adjective refers to arrangement or sequence rather than the absence of violence."}
+{"label": "range_s14", "relink": {"orderly_s3": "orderly_s4"}, "reason": "The adjective refers to arrangement or sequence rather than the absence of violence."}
+{"label": "scattered_s2", "relink": {"orderly_s3": "orderly_s4"}, "reason": "The adjective refers to arrangement or sequence rather than the absence of violence."}
+{"label": "set_out_s2", "relink": {"orderly_s3": "orderly_s4"}, "reason": "The adjective refers to arrangement or sequence rather than the absence of violence."}
+{"label": "stack_s1", "relink": {"orderly_s3": "orderly_s4"}, "reason": "The adjective refers to arrangement or sequence rather than the absence of violence."}
+{"label": "coherence_s2", "relink": {"orderly_s3": "orderly_s4"}, "reason": "The adjective refers to arrangement or sequence rather than the absence of violence."}
+{"label": "coherency_s2", "relink": {"orderly_s3": "orderly_s4"}, "reason": "The adjective refers to arrangement or sequence rather than the absence of violence."}
+{"label": "syntax_s2", "relink": {"orderly_s3": "orderly_s4"}, "reason": "The adjective refers to arrangement or sequence rather than the absence of violence."}
+{"label": "unconnected_s3", "relink": {"orderly_s3": "orderly_s4"}, "reason": "The adjective refers to arrangement or sequence rather than the absence of violence."}
+{"label": "disarrangement_s1", "relink": {"orderly_s3": "orderly_s4"}, "reason": "The adjective refers to arrangement or sequence rather than the absence of violence."}
+{"label": "disorganisation_s1", "relink": {"orderly_s3": "orderly_s4"}, "reason": "The adjective refers to arrangement or sequence rather than the absence of violence."}
+{"label": "disorganization_s1", "relink": {"orderly_s3": "orderly_s4"}, "reason": "The adjective refers to arrangement or sequence rather than the absence of violence."}
+{"label": "cohere_s2", "relink": {"orderly_s3": "orderly_s4"}, "reason": "The adjective refers to arrangement or sequence rather than the absence of violence."}
+{"label": "ecological_succession_s1", "relink": {"orderly_s3": "orderly_s4"}, "reason": "The adjective refers to arrangement or sequence rather than the absence of violence."}
+{"label": "succession_s4", "relink": {"orderly_s3": "orderly_s4"}, "reason": "The adjective refers to arrangement or sequence rather than the absence of violence."}
+{"label": "extropy_s1", "relink": {"orderly_s3": "orderly_s4"}, "reason": "The adjective refers to arrangement or sequence rather than the absence of violence."}
+{"label": "natural_order_s1", "relink": {"orderly_s3": "orderly_s4"}, "reason": "The adjective refers to arrangement or sequence rather than the absence of violence."}
+{"label": "military_officer_s1", "relink": {"position_s1": "position_s6"}, "reason": "A position of authority is a role in an organization."}
+{"label": "officer_s1", "relink": {"position_s1": "position_s6"}, "reason": "A position of authority is a role in an organization."}
+{"label": "authorisation_s2", "relink": {"order_s2": "order_s1"}, "reason": "The orders given are instructions."}
+{"label": "authority_s1", "relink": {"order_s2": "order_s1"}, "reason": "The orders given are instructions."}
+{"label": "authorization_s2", "relink": {"order_s2": "order_s1"}, "reason": "The orders given are instructions."}
+{"label": "dominance_s4", "relink": {"order_s2": "order_s1"}, "reason": "The orders given are instructions."}
+{"label": "potency_s1", "relink": {"order_s2": "order_s1"}, "reason": "The orders given are instructions."}
+{"label": "say-so_s3", "relink": {"order_s2": "order_s1"}, "reason": "The orders given are instructions."}
+{"label": "systematic_s1", "relink": {"order_s1": "order_s4"}, "reason": "A system has an order in which things are arranged."}

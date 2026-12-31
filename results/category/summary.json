@@ -1,30 +1,30 @@
 {
-  "senses": 206952,
-  "edges": 1140896,
-  "starts": 119,
+  "senses": 206953,
+  "edges": 1140899,
+  "starts": 112,
   "models": 52,
   "unlinked": 31,
-  "longest": 568,
-  "mean": 357.7454288917237,
+  "longest": 528,
+  "mean": 325.45162911385677,
   "thresholds": [
     [
       50,
-      118
+      112
     ],
     [
       90,
-      119
+      112
     ],
     [
       95,
-      119
+      112
     ],
     [
       99,
-      119
+      112
     ]
   ],
-  "at_100": 15788,
+  "at_100": 30347,
   "supplement_labels": [
     "serbia_s2",
     "south_sudan_s1",
@@ -36,14 +36,15 @@
     "moselle_s2",
     "pamlico_river_s1",
     "kongo_s2",
-    "israel_s3"
+    "israel_s3",
+    "military_service_s3"
   ],
   "grammar_forms": 2489,
-  "start_synonym_groups": 116,
-  "checked_revisions": 180,
+  "start_synonym_groups": 109,
+  "checked_revisions": 780,
   "selected": {
     "sage_s3": {
-      "depth": 456,
+      "depth": 404,
       "inputs": [
         "various_s4",
         "plant_s2",
@@ -53,7 +54,7 @@
       ]
     },
     "rosinweed_s2": {
-      "depth": 447,
+      "depth": 339,
       "inputs": [
         "various_s4",
         "western_s5",
@@ -72,7 +73,7 @@
       ]
     },
     "france_s1": {
-      "depth": 344,
+      "depth": 310,
       "inputs": [
         "country_s1",
         "western_s5",
@@ -84,7 +85,7 @@
       ]
     },
     "europe_s1": {
-      "depth": 221,
+      "depth": 214,
       "inputs": [
         "second_s13",
         "small_s3",
@@ -92,7 +93,7 @@
       ]
     },
     "country_s1": {
-      "depth": 156,
+      "depth": 111,
       "inputs": [
         "politically_s2",
         "organized_s1",
@@ -103,7 +104,7 @@
       ]
     },
     "continent_s1": {
-      "depth": 220,
+      "depth": 213,
       "inputs": [
         "large_s2",
         "landmass_s1",
@@ -111,7 +112,7 @@
       ]
     },
     "wine_s1": {
-      "depth": 426,
+      "depth": 385,
       "inputs": [
         "ferment_s6",
         "juice_s1",
@@ -120,7 +121,7 @@
       ]
     },
     "tuscany_s1": {
-      "depth": 344,
+      "depth": 310,
       "inputs": [
         "region_s1",
         "central_s3",
@@ -128,7 +129,7 @@
       ]
     },
     "calendar_s1": {
-      "depth": 190,
+      "depth": 183,
       "inputs": [
         "system_s5",
         "timekeeping_s1",
@@ -140,7 +141,7 @@
       ]
     },
     "date_s6": {
-      "depth": 213,
+      "depth": 206,
       "inputs": [
         "day_s1",
         "month_s1",
@@ -151,7 +152,7 @@
       ]
     },
     "cognac_s1": {
-      "depth": 429,
+      "depth": 472,
       "inputs": [
         "brandy_s1",
         "high_quality_s1",
@@ -166,7 +167,7 @@
       ]
     },
     "armagnac_s1": {
-      "depth": 428,
+      "depth": 387,
       "inputs": [
         "dry_s9",
         "brandy_s1",
@@ -179,7 +180,7 @@
       ]
     },
     "chianti_s1": {
-      "depth": 482,
+      "depth": 438,
       "inputs": [
         "dry_s9",
         "red_s5",
@@ -194,7 +195,7 @@
       ]
     },
     "brandy_s1": {
-      "depth": 427,
+      "depth": 386,
       "inputs": [
         "liquor_s1",
         "distil_s2",
@@ -205,7 +206,7 @@
       ]
     },
     "cognac_s2": {
-      "depth": 428,
+      "depth": 471,
       "inputs": [
         "district_s1",
         "western_s5",
@@ -215,7 +216,7 @@
       ]
     },
     "armagnac_s2": {
-      "depth": 346,
+      "depth": 312,
       "inputs": [
         "district_s1",
         "gascony_s1",
@@ -224,7 +225,7 @@
       ]
     },
     "chianti_s2": {
-      "depth": 481,
+      "depth": 437,
       "inputs": [
         "hilly_s1",
         "region_s1",
@@ -235,7 +236,7 @@
       ]
     },
     "gregorian_calendar_s1": {
-      "depth": 505,
+      "depth": 461,
       "inputs": [
         "solar_calendar_s1",
         "introduce_s2",
@@ -250,7 +251,7 @@
       ]
     },
     "solar_calendar_s1": {
-      "depth": 191,
+      "depth": 184,
       "inputs": [
         "calendar_s1",
         "length_s2",
@@ -272,7 +273,7 @@
       ]
     },
     "residence_s1": {
-      "depth": 110,
+      "depth": 106,
       "inputs": [
         "address_s2",
         "person_s1",
@@ -282,7 +283,7 @@
       ]
     },
     "color_spectrum_s1": {
-      "depth": 350,
+      "depth": 316,
       "inputs": [
         "array_s1",
         "color_s1",
@@ -294,7 +295,7 @@
       ]
     },
     "visible_spectrum_s1": {
-      "depth": 350,
+      "depth": 316,
       "inputs": [
         "array_s1",
         "color_s1",
@@ -303,6 +304,253 @@
         "disperse_s5",
         "light_s1",
         "wavelength_s1"
+      ]
+    },
+    "write_s7": {
+      "depth": 48,
+      "inputs": [
+        "form_s21",
+        "word_s1",
+        "other_s1",
+        "symbol_s1",
+        "surface_s2"
+      ]
+    },
+    "written_symbol_s1": {
+      "depth": 49,
+      "inputs": [
+        "symbol_s1",
+        "write_s7",
+        "surface_s2"
+      ]
+    },
+    "written_language_s1": {
+      "depth": 50,
+      "inputs": [
+        "communication_s2",
+        "written_symbol_s1"
+      ]
+    },
+    "printing_s3": {
+      "depth": 220,
+      "inputs": [
+        "reproduction_s4",
+        "written_symbol_s1",
+        "image_s3",
+        "apply_s4",
+        "ink_s1",
+        "paper_s1",
+        "another_s1",
+        "surface_s2"
+      ]
+    },
+    "print_s11": {
+      "depth": 221,
+      "inputs": [
+        "reproduce_s1",
+        "printing_s3"
+      ]
+    },
+    "publication_s1": {
+      "depth": 222,
+      "inputs": [
+        "print_s11",
+        "copy_s2",
+        "work_s2",
+        "offer_s4",
+        "public_s1"
+      ]
+    },
+    "print_s1": {
+      "depth": 223,
+      "inputs": [
+        "text_s1",
+        "publication_s1"
+      ]
+    },
+    "print_s8": {
+      "depth": 224,
+      "inputs": [
+        "put_s3",
+        "work_s2",
+        "print_s1",
+        "public_s1"
+      ]
+    },
+    "printer_s2": {
+      "depth": 316,
+      "inputs": [
+        "computer_s1",
+        "science_s1",
+        "output_device_s1",
+        "print_s11",
+        "result_s1",
+        "data_processing_s1"
+      ]
+    },
+    "photography_s3": {
+      "depth": 323,
+      "inputs": [
+        "occupation_s1",
+        "take_s3",
+        "print_s10",
+        "photograph_s1",
+        "make_s5",
+        "movie_s1"
+      ]
+    },
+    "fear_s1": {
+      "depth": 97,
+      "inputs": [
+        "emotion_s1",
+        "feel_s5",
+        "anticipation_s1",
+        "specific_s3",
+        "pain_s3",
+        "danger_s3"
+      ]
+    },
+    "emotion_s1": {
+      "depth": 31,
+      "inputs": [
+        "intense_s1",
+        "feeling_s1"
+      ]
+    },
+    "anxious_s2": {
+      "depth": 108,
+      "inputs": [
+        "feel_s5",
+        "show_s10",
+        "cause_s6",
+        "anxiety_s2"
+      ]
+    },
+    "attack_s1": {
+      "depth": 395,
+      "inputs": [
+        "attack_s5",
+        "military_force_s1",
+        "use_s8",
+        "weapon_s1",
+        "defeat_s3",
+        "enemy_s1"
+      ]
+    },
+    "attack_s5": {
+      "depth": 102,
+      "inputs": [
+        "act_s2",
+        "intend_s1",
+        "hurt_s9",
+        "someone_s1",
+        "damage_s6",
+        "force_s3",
+        "word_s1"
+      ]
+    },
+    "vulnerable_s1": {
+      "depth": 103,
+      "inputs": [
+        "susceptible_s1",
+        "attack_s5"
+      ]
+    },
+    "fight_s2": {
+      "depth": 235,
+      "inputs": [
+        "contest_s2",
+        "struggle_s2",
+        "opponent_s2",
+        "fight_s6"
+      ]
+    },
+    "armed_forces_s1": {
+      "depth": 235,
+      "inputs": [
+        "group_s1",
+        "people_s1",
+        "nation_s1",
+        "train_s10",
+        "equip_s1",
+        "fight_s6"
+      ]
+    },
+    "military_service_s1": {
+      "depth": 236,
+      "inputs": [
+        "branch_s1",
+        "nation_s1",
+        "armed_forces_s1"
+      ]
+    },
+    "military_service_s3": {
+      "depth": 236,
+      "inputs": [
+        "work_s1",
+        "person_s1",
+        "do_s4",
+        "member_s1",
+        "country_s1",
+        "armed_forces_s1"
+      ]
+    },
+    "conscription_s1": {
+      "depth": 237,
+      "inputs": [
+        "compulsory_s1",
+        "military_service_s3"
+      ]
+    },
+    "orient_s4": {
+      "depth": 152,
+      "inputs": [
+        "determine_s1",
+        "position_s1",
+        "relation_s1",
+        "point_s2"
+      ]
+    },
+    "importance_s1": {
+      "depth": 13,
+      "inputs": [
+        "quality_s1",
+        "important_s1",
+        "worthy_s2",
+        "attention_s1"
+      ]
+    },
+    "coherent_s1": {
+      "depth": 109,
+      "inputs": [
+        "mark_s18",
+        "orderly_s4",
+        "logical_s1",
+        "aesthetically_s1",
+        "consistent_s4",
+        "relation_s1",
+        "part_s1"
+      ]
+    },
+    "orderly_s1": {
+      "depth": 277,
+      "inputs": [
+        "soldier_s1",
+        "assign_s1",
+        "serve_s2",
+        "attendant_s1",
+        "superior_s12",
+        "officer_s1"
+      ]
+    },
+    "batman_s1": {
+      "depth": 312,
+      "inputs": [
+        "orderly_s1",
+        "assign_s1",
+        "serve_s2",
+        "british_s2",
+        "military_officer_s1"
       ]
     }
   },

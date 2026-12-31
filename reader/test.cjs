@@ -124,7 +124,7 @@ async function run(){
    if(from!==to)assert(!ex.some(s=>s[2]===id(from)),l);
    assert(matches.length,l);
    // The revised reading retains the independently checked sense under a new annotation.
-   const expected=changed.has(l)&&l==='literally_s1'?17:why.startsWith('Uncertain.')?14:12;
+   const expected=changed.has(l)&&['literally_s1','alert_s4','alarm_s6'].includes(l)?17:why.startsWith('Uncertain.')?14:12;
    assert(matches.every(s=>s[4]===expected),l);
    if(from!==to)assert(!def(i)[2].some(([a,b,refs])=>refs.includes(id(from))),l);
  }
@@ -221,7 +221,21 @@ async function run(){
    const prior=fs.readFileSync(path.join(work,check.review.category?'source.html':'prior.html'),'utf8');
    if(check.review.category){
      assert.equal(D.length,check.senses);
+     for(const [word,label] of [['attack','attack_s5'],['fight','fight_s2'],['anxiety','anxiety_s2'],['orderly','orderly_s4']]){
+       const bar=$('mainFindinput');bar.value=word;bar.oninput();bar.onkeydown({key:'Enter',preventDefault(){}});
+       assert.equal(D[cur].l,label);enter(word+'_s1');
+     }
+     for(const label of ['fear_s1','fright_s1','fearfulness_s1']){
+       const i=id(label),links=illustrations[i][1];
+       for(const l of ['fight_s6','flee_s1']){
+         assert(links.some(row=>row[2]===id(l)));assert(!D[i].d.includes(id(l)))
+       }
+     }
      for (const [label,inputs] of Object.entries({
+       print_s8:['put_s3','print_s1'],written_symbol_s1:['symbol_s1','write_s7'],
+       printing_s3:['written_symbol_s1'],fear_s1:['emotion_s1','danger_s3'],
+       attack_s1:['attack_s5','military_force_s1'],fight_s2:['fight_s6'],
+       military_service_s1:['armed_forces_s1'],conscription_s1:['military_service_s3'],
        cognac_s1:['brandy_s1'], armagnac_s1:['brandy_s1'], chianti_s1:['wine_s1','tuscany_s1'],
        gregorian_calendar_s1:['date_s6','solar_calendar_s1'], solar_calendar_s1:['calendar_s1']
      })){

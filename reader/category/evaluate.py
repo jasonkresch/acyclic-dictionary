@@ -102,6 +102,32 @@ requirements = {
     'residence_s1': ['dwell_s3'],
     'color_spectrum_s1': ['disperse_s5'],
     'visible_spectrum_s1': ['disperse_s5'],
+    'write_s7': ['symbol_s1'],
+    'written_symbol_s1': ['write_s7', 'symbol_s1'],
+    'written_language_s1': ['written_symbol_s1'],
+    'printing_s3': ['written_symbol_s1'],
+    'print_s11': ['printing_s3'],
+    'publication_s1': ['print_s11'],
+    'print_s1': ['text_s1', 'publication_s1'],
+    'print_s8': ['put_s3', 'print_s1'],
+    'printer_s2': ['print_s11'],
+    'photography_s3': ['print_s10'],
+    'fear_s1': ['emotion_s1', 'anticipation_s1', 'danger_s3', 'pain_s3'],
+    'emotion_s1': ['feeling_s1'],
+    'anxious_s2': ['anxiety_s2'],
+    'attack_s1': ['attack_s5', 'military_force_s1'],
+    'attack_s5': ['hurt_s9','damage_s6'],
+    'vulnerable_s1': ['attack_s5'],
+    'fight_s2': ['fight_s6'],
+    'armed_forces_s1': ['fight_s6'],
+    'military_service_s1': ['armed_forces_s1'],
+    'military_service_s3': ['armed_forces_s1'],
+    'conscription_s1': ['military_service_s3'],
+    'orient_s4': ['position_s1'],
+    'importance_s1': ['attention_s1'],
+    'coherent_s1': ['orderly_s4'],
+    'orderly_s1': ['soldier_s1','officer_s1'],
+    'batman_s1': ['orderly_s1'],
 }
 for label, parents in requirements.items():
     for parent in parents:
@@ -111,9 +137,36 @@ for label, excluded in {'residence_s1':'dwell_s1','residence_s3':'dwell_s1',
                         'scatter_s5':'loosely_s1','disperse_s1':'loosely_s1',
                         'date_s6':'gregorian_calendar_s1','leap_year_s1':'gregorian_calendar_s1'}.items():
     assert index[excluded] not in graph[index[label]], (label, excluded)
-# Independently check paths to every edited label and its synonym siblings.
-revised = {index[json.loads(line)['label']] for line in
-           (Path(__file__).parent/'specific.jsonl').read_text().splitlines() if line.strip()}
+# Check entire paths, including paths through a different name in the same
+# WordNet group. The direction here is always entry to prerequisite.
+def excludes(entries, forbidden):
+    blocked={groups[index[l]] for l in forbidden.split()}
+    for label in entries.split():
+        todo=[index[label]]
+        seen=set(todo)
+        for i in todo:
+            assert groups[i] not in blocked, (label,labels[i])
+            for j in graph[i]:
+                if j not in seen:seen.add(j);todo.append(j)
+excludes('symbol_s1 write_s7 write_s2 written_symbol_s1 written_language_s1 character_set_s1',
+         'print_s8 print_s1 print_s11 printing_s3 publication_s1 paper_s1')
+excludes('print_s1 print_s11 publication_s1','print_s8')
+excludes('fear_s1 fear_s2 fear_s4 fear_s5 fright_s1 fearfulness_s1 anxiety_s2 afraid_s1',
+         'fight_s6 fight_s1 flee_s1 attack_s5 attack_s1 military_service_s1 military_service_s3 armed_forces_s1 anxiety_s1')
+excludes('fear_s1 anxiety_s2 attack_s5','symbol_s1 written_symbol_s1 print_s8')
+excludes('coherent_s1 consistent_s3 logical_s3 ordered_s3 arrangement_s2 fear_s1 fight_s6','orderly_s1')
+excludes('attack_s5 attack_s13 attack_s15 fight_s2 fight_s6 vulnerable_s1 harm_s1 orient_s4 arrest_s4',
+         'attack_s1 military_service_s1 military_service_s3 military_force_s1 armed_forces_s1 war_s1')
+for entry in log['records']:
+    if any('so_s1' in r.get('relink',{}) for r in entry.get('records',[])):
+        i=index[entry['label']]
+        assert index['so_s1'] not in graph[i]
+        assert any(k==3 and glosses[i][a:b].lower()=='so' for a,b,refs,k,m in plan[i][2])
+def revisions(file):
+    return {index[json.loads(line)['label']] for line in
+            (Path(__file__).parent/file).read_text().splitlines() if line.strip()}
+revised = revisions('specific.jsonl') | revisions('meanings.jsonl') | revisions('usage.jsonl')
+revised.update(index[l] for l in ('god_s2','deity_s1'))
 group_bit = Counter()
 for k,i in enumerate(sorted(revised)):
     group_bit[groups[i]] |= 1 << k

@@ -28,6 +28,14 @@ These are exploratory editorial changes. The content reviewers received separate
 
 Every explicit revision must pass the solver. The evaluator also checks that none of the revised entries has a path back to itself or another member of its synonym group. It separately checks the class and region links, both calendar paths and the distinction between physical and emotional senses of *dwell* and *loosely*. Two locally acyclic sets of changes can form a cycle when combined, so the final test runs on the whole graph. Reader tests cover the links, notes and default downstream ordering.
 
+## Writing, emotion and military senses
+
+[Revised definitions](meanings.jsonl) distinguish writing a symbol from reproducing it and publishing a work. They also separate ordinary actions and feelings from military and clinical meanings. The three editors worked in fresh contexts with exports of the current readings and graph. They shared the computational environment. The assignments excluded study predictions. The changes are exploratory.
+
+[Contextual readings](usage.jsonl) include a third meaning of *military service* for serving in the armed forces. The first refers to a branch and the second to a historical form of land tenure. A `relink` record changes exact sense targets in an existing reading. It preserves surface text, offsets and unrelated links. A null target is allowed only for the reviewed occurrences of grammatical *so* that had pointed to the musical syllable. These words open the grammar guide. The solver rejects missing source targets and the evaluator checks the new roles.
+
+The evaluator checks reachability across the full graph, including synonym groups. For example, a handwritten symbol must be understandable without a publication. Ordinary fear may be accompanied by an urge to flee or fight. Those two verbs are linked in optional context. The shared reader favors ordinary senses in exact spelling searches for *attack*, *fight*, *anxiety* and *orderly*. Explicit sense labels and the order in the dropdown stay fixed.
+
 ## Provenance
 
 The base data and notices are from Princeton WordNet 3.0 and the Princeton WordNet Gloss Corpus. Rewrites and supplementary senses are project annotations. The scope, names and codes of the [geographic index](countries.tsv) draw on [mledoze/countries](https://github.com/mledoze/countries) (`countries.json` blob `ea3a00874fa0e7909ac560a81446810f56bd8e2d`). The adapted index is available under the [Open Database License 1.0](https://opendatacommons.org/licenses/odbl/1-0/). The source database's ordinary names and codes are mapped to the reader's own sense labels. Some groups include historical aliases. Membership in a group does not confer current official status on a name.

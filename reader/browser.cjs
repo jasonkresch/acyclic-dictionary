@@ -15,9 +15,9 @@ const release=JSON.parse(fs.readFileSync(require('node:path').join(__dirname,'..
    const picker=page.locator('#sensePicker');
    await picker.waitFor({state:'attached',timeout:90000});
    const label=()=>page.locator('.sensePick span').textContent();
-   const enter=async text=>{
+   const enter=async (text,expected=text)=>{
      const q=page.getByRole('combobox',{name:'Search the dictionary'});
-     await q.fill(text);await q.press('Enter');assert.equal(await label(),text)
+     await q.fill(text);await q.press('Enter');assert.equal(await label(),expected)
    };
    const clickWord=word=>press(page.locator('.definition').getByRole('button',{name:word,exact:true}));
    assert.equal(await label(),'organism_s1');
@@ -27,13 +27,27 @@ const release=JSON.parse(fs.readFileSync(require('node:path').join(__dirname,'..
    assert(await page.locator('#graph').isVisible());
    assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
    const press=target=>width===390?target.tap():target.click();
-   for(const [key,word] of [['act_s2','to'],['group_s1','of'],['addition_s2','to'],['addition_s2','of']]){
+   for(const [key,word] of [['act_s2','to'],['group_s1','of'],['addition_s2','to'],['addition_s2','of'],['catch_s14','so']]){
      await enter(key);
      await press(page.locator('.definition button.gTagged').filter({hasText:new RegExp('^'+word+'$')}).first());
      assert.match(page.url(),/#view-form-/);
      assert.equal((await page.locator('.pHeading h1').innerText()).toLowerCase(),word);
      await page.goBack();assert.equal(await label(),key)
    }
+   for (const [spelling,target] of [['attack','attack_s5'],['fight','fight_s2'],['anxiety','anxiety_s2'],['orderly','orderly_s4']])await enter(spelling,target);
+   for (const [from,word,to] of [
+     ['print_s8','put','put_s3'],['print_s8','print','print_s1'],
+     ['written_symbol_s1','written','write_s7'],['written_symbol_s1','symbol','symbol_s1'],
+     ['printing_s3','written symbols','written_symbol_s1'],['fear_s1','emotion','emotion_s1'],
+     ['attack_s1','attack','attack_s5'],['vulnerable_s1','attack','attack_s5'],
+     ['military_service_s1','armed forces','armed_forces_s1'],['conscription_s1','military service','military_service_s3']
+   ]){
+     await enter(from);await clickWord(word);assert.equal(await label(),to)
+   }
+   await enter('fear_s1');
+   assert.doesNotMatch(await page.locator('.definition').innerText(),/fight|flee/);
+   await press(page.locator('.examples').getByRole('button',{name:'fight',exact:true}));
+   assert.equal(await label(),'fight_s6');
    await enter('organism_s1');
    await clickWord('living');assert.equal(await label(),'alive_s1');
    await clickWord('having');assert.equal(await label(),'have_s2');

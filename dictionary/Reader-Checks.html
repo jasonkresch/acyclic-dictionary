@@ -36,9 +36,9 @@ function hit(b){
 }
 function change(e,value,type='change'){e.value=value;e.dispatchEvent(new win.Event(type,{bubbles:true}))}
 function sense(id){check(el('.sensePick span')?.textContent===id,'Expected '+id)}
-function openWord(id){
+function openWord(id,expected=id){
  const q=el('#mainFind input');check(q,'Search missing');
- change(q,id,'input');q.dispatchEvent(new win.KeyboardEvent('keydown',{key:'Enter',bubbles:true,cancelable:true}));sense(id)
+ change(q,id,'input');q.dispatchEvent(new win.KeyboardEvent('keydown',{key:'Enter',bubbles:true,cancelable:true}));sense(expected)
 }
 function follow(id,term,target){openWord(id);hit(word('.definition',term));sense(target)}
 function tag(id,term){
@@ -46,7 +46,7 @@ function tag(id,term){
  check(el('.pHeading h1')?.innerText.toLowerCase()===term,'Grammar link · '+term);
  hit('[aria-label="Previous entry"]');sense(id)
 }
-const release={"starts":119,"total":"206,952","at100":"15,788","thresholds":[118,119,119,119]};
+const release={"starts":112,"total":"206,953","at100":"30,347","thresholds":[112,112,112,112]};
 const tests=[
  ['Sense selector and linked definition',()=>{openWord('bank_s1');const p=el('#sensePicker');check(p?.options.length>1&&p.offsetWidth>0,'No sense choices');change(p,p.options[1].value);sense('bank_s2');follow('organism_s1','living','alive_s1');hit(word('.definition','having'));sense('have_s2')}],
  ['Two-way tree and expansion',()=>{openWord('organism_s1');check(el('#graph')?.offsetHeight>0&&el('.pNode.left')&&el('.pNode.right'),'Tree missing');check(el('.pNode.left').getBoundingClientRect().left<el('.pNode.right').getBoundingClientRect().left,'Reversed tree');check(doc.documentElement.scrollWidth<=win.innerWidth+1,'Horizontal overflow');hit('[data-key="l0"] .pFold');check(el('[data-key="l00"]'),'Branch did not open');hit('#levels button');hit('[data-key="l0"] .pName');sense('alive_s1')}],
@@ -59,6 +59,23 @@ const tests=[
  ['Optional examples and active inputs',()=>{follow('beer_s1','hops','hops_s1');check(!el('.definition').innerText.includes('beer')&&!all('.pNode.left .pName').some(b=>b.textContent==='beer'),'Beer prerequisite');hit(word('.examples','beer'));sense('beer_s1');follow('sage_s3','genus Salvia','genus_salvia_s1');hit(word('.examples','sage'));sense('sage_s3');openWord('aquatic_mammal_s1');hit(word('.examples','whale'));sense('whale_s2')}],
  ['Kernel and physical readings',()=>{openWord('electron_s1');check(page().includes('Particle physics'),'Particle notation');openWord('water_s1');hit(word('.pHeading','hydrogen_s1'));sense('hydrogen_s1');openWord('water_s1');hit(all('.pNode.left .pName').find(n=>n.textContent.includes('Mathematical kernel')));check(el('h1').textContent==='Mathematical kernel','Kernel view')}],
  ['Coverage, thresholds and rank search',()=>{hit('[data-page="coverage"]');check(el('#cvRow0').innerText.includes('83 model & grammar inputs'),'Rank zero');check(Number(el('#cvSlider').max)===release.starts&&el('#cvRow'+release.starts).textContent.includes('100.00%'),'Coverage total');check(all('.cvPills b').map(x=>x.textContent).join()===release.thresholds.join(),'Thresholds');for(const m of ['derived','nonterminal','known']){change(el('.cvChart select'),m);check(el('.cvChart select').value===m&&!el('#cvNow').innerText.includes('NaN'),'Coverage metric')}change(el('#cvRank'),'100');check(el('#cvNow').innerText.includes(release.at100),'Rank 100');hit('.cvChart input[type=checkbox]');check(Number(el('#cvSlider').max)===release.starts+83,'Terminal count');hit('.cvChart input[type=checkbox]');const links=all('#cvBody a.cvWord');check(links.length===release.starts&&links.every(a=>!/_s[0-9]+$/.test(a.innerText)&&a.title&&a.hash),'Readable links');check(links.some(a=>a.textContent==='human being'&&a.hash==='#human_being_s1'),'Multiword spelling');check(links.filter(a=>a.textContent==='form').map(a=>a.hash).sort().join()==='#form_s1,#form_s18','Two meanings');change(el('#cvFind'),'have','input');hit('.cvCurrent .cvWord');sense('have_s2');hit('[data-page="coverage"]');change(el('#cvFind'),'sensation_s1','input');hit('.cvCurrent .cvWord');sense('sensation_s1')}],
+ ['Writing, printing and publication',()=>{
+   follow('print_s8','put','put_s3');follow('print_s8','print','print_s1');
+   follow('written_symbol_s1','written','write_s7');follow('written_symbol_s1','symbol','symbol_s1');
+   follow('printing_s3','written symbols','written_symbol_s1');
+   openWord('print_s8');check(all('.pNode.left .pName').some(n=>n.textContent==='print'),'Missing noun prerequisite')
+ }],
+ ['Fear and optional responses',()=>{
+   follow('fear_s1','emotion','emotion_s1');openWord('fear_s1');
+   check(!/fight|flee/.test(el('.definition').innerText),'Response in core definition');
+   hit(word('.examples','fight'));sense('fight_s6');openWord('anxiety','anxiety_s2');tag('catch_s14','so')
+ }],
+ ['General and military meanings',()=>{
+   openWord('attack','attack_s5');openWord('fight','fight_s2');
+   follow('attack_s1','attack','attack_s5');follow('attack_s1','military force','military_force_s1');
+   follow('military_service_s1','armed forces','armed_forces_s1');follow('conscription_s1','military service','military_service_s3');
+   follow('orient_s4','position','position_s1');follow('coherent_s1','orderly','orderly_s4');openWord('orderly','orderly_s4')
+ }],
  ['Regional wines and brandies',()=>{
    follow('armagnac_s1','brandy','brandy_s1');follow('cognac_s1','brandy','brandy_s1');
    follow('cognac_s1','Cognac','cognac_s2');follow('armagnac_s1','Armagnac','armagnac_s2');
