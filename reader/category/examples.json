@@ -1137,5 +1137,582 @@
       ]
     ],
     "Context"
+  ],
+  "1886": [
+    "A stone is a physical object. It can cast a shadow when it blocks light.",
+    [
+      [
+        2,
+        7,
+        47848,
+        17
+      ],
+      [
+        44,
+        50,
+        13381,
+        17
+      ]
+    ],
+    "Example"
+  ],
+  "49885": [
+    "A stone is a physical object. It can cast a shadow when it blocks light.",
+    [
+      [
+        2,
+        7,
+        47848,
+        17
+      ],
+      [
+        44,
+        50,
+        13381,
+        17
+      ]
+    ],
+    "Example"
+  ],
+  "10025": [
+    "In “Mia opened the door”, “the door” is the direct object of “opened”. In “at the door”, it is the object of the preposition “at”.",
+    [
+      [
+        44,
+        57,
+        25017,
+        17
+      ]
+    ],
+    "Example"
+  ],
+  "1495": [
+    "People can communicate through spoken sounds, signed gestures or written symbols.",
+    [
+      [
+        38,
+        44,
+        25847,
+        17
+      ],
+      [
+        53,
+        61,
+        48772,
+        17
+      ],
+      [
+        73,
+        80,
+        2908,
+        17
+      ]
+    ],
+    "Example"
+  ],
+  "113180": [
+    "People can communicate through spoken sounds, signed gestures or written symbols.",
+    [
+      [
+        38,
+        44,
+        25847,
+        17
+      ],
+      [
+        53,
+        61,
+        48772,
+        17
+      ],
+      [
+        73,
+        80,
+        2908,
+        17
+      ]
+    ],
+    "Example"
+  ],
+  "3354": [
+    "In “the oak”, “oak” names a kind of tree and “the” helps identify which tree is meant.",
+    [
+      [
+        36,
+        40,
+        3070,
+        17
+      ]
+    ],
+    "Example"
+  ],
+  "1157": [
+    "Morphology deals with how words are formed. Syntax deals with how words fit together in sentences.",
+    [
+      [
+        0,
+        10,
+        37636,
+        17
+      ],
+      [
+        44,
+        50,
+        8907,
+        17
+      ],
+      [
+        88,
+        97,
+        2598,
+        17
+      ]
+    ],
+    "Context"
+  ],
+  "2097": [
+    "In “The old bridge collapsed”, “the old bridge” is a noun phrase.",
+    [
+      [
+        53,
+        64,
+        94401,
+        17
+      ]
+    ],
+    "Example"
+  ],
+  "445": [
+    "“When the rain stopped” is a clause in “We left when the rain stopped”.",
+    [],
+    "Example"
+  ],
+  "923": [
+    "“Walk”, “walks” and “walked” are different forms of the same verb.",
+    [
+      [
+        61,
+        65,
+        13254,
+        17
+      ]
+    ],
+    "Example"
+  ],
+  "166233": [
+    "The first sound of “sink” can sound like the first sound of “think”. The first sound of “zoo” can sound like the one in “then”.",
+    [],
+    "Example"
+  ],
+  "113145": [
+    "The letters “sh” in “shoe” represent one sound.",
+    [],
+    "Example"
+  ],
+  "166219": [
+    "Examples include the sounds of “f”, “s”, “z” and the two sounds written “th” in “thin” and “then”.",
+    [
+      [
+        31,
+        34,
+        111462,
+        17
+      ],
+      [
+        36,
+        39,
+        111754,
+        17
+      ],
+      [
+        41,
+        44,
+        166217,
+        17
+      ],
+      [
+        72,
+        76,
+        113145,
+        17
+      ]
+    ],
+    "Example"
+  ],
+  "166240": [
+    "Examples include the sounds of “f”, “s”, “z” and the two sounds written “th” in “thin” and “then”.",
+    [
+      [
+        31,
+        34,
+        111462,
+        17
+      ],
+      [
+        36,
+        39,
+        111754,
+        17
+      ],
+      [
+        41,
+        44,
+        166217,
+        17
+      ],
+      [
+        72,
+        76,
+        113145,
+        17
+      ]
+    ],
+    "Example"
+  ],
+  "166218": [
+    "Examples include the sounds of “f”, “s”, “z” and the two sounds written “th” in “thin” and “then”.",
+    [
+      [
+        31,
+        34,
+        111462,
+        17
+      ],
+      [
+        36,
+        39,
+        111754,
+        17
+      ],
+      [
+        41,
+        44,
+        166217,
+        17
+      ],
+      [
+        72,
+        76,
+        113145,
+        17
+      ]
+    ],
+    "Example"
+  ],
+  "166256": [
+    "Examples include the sounds of “f”, “s”, “z” and the two sounds written “th” in “thin” and “then”.",
+    [
+      [
+        31,
+        34,
+        111462,
+        17
+      ],
+      [
+        36,
+        39,
+        111754,
+        17
+      ],
+      [
+        41,
+        44,
+        166217,
+        17
+      ],
+      [
+        72,
+        76,
+        113145,
+        17
+      ]
+    ],
+    "Example"
+  ],
+  "166259": [
+    "Examples include the sounds of “f”, “s”, “z” and the two sounds written “th” in “thin” and “then”.",
+    [
+      [
+        31,
+        34,
+        111462,
+        17
+      ],
+      [
+        36,
+        39,
+        111754,
+        17
+      ],
+      [
+        41,
+        44,
+        166217,
+        17
+      ],
+      [
+        72,
+        76,
+        113145,
+        17
+      ]
+    ],
+    "Example"
+  ],
+  "7840": [
+    "We found a crack in the glass.",
+    [],
+    "Example"
+  ],
+  "7799": [
+    "While clearing out a drawer, I found a letter I had forgotten about.",
+    [],
+    "Example"
+  ],
+  "26047": [
+    "After looking in every room, I found my keys under the sofa.",
+    [],
+    "Example"
+  ],
+  "481": [
+    "We came upon a waterfall while following the trail.",
+    [],
+    "Example"
+  ],
+  "56559": [
+    "She makes art by carving figures in wood.",
+    [],
+    "Example"
+  ],
+  "16275": [
+    "The museum collects art from many different periods.",
+    [],
+    "Example"
+  ],
+  "16298": [
+    "The museum collects art from many different periods.",
+    [],
+    "Example"
+  ],
+  "3356": [
+    "A painting or a sculpture can be a work of art.",
+    [
+      [
+        2,
+        10,
+        114833,
+        17
+      ],
+      [
+        16,
+        25,
+        169970,
+        17
+      ]
+    ],
+    "Example"
+  ],
+  "16466": [
+    "A writer, painter or musician may develop a distinctive style.",
+    [],
+    "Example"
+  ],
+  "32071": [
+    "An exhibition might include works of art or goods for sale.",
+    [
+      [
+        28,
+        40,
+        3356,
+        17
+      ],
+      [
+        44,
+        49,
+        62941,
+        17
+      ]
+    ],
+    "Example"
+  ],
+  "32075": [
+    "An exhibition might include works of art or goods for sale.",
+    [
+      [
+        28,
+        40,
+        3356,
+        17
+      ],
+      [
+        44,
+        49,
+        62941,
+        17
+      ]
+    ],
+    "Example"
+  ],
+  "32074": [
+    "An exhibition might include works of art or goods for sale.",
+    [
+      [
+        28,
+        40,
+        3356,
+        17
+      ],
+      [
+        44,
+        49,
+        62941,
+        17
+      ]
+    ],
+    "Example"
+  ],
+  "196339": [
+    "A deficiency of this vitamin causes scurvy.",
+    [
+      [
+        36,
+        42,
+        196338,
+        17
+      ]
+    ],
+    "Context"
+  ],
+  "196340": [
+    "A deficiency of this vitamin causes scurvy.",
+    [
+      [
+        36,
+        42,
+        196338,
+        17
+      ]
+    ],
+    "Context"
+  ],
+  "68190": [
+    "Honey contains this sugar.",
+    [
+      [
+        0,
+        5,
+        68184,
+        17
+      ]
+    ],
+    "Example"
+  ],
+  "68197": [
+    "Honey contains this sugar.",
+    [
+      [
+        0,
+        5,
+        68184,
+        17
+      ]
+    ],
+    "Example"
+  ],
+  "68198": [
+    "Honey contains this sugar.",
+    [
+      [
+        0,
+        5,
+        68184,
+        17
+      ]
+    ],
+    "Example"
+  ],
+  "7801": [
+    "Lactose contains this sugar.",
+    [
+      [
+        0,
+        7,
+        1485,
+        17
+      ]
+    ],
+    "Example"
+  ],
+  "118534": [
+    "The genus includes loosestrife.",
+    [
+      [
+        19,
+        30,
+        1592,
+        17
+      ]
+    ],
+    "Example"
+  ],
+  "118609": [
+    "The genus includes loosestrife.",
+    [
+      [
+        19,
+        30,
+        1592,
+        17
+      ]
+    ],
+    "Example"
+  ],
+  "130793": [
+    "He founded the Unification Church in 1954.",
+    [
+      [
+        15,
+        33,
+        3142,
+        17
+      ]
+    ],
+    "Context"
+  ],
+  "17270": [
+    "In “full-grown”, “full” has the sense of “fully”.",
+    [
+      [
+        32,
+        37,
+        37108,
+        12
+      ]
+    ],
+    "Context"
+  ],
+  "17288": [
+    "In “full-grown”, “full” has the sense of “fully”.",
+    [
+      [
+        32,
+        37,
+        37108,
+        12
+      ]
+    ],
+    "Context"
+  ],
+  "20150": [
+    "In “full-grown”, “full” has the sense of “fully”.",
+    [
+      [
+        32,
+        37,
+        37108,
+        12
+      ]
+    ],
+    "Context"
   ]
 }

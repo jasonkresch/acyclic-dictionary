@@ -3,7 +3,7 @@ import json
 from pathlib import Path
 
 
-def coverage_display(html, contextual, names=None):
+def coverage_display(html, contextual, forms, word_forms, names=None):
     """Names come from the dictionary payload, including spaces and capitalization."""
     standalone = names is not None
     if standalone:
@@ -44,6 +44,15 @@ def coverage_display(html, contextual, names=None):
     html = html.replace('id="cvBody"></tbody></table></div>', 'id="cvBody"></tbody></table></div></div>')
     assert html.count('class="cvViewport"') == 1
     html = html.replace('</style>', (here/'inputs.css').read_text() + '</style>', 1)
+    # Keep the same visible denominator on both coverage pages and in both
+    # ranking modes. Only the standalone copy needs to load another document.
+    href = ('Acyclic-Dictionary-Shared.html' if standalone else '') + '#view-grammar'
+    action = '' if standalone else """onclick="if(!event.metaKey&&!event.ctrlKey&&!event.shiftKey&&!event.altKey){event.preventDefault();pOpen('grammar')}" """
+    directory = f'''<div class="cvDirectory"><a href="{href}" {action}>Grammar directory ↗</a>
+ <span>{word_forms:,} word forms · {forms:,} total entries</span>
+ <p>Every rank assumes you can read the grammar of a definition. These spellings are counted separately from starting senses.</p></div>'''
+    head_end = html.index('</div></div>',html.index('<h1>How much can you define?</h1>'))
+    html = html[:head_end] + '</div>' + directory + '</div>' + html[head_end+12:]
     html = html[:html.index('function cvFind(value){')] + html[html.index('function cvSave(){'):]
     html = html.replace('function cvPage(){', inputs + 'function cvPage(){')
     html = html.replace("c.free?fmt(c.free)+' model &amp; grammar inputs'", "c.free?cvInputToggle(c)")
@@ -55,9 +64,9 @@ def coverage_display(html, contextual, names=None):
     return html
 
 
-def reader_display(html, starts, forms, contextual):
+def reader_display(html, starts, forms, word_forms, contextual):
     """Keep old bookmarks valid. Present explanations, examples and limits to readers."""
-    html = coverage_display(html, contextual)
+    html = coverage_display(html, contextual, forms, word_forms)
 
     def section(start, end, replacement):
         nonlocal html
@@ -102,6 +111,11 @@ function auditFinding(row){
  k=k.replace(/^view-notation(?=-|$)/,'view-audit');
 """)
     for old, new in [
+        ('return `<div class="gControls"><input type="search" aria-label="Find a grammar form"',
+         'return `${gInventory()}<div class="gControls"><input type="search" aria-label="Find a grammar form"'),
+        ('const rows=GR.rows.filter(f=>(!kind||kind===f.kind)',
+         """const words=$('gWords').checked,roles=$('gRoles').checked;
+ const rows=GR.rows.filter(f=>(!words||gWordForm(f))&&(!roles||gHasRole(f))&&(!kind||kind===f.kind)"""),
         ("P.id?'#view-'+P.id:", "P.id?'#view-'+P.id.replace(/^audit(?=-|$)/,'notation'):"),
         ("'Mathematical audit'", "'Words and symbols'"),
         ("'Mathematical audit · '", "'Words and symbols · '"),

@@ -18,6 +18,9 @@ assert.deepEqual(api.CV.all.current,info.coverage);
 for(const den of ['lexical','all']){
  api.cvSet('den',den);
  const body0=element('cvBody').innerHTML;
+ assert(element('page').innerHTML.includes('href="Acyclic-Dictionary-Shared.html#view-grammar"'));
+ assert(element('page').innerHTML.includes(summary.grammar_word_forms.toLocaleString('en-US')+' word forms'));
+ assert(element('page').innerHTML.includes(summary.grammar_forms.toLocaleString('en-US')+' total entries'));
  if(den==='lexical'){
   const supplied=info.coverage.terms.filter(r=>r[3]);
   assert.equal(supplied.length,83);

@@ -1,4 +1,12 @@
 .cvViewport{container-type:inline-size}
+.cvDirectory{flex:0 1 410px;font:14px/1.45 "DMSans",system-ui,sans-serif;color:#3d594d}
+.cvDirectory a{display:inline-block;color:var(--teal);font-weight:650;text-decoration:underline;text-underline-offset:3px;margin-right:9px}
+.cvDirectory span{display:inline-block;font-size:13px;font-variant-numeric:tabular-nums}
+.cvDirectory p,.gInventory p{margin:4px 0 0;color:#465e54;font-size:13px;line-height:1.45}
+.gInventory{margin-top:16px;display:flex;flex-wrap:wrap;align-items:center;gap:3px 20px}
+.gInventory label{display:inline-flex;align-items:center;gap:7px;min-height:36px;cursor:pointer;font-weight:600;color:var(--teal);font-size:14px}
+.gInventory p{flex-basis:100%;margin:0}
+.gInventory input{accent-color:var(--teal);margin:0;width:17px;height:17px;flex:none}
 .cvScroll #cvToggle,.cvInputList button{background:none;border:0;padding:0;cursor:pointer;text-align:left;font:600 14px/1.35 "DMSans",system-ui,sans-serif;color:var(--teal);text-decoration:underline;text-decoration-color:#adc7ba;text-underline-offset:3px;white-space:normal}
 #cvToggle span{display:inline-block;font-size:10px}
 #cvToggle[aria-expanded=true] span{transform:rotate(90deg)}

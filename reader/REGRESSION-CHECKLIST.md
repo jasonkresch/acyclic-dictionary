@@ -42,9 +42,16 @@ Use the HTML intended for publication. Check the release at desktop width and ph
 - [ ] Follow **hire** to **work** and **pay**. Follow the optional **job** link to the task sense. Check **chartered** opens the rental reading and **employee** opens the employment reading. Verify **use** has no residual dependency on the phrase *put to work*.
 - [ ] Confirm **union** in *bound* opens the state of connection, **chemical compound** opens **chemical bonds**, and the labor sense of **union** still links to **employees**.
 
+- [ ] Select **lisp** and follow **s**, **z** and **th** to the two letters and a digraph. Check the programming language separately. Follow **S** in **pothook**.
+- [ ] Confirm physical **object** uses **entity**. Only the grammatical reading should lead directly to **grammar**. Follow **grammar** to **language** and **word**, then **word** to **language**.
+- [ ] Search for **find**. Compare detection, finding by chance, and finding after a search. Follow **come upon** to detection and **convict** to the decision sense.
+- [ ] Follow **work of art** to art as a collection and then to artistic creation. Painting and sculpture belong in optional context.
+
 ## Coverage and publication
 
-- [ ] Both tables and the selected definition show ordinary spellings, including spaces and capitalization. Check **have in mind**, both **form** links and **have**. Check the capitalization of **Chianti** and **Tuscany** in the reader. Hover for meanings. Search by spelling and by ID. Open the right sense from both tables and confirm exported IDs remain exact.
+- [ ] Follow the grammar directory link in both coverage headers. Match both counts to the directory, switch the word form and grammatical role filters separately and together, then search for **the** and open its guide. Verify that the filters do not change coverage.
+
+- [ ] Both tables and the selected definition show ordinary spellings, including spaces and capitalization. Check **have in mind**, both **principle** links and **have**. Check the capitalization of **Chianti** and **Tuscany** in the reader. Hover for meanings. Search by spelling and by ID. Open the right sense from both tables and confirm exported IDs remain exact.
 - [ ] Entries, grammar forms, the symbols index and its filters use reader-facing descriptions. No internal audit labels or reviewer instructions appear. Check that formulas, limits and examples remain available. Old notation bookmarks must still resolve.
 - [ ] In each table at both widths, expand rank zero by click and keyboard. Verify 32 mathematical, 20 contextual and 31 grammar-only links. Compare all 83 IDs and counts with inputs.tsv. Search for **electron** and open the exact sense. The total is 83 supplied plus 1,358 derived. Collapse the row. **Rank all terminals** must start at zero with no duplicate input list.
 - [ ] Check thresholds, slider, rank box, search, all-terminals toggle, the three percentage measures, exported table and final 100% row. The standalone coverage page agrees.

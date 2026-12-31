@@ -3,8 +3,21 @@ const CR={tab:'all',query:'',start:0};
 // Prefer the everyday reading for an exact spelling. Preserve WordNet order
 // in the sense picker, deep links, explicit ID searches and all stored links.
 const ordinaryReadings=new Map([
- ['attack','attack_s5'],['fight','fight_s2'],['anxiety','anxiety_s2'],['orderly','orderly_s4']
+ ['attack','attack_s5'],['fight','fight_s2'],['anxiety','anxiety_s2'],['orderly','orderly_s4'],
+ ['object','object_s1'],['find','find_s4'],['art','art_s2'],['lisp','lisp_s1']
 ]);
+// Count spellings, including possessives and hyphenated words. A proposed
+// grammatical role is a separate classification that readers can filter by.
+const gWordForm=f=>/^[a-z]+(?:[-'’][a-z]+)*['’]?$/.test(f.key);
+const gHasRole=f=>!['review','number','notation'].includes(f.kind);
+function gInventory(){
+ const words=GR.rows.filter(gWordForm).length, roles=GR.rows.filter(gHasRole).length;
+ return `<div class="gInventory">
+   <label><input type="checkbox" id="gWords" onchange="gFilter(0)"> Word forms only (${fmt(words)})</label>
+   <label><input type="checkbox" id="gRoles" onchange="gFilter(0)"> With a suggested grammar role (${fmt(roles)})</label>
+   <p>Word forms count each spelling once, ignoring case and including hyphens and apostrophes. Some are names or abbreviations. A spelling can serve several roles.</p>
+ </div>`
+}
 function categoryInit(){
  pRegister('countries','Countries and continents','Geography','Browse places by category.','');
  CR.geo=CR.places.map(([i,name,j])=>({i,name,j}));

@@ -92,18 +92,20 @@ swap('tree/mathematical-kernel/reader">Method','tree/mathematical-kernel/reader/
 swap('The tree and coverage use the original inputs for those entries.','Only required inputs count toward coverage.')
 swap("const note=reference?'Dotted underlines", "const note=d.s?'Starting senses have no prerequisites. Dotted underlines let you look up related meanings.':reference?'Dotted underlines")
 dest.mkdir(parents=True,exist_ok=True)
-(dest/'Acyclic-Dictionary-Shared.html').write_text(reader_display(html,n,len(forms),data['contextual']))
+(dest/'Acyclic-Dictionary-Shared.html').write_text(reader_display(html,n,len(forms),data['word_forms'],data['contextual']))
 with gzip.open(w/'data.gz','rb') as f:
     coverage=json.loads(f.read(struct.unpack('<I',f.read(4))[0]))['coverage']
     names=json.loads(f.read(struct.unpack('<I',f.read(4))[0]))
 table=table[:table.index('CV.all={current:')]+'CV.all={current:'+js(coverage)+'};CV.n='+str(coverage['all'][-1])+';\nconst labels='+js(terms)+';\n'+table[table.index('const cvLabel='):]
-table=coverage_display(table,data['contextual'],names)
+table=coverage_display(table,data['contextual'],len(forms),data['word_forms'],names)
 (dest/'Acyclic-Dictionary-Shared-Coverage.html').write_text(table.replace('${fmt(c.n)} WordNet senses','${fmt(c.n)} senses'))
 
 # The public test page runs without loading a second copy of the word graph.
 checks = dest/'Reader-Checks.html'
 if checks.exists():
-    expectations = dict(starts=n, total=f"{len(names):,}", at100=f"{coverage['lexical'][100]:,}",
+    sample=min(100,n//2)
+    expectations = dict(starts=n, total=f"{len(names):,}", sample=sample, covered=f"{coverage['lexical'][sample]:,}",
+                        forms=f"{len(forms):,}", words=f"{data['word_forms']:,}",
                         thresholds=[next(k for k,v in enumerate(coverage['lexical'])
                                          if 100*v>=pct*len(names)) for pct in (50,90,95,99)])
     text, count = re.subn(r'^const release=.*?;$','const release='+js(expectations)+';',

@@ -1,5 +1,5 @@
 """Independently reconstruct paths, terminal coverage and grammar experiments."""
-import json, csv, sys, gzip, struct
+import json, csv, sys, gzip, struct, re
 from pathlib import Path
 from collections import Counter, deque
 w,dest=map(Path,sys.argv[1:])
@@ -73,7 +73,7 @@ def curve(hold):
     for k in range(1,n+1):counts[k]+=counts[k-1]
     return counts
 assert curve(0)==coverage['lexical']
-ranks=list(range(0,n,100))+[n]
+ranks=list(range(0,n,10 if n<100 else 100))+[n]
 all_grammar=sum(bits[i] for i in grammar)
 tests={'published':0,'no_grammar_terminals':all_grammar}
 for k in range(1,6):tests[f'top_{k}_only']=all_grammar^sum(bits[i] for i in grammar[:k])
@@ -89,6 +89,10 @@ stats={k:c[k] for k in ('senses','edges','starts','models','unlinked','longest',
 stats['at_100']=coverage['lexical'][min(100,n)]
 stats['supplement_labels']=labels[206941:]
 stats['grammar_forms']=len(forms)
+# Count distinct spellings separately from sense IDs and grammatical rules.
+word_form=re.compile(r"[a-z]+(?:[-'’][a-z]+)*['’]?")
+stats['grammar_word_forms']=sum(bool(word_form.fullmatch(f)) for f in forms)
+stats['grammar_letters_only']=sum(bool(re.fullmatch('[a-z]+',f)) for f in forms)
 stats['start_synonym_groups']=len({groups[i] for i in base})
 def input_kind(i,kind):
     if kind==2:return 'Grammar only'
@@ -194,6 +198,24 @@ for label in family.split():
     requirements[label]=['blood_s4','marriage_s1','adoption_s2']
 salience='outstanding_s2 prominent_s1 salient_s2 spectacular_s4 striking_s4'
 for label in salience.split():requirements[label]=['quality_s1','focus_s8']
+requirements.update({
+    'lisp_s1':['speech_sound_s1','s_s5','z_s2','digraph_s1','voiced_s1','voiceless_s1'],
+    'lisp_s2':['programing_language_s1'],
+    'object_s1':['entity_s1','touch_s13'], 'physical_object_s1':['entity_s1','touch_s13'],
+    'object_s2':['goal_s1'], 'object_s4':['entity_s1','think_about_s1'],
+    'object_s3':['grammar_s1','verb_s2','preposition_s1'],
+    'referent_s1':['entity_s1'], 'reference_s10':['entity_s1'],
+    'language_s1':['communicate_s1','meaningful_s1','message_s2','rule_s1'],
+    'word_s1':['language_s1'], 'form_s1':['word_s1'],
+    'grammar_s1':['language_s1','word_s1','rule_s1'],
+    'sentence_s1':['language_s1','grammatical_s1'],
+    'phrase_s1':['sentence_s1'], 'clause_s1':['sentence_s1','subject_s5','verb_s2'],
+    'find_s4':['perceive_s2','presence_s1'], 'find_s3':['find_s4','expect_s1'],
+    'find_s5':['find_s4','search_s6'], 'come_upon_s1':['find_s4','unexpectedly_s1'],
+    'discover_s3':['find_s4'], 'convict_s3':['find_s13'], 'chlorophyll_s1':['find_s4'],
+    'art_s2':['creation_s1','beauty_s1'], 'art_s1':['art_s2'],
+    'work_of_art_s1':['work_s2','art_s1'], 'fine_arts_s1':['work_of_art_s1']
+})
 for label, parents in requirements.items():
     for parent in parents:
         i, j = index[label], index[parent]
@@ -216,6 +238,17 @@ def excludes(entries, forbidden):
 excludes('symbol_s1 write_s7 write_s2 written_symbol_s1 written_language_s1 character_set_s1',
          'print_s8 print_s1 print_s11 printing_s3 publication_s1 paper_s1')
 excludes('print_s1 print_s11 publication_s1','print_s8')
+# The physical second can occur via measurement (e.g. the speed of
+# light). The letter s must never resolve to the time abbreviation.
+excludes('lisp_s1 lisp_s2 lisp_s3 fricative_s2','th_s1')
+assert index['second_s1'] not in graph[index['lisp_s1']]
+assert not users[index['s_s1']] and not users[index['th_s1']]
+excludes('object_s1 physical_object_s1 object_s2 object_s4 language_s1 word_s1','grammar_s1 object_s3')
+excludes('language_s1','word_s1 symbol_s1')
+excludes('find_s4 find_s5 search_s1 situation_s2','come_upon_s1 find_s3')
+excludes('find_s3 come_upon_s1','accident_s1')
+excludes('art_s1 art_s2 artificial_s1 exhibition_s2 style_s2','work_of_art_s1')
+excludes('artificial_s1 style_s2','art_s1 art_s2')
 excludes('fear_s1 fear_s2 fear_s4 fear_s5 fright_s1 fearfulness_s1 anxiety_s2 afraid_s1',
          'fight_s6 fight_s1 flee_s1 attack_s5 attack_s1 military_service_s1 military_service_s3 armed_forces_s1 anxiety_s1')
 excludes('fear_s1 anxiety_s2 attack_s5','symbol_s1 written_symbol_s1 print_s8')
@@ -260,7 +293,7 @@ def revisions(file):
     return {index[json.loads(line)['label']] for line in
             (Path(__file__).parent/file).read_text().splitlines() if line.strip()}
 revised = set().union(*(revisions(file+'.jsonl') for file in
-                        ('specific','meanings','usage','people','foundations','anatomy-work')))
+                        ('specific','meanings','usage','people','foundations','anatomy-work','language','find-readings')))
 revised.update(index[l] for l in ('god_s2','deity_s1'))
 group_bit = Counter()
 for k,i in enumerate(sorted(revised)):
@@ -275,7 +308,7 @@ for i in sorted(range(N),key=depth.__getitem__):
     seen[i] = ancestors | group_bit[groups[i]]
 stats['checked_revisions']=len(revised)
 stats['selected']={l:{'depth':depth[index[l]],'inputs':[labels[j] for j in graph[index[l]]]} for l in ['sage_s3','rosinweed_s2','france_s1','europe_s1','country_s1','continent_s1','wine_s1','tuscany_s1','calendar_s1','date_s6',*requirements]}
-summary={'terms':{i:[labels[i],glosses[i]] for i in term},'forms':sorted(forms),'ranks':ranks,'summary':sensitivity,'extras':[index[l] for l in ('serbia_s2','south_sudan_s1','palestine_s3')]}
+summary={'terms':{i:[labels[i],glosses[i]] for i in term},'forms':sorted(forms),'word_forms':stats['grammar_word_forms'],'ranks':ranks,'summary':sensitivity,'extras':[index[l] for l in ('serbia_s2','south_sudan_s1','palestine_s3')]}
 places=[]
 rows=list(csv.DictReader((Path(__file__).parent/'countries.tsv').open(),delimiter='\t'))
 assert len(rows)==202 and len({r['label'] for r in rows})==202

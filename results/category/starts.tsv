@@ -1,103 +1,94 @@
 rank	label	reading	downstream	direct
-1	have_s2	have or possess, either in a concrete or an abstract sense	204909	14158
-2	not_s1	negation of a word or group of words	204884	4930
-3	entity_s1	that which is perceived or known or inferred to have its own distinct existence (living or nonliving)	204877	109
-4	time_s5	the continuum of experience in which events pass from the future through the present to the past	204846	247
-5	mind_s1	that which is responsible for one's thoughts and feelings; the seat of the faculty of reason	204755	312
-6	human_s1	a member of the genus Homo	204743	264
-7	part_s1	something determined in relation to something that includes it	204688	2530
-8	thing_s8	an entity that is not named specifically	204569	810
-9	real_s4	being or occurring in fact or actuality; having verified existence; not illusory	204560	117
-10	judgment_s1	an opinion formed by judging something	204559	116
-11	number_s1	the property possessed by a sum or total or indefinite quantity of units or individuals	204434	680
-12	perceive_s2	become conscious of	204404	123
-13	specific_s3	(sometimes followed by `to') applying to or characterized by or distinguishing something particular or special or unique	204388	423
-14	own_s1	have ownership or possession of	204361	122
-15	power_s1	possession of controlling influence	204341	646
-16	add_s2	make an addition (to); join or combine or unite with others; increase the quality, quantity, size or scope of	204242	364
-17	live_s1	inhabit or live in; be an inhabitant of	204235	967
-18	area_s1	a particular geographical region of indefinite boundary (usually serving some special purpose or distinguished by its people or culture or geography)	204232	828
-19	behavior_s1	manner of acting or controlling yourself	204091	442
-20	establish_s3	show by evidence that something is valid	204091	26
-21	phenomenon_s1	any state or process known through the senses rather than by intuition or reasoning	204088	127
-22	previous_s1	just preceding something else in time or order	204086	89
-23	action_s1	something done (usually as opposed to something said)	204070	635
-24	enterprise_s1	a purposeful or industrious undertaking (especially one that requires effort or boldness)	204025	37
-25	form_s18	to compose or represent:	203972	1420
-26	precise_s1	sharply exact or accurate or delimited	203969	29
-27	explicit_s1	precisely and clearly expressed or readily observable; leaving nothing to implication	203968	34
-28	have_in_mind_s1	intend to refer to	203923	3
-29	important_s1	of great significance or value	203923	625
-30	goal_s1	the state of affairs that a plan is intended to achieve and that (when achieved) terminates behavior intended to achieve it	203903	160
-31	attention_s1	the process whereby a person concentrates on some features of the environment to the (relative) exclusion of others	203889	304
-32	effort_s2	use of physical or mental energy; hard work	203811	158
-33	come_into_s1	obtain, especially accidentally	203806	8
-34	large_s2	above average in size or number or quantity or magnitude or extent	203797	5444
-35	degree_s1	a position on a scale of intensity or amount or quality	203741	505
-36	knowledge_s1	the psychological result of perception and learning and reasoning	203132	361
-37	capability_s1	the quality of being capable -- physically or intellectually or legally	202273	44
-38	word_s1	a unit of language that native speakers can identify	202066	752
-39	skill_s1	an ability that has been acquired by training	202065	230
-40	sensation_s1	an unelaborated elementary awareness of stimulation	202059	120
-41	feeling_s1	the experiencing of affective and emotional states	202053	700
-42	independent_s3	free from external control and constraint	201842	205
-43	desirable_s1	worth having or seeking or achieving	201062	46
-44	extent_s1	the point or degree to which something extends	200993	264
-45	normal_s2	conforming with or constituting a norm or standard or level or type or social norm; not abnormal	200910	358
-46	consistent_s1	(sometimes followed by `with') in agreement or consistent or reliable	200501	24
-47	life_s4	the condition of living or the state of being alive	200410	35
-48	develop_s10	grow, progress, unfold, or evolve through a process of evolution, natural growth, differentiation, or a conducive environment	200360	36
-49	hold_s14	keep in mind or convey as a conviction or view	200163	65
-50	worthy_s2	having worth or merit or value; being honorable or admirable	200004	109
-51	determine_s1	establish after a calculation, investigation, experiment, survey, or study	199897	443
-52	relevant_s1	having a bearing on or connection with the subject at issue	199867	41
-53	discover_s3	make a discovery, make a new finding	199801	29
-54	assign_s1	give an assignment to (a person) to a post, or assign a task to (a person)	199394	150
-55	foundation_s1	the basis on which something is grounded	199351	13
-56	principle_s3	a basic truth or law or assumption	199348	181
-57	reference_s1	a remark that calls attention to something or someone	198888	17
-58	accident_s1	an unfortunate mishap; especially one causing damage or injury	198800	50
-59	come_upon_s1	find unexpectedly	198800	10
-60	phrase_s1	an expression consisting of one or more words forming a grammatical constituent of a sentence	198772	132
-61	favorable_s1	encouraging or approving or pleasing	198736	54
-62	form_s1	the phonological or orthographic sound or appearance of a word that can be used to describe or identify something	198734	182
-63	grammar_s1	the branch of linguistics that deals with syntax and morphology (and sometimes also deals with semantics)	198706	30
-64	clause_s1	(grammar) an expression including a subject and predicate but not constituting a complete sentence	198698	45
-65	modifier_s1	a content word that qualifies the meaning of a noun or verb	198697	19
-66	cognition_s1	the psychological result of perception and learning and reasoning	198669	6
-67	arrange_s1	put into a proper or systematic order	198645	308
-68	choose_s1	decide between alternatives	198461	93
-69	rule_s1	a principle or condition that customarily governs behavior	198317	219
-70	value_s1	a numerical quantity measured or assigned or computed	198184	481
-71	require_s1	require as useful, just, or proper	197682	305
-72	building_s1	a structure that has a roof and walls and stands more or less permanently in one place	197246	516
-73	difficulty_s3	a condition or state of affairs almost beyond one's ability to deal with and requiring great effort to bear or overcome	197060	49
-74	understand_s1	know and comprehend the nature or meaning of	196917	187
-75	problem_s2	a question raised for consideration or solution	196904	95
-76	connect_s1	connect, fasten, or put together two or more pieces	196705	377
-77	be_born_s1	come into existence through birth	196598	128
-78	return_s1	document giving the tax collector information about the taxpayer's tax liability	196436	82
-79	well_s10	(often used as a combining form) in a good or proper or satisfactory manner or to a high standard (`good' is a nonstandard dialectal variant for `well')	196263	166
-80	absolutely_s2	totally and definitely; without question	195647	11
-81	right_s1	an abstract idea of that which is due to a person or governmental body by law or tradition or nature	194882	384
-82	physically_s1	in accord with physical laws	194819	121
-83	associate_s6	make a logical or causal connection	194506	462
-84	satisfy_s3	fill or meet a want or need	194440	24
-85	force_s11	to cause to do through pressure or necessity, by physical, moral or intellectual means :	193973	176
-86	sense_s1	a general conscious awareness	193424	39
-87	formal_s3	being in accord with established forms and conventions and requirements (as e.g. of formal dress)	193411	196
-88	opinion_s2	a message expressing a belief about something; the expression of a belief that is held with confidence but not substantiated by positive knowledge or proof	193408	18
-89	principle_s1	a basic generalization that is accepted as true and that can be used as a basis for reasoning or conduct	193359	35
-90	certainty_s1	the state of being certain	192650	34
-91	agree_s2	consent or assent to a condition, or agree to do something	192508	37
-92	statement_s1	a message that is stated or declared; a communication (oral or written) setting forth particulars or facts etc	191638	235
-93	harmony_s3	a harmonious state of things in general and of their properties (as of colors and sounds); congruity of parts with one another and with the whole	191619	11
-94	character_s3	the inherent complex of attributes that determines a persons moral and ethical actions and reactions	191613	26
-95	money_s1	the most common medium of exchange; functions as legal tender	191073	608
-96	logical_s1	capable of or reflecting the capability for correct and valid reasoning	188365	48
-97	opposed_s1	being in opposition or having an opponent	181895	20
-98	way_s6	any artifact consisting of a road or path affording passage from one place to another	171131	20
-99	grasping_s2	the act of gripping something firmly with the hands (or the tentacles)	154798	14
-100	work_of_art_s1	art that is a product of one of the fine arts (especially a painting or sculpture of artistic merit)	152516	29
-101	take_s6	get into one's hands, take physically	151763	55
-102	offspring_s1	the immediate descendants of a person	142037	69
+1	have_s2	have or possess, either in a concrete or an abstract sense	204923	14155
+2	not_s1	negation of a word or group of words	204907	4930
+3	entity_s1	that which is perceived or known or inferred to have its own distinct existence (living or nonliving)	204891	116
+4	time_s5	the continuum of experience in which events pass from the future through the present to the past	204868	249
+5	mind_s1	that which is responsible for one's thoughts and feelings; the seat of the faculty of reason	204769	314
+6	human_s1	a member of the genus Homo	204757	264
+7	part_s1	something determined in relation to something that includes it	204708	2531
+8	thing_s8	an entity that is not named specifically	204586	811
+9	real_s4	being or occurring in fact or actuality; having verified existence; not illusory	204584	117
+10	judgment_s1	an opinion formed by judging something	204579	116
+11	number_s1	the property possessed by a sum or total or indefinite quantity of units or individuals	204451	680
+12	perceive_s2	become conscious of	204423	128
+13	specific_s3	(sometimes followed by `to') applying to or characterized by or distinguishing something particular or special or unique	204403	423
+14	own_s1	have ownership or possession of	204381	122
+15	power_s1	possession of controlling influence	204361	646
+16	add_s2	make an addition (to); join or combine or unite with others; increase the quality, quantity, size or scope of	204258	364
+17	live_s1	inhabit or live in; be an inhabitant of	204253	967
+18	area_s1	a particular geographical region of indefinite boundary (usually serving some special purpose or distinguished by its people or culture or geography)	204250	828
+19	establish_s3	show by evidence that something is valid	204070	29
+20	behavior_s1	manner of acting or controlling yourself	204042	442
+21	phenomenon_s1	any state or process known through the senses rather than by intuition or reasoning	204040	127
+22	previous_s1	just preceding something else in time or order	204037	89
+23	action_s1	something done (usually as opposed to something said)	204021	635
+24	form_s18	to compose or represent:	203978	1418
+25	enterprise_s1	a purposeful or industrious undertaking (especially one that requires effort or boldness)	203976	37
+26	precise_s1	sharply exact or accurate or delimited	203951	31
+27	explicit_s1	precisely and clearly expressed or readily observable; leaving nothing to implication	203950	36
+28	important_s1	of great significance or value	203934	625
+29	have_in_mind_s1	intend to refer to	203891	3
+30	goal_s1	the state of affairs that a plan is intended to achieve and that (when achieved) terminates behavior intended to achieve it	203874	160
+31	attention_s1	the process whereby a person concentrates on some features of the environment to the (relative) exclusion of others	203860	304
+32	large_s2	above average in size or number or quantity or magnitude or extent	203764	5444
+33	effort_s2	use of physical or mental energy; hard work	203749	163
+34	come_into_s1	obtain, especially accidentally	203746	8
+35	degree_s1	a position on a scale of intensity or amount or quality	203711	508
+36	knowledge_s1	the psychological result of perception and learning and reasoning	203010	361
+37	independent_s3	free from external control and constraint	202987	205
+38	capability_s1	the quality of being capable -- physically or intellectually or legally	202087	44
+39	sensation_s1	an unelaborated elementary awareness of stimulation	201853	120
+40	feeling_s1	the experiencing of affective and emotional states	201837	706
+41	understand_s1	know and comprehend the nature or meaning of	201709	185
+42	rule_s1	a principle or condition that customarily governs behavior	201692	222
+43	extent_s1	the point or degree to which something extends	200706	264
+44	desirable_s1	worth having or seeking or achieving	200607	46
+45	normal_s2	conforming with or constituting a norm or standard or level or type or social norm; not abnormal	200340	358
+46	consistent_s1	(sometimes followed by `with') in agreement or consistent or reliable	200294	24
+47	develop_s10	grow, progress, unfold, or evolve through a process of evolution, natural growth, differentiation, or a conducive environment	200171	36
+48	hold_s14	keep in mind or convey as a conviction or view	199939	65
+49	relevant_s1	having a bearing on or connection with the subject at issue	199855	41
+50	life_s4	the condition of living or the state of being alive	199670	35
+51	worthy_s2	having worth or merit or value; being honorable or admirable	199554	109
+52	foundation_s1	the basis on which something is grounded	199124	13
+53	principle_s3	a basic truth or law or assumption	199121	181
+54	favorable_s1	encouraging or approving or pleasing	198530	54
+55	arrange_s1	put into a proper or systematic order	198421	308
+56	choose_s1	decide between alternatives	198237	93
+57	assign_s1	give an assignment to (a person) to a post, or assign a task to (a person)	198113	150
+58	value_s1	a numerical quantity measured or assigned or computed	197941	481
+59	require_s1	require as useful, just, or proper	197435	305
+60	reference_s1	a remark that calls attention to something or someone	197207	17
+61	building_s1	a structure that has a roof and walls and stands more or less permanently in one place	196979	516
+62	difficulty_s3	a condition or state of affairs almost beyond one's ability to deal with and requiring great effort to bear or overcome	196793	49
+63	problem_s2	a question raised for consideration or solution	196627	95
+64	cognition_s1	the psychological result of perception and learning and reasoning	196524	3
+65	connect_s1	connect, fasten, or put together two or more pieces	196415	377
+66	be_born_s1	come into existence through birth	196304	128
+67	agree_s2	consent or assent to a condition, or agree to do something	195670	37
+68	modifier_s1	a content word that qualifies the meaning of a noun or verb	195487	19
+69	skill_s1	an ability that has been acquired by training	195454	230
+70	return_s1	document giving the tax collector information about the taxpayer's tax liability	195169	82
+71	well_s10	(often used as a combining form) in a good or proper or satisfactory manner or to a high standard (`good' is a nonstandard dialectal variant for `well')	195006	166
+72	absolutely_s2	totally and definitely; without question	194853	11
+73	physically_s1	in accord with physical laws	194582	121
+74	right_s1	an abstract idea of that which is due to a person or governmental body by law or tradition or nature	194572	384
+75	associate_s6	make a logical or causal connection	194193	459
+76	satisfy_s3	fill or meet a want or need	194127	24
+77	force_s11	to cause to do through pressure or necessity, by physical, moral or intellectual means :	193653	176
+78	sense_s1	a general conscious awareness	192977	39
+79	opinion_s2	a message expressing a belief about something; the expression of a belief that is held with confidence but not substantiated by positive knowledge or proof	192969	18
+80	formal_s3	being in accord with established forms and conventions and requirements (as e.g. of formal dress)	192956	196
+81	principle_s1	a basic generalization that is accepted as true and that can be used as a basis for reasoning or conduct	192903	35
+82	certainty_s1	the state of being certain	192350	34
+83	determine_s1	establish after a calculation, investigation, experiment, survey, or study	191834	438
+84	statement_s1	a message that is stated or declared; a communication (oral or written) setting forth particulars or facts etc	191178	235
+85	character_s3	the inherent complex of attributes that determines a persons moral and ethical actions and reactions	191088	26
+86	harmony_s3	a harmonious state of things in general and of their properties (as of colors and sounds); congruity of parts with one another and with the whole	191041	11
+87	money_s1	the most common medium of exchange; functions as legal tender	190515	608
+88	logical_s1	capable of or reflecting the capability for correct and valid reasoning	188127	48
+89	opposed_s1	being in opposition or having an opponent	181725	20
+90	way_s6	any artifact consisting of a road or path affording passage from one place to another	171056	20
+91	grasping_s2	the act of gripping something firmly with the hands (or the tentacles)	152858	14
+92	take_s6	get into one's hands, take physically	149821	55
+93	offspring_s1	the immediate descendants of a person	141975	69

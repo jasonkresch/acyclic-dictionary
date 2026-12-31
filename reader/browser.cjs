@@ -34,8 +34,10 @@ const release=JSON.parse(fs.readFileSync(require('node:path').join(__dirname,'..
      assert.equal((await page.locator('.pHeading h1').innerText()).toLowerCase(),word);
      await page.goBack();assert.equal(await label(),key)
    }
-   for (const [spelling,target] of [['attack','attack_s5'],['fight','fight_s2'],['anxiety','anxiety_s2'],['orderly','orderly_s4']])await enter(spelling,target);
+   for (const [spelling,target] of [['attack','attack_s5'],['fight','fight_s2'],['anxiety','anxiety_s2'],['orderly','orderly_s4'],['find','find_s4'],['object','object_s1'],['art','art_s2'],['lisp','lisp_s1']])await enter(spelling,target);
    for (const [from,word,to] of [
+     ['lisp_s1','s','s_s5'],['object_s3','grammar','grammar_s1'],['word_s1','language','language_s1'],
+     ['come_upon_s1','find','find_s4'],['work_of_art_s1','art','art_s1'],['art_s1','artistic creation','art_s2'],
      ['person_s1','human being','human_being_s1'],['human_being_s1','person','person_s4'],
      ['person_s4','entity','entity_s1'],['person_s4','has','have_s2'],['person_s4','mind','mind_s1'],
      ['human_being_s1','human','human_s1'],['human_s4','human being','human_being_s1'],
@@ -101,6 +103,11 @@ const release=JSON.parse(fs.readFileSync(require('node:path').join(__dirname,'..
    assert.equal(await page.locator('h1').textContent(),'Mathematical kernel');
    await page.locator('[data-page="coverage"]').click();
    assert.match(await page.locator('#cvRow0').innerText(),/83 model & grammar inputs/);
+   await press(page.locator('.cvDirectory a'));assert.match(page.url(),/#view-grammar$/);
+   await press(page.locator('#gWords'));
+   assert.equal(await page.locator('#gRows .pPager small').textContent(),'1–10 of '+release.grammar_word_forms.toLocaleString('en-US'));
+   await press(page.locator('#gRoles'));assert(await page.locator('#gRows').innerText().then(text=>text.includes('the ↗')));
+   await page.goBack();assert.match(page.url(),/#coverage$/);
    const toggle=page.locator('#cvToggle'),inputPanel=page.locator('#cvInputs');
    assert(await inputPanel.isHidden());await press(toggle);assert(await inputPanel.isVisible());
    assert.equal(await inputPanel.locator('a').count(),83);

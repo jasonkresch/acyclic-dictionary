@@ -192,11 +192,26 @@ async function run(){
  enter('electron_s1');assert(pageHTML().includes('Particle physics'));
  setMode(1);setMode(2);setMode(0);
  coverage();
- for(const [query,target] of [['sensation_s1','sensation_s1'],['have in mind','have_in_mind_s1'],['form_s18','form_s18'],['form_s1','form_s1'],['have','have_s2']]){
+ for(const [query,target] of [['sensation_s1','sensation_s1'],['have in mind','have_in_mind_s1'],['form_s18','form_s18'],['principle_s1','principle_s1'],['principle_s3','principle_s3'],['have','have_s2']]){
    cvFind(query);const j=CV.rows[CV.k-1][0];assert.equal(D[j].l,target);
    assert($('cvNow').innerHTML.includes(cvWord(j)));assert(cvWord(j).includes('>'+esc(D[j].n)+'</a>'));
  }
  assert.equal(CV.max,check.starts);
+ if(check.review.category){
+   const n=JSON.parse(fs.readFileSync(path.join(work,'eval.json'))).word_forms;
+   assert(pageHTML().includes('href="#view-grammar"')&&pageHTML().includes(fmt(n)+' word forms'));
+   assert.equal(GR.rows.filter(gWordForm).length,n);
+   assert(gWordForm({key:"one's"})&&gWordForm({key:'non-zero'})&&!gWordForm({key:'10s'}));
+   pOpen('grammar');$('gWords').checked=true;gFilter(0);
+   assert($('gRows').innerHTML.includes('1–10 of '+fmt(n)+'</small>'));
+   $('gRoles').checked=true;gFilter(0);
+   const both=GR.rows.filter(f=>gWordForm(f)&&gHasRole(f));
+   assert($('gRows').innerHTML.includes('1–10 of '+fmt(both.length)+'</small>'));
+   assert(['a','the','to'].every(k=>both.includes(GR.by.get(k))));
+   $('gWords').checked=$('gRoles').checked=false;
+   console.log({wordForms:n,roleForms:GR.rows.filter(gHasRole).length,wordFormsWithRoles:both.length});
+   coverage()
+ }
  for(const [k,p] of check.thresholds)assert.equal(CV.v.findIndex((v,j)=>cvRate(j)>=k),p);
  for(const den of ['all','lexical']){
    cvSet('den',den);assert.equal(CV.v.at(-1),D.length);
@@ -221,7 +236,7 @@ async function run(){
    const prior=fs.readFileSync(path.join(work,check.review.category?'source.html':'prior.html'),'utf8');
    if(check.review.category){
      assert.equal(D.length,check.senses);
-     for(const [word,label] of [['attack','attack_s5'],['fight','fight_s2'],['anxiety','anxiety_s2'],['orderly','orderly_s4']]){
+     for(const [word,label] of [['attack','attack_s5'],['fight','fight_s2'],['anxiety','anxiety_s2'],['orderly','orderly_s4'],['find','find_s4'],['object','object_s1'],['art','art_s2'],['lisp','lisp_s1']]){
        const bar=$('mainFindinput');bar.value=word;bar.oninput();bar.onkeydown({key:'Enter',preventDefault(){}});
        assert.equal(D[cur].l,label);enter(word+'_s1');
      }
@@ -243,6 +258,12 @@ async function run(){
      }
      assert(!D[id('use_s8')].d.includes(id('put_to_work_s1')));
      for (const [label,inputs] of Object.entries({
+       lisp_s1:['s_s5','z_s2','digraph_s1'],pothook_s1:['s_s5'],
+       object_s1:['entity_s1'],object_s3:['grammar_s1'],physical_object_s1:['entity_s1'],
+       word_s1:['language_s1'],grammar_s1:['language_s1','word_s1'],form_s1:['word_s1'],
+       find_s4:['perceive_s2'],find_s3:['find_s4'],find_s5:['find_s4','search_s6'],
+       come_upon_s1:['find_s4','unexpectedly_s1'],chlorophyll_s1:['find_s4'],convict_s3:['find_s13'],
+       art_s1:['art_s2'],work_of_art_s1:['art_s1'],art_s2:['creation_s1'],
        body_s1:['organism_s1'],head_s1:['body_s1','sense_organ_s1'],face_s1:['head_s1'],
        body_s5:['body_s1','head_s1','neck_s1','limb_s1'],forehead_s1:['face_s1'],
        hire_s3:['work_s1','agree_s2','pay_s2'],pay_s2:['exchange_s4'],
