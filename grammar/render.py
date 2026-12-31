@@ -67,13 +67,14 @@ by_word = {}
 for g,r in rows.items():
     by_word.setdefault(r['form'],[]).append(g)
 guide = ['# Grammar by meaning','',
-         'Look up a spelling or follow the teaching order. A link with a sense number ending in **s** followed by digits opens the ordinary dictionary. Each **g** number identifies one grammatical meaning. Examples illustrate a use and add no prerequisites.','',
+         'Look up a spelling or follow the teaching order. A link such as **person_s1** opens the ordinary dictionary. Each **g** number identifies one grammatical meaning. Examples illustrate a use and add no prerequisites.','',
          '[Starting meanings](#starting-meanings) · [Teaching order](#teaching-order) · [Assumptions and counts](../README.md) · [Offline reader](Grammar.html)','',
          '## Index','']
 for first in sorted({f[0] for f in by_word}):
     guide.extend(['**'+first.upper()+'**  '+ ' · '.join(f'[{w}](#{by_word[w][0]}) ({len(by_word[w])})' for w in sorted(by_word) if w.startswith(first)), ''])
 guide += ['## Starting meanings','',
-          'This order follows ordinary word definitions and counts grammar links with a proposed reading. It leaves unresolved uses open. The same spelling may appear more than once.', '',
+          'This order follows ordinary word definitions and counts grammar links with a proposed reading. It leaves unresolved uses open. The same spelling may appear more than once.',
+          'Only {:,} of {:,} occurrences of listed spellings have proposed links.'.format(stats['tokens']['single']+stats['tokens']['context'],stats['tagged']-stats['tokens']['outside']), '',
           '| Meaning | Why it starts here |','|---|---|']
 guide += [f'| {fmt(g)} | {why(g)} |' for g in model['starts']]
 guide += ['','## Teaching order','']
@@ -96,5 +97,6 @@ for step,g in enumerate(model['order'],1):
     others = [v for v in by_word[r['form']] if v!=g]
     if others:
         guide += ['**Other readings** &nbsp; '+span(others),'']
-    guide += ['[Index](#index) · [Starting meanings](#starting-meanings)','']
+    if step % 15 == 0:
+        guide += ['[Index](#index) · [Starting meanings](#starting-meanings)','']
 save(out/'Guide.md','\n'.join(guide))

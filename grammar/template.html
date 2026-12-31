@@ -51,7 +51,7 @@ const $=id=>document.getElementById(id), payload=JSON.parse($('data').textConten
 const {rows,models,stats,lex}=payload, fmt=n=>n.toLocaleString('en-US');
 const text=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 const modes={
- matched:'Trace each ordinary meaning through its dictionary definition. Count a grammar link when the word in context has a proposed reading. Leave undecided uses open.',
+ matched:'Trace each ordinary meaning through its dictionary definition. Count a grammar link when the word in context has a proposed reading. Undecided uses remain open.',
  all_readings:'Trace the same definitions. For each undecided use of a listed form, require every listed sense of that spelling. This intentionally overstates what a learner might need.',
  given:'Assume every ordinary word sense is already understood. Count only the grammar needed to teach the remaining meanings.',
  separate:'Use only explanations whose named prerequisites are themselves grammar senses. Supply a meaning whenever no such explanation is available.'};
@@ -80,7 +80,7 @@ function paint(){
  $('mode').value=mode;model=models[mode];
  pos=new Map(model.order.map((g,i)=>[g,i+1]));roots=new Set(model.starts);
  const sequence=model.order,r=rows[id],n=pos.get(id), start=roots.has(id);
- $('scenario').textContent=modes[mode];
+ $('scenario').textContent=modes[mode]+(mode==='matched'?' Proposed links cover '+(100*(stats.tokens.single+stats.tokens.context)/(stats.tagged-stats.tokens.outside)).toFixed(2)+'% of occurrences of these spellings.':'');
  const count=(v,low)=>v===low?String(v):low+'–'+v;
  $('numbers').innerHTML=[[count(roots.size,model.lower),'starting senses'],[sequence.length-roots.size,'derived in this order'],[sequence.length,'total meanings'],[count(model.word_starts.length,model.word_lower),'if counted by spelling']].map(([v,d])=>'<div><b>'+v+'</b>'+d+'</div>').join('');
  $('quality').textContent='The source marks '+fmt(stats.tagged)+' occurrences across stored definitions. '+fmt(stats.tokens.single+stats.tokens.context)+' have proposed readings, '+fmt(stats.tokens.ambiguous)+' remain undecided and '+fmt(stats.tokens.outside)+' fall outside the '+stats.grammar_forms+' spellings studied.';

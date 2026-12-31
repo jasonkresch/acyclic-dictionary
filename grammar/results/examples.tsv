@@ -1,0 +1,373 @@
+grammar_id	sense	start	end	definition
+not_g1	boolean_s1	157	160	of or relating to a combinatorial system devised by George Boole that combines propositions with the logical operators AND and OR and IF THEN and EXCEPT and NOT
+and_g1	abenaki_s1	43	46	a member of the Algonquian people of Maine and southern Quebec
+and_g2	wedding_night_s1	39	42	the night after the wedding when bride and groom sleep together
+and_g3	freeze-dry_s1	27	30	preserve by rapid freezing and subsequently drying in a vacuum
+and_g4	viscosity_s1	40	43	resistance of a liquid to shear forces (and hence to flow)
+and_g5	3_s1	43	46	the cardinal number that is the sum of one and one and one
+or_g1	agonistic_s1	3	5	of or relating to the athletic contests held in ancient Greece
+but_g1	cartilaginous_fish_s1	46	49	fishes in which the skeleton may be calcified but not ossified
+but_g2	little_slam_s1	12	15	winning all but one of the tricks in a hand of bridge
+but_g3	hayastan_s1	88	91	a landlocked republic in southwestern Asia; formerly an Asian soviet; modern Armenia is but a fragment of ancient Armenia which was one of the world's oldest civilizations; throughout 2500 years the Armenian people have been invaded and oppressed by their neighbors
+but_g4	general_practitioner_s1	36	39	a physician who is not a specialist but treats all illnesses
+nor_g1	solid_s5	51	54	of definite shape and volume; firm; neither liquid nor gaseous
+either_g1	cavernous_sinus_s1	0	6	either of a pair of large venous sinuses in the cranial cavity
+either_g2	equal_sign_s1	41	47	a sign indicating that the quantities on either side are equal
+neither_g1	solid_s5	36	43	of definite shape and volume; firm; neither liquid nor gaseous
+if_g1	catch_s4	36	38	anything that is caught (especially if it is worth catching)
+if_g3	leastways_s1	5	7	even if nothing else is true
+if_g4	bird's_eye_view_s1	24	26	a situation or topic as if viewed from an altitude or distance
+unless_g1	crotalus_s1	32	38	large rattlesnakes; seldom bite unless startled or pursuing prey
+though_g1	weakness_s5	30	36	a penchant for something even though it might not be good for you
+although_g1	foster-son_s1	31	39	someone who is raised as a son although not related by birth
+whereas_g1	law_of_effect_s1	133	140	(psychology) the principle that behaviors are selected by their consequences; behavior having good consequences tends to be repeated whereas behavior that leads to bad consequences is not repeated
+because_g1	ignorant_s3	8	15	unaware because of a lack of relevant information or knowledge
+so_g2	catch_s14	13	15	take hold of so as to seize or restrain or stop the motion of
+so_g3	overcome_s3	15	17	affect someone so strongly that they lose control or awareness
+so_g4	trample_s3	61	63	injure by repeatedly stepping on something or as if by doing so
+provided_g1	jonathan_trumbull_s1	61	69	American Revolutionary leader who as governor of Connecticut provided supplies for the Continental Army (1710-1785)
+all_g1	0_s2	33	36	indicating the absence of any or all units under consideration
+all_g2	dirt_s5	50	53	(of roads) not leveled or drained; unsuitable for all year travel
+every_g1	apiece_s1	11	16	to or from every one of two or more (considered individually)
+every_g2	semestral_s1	10	15	occurring every six months or during every period of six months
+some_g1	concave_polyhedron_s1	13	17	a polyhedron some of whose plane sections are concave polygons
+some_g2	gassing_s2	32	36	the deliberate act of poisoning some person or animal with gas
+some_g3	philippine_islands_s1	53	57	an archipelago in the southwestern Pacific including some 7000 islands
+each_g1	continuity_s1	36	40	the state of remaining connected at each point or at all times
+each_g2	eye_contact_s2	53	57	contact that occurs when two people look directly at each other
+any_g1	private_citizen_s1	28	31	a citizen who does not hold any official or public position
+any_g2	atrophy_s2	0	3	any weakening or degeneration (especially through lack of use)
+any_g3	skin-dive_s1	28	31	underwater swimming without any more breathing equipment than a snorkel
+no_g1	armchair_liberal_s1	37	39	a person of liberal ideals who takes no action to realize them
+no_g3	immateriality_s1	31	33	complete irrelevance requiring no further consideration
+more_g1	match_s2	33	37	a formal contest in which two or more persons or teams compete
+more_g2	class_cyclosporeae_s1	3	7	in more recent classifications superseded by the order Fucales
+most_g1	cocoa_s2	42	46	powder of ground roasted cacao beans with most of the fat removed
+most_g2	uppermost_s2	15	19	in or into the most prominent position, as in the mind
+many_g1	bengal_rose_s1	34	38	shrubby Chinese rose; ancestor of many cultivated garden roses
+few_g1	clementine_s2	53	56	a mandarin orange of a deep reddish orange color and few seeds
+few_g2	box_s9	50	53	separate partitioned area in a public place for a few people
+much_g1	labor-intensive_s1	47	51	requiring a large expenditure of labor but not much capital
+much_g2	wide-screen_s1	45	49	(motion pictures) projected on a screen with much greater width than height
+less_g1	subordinate_s3	47	51	rank or order as less important or consider of less value
+less_g2	tocainide_s1	85	89	antiarrhythmic drug (trade name Tonocard) used to treat ventricular arrhythmias when less dangerous drugs have failed
+another_g2	machine_translation_s1	55	62	the use of computers to translate from one language to another
+other_g1	browse_s5	20	25	to feed on grass or other vegetation where it grows
+other_g2	alternate_s9	43	48	occurring by turns; first one and then the other
+other_g3	blood_feud_s1	60	65	a feud in which members of the opposing parties murder each other
+others_g1	particular_s5	27	33	separate and distinct from others of the same group or category
+others_g2	pivot_s1	37	43	the person in a rank around whom the others wheel and maneuver
+little_g1	maroon_s4	32	38	leave stranded or isolated with little hope of rescue
+a_g1	aeration_s2	34	35	the act of charging a liquid with a gas making it effervescent
+a_g3	2-hitter_s1	0	1	a game in which a pitcher allows the opposing team only 2 hits
+a_g4	bland_s3	38	39	smoothly agreeable and courteous with a degree of sophistication
+a_g5	spring-clean_s1	56	57	thoroughly clean the entire house, often done only once a year
+an_g1	angledozer_s1	17	19	a bulldozer with an angled moldboard to push earth to one side
+an_g3	admixture_s2	0	2	an additional ingredient that is added by mixing with the base
+an_g4	troy_s1	90	92	a system of weights used for precious metals and gemstones; based on a 12-ounce pound and an ounce of 480 grains
+the_g1	adolescence_s1	24	27	the time period between the beginning of puberty and adulthood
+the_g2	front_yard_s1	38	41	the yard in front of a house; between the house and the street
+the_g3	aftermath_s1	0	3	the consequences of an event (especially a catastrophic event)
+the_g5	resolution_s7	114	117	(computer science) the number of pixels per square inch on a computer-generated display. The greater this number, the better the picture.
+i_g1	don't-know_s1	23	24	a person who responds `I don't know' in a public opinion poll
+you_g2	bureau_de_change_s1	32	35	(French) an establishment where you can exchange foreign money
+he_g1	business_traveler_s1	51	53	a traveler whose expenses are paid by the business he works for
+she_g1	hypatia_s1	34	37	Greek philosopher and astronomer; she invented the astrolabe (370-415)
+it_g1	air_cleaner_s1	60	62	a filter that removes dust from the air that passes through it
+it_g3	hunting_season_s1	24	26	the season during which it is legal to kill a particular species
+they_g1	orthostatic_hypotension_s1	49	53	low blood pressure occurring in some people when they stand up
+they_g2	overcome_s3	32	36	affect someone so strongly that they lose control or awareness
+him_g1	belay_s2	63	66	turn a rope round an object or person in order to secure it or him
+her_g1	ave_maria_s1	55	58	a salutation to the Virgin Mary now used in prayers to her
+her_g2	cornelia_otis_skinner_s1	32	35	United States actress noted for her one-woman shows (1901-1979)
+them_g1	astereognosis_s1	55	59	a loss of the ability to recognize objects by handling them
+them_g2	confinement_s2	58	62	the act of restraining of a person's liberty by confining them
+oneself_g1	incur_s1	5	12	make oneself subject to; bring upon oneself; become liable to
+yourself_g1	effacement_s2	40	48	withdrawing into the background; making yourself inconspicuous
+yourself_g2	401-k_s1	379	387	a retirement savings plan that is funded by employee contributions and (often) matching contributions from the employer; contributions are made from your salary before taxes and the funds grow tax-free until they are withdrawn, at which point they can be converted into an IRA; funds can be transferred if you change employers and you can (to some extent) manage the investments yourself
+himself_g1	flagellant_s1	33	40	a person who is whipped or whips himself for sexual gratification
+himself_g2	pump-and-dump_scheme_s1	135	142	an illegal scheme for making money by manipulating stock prices; the schemer persuades other people to buy the stock and then sells it himself as soon as the price of the stock rises
+herself_g1	suttee_s1	45	52	the act of a Hindu widow willingly cremating herself on the funeral pyre of her dead husband
+itself_g1	hemitripterus_americanus_s1	44	50	large sculpin of western Atlantic; inflates itself when caught
+itself_g2	opinion_s5	62	68	the reason for a court's judgment (as opposed to the decision itself)
+themselves_g1	long_haul_s2	48	58	a period of time sufficient for factors to work themselves out
+themselves_g2	biserrate_s1	41	51	having saw-like notches with the notches themselves similarly notched
+their_g1	herbicide_s1	50	55	a chemical agent that destroys plants or inhibits their growth
+their_g2	malingerer_s1	17	22	someone shirking their duty by feigning illness or incapacity
+our_g1	galactic_s1	39	42	of or relating to a galaxy (especially our galaxy the Milky Way)
+his_g1	brother_s3	31	34	a close friend who accompanies his buddies in their activities
+its_g1	albanian_s3	29	32	of or relating to Albania or its people or language or culture
+your_g2	embarrassment_s1	24	28	the shame you feel when your inadequacy or guilt is made public
+my_g1	nimby_s1	137	139	someone who objects to siting something in their own neighborhood but does not object to it being sited elsewhere; an acronym for not in my backyard
+ones_g1	inner_resource_s1	35	40	a resource provided by the mind or one's personal capabilities
+this_g2	1_s1	52	56	the smallest whole number or a numeral representing this number
+that_g1	absorber_s1	40	44	(physics) material in a nuclear reactor that absorbs radiation
+that_g2	argument_s1	40	44	a fact or assertion offered as evidence that something is true
+that_g3	snarl_s5	47	51	make a low angry noise like a dog or move with that noise
+that_g4	door-to-door_s2	47	51	omitting no one; from the door of one house to that of the next
+that_g6	overcome_s3	27	31	affect someone so strongly that they lose control or awareness
+that_g7	format_s5	39	43	divide (a disk) into marked sectors so that it may store data
+these_g2	hematopoeitic_stem_cell_s1	76	81	blood forming stem cells in the bone marrow; T cells and B cells arise from these stem cells
+those_g2	hostile_s3	46	51	not belonging to your own country's forces or those of an ally
+something_g1	argument_s1	45	54	a fact or assertion offered as evidence that something is true
+anything_g2	impatience_s1	36	44	a lack of patience; irritation with anything that causes delay
+what_g1	cognitive_content_s1	13	17	the whole of what someone has perceived, discovered or learned
+what_g2	head_s24	35	39	a line of text serving to indicate what the passage below it is about
+who_g1	armchair_liberal_s1	27	30	a person of liberal ideals who takes no action to realize them
+who_g2	tackle_s8	41	44	seize and throw down an opponent player, who usually carries the ball
+whom_g1	girl_s4	27	31	a girl or young woman with whom a man is romantically involved
+whom_g2	joliot-curie_s2	101	105	French nuclear physicist who was Marie Curie’s assistant and who worked with Marie Curie’s daughter, whom he married (taking this name). He and his wife discovered how to synthesize new radioactive elements (1900-1958).
+whose_g1	artist_s1	9	14	a person whose creative work shows sensitivity and imagination
+whose_g3	jeanne_antoinette_poisson_s1	49	54	French noblewoman who was the lover of Louis XV, whose policies she influenced (1721-1764)
+which_g1	2-hitter_s1	10	15	a game in which a pitcher allows the opposing team only 2 hits
+which_g2	squill_s1	24	29	bulb of the sea squill, which is sliced, dried, and used as an expectorant
+which_g3	alternative_pleading_s1	76	81	a pleading that alleges facts so separate that it is difficult to determine which facts the person intends to rely on
+when_g1	decision_s3	33	37	(boxing) a victory won on points when no knockout has occurred
+when_g3	space_bar_s1	53	57	the bar-shaped typewriter key that introduces spaces when used
+where_g1	abraham's_bosom_s1	10	15	the place where the just enjoy the peace of heaven after death
+where_g2	find_s5	5	10	find where someone or something is after searching for them
+whether_g1	pregnancy_test_s1	34	41	a physiological test to determine whether a woman is pregnant
+how_g2	adjust_s5	7	10	decide how much is to be paid on an insurance claim
+how_g3	batting_coach_s1	39	42	(baseball) someone who teaches batters how to bat better
+whereby_g1	vinification_s1	12	19	the process whereby fermentation changes grape juice into wine
+be_g1	cutout_s3	41	43	a part that is cut out or is intended to be cut out
+be_g4	air-to-air_missile_s1	22	24	a missile designed to be launched from one airplane at another
+be_g5	moonwalk_s1	50	52	a kind of dance step in which the dancer seems to be sliding on the spot
+being_g1	merchantability_s1	13	18	the state of being fit for market; ready to be bought or sold
+being_g4	double-edged_s1	11	16	capable of being interpreted in two usually contradictory ways
+been_g4	ad-lib_s4	28	32	said or done without having been planned or written in advance
+is_g1	negation_s1	17	19	A statement that is a refusal or denial of another statement.
+is_g3	isotonic_exercise_s1	54	56	exercise in which opposing muscles contract and there is controlled movement (tension is constant while the lengths of the muscles change)
+is_g4	acetic_anhydride_s1	16	18	a compound that is needed in order to refine opium into heroin
+is_g5	drogue_s4	46	48	a parachute used to decelerate an object that is moving rapidly
+is_g6	batter_s1	32	34	a baseball player whose turn it is to try to hit the ball thrown to them
+are_g1	candlewick_s2	19	22	loops of soft yarn are cut to give a tufted pattern
+are_g3	status_epilepticus_s1	27	30	a condition in which there are continuing attacks of epilepsy without intervals of consciousness; can lead to brain damage and death
+are_g4	base_s16	51	54	(linguistics) the form of a word after all affixes are removed
+are_g5	oligodactyly_s1	51	54	congenital condition in which some fingers or toes are missing
+are_g6	hire_s3	35	38	agree to pay someone for work they are to do
+was_g1	nereus_s1	35	38	In Greek mythology the sea god who was a son of Gaea and father of fifty daughters who lived in the sea.
+was_g4	henri_pitot_s1	41	44	French physicist for whom the Pitot tube was named (1695-1771)
+was_g5	break_s12	65	68	(tennis) a score consisting of winning a game when your opponent was serving
+were_g1	pretend_s6	60	64	behave as if one were someone else or as if something false were true
+were_g4	catacomb_s1	49	53	an underground tunnel with recesses where bodies were buried
+were_g5	finder_s1	28	32	someone who finds what they were searching for
+have_g2	assembly_s5	37	41	a unit consisting of components that have been fitted together
+has_g2	adaptation_s1	33	36	a written work (as a novel) that has been recast in a new form
+had_g2	re-afforestation_s1	46	49	the restoration (replanting) of a forest that had been reduced by fire or cutting
+having_g2	ad-lib_s4	21	27	said or done without having been planned or written in advance
+do_g1	don't-know_s1	25	27	a person who responds `I don't know' in a public opinion poll
+does_g1	auditor_s2	35	39	a student who attends a course but does not take it for credit
+did_g1	runoff_s2	53	56	a final election to resolve an earlier election that did not produce a winner
+can_g1	alphabetiser_s1	22	25	a literate person who can arrange items in alphabetical order
+can_g2	broadcast_area_s1	47	50	the area over which a radio or tv transmission can be received
+could_g1	cachet_s2	47	52	a warrant formerly issued by a French king who could warrant imprisonment or death in a signed letter under his seal
+could_g2	dirty_laundry_s1	22	27	personal matters that could be embarrassing if made public
+will_g1	rain_check_s1	35	39	a promise that an unaccepted offer will be renewed in the future
+would_g5	coue_s1	84	89	French psychotherapist who claimed that if one imagined one was getting better, one would get better (1857-1926)
+must_g1	connotation_s1	9	13	what you must know in order to determine the reference of an expression
+may_g1	cartilaginous_fish_s1	29	32	fishes in which the skeleton may be calcified but not ossified
+might_g1	irony_s2	25	30	incongruity between what might be expected and what actually occurs
+should_g1	temptation_s2	53	59	the desire to have or do something that you know you should avoid
+of_g1	american_falls_s1	7	9	a part of Niagara Falls in western New York (north of Buffalo)
+of_g2	abenaki_s1	9	11	a member of the Algonquian people of Maine and southern Quebec
+of_g3	cavernous_sinus_s1	17	19	either of a pair of large venous sinuses in the cranial cavity
+of_g4	bob_s5	27	29	a small float usually made of cork; attached to a fishing line
+of_g5	attach_s5	26	28	take temporary possession of as a security, by legal authority
+of_g6	anomalopteryx_s1	45	47	the smallest moa; slender moa about the size of a large turkey
+of_g8	alienism_s1	45	47	an obsolete term for the study and treatment of mental illness
+of_g9	meteorological_satellite_s1	44	46	a satellite that transmits frequent picture of the earth below
+of_g10	anglo-saxon_s1	23	25	a native or inhabitant of England prior to the Norman Conquest
+of_g11	dandie_dinmont_s1	8	10	a breed of small terrier with long wiry coat and drooping ears
+of_g12	acceptability_s1	27	29	satisfactoriness by virtue of conforming to approved standards
+of_g13	spade_casino_s1	48	50	a form of casino in which spades have the value of one point
+of_g14	babylonian_s3	27	29	of or relating to the city of Babylon or its people or culture
+of_g15	damgalnunna_s1	53	55	(Babylonian) earth goddess; consort of Ea and mother of Marduk
+of_g16	0_s2	23	25	indicating the absence of any or all units under consideration
+of_g17	assembly_s5	18	20	a unit consisting of components that have been fitted together
+of_g18	ted_s1	14	16	a tough youth of 1950's and 1960's wearing Edwardian style clothes
+of_g19	agonistic_s1	0	2	of or relating to the athletic contests held in ancient Greece
+of_g21	deaf_s3	20	22	lacking or deprived of the sense of hearing wholly or in part
+in_g1	tankage_s1	23	25	the quantity contained in (or the capacity of) a tank or tanks
+in_g2	astropogon_stellatus_s1	6	8	found in West Indies; lives in mantle cavity of a living conch
+in_g4	bauhaus_s1	55	57	a German style of architecture begun by Walter Gropius in 1918
+in_g5	fractious_s3	24	26	unpredictably difficult in operation; likely to be troublesome
+in_g6	component_part_s1	21	23	something determined in relation to something that includes it
+in_g7	as_needed_s1	38	40	according to need (physicians use PRN in writing prescriptions)
+in_g8	fire_hydrant_s1	44	46	an upright hydrant for drawing water to use in fighting a fire
+in_g12	triune_s1	12	14	being three in one; used especially of the Christian Trinity
+in_g13	bivalent_s2	42	44	used of homologous chromosomes associated in pairs in synapsis
+in_g16	conservatory_s3	42	44	a greenhouse in which plants are arranged in a pleasing manner
+to_g1	erich_mendelsohn_s1	30	32	German architect who migrated to Palestine in 1937 (1887-1953)
+to_g2	handicap_s2	16	18	advantage given to a competitor to equalize chances of winning
+to_g3	attractive_s3	47	49	having the properties of a magnet; the ability to draw or pull
+to_g4	acetic_anhydride_s1	35	37	a compound that is needed in order to refine opium into heroin
+to_g5	anisotremus_virginicus_s1	40	42	black and gold grunt found from Bermuda to Caribbean to Brazil
+to_g6	artemisia_campestris_s1	26	28	European wormwood similar to common wormwood in its properties
+to_g7	barents_sea_s1	29	31	the part of the Arctic Ocean to the north of Norway and Russia
+to_g8	agonistic_s1	15	17	of or relating to the athletic contests held in ancient Greece
+to_g9	incineration_s1	53	55	the act of burning something completely; reducing it to ashes
+to_g12	immoderately_s2	0	2	to a degree that exceeds the bounds or reason or moderation
+to_g13	bob_s5	45	47	a small float usually made of cork; attached to a fishing line
+to_g14	enforcer_s1	20	22	one whose job it is to execute unpleasant tasks for a superior
+for_g1	alabaster_s1	51	54	a compact fine-textured, usually white gypsum used for carving
+for_g3	workhouse_s2	35	38	a county jail that holds prisoners for periods up to 18 months
+for_g4	purchase_s5	30	33	acquire something in exchange for money
+for_g5	bibliomaniacal_s1	47	50	characteristic of or characterized by or noted for bibliomania
+for_g9	alienism_s1	17	20	an obsolete term for the study and treatment of mental illness
+for_g13	on_s5	20	23	in a state required for something to function or be effective
+for_g15	smoker_s2	49	52	a party for men only (or one considered suitable for men only)
+for_g16	text-matching_s1	30	33	a computer program that looks for text that matches a given text
+by_g1	ampulla_s2	35	37	a flask that has two handles; used by Romans for wines or oils
+by_g2	admixture_s2	39	41	an additional ingredient that is added by mixing with the base
+by_g4	klondike_s1	80	82	a region in northwestern Canada where gold was discovered in 1896 but exhausted by 1910
+by_g7	commutation_s3	56	58	(law) the reduction in severity of a punishment imposed by law
+by_g11	erewhon_s1	26	28	a satirical novel written by Samuel Butler (1872) describing a fictitious land
+by_g12	acceptability_s1	17	19	satisfactoriness by virtue of conforming to approved standards
+by_g13	bibliomaniacal_s1	35	37	characteristic of or characterized by or noted for bibliomania
+by_g15	square_root_s1	30	32	a number that when multiplied by itself equals a given number
+with_g1	monogynic_s1	47	51	having one head or chief wife at a time (along with concubines)
+with_g2	a_fortiori_s1	0	4	with greater reason; for a still stronger, more certain reason
+with_g3	hammered_s1	17	21	shaped or worked with a hammer and often showing hammer marks
+with_g4	easy_s13	0	4	with ease (`easy' is sometimes used informally for `easily')
+with_g6	light_bread_s1	11	15	bread made with finely ground and usually bleached wheat flour
+with_g7	kurt_weill_s1	30	34	German composer; collaborated with Bertolt Brecht (1900-1950)
+with_g8	cardiology_s1	31	35	the branch of medicine dealing with the heart and its diseases
+with_g11	conscientiousness_s1	31	35	the quality of being in accord with the dictates of conscience
+with_g12	free_s10	5	9	part with a possession or right
+with_g13	civil_s1	44	48	applying to ordinary citizens as contrasted with the military
+on_g1	chatter_mark_s2	33	35	a mark made by a chattering tool on the surface of a workpiece
+on_g3	izaak_walton_s1	41	43	English writer remember for his treatise on fishing (1593-1683)
+on_g4	sunday_best_s1	49	51	the best attire you have which is worn to church on Sunday
+on_g5	watch_s4	56	58	the period during which someone (especially a guard) is on duty
+on_g6	board_measure_s1	45	47	a system of units for measuring lumber based on the board foot
+on_g8	sound_bite_s1	29	31	a very short speech; usually on radio or television
+on_g11	bay_of_campeche_s1	40	42	the southern part of the Gulf of Mexico on the coast of Mexico
+on_g14	canachites_canadensis_s1	33	35	North American grouse that feeds on evergreen buds and needles
+at_g1	floe_s1	56	58	a flat mass of ice (smaller than an ice field) floating at sea
+at_g2	mericarp_s1	50	52	a carpel with one seed; one of a pair split apart at maturity
+at_g3	ogler_s1	46	48	a viewer who gives a flirtatious or lewd look at another person
+at_g4	vroom_s1	50	52	the roaring sound made by a motor that is running at high speed
+at_g7	ball_hawk_s1	30	32	a team athlete who is skilled at stealing or catching the ball
+from_g1	butanol_s1	28	32	a flammable alcohol derived from butanes and used for solvents
+from_g2	edward_s8	16	20	King of England from 1272 to 1307; conquered Wales (1239-1307)
+from_g3	drag_s16	22	26	persuade to come away from something attractive or interesting
+from_g4	anemic_hypoxia_s1	18	22	hypoxia resulting from a decreased concentration of hemoglobin
+from_g5	kvass_s1	44	48	fermented beverage resembling beer but made from rye or barley
+from_g6	non-euclidean_geometry_s1	49	53	(mathematics) geometry based on axioms different from Euclid's
+from_g7	preserved_s1	10	14	prevented from decaying or spoiling and prepared for future use
+from_g8	katharevusa_s1	60	64	literary style of Modern Greek containing features borrowed from Koine
+from_g9	anisotremus_virginicus_s1	27	31	black and gold grunt found from Bermuda to Caribbean to Brazil
+from_g10	bump_s8	16	20	remove or force from a position of dwelling previously occupied
+from_g11	mild_s1	51	55	moderate in type or degree or effect or force; far from extreme
+into_g1	canton_river_s1	38	42	a river in southeast China that flows into the South China Sea
+into_g2	beginning_s4	51	55	the place where something begins, where it springs into being
+into_g3	genus_marsilea_s1	43	47	A genus of water ferns with leaves divided into four leaflets.
+into_g4	wrap_s7	6	10	crash into so as to coil around
+into_g5	investigating_s1	22	26	the work of inquiring into something thoroughly and systematically
+onto_g1	screen_s13	8	12	project onto a screen for viewing
+onto_g3	corridor_s1	43	47	an enclosed passageway; rooms usually open onto it
+without_g1	wholeheartedly_s1	44	51	with complete enthusiasm and commitment and without any doubts
+without_g2	essential_s2	10	17	such that without it something can not happen or exist
+without_g4	agglutinate_s1	27	34	join morphemes in sequence without losing their separate forms
+before_g1	victoria_day_s1	47	53	a public holiday in Canada on the Monday on or before May 24th
+before_g5	sub_judice_s1	0	6	before a judge or court of law; awaiting judicial determination
+after_g1	abraham's_bosom_s1	51	56	the place where the just enjoy the peace of heaven after death
+after_g4	vandyke_s2	29	34	a short pointed beard (named after the artist Anthony Vandyke)
+about_g1	accounting_s2	48	53	a system that provides quantitative information about finances
+about_g2	coryphaena_hippurus_s1	44	49	the more common dolphinfish valued as food; about six feet long
+about_g4	presage_s1	27	32	a foreboding about what is about to happen
+above_g1	altitude_s1	21	26	elevation especially above sea level or above the earth's surface
+above_g2	large_s2	0	5	above average in size or number or quantity or magnitude or extent
+under_g1	horse_blanket_s1	43	48	stable gear consisting of a blanket placed under the saddle
+under_g2	command_s2	26	31	a military unit or region under the control of a single officer
+under_g3	construct_s4	35	40	draw with suitable instruments and under specified conditions
+under_g4	dolichocephalic_s2	55	60	having a relatively long head with a cephalic index of under 75
+under_g5	case_history_s1	55	60	detailed record of the background of a person or group under study or treatment
+under_g7	0_s2	43	48	indicating the absence of any or all units under consideration
+below_g1	dip_s23	43	48	scoop up by plunging one's hand or a ladle below the surface
+below_g2	hadal_s1	44	49	relating to the deepest parts of the ocean (below 6000 meters)
+over_g2	glove_doll_s1	49	53	a puppet with a cloth body and hollow head; fits over the hand
+over_g4	brachycephalic_s2	51	55	having a short broad head with a cephalic index of over 80
+over_g5	unchanging_s1	54	58	conforming to the same principles or course of action over time
+over_g6	control_s5	45	49	the activity of managing or exerting control over something
+over_g7	logomach_s1	26	30	someone given to disputes over words
+over_g10	lather_s8	13	17	rub soap all over, usually with the purpose of cleaning
+through_g1	air_cleaner_s1	52	59	a filter that removes dust from the air that passes through it
+through_g2	diachronic_s1	70	77	used of the study of a phenomenon (especially language) as it changes through time
+through_g3	needle_biopsy_s1	39	46	biopsy of deep tissue that is obtained through a hollow needle
+through_g4	weekend_s1	50	57	a time period usually extending from Friday night through Sunday; more loosely defined as any period of successive days including one and only one Sunday
+among_g2	family_hypericaceae_s1	64	69	used in some classification systems for plants usually included among the Guttiferae
+among_g3	undistributed_s1	33	38	(of investments) not distributed among a variety of securities
+between_g1	distance_s1	34	41	the property created by the space between two objects or points
+between_g2	anomalistic_month_s1	7	14	period between successive perigees; approximately 27.5546 days
+between_g3	number_agreement_s1	20	27	agreement in number between words in the same grammatical construction
+between_g4	brotherhood_s1	21	28	the kinship relation between a male offspring and the siblings
+between_g5	alternative_s3	23	30	necessitating a choice between mutually exclusive possibilities
+between_g6	double_bond_s1	59	66	a covalent bond in which two pairs of electrons are shared between two atoms
+of_g23	aeration_s2	8	10	the act of charging a liquid with a gas making it effervescent
+of_g24	milliradian_s1	7	9	a unit of angular distance equal to one thousandth of a radian
+of_g25	africa_s1	36	38	the second largest continent, south of Europe and west of Asia
+around_g1	swathing_s1	24	30	cloth coverings wrapped around something (as a wound or a baby)
+around_g2	bebop_s1	42	48	an early form of modern jazz (originating around 1940)
+around_g4	geosynchronous_orbit_s1	17	23	a circular orbit around the Earth having a period of 24 hours
+across_g1	combine_s1	64	70	harvester that heads and threshes and cleans grain while moving across the field
+across_g2	bog_myrtle_s1	166	172	perennial plant of Europe and America having racemes of white or purplish flowers and intensely bitter trifoliate leaves; often rooting at water margin and spreading across the surface
+throughout_g1	evergreen_s2	39	49	(of plants and shrubs) bearing foliage throughout the year
+throughout_g2	channel_cat_s1	28	38	freshwater food fish common throughout central United States
+during_g1	cycle_s1	12	18	an interval during which a recurring sequence of events occurs
+during_g2	circumpolar_s1	60	66	(of a celestial body) continually visible above the horizon during the entire 360 degrees of daily travel
+while_g1	take_the_road_s1	29	34	give theatrical performances while traveling from town to town
+while_g2	hide-and-seek_s1	40	45	a game in which a child covers his eyes while the other players hide then tries to find them
+beyond_g3	incredible_s1	0	6	beyond belief or understanding
+outside_g1	serenade_s2	33	40	a song characteristically played outside the house of a woman
+inside_g1	inferior_planet_s1	36	42	any of the planets whose orbit lies inside the earth's orbit
+behind_g1	largemouth_s1	47	53	a large black bass; the angle of the jaw falls behind the eye
+beside_g1	bank_s1	35	41	sloping land (especially the slope beside a body of water)
+since_g1	new_hebrides_s1	53	58	a volcanic island republic in Melanesia; independent since 1980
+until_g1	kuala_lumpur_s1	48	53	the largest city and former capital of Malaysia until 2005
+until_g2	hole_card_s2	56	61	(poker) a playing card dealt face down and not revealed until the showdown
+underneath_g1	quick_s1	68	78	any area of the body that is highly sensitive to pain (as the flesh underneath the skin or a fingernail or toenail)
+within_g1	crosshead_s1	34	40	a heading of a subsection printed within the body of the text
+within_g2	annual_s3	26	32	completing its life cycle within a year
+within_g4	confine_s6	9	15	to close within bounds, limit or hold back from movement
+toward_g1	north_s8	32	38	situated in or facing or moving toward or coming from the north
+toward_g2	dendrite_s1	26	32	short fiber that conducts toward the cell body of the neuron
+towards_g1	aim_s9	27	34	intend (something) to move towards a certain goal
+towards_g2	racial_discrimination_s1	35	42	discriminatory or abusive behavior towards members of another race
+along_g1	radial_s3	22	27	relating to or moving along or having the direction of a radius
+along_g3	corrigenda_s1	36	41	a list of printing errors in a book along with their corrections
+upon_g2	graduate_s3	27	31	receive an academic degree upon completion of one's studies
+upon_g3	depend_s1	14	18	be contingent upon (something that is elided)
+upon_g4	amenable_s3	20	24	open to being acted upon in a certain way
+except_g1	whitefish_s1	53	59	any market fish--edible saltwater fish or shellfish--except herring
+except_g2	only_s8	6	12	never except when
+except_g3	beta_iron_s1	52	58	an allotrope of iron that is the same as alpha iron except that it is nonmagnetic; stable between 768 and 906 degrees centigrade
+against_g1	jainism_s1	47	54	sect founded in the 6th century BC as a revolt against Hinduism
+against_g2	propeller_s1	41	48	a mechanical device that rotates to push against air or water
+against_g3	precautional_s1	28	35	taken in advance to protect against possible danger or failure
+than_g1	barnacle_s2	23	27	European goose smaller than the brant; breeds in the far north
+than_g2	radiotelegraph_s1	50	54	telegraphy that uses transmission by radio rather than by wire
+as_g1	analeptic_s1	18	20	a medication used as a stimulant to the central nervous system
+as_g2	high_jump_s2	19	21	the act of jumping as high as possible over a horizontal bar
+as_g6	interdict_s3	27	29	destroy by firepower, such as an enemy's line of communication
+as_g8	rich_s1	51	53	people who have possessions and wealth (considered as a group)
+as_g9	cover_for_s1	42	44	provide an excuse or alibi for someone so as to cover up guilt
+as_g11	bird's_eye_view_s1	21	23	a situation or topic as if viewed from an altitude or distance
+like_g1	plum_tomato_s1	51	55	an Italian variety of cherry tomato that is shaped like a plum
+out_g1	evict_s2	43	46	expel from one's property or force to move out by a legal process
+per_g1	single_supplement_s1	30	33	a surcharge added to the cost per person when traveling alone
+via_g1	third_ventricle_s1	101	104	a narrow ventricle in the midplane below the corpus callosum; communicates with the fourth ventricle via the Sylvian aqueduct
+via_g2	talk_down_s3	62	65	direct and control (the flight of an airplane during landing) via radio
+beneath_g1	endogenetic_s1	29	36	of rocks formed or occurring beneath the surface of the earth
+up_g1	bedspring_s1	44	46	(usually plural) one of the springs holding up the mattress of a bed
+off_g1	breaker_s1	27	30	a quarry worker who splits off blocks of stone
+off_g3	queen_charlotte_sound_s1	30	33	an inlet of the Pacific Ocean off the coast of British Columbia
+near_g1	san_juan_hill_s1	24	28	a hill in eastern Cuba (near Santiago de Cuba) that was captured during the Spanish-American War
+despite_g1	shabby-genteel_s1	44	51	trying to maintain dignity and self respect despite shabbiness
+especially_g1	naloxone_s1	49	59	a potent narcotic antagonist (trade name Narcan) especially effective with morphine
+especially_g2	aftermath_s1	30	40	the consequences of an event (especially a catastrophic event)
+such_g1	articulation_s5	29	33	the act of joining things in such a way that motion is possible
+such_g2	silhouette_s3	25	29	project on a background, such as a screen, like a silhouette
+such_g3	inverted_s1	9	13	being in such a position that top and bottom are reversed
+such_g4	ostensible_s2	28	32	represented or appearing as such; pretended

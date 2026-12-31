@@ -1,0 +1,2813 @@
+scenario	step	id	form	reading	level	status	requires	stored_occurrences	active_occurrences
+separate	1	across_g1	across	crossing	0	forced		6	8
+separate	2	after_g3	after	following in space	0	forced		0	0
+separate	3	against_g1	against	opposition	0	forced		40	91
+separate	4	against_g2	against	contact	0	forced		16	25
+separate	5	against_g3	against	protection	0	forced		38	53
+separate	6	against_g4	against	background	0	forced		0	0
+separate	7	against_g6	against	violation	0	forced		0	0
+separate	8	against_g7	against	anticipation	0	forced		0	0
+separate	9	all_g2	all	totality	0	forced		3	5
+separate	10	all_g3	all	complete degree	0	forced		0	0
+separate	11	along_g1	along	lengthwise course	0	forced		21	29
+separate	12	along_g2	along	beside a route	0	forced		0	0
+separate	13	along_g4	along	progress	0	forced		0	0
+separate	14	among_g1	among	surrounded	0	forced		0	0
+separate	15	among_g3	among	distribution	0	forced		6	12
+separate	16	among_g4	among	interaction	0	forced		0	0
+separate	17	an_g1	an	instance	0	cycle		509	908
+separate	18	an_g2	an	generic	0	cycle		0	0
+separate	19	an_g4	an	unit	0	cycle		2	3
+separate	20	and_g2	and	group formation	0	forced		32	45
+separate	21	and_g5	and	addition	0	forced		21	123
+separate	22	another_g1	another	additional instance	0	forced		0	0
+separate	23	any_g1	any	unrestricted existential	0	forced		42	83
+separate	24	any_g2	any	free choice	0	forced		2491	3690
+separate	25	any_g3	any	degree	0	forced		4	5
+separate	26	anything_g2	anything	free choice	0	forced		76	114
+separate	27	are_g1	are	predication	0	forced		8	7
+separate	28	are_g2	are	identity	0	forced		0	0
+separate	29	are_g3	are	existence	0	forced		2	1
+separate	30	are_g4	are	passive	0	forced		1115	1905
+separate	31	are_g5	are	progressive	0	forced		48	73
+separate	32	are_g6	are	planned or required event	0	forced		1	2
+separate	33	are_g7	are	location	0	forced		0	0
+separate	34	around_g1	around	surrounding	0	cycle		49	87
+separate	35	around_g3	around	scattered locations	0	cycle		0	0
+separate	36	around_g4	around	circular path	0	forced		26	41
+separate	37	around_g5	around	avoidance	0	forced		0	0
+separate	38	as_g1	as	role or class	0	forced		1346	2559
+separate	39	as_g10	as	proportional change	0	forced		0	0
+separate	40	as_g8	as	classification by judgment	0	forced		159	301
+separate	41	at_g4	at	rate or level	0	forced		54	85
+separate	42	at_g8	at	occasion	0	forced		0	0
+separate	43	be_g1	be	predication	0	forced		18	20
+separate	44	be_g2	be	identity	0	forced		0	0
+separate	45	be_g3	be	existence	0	forced		0	0
+separate	46	be_g4	be	passive	0	forced		1577	2535
+separate	47	be_g5	be	progressive	0	forced		7	16
+separate	48	be_g7	be	location	0	cycle		0	0
+separate	49	been_g6	been	visit	0	forced		0	0
+separate	50	before_g1	before	earlier time	0	cycle		140	235
+separate	51	before_g2	before	prior position	0	cycle		0	0
+separate	52	before_g4	before	priority	0	forced		0	0
+separate	53	before_g5	before	presence	0	forced		11	17
+separate	54	behind_g1	behind	rear side	0	cycle		5	13
+separate	55	behind_g2	behind	lag	0	forced		0	0
+separate	56	behind_g5	behind	earlier experience	0	forced		0	0
+separate	57	being_g1	being	predication	0	forced		10	17
+separate	58	being_g2	being	identity	0	forced		0	0
+separate	59	being_g5	being	ongoing behavior	0	forced		0	0
+separate	60	below_g1	below	lower position	0	cycle		23	35
+separate	61	beneath_g3	beneath	unworthy	0	forced		0	0
+separate	62	beside_g3	beside	irrelevance	0	forced		0	0
+separate	63	between_g1	between	spatial interval	0	forced		145	234
+separate	64	between_g4	between	interaction	0	forced		188	300
+separate	65	between_g5	between	comparison or choice	0	forced		34	53
+separate	66	both_g1	both	pairwise distribution	0	forced		0	0
+separate	67	both_g2	both	pair together	0	forced		0	0
+separate	68	but_g4	but	correction	0	forced		54	76
+separate	69	by_g1	by	agent	0	forced		1381	2142
+separate	70	by_g10	by	dimensions or multiplication	0	forced		0	0
+separate	71	by_g11	by	authorship	0	forced		13	17
+separate	72	by_g12	by	cause	0	cycle		575	1000
+separate	73	by_g6	by	amount of change	0	forced		0	0
+separate	74	by_g8	by	unit or grouping	0	forced		0	0
+separate	75	can_g1	can	ability	0	forced		53	91
+separate	76	can_g4	can	request	0	forced		0	0
+separate	77	could_g1	could	ability in the past	0	forced		1	2
+separate	78	could_g3	could	permission	0	forced		0	0
+separate	79	could_g4	could	polite request	0	forced		0	0
+separate	80	did_g1	did	support	0	forced		7	9
+separate	81	did_g2	did	substitute	0	forced		0	0
+separate	82	did_g3	did	emphasis	0	forced		0	0
+separate	83	did_g4	did	perform	0	forced		0	0
+separate	84	do_g1	do	support	0	given		54	94
+separate	85	do_g2	do	substitute	0	forced		0	0
+separate	86	do_g3	do	emphasis	0	forced		0	0
+separate	87	do_g4	do	perform	0	forced		0	0
+separate	88	does_g1	does	support	0	forced		174	279
+separate	89	does_g2	does	substitute	0	forced		0	0
+separate	90	does_g3	does	emphasis	0	forced		0	0
+separate	91	does_g4	does	perform	0	forced		0	0
+separate	92	each_g1	each	individual distribution	0	forced		382	647
+separate	93	each_g2	each	reciprocity	0	forced		75	132
+separate	94	either_g1	either	choice	0	forced		325	539
+separate	95	either_g3	either	negative addition	0	forced		0	0
+separate	96	especially_g2	especially	focused example	0	forced		1485	2340
+separate	97	especially_g3	especially	special purpose	0	forced		0	0
+separate	98	every_g2	every	regular recurrence	0	forced		41	64
+separate	99	except_g1	except	exclusion	0	cycle		42	70
+separate	100	few_g1	few	low count	0	forced		29	45
+separate	101	for_g10	for	comparison standard	0	forced		0	0
+separate	102	for_g11	for	scheduled time	0	forced		0	0
+separate	103	for_g12	for	distance	0	forced		0	0
+separate	104	for_g13	for	event participant	0	forced		16	19
+separate	105	for_g15	for	suitability	0	forced		129	189
+separate	106	for_g16	for	object sought	0	forced		92	142
+separate	107	for_g17	for	occasion	0	forced		0	0
+separate	108	for_g2	for	beneficiary	0	forced		0	0
+separate	109	for_g3	for	duration	0	forced		86	158
+separate	110	for_g4	for	exchange	0	forced		2	6
+separate	111	for_g6	for	intended recipient	0	forced		0	0
+separate	112	for_g7	for	destination	0	forced		0	0
+separate	113	for_g9	for	representation or substitution	0	forced		303	645
+separate	114	from_g1	from	place of origin	0	forced		368	601
+separate	115	from_g10	from	viewpoint	0	forced		9	16
+separate	116	from_g11	from	distance reference	0	forced		39	55
+separate	117	from_g3	from	separation	0	forced		279	497
+separate	118	from_g6	from	distinction	0	forced		138	232
+separate	119	from_g7	from	prevention	0	forced		29	60
+separate	120	from_g8	from	informational source	0	forced		10	14
+separate	121	from_g9	from	range start	0	forced		220	444
+separate	122	had_g1	had	possession	0	forced		0	0
+separate	123	had_g2	had	perfect	0	forced		13	22
+separate	124	had_g3	had	obligation	0	forced		0	0
+separate	125	had_g4	had	causative	0	forced		0	0
+separate	126	had_g5	had	experience	0	forced		0	0
+separate	127	had_g6	had	feature or part	0	forced		0	0
+separate	128	had_g7	had	continuing perfect	0	forced		0	0
+separate	129	had_g8	had	relationship	0	forced		0	0
+separate	130	had_g9	had	consumption	0	forced		0	0
+separate	131	has_g1	has	possession	0	forced		0	0
+separate	132	has_g2	has	perfect	0	forced		365	580
+separate	133	has_g3	has	obligation	0	forced		0	0
+separate	134	has_g4	has	causative	0	forced		0	0
+separate	135	has_g5	has	experience	0	forced		0	0
+separate	136	has_g6	has	feature or part	0	forced		0	0
+separate	137	has_g7	has	continuing perfect	0	forced		0	0
+separate	138	has_g8	has	relationship	0	forced		0	0
+separate	139	has_g9	has	consumption	0	forced		0	0
+separate	140	have_g2	have	perfect	0	forced		130	219
+separate	141	have_g4	have	causative	0	forced		0	0
+separate	142	have_g5	have	experience	0	forced		0	0
+separate	143	have_g7	have	continuing perfect	0	forced		0	0
+separate	144	have_g9	have	consumption	0	forced		0	0
+separate	145	he_g1	he	masculine referent	0	forced		273	585
+separate	146	herself_g1	herself	reflexive	0	forced		3	3
+separate	147	herself_g2	herself	emphatic	0	forced		0	0
+separate	148	himself_g1	himself	reflexive	0	forced		29	49
+separate	149	himself_g2	himself	emphatic	0	forced		1	1
+separate	150	how_g2	how	degree question	0	forced		18	26
+separate	151	how_g3	how	manner specified	0	forced		20	42
+separate	152	i_g1	i	speaker	0	forced		9	11
+separate	153	if_g5	if	counterfactual	0	forced		0	0
+separate	154	in_g10	in	delay	0	forced		0	0
+separate	155	in_g11	in	clothing	0	forced		0	0
+separate	156	in_g13	in	arrangement	0	forced		106	182
+separate	157	in_g2	in	geographic location	0	forced		2640	5031
+separate	158	in_g4	in	time interval	0	cycle		1630	3306
+separate	159	in_g5	in	state	0	forced		114	206
+separate	160	in_g8	in	activity	0	forced		470	793
+separate	161	in_g9	in	completion time	0	forced		0	0
+separate	162	into_g3	into	division	0	forced		152	253
+separate	163	into_g4	into	collision	0	forced		2	4
+separate	164	into_g5	into	inquiry	0	forced		9	20
+separate	165	into_g7	into	extension in time	0	forced		0	0
+separate	166	into_g8	into	interest	0	forced		0	0
+separate	167	is_g1	is	predication	0	forced		34	44
+separate	168	is_g2	is	identity	0	forced		0	0
+separate	169	is_g3	is	existence	0	forced		1	1
+separate	170	is_g4	is	passive	0	forced		3145	5066
+separate	171	is_g5	is	progressive	0	forced		156	253
+separate	172	is_g6	is	planned or required event	0	forced		2	1
+separate	173	is_g7	is	location	0	forced		0	0
+separate	174	it_g2	it	impersonal	0	forced		0	0
+separate	175	it_g4	it	identification	0	forced		0	0
+separate	176	itself_g1	itself	reflexive	0	forced		51	90
+separate	177	itself_g2	itself	emphatic	0	forced		17	22
+separate	178	less_g3	less	subtraction	0	forced		0	0
+separate	179	less_g4	less	still less	0	forced		0	0
+separate	180	like_g1	like	similarity	0	forced		187	350
+separate	181	like_g3	like	manner	0	cycle		0	0
+separate	182	little_g1	little	low amount	0	forced		4	8
+separate	183	little_g3	little	low degree	0	forced		0	0
+separate	184	many_g1	many	large count	0	forced		540	1054
+separate	185	may_g1	may	possibility	0	cycle		87	145
+separate	186	may_g2	may	permission	0	cycle		0	0
+separate	187	may_g4	may	wish	0	forced		0	0
+separate	188	might_g1	might	possibility	0	forced		16	29
+separate	189	might_g2	might	permission request	0	forced		0	0
+separate	190	might_g4	might	wish	0	forced		0	0
+separate	191	might_g5	might	suggestion	0	forced		0	0
+separate	192	more_g1	more	greater quantity	0	forced		198	303
+separate	193	more_g2	more	greater degree	0	forced		19	37
+separate	194	more_g3	more	additional	0	forced		0	0
+separate	195	much_g1	much	large amount	0	forced		60	97
+separate	196	much_g2	much	high degree	0	forced		10	21
+separate	197	must_g2	must	inference	0	forced		0	0
+separate	198	near_g1	near	spatial proximity	0	forced		4	6
+separate	199	near_g2	near	temporal proximity	0	forced		0	0
+separate	200	near_g3	near	approximate value	0	cycle		0	0
+separate	201	not_g1	not	negation	0	forced		1	1
+separate	202	of_g11	of	kind specified	0	forced		1355	2394
+separate	203	of_g14	of	identifying name	0	forced		279	556
+separate	204	of_g15	of	personal relation	0	cycle		762	1332
+separate	205	of_g16	of	selected relation	0	forced		1840	2956
+separate	206	of_g17	of	collection makeup	0	forced		4916	9032
+separate	207	of_g19	of	domain association	0	cycle		2094	2724
+separate	208	of_g2	of	subset or member	0	cycle		4192	6765
+separate	209	of_g21	of	removal	0	forced		49	88
+separate	210	of_g23	of	content specification	0	forced		2582	4829
+separate	211	of_g24	of	dimension measured	0	forced		483	775
+separate	212	of_g3	of	measure or contents	0	forced		679	1164
+separate	213	of_g4	of	material	0	cycle		389	574
+separate	214	of_g5	of	owner	0	cycle		101	166
+separate	215	off_g5	off	departure	0	forced		0	0
+separate	216	off_g6	off	cancellation	0	forced		0	0
+separate	217	off_g8	off	deviation	0	forced		0	0
+separate	218	on_g1	on	surface contact	0	forced		115	179
+separate	219	on_g11	on	border location	0	forced		102	171
+separate	220	on_g12	on	continuation	0	forced		0	0
+separate	221	on_g13	on	active state	0	cycle		0	0
+separate	222	on_g15	on	aboard	0	forced		0	0
+separate	223	on_g2	on	support	0	forced		0	0
+separate	224	on_g3	on	topic	0	cycle		36	65
+separate	225	on_g6	on	basis	0	cycle		312	504
+separate	226	oneself_g1	oneself	generic reflexive	0	forced		80	183
+separate	227	oneself_g2	oneself	generic emphasis	0	forced		0	0
+separate	228	onto_g2	onto	transfer of responsibility	0	forced		0	0
+separate	229	or_g1	or	inclusive alternatives	0	cycle		2893	3768
+separate	230	or_g3	or	reformulation	0	forced		0	0
+separate	231	other_g1	other	distinct	0	forced		4	8
+separate	232	others_g1	others	different individuals	0	forced		83	149
+separate	233	others_g2	others	remainder	0	forced		12	20
+separate	234	out_g11	out	excluded	0	forced		0	0
+separate	235	out_g3	out	unavailable	0	forced		0	0
+separate	236	out_g4	out	extinguished	0	forced		0	0
+separate	237	out_g5	out	disclosed	0	forced		0	0
+separate	238	out_g8	out	motive	0	forced		0	0
+separate	239	outside_g1	outside	exterior	0	cycle		15	29
+separate	240	over_g8	over	repetition	0	forced		0	0
+separate	241	over_g9	over	completion	0	forced		0	0
+separate	242	past_g1	past	passing	0	cycle		0	0
+separate	243	past_g4	past	minute offset	0	forced		0	0
+separate	244	past_g5	past	earlier time	0	forced		0	0
+separate	245	per_g1	per	unit rate	0	cycle		65	95
+separate	246	provided_g1	provided	proviso	0	forced		6	12
+separate	247	rather_g2	rather	degree	0	forced		0	0
+separate	248	rather_g3	rather	preference	0	forced		0	0
+separate	249	rather_g4	rather	correction	0	forced		0	0
+separate	250	she_g1	she	feminine referent	0	forced		64	108
+separate	251	should_g1	should	advice or duty	0	cycle		3	4
+separate	252	should_g2	should	expectation	0	cycle		0	0
+separate	253	since_g1	since	starting time	0	cycle		45	101
+separate	254	so_g1	so	consequence	0	cycle		0	0
+separate	255	so_g3	so	degree	0	forced		29	37
+separate	256	so_g5	so	agreement	0	forced		0	0
+separate	257	some_g1	some	existential	0	cycle		576	1067
+separate	258	some_g2	some	unspecified particular	0	forced		104	191
+separate	259	something_g1	something	unspecified thing	0	forced		2178	3938
+separate	260	something_g2	something	approximate extent	0	forced		0	0
+separate	261	such_g1	such	kind	0	forced		34	56
+separate	262	such_g2	such	example	0	cycle		43	69
+separate	263	than_g2	than	preference or exclusion	0	cycle		268	435
+separate	264	that_g2	that	proposition	0	forced		184	292
+separate	265	that_g3	that	distal reference	0	forced		76	124
+separate	266	that_g5	that	degree	0	forced		0	0
+separate	267	that_g6	that	result marker	0	forced		58	82
+separate	268	the_g1	the	unique reference	0	forced		4070	7197
+separate	269	the_g2	the	familiar reference	0	forced		231	359
+separate	270	the_g3	the	maximal collection	0	forced		5234	8587
+separate	271	the_g4	the	kind	0	forced		0	0
+separate	272	the_g5	the	covariation	0	forced		1	1
+separate	273	themselves_g1	themselves	reflexive group	0	forced		26	45
+separate	274	themselves_g2	themselves	emphatic group	0	forced		4	6
+separate	275	themselves_g3	themselves	singular reflexive	0	forced		0	0
+separate	276	these_g1	these	proximal plurality	0	forced		0	0
+separate	277	these_g2	these	discourse plurality	0	forced		7	14
+separate	278	they_g2	they	one person	0	forced		19	36
+separate	279	they_g3	they	unspecified people	0	forced		0	0
+separate	280	this_g2	this	discourse reference	0	forced		202	412
+separate	281	this_g3	this	degree	0	forced		0	0
+separate	282	those_g1	those	distal plurality	0	forced		0	0
+separate	283	those_g2	those	identified set	0	forced		129	234
+separate	284	though_g1	though	concession	0	cycle		6	15
+separate	285	through_g5	through	completion	0	forced		0	0
+separate	286	throughout_g2	throughout	entire area	0	cycle		40	113
+separate	287	to_g1	to	destination	0	forced		15	30
+separate	288	to_g10	to	time before	0	forced		0	0
+separate	289	to_g11	to	experiencer	0	forced		0	0
+separate	290	to_g12	to	extent	0	forced		27	55
+separate	291	to_g13	to	attachment	0	forced		243	399
+separate	292	to_g15	to	unexpected outcome	0	forced		0	0
+separate	293	to_g16	to	correspondence	0	forced		0	0
+separate	294	to_g2	to	recipient	0	forced		110	167
+separate	295	to_g3	to	event complement	0	forced		2358	4277
+separate	296	to_g4	to	purpose	0	cycle		2358	3946
+separate	297	to_g6	to	comparison or ratio	0	forced		734	1249
+separate	298	to_g9	to	resulting state	0	cycle		31	64
+separate	299	towards_g1	towards	direction	0	cycle		3	13
+separate	300	towards_g2	towards	attitude target	0	cycle		2	4
+separate	301	towards_g4	towards	contribution	0	cycle		0	0
+separate	302	under_g2	under	authority	0	cycle		62	127
+separate	303	under_g5	under	classification	0	forced		2	2
+separate	304	underneath_g2	underneath	concealed aspect	0	forced		0	0
+separate	305	up_g2	up	increase	0	forced		0	0
+separate	306	up_g5	up	along a route	0	forced		0	0
+separate	307	up_g7	up	responsibility	0	forced		0	0
+separate	308	up_g8	up	elapsed	0	forced		0	0
+separate	309	upon_g2	upon	immediate succession	0	cycle		5	8
+separate	310	versus_g1	versus	opponent	0	cycle		0	0
+separate	311	via_g2	via	means or channel	0	cycle		8	13
+separate	312	was_g1	was	predication	0	forced		3	4
+separate	313	was_g2	was	identity	0	forced		0	0
+separate	314	was_g3	was	existence	0	forced		0	0
+separate	315	was_g4	was	passive	0	forced		418	751
+separate	316	was_g5	was	progressive	0	forced		6	8
+separate	317	was_g6	was	planned or required event	0	forced		0	0
+separate	318	was_g7	was	location	0	forced		0	0
+separate	319	we_g1	we	speaker group	0	forced		0	0
+separate	320	were_g1	were	predication	0	forced		3	3
+separate	321	were_g2	were	identity	0	forced		0	0
+separate	322	were_g3	were	existence	0	forced		0	0
+separate	323	were_g4	were	passive	0	forced		100	167
+separate	324	were_g5	were	progressive	0	forced		9	13
+separate	325	were_g6	were	planned or required event	0	forced		0	0
+separate	326	were_g7	were	location	0	forced		0	0
+separate	327	were_g8	were	unreal supposition	0	forced		0	0
+separate	328	what_g2	what	question about identity	0	forced		7	12
+separate	329	what_g3	what	exclamation	0	forced		0	0
+separate	330	whatever_g2	whatever	concession	0	forced		0	0
+separate	331	whatever_g3	whatever	emphatic absence of restriction	0	forced		0	0
+separate	332	when_g1	when	time specified	0	cycle		39	50
+separate	333	when_g2	when	time question	0	forced		0	0
+separate	334	where_g2	where	place question	0	forced		6	7
+separate	335	whether_g1	whether	open alternatives	0	cycle		17	29
+separate	336	which_g1	which	restriction	0	cycle		2818	4420
+separate	337	which_g3	which	selection question	0	forced		3	6
+separate	338	who_g1	who	person restriction	0	forced		5700	10562
+separate	339	who_g2	who	additional information	0	forced		5	5
+separate	340	who_g3	who	question	0	forced		0	0
+separate	341	whoever_g2	whoever	concession	0	forced		0	0
+separate	342	whose_g3	whose	additional association	0	forced		3	5
+separate	343	will_g1	will	future	0	forced		7	13
+separate	344	will_g2	will	willingness	0	forced		0	0
+separate	345	will_g3	will	habit	0	forced		0	0
+separate	346	will_g4	will	prediction	0	forced		0	0
+separate	347	will_g5	will	request	0	forced		0	0
+separate	348	with_g1	with	accompaniment	0	forced		84	135
+separate	349	with_g11	with	agreement	0	forced		37	61
+separate	350	with_g14	with	addition	0	forced		0	0
+separate	351	with_g4	with	manner	0	cycle		37	64
+separate	352	within_g2	within	time limit	0	cycle		4	17
+separate	353	within_g4	within	tolerance	0	forced		9	24
+separate	354	within_g5	within	spatial limit	0	forced		0	0
+separate	355	would_g1	would	future in the past	0	forced		0	0
+separate	356	would_g2	would	willingness	0	forced		0	0
+separate	357	would_g3	would	past habit	0	forced		0	0
+separate	358	would_g4	would	tentative inference	0	forced		0	0
+separate	359	would_g5	would	conditional result	0	forced		2	4
+separate	360	would_g6	would	polite request	0	forced		0	0
+separate	361	you_g1	you	addressee	0	forced		0	0
+separate	362	you_g2	you	generic person	0	forced		209	395
+separate	363	yourself_g1	yourself	reflexive	0	forced		108	198
+separate	364	yourself_g2	yourself	emphatic	0	forced		1	2
+separate	365	a_g1	a	instance	1	derived	an_g1	4430	7342
+separate	366	a_g2	a	generic	1	derived	an_g2	0	0
+separate	367	a_g4	a	unit	1	derived	an_g4	47	79
+separate	368	a_g5	a	rate	1	derived	per_g1	14	25
+separate	369	about_g1	about	topic	1	derived	on_g3	118	240
+separate	370	about_g2	about	approximation	1	derived	near_g3	37	64
+separate	371	about_g3	about	surrounding	1	derived	around_g1	0	0
+separate	372	about_g5	about	scattered locations	1	derived	around_g3	0	0
+separate	373	above_g1	above	greater height	1	derived	below_g1	29	42
+separate	374	above_g2	above	greater value	1	derived	more_g1	6	6
+separate	375	above_g3	above	earlier text	1	derived	before_g2	0	0
+separate	376	across_g2	across	distribution	1	derived	throughout_g2	1	6
+separate	377	after_g1	after	later time	1	derived	before_g1	157	243
+separate	378	after_g2	after	later position	1	derived	before_g2	0	0
+separate	379	after_g4	after	model or namesake	1	derived	like_g1	19	33
+separate	380	after_g5	after	pursuit	1	derived	for_g16	0	0
+separate	381	against_g8	against	competitor	1	derived	versus_g1	0	0
+separate	382	along_g3	along	accompaniment	1	derived	with_g1	12	19
+separate	383	although_g1	although	concession	1	derived	though_g1	34	59
+separate	384	among_g2	among	membership	1	derived	of_g2	4	8
+separate	385	an_g5	an	rate	2	derived	a_g5	0	0
+separate	386	and_g1	and	conjunction	1	derived	not_g1 or_g1	16206	31485
+separate	387	and_g3	and	sequence	2	derived	and_g1 after_g1	56	115
+separate	388	and_g4	and	consequence	1	derived	so_g1	43	75
+separate	389	another_g2	another	different instance	2	derived	a_g1 other_g1	255	407
+separate	390	anything_g1	anything	existential thing	1	derived	something_g1	0	0
+separate	391	around_g2	around	approximation	2	derived	about_g2	20	26
+separate	392	around_g6	around	nearby presence	1	derived	near_g1	0	0
+separate	393	as_g3	as	similar manner	1	derived	like_g3	0	0
+separate	394	as_g6	as	example	1	derived	such_g2	179	276
+separate	395	as_g7	as	concession	1	derived	though_g1	0	0
+separate	396	as_g9	as	result	1	derived	that_g6	192	320
+separate	397	at_g1	at	location	1	derived	be_g7	239	380
+separate	398	at_g2	at	time	1	derived	when_g1	161	255
+separate	399	at_g5	at	activity	1	derived	in_g8	0	0
+separate	400	because_g1	because	cause	1	derived	by_g12	111	200
+separate	401	been_g1	been	predication	1	derived	be_g1	0	0
+separate	402	been_g2	been	identity	1	derived	be_g2	0	0
+separate	403	been_g3	been	existence	1	derived	be_g3	0	0
+separate	404	been_g4	been	passive	1	derived	be_g4	426	670
+separate	405	been_g5	been	progressive	1	derived	be_g5	0	0
+separate	406	been_g7	been	location	1	derived	be_g7	0	0
+separate	407	before_g3	before	front	1	derived	behind_g1	0	0
+separate	408	behind_g3	behind	responsibility	1	derived	by_g1	0	0
+separate	409	being_g3	being	existence	1	derived	be_g3	0	0
+separate	410	being_g4	being	passive	1	derived	be_g4	644	1023
+separate	411	being_g7	being	location	1	derived	be_g7	0	0
+separate	412	below_g3	below	later text	2	derived	after_g2	0	0
+separate	413	beneath_g1	beneath	lower position	1	derived	below_g1	12	29
+separate	414	beneath_g2	beneath	lower rank	1	derived	under_g2	0	0
+separate	415	besides_g1	besides	addition	1	derived	with_g14	0	0
+separate	416	besides_g2	besides	exception	1	derived	except_g1	0	0
+separate	417	between_g2	between	time interval	2	derived	after_g1 and_g1 before_g1	45	73
+separate	418	between_g6	between	distribution	1	derived	among_g3	5	7
+separate	419	beyond_g1	beyond	far side	1	derived	past_g1	0	0
+separate	420	beyond_g2	beyond	later time	2	derived	after_g1	0	0
+separate	421	beyond_g4	beyond	addition	2	derived	besides_g1	0	0
+separate	422	but_g1	but	contrast	2	derived	although_g1	334	599
+separate	423	but_g2	but	exception	1	derived	except_g1	8	20
+separate	424	by_g14	by	passing	1	derived	past_g1	0	0
+separate	425	by_g3	by	proximity	1	derived	near_g1	0	0
+separate	426	by_g4	by	deadline	2	derived	at_g2 or_g1 before_g1	6	9
+separate	427	by_g7	by	standard or basis	1	derived	on_g6	62	112
+separate	428	by_g9	by	time during	1	derived	in_g4	0	0
+separate	429	can_g2	can	possibility	1	derived	may_g1	874	1374
+separate	430	can_g3	can	permission	1	derived	may_g2	0	0
+separate	431	could_g2	could	tentative possibility	1	derived	might_g1	15	22
+separate	432	despite_g1	despite	concession	2	derived	although_g1	14	29
+separate	433	during_g1	during	within a period	1	derived	in_g4	118	194
+separate	434	during_g2	during	whole period	1	derived	all_g2 in_g4	3	6
+separate	435	either_g2	either	each of two	1	derived	both_g1	50	89
+separate	436	especially_g1	especially	greater extent	1	derived	more_g2 other_g1	1	2
+separate	437	every_g1	every	universal	1	derived	each_g1	64	102
+separate	438	except_g3	except	qualification	3	derived	but_g1	7	11
+separate	439	few_g2	few	small positive count	1	derived	some_g1 few_g1	53	123
+separate	440	for_g1	for	purpose or function	1	derived	to_g4	2313	3986
+separate	441	for_g18	for	concession	3	derived	despite_g1	0	0
+separate	442	for_g8	for	support	1	derived	not_g1 against_g1	0	0
+separate	443	from_g2	from	starting time	1	derived	since_g1	219	417
+separate	444	from_g4	from	cause	2	derived	because_g1	499	803
+separate	445	from_g5	from	material	1	derived	of_g4	203	315
+separate	446	have_g1	have	possession	1	derived	of_g5	0	0
+separate	447	have_g8	have	relationship	1	derived	of_g15	0	0
+separate	448	having_g1	having	possession	2	derived	have_g1	0	0
+separate	449	having_g2	having	perfect	1	derived	have_g2	84	138
+separate	450	having_g4	having	causative	1	derived	have_g4	0	0
+separate	451	having_g5	having	experience	1	derived	have_g5	0	0
+separate	452	having_g7	having	continuing perfect	1	derived	have_g7	0	0
+separate	453	having_g8	having	relationship	2	derived	have_g8	0	0
+separate	454	having_g9	having	consumption	1	derived	have_g9	0	0
+separate	455	her_g1	her	feminine referent	1	derived	she_g1	29	43
+separate	456	her_g2	her	associated with her	1	derived	she_g1 of_g16	141	269
+separate	457	him_g1	him	masculine referent	1	derived	he_g1	90	149
+separate	458	his_g1	his	associated with him	1	derived	he_g1 of_g16	850	1758
+separate	459	how_g4	how	exclamation	1	derived	what_g3	0	0
+separate	460	if_g2	if	indirect question	1	derived	whether_g1	0	0
+separate	461	if_g3	if	concessive qualification	1	derived	though_g1	3	3
+separate	462	in_g12	in	proportion	1	derived	per_g1	1	1
+separate	463	in_g16	in	manner	1	derived	with_g4	1976	2900
+separate	464	in_g3	in	membership	1	derived	of_g2	0	0
+separate	465	in_g6	in	field or respect	1	derived	of_g19	508	882
+separate	466	inside_g1	inside	interior	1	derived	not_g1 outside_g1	14	20
+separate	467	inside_g2	inside	time limit	1	derived	within_g2	0	0
+separate	468	inside_g3	inside	group membership	2	derived	in_g3	0	0
+separate	469	into_g2	into	change of state	1	derived	to_g9	155	280
+separate	470	into_g6	into	membership	2	derived	into_g2 in_g3	0	0
+separate	471	it_g3	it	anticipated content	1	derived	that_g2	70	113
+separate	472	less_g1	less	smaller amount	1	derived	more_g1	6	8
+separate	473	less_g2	less	lower degree	1	derived	more_g2	2	4
+separate	474	like_g2	like	example	1	derived	such_g2	0	0
+separate	475	little_g2	little	small positive amount	1	derived	some_g1 little_g1	0	0
+separate	476	may_g3	may	concession	1	derived	may_g1 though_g1	0	0
+separate	477	might_g3	might	concession	1	derived	might_g1 though_g1	0	0
+separate	478	most_g1	most	majority	1	derived	more_g1 not_g1	96	156
+separate	479	most_g3	most	intensifying	1	derived	so_g3	0	0
+separate	480	must_g1	must	obligation	1	derived	not_g1 may_g2	4	7
+separate	481	must_g3	must	necessity	2	derived	not_g1 can_g2	0	0
+separate	482	my_g1	my	associated with the speaker	1	derived	i_g1 of_g16	2	3
+separate	483	neither_g1	neither	zero of two	1	derived	not_g1 either_g1	37	58
+separate	484	no_g1	no	empty selection	1	derived	not_g1 some_g1	488	801
+separate	485	no_g3	no	degree	1	derived	not_g1 any_g3	2	3
+separate	486	nor_g1	nor	joint denial	2	derived	neither_g1	36	60
+separate	487	nothing_g1	nothing	absence	1	derived	not_g1 something_g1	0	0
+separate	488	nothing_g2	nothing	zero degree	2	derived	no_g3	0	0
+separate	489	of_g10	of	origin	1	derived	from_g1	1094	2448
+separate	490	of_g12	of	cause	2	derived	because_g1	485	829
+separate	491	of_g13	of	measure value	1	derived	at_g4	13	17
+separate	492	of_g18	of	time association	1	derived	in_g4	68	118
+separate	493	of_g22	of	fractional time	1	derived	to_g10	0	0
+separate	494	of_g7	of	agent	1	derived	by_g1	0	0
+separate	495	of_g8	of	affected participant	1	derived	be_g4	644	1024
+separate	496	of_g9	of	topic or depicted subject	2	derived	about_g1	273	433
+separate	497	off_g1	off	detachment	1	derived	from_g3 on_g1	4	5
+separate	498	off_g2	off	deactivation	1	derived	not_g1 on_g13	0	0
+separate	499	off_g3	off	nearby location	1	derived	near_g1 not_g1 on_g1	31	69
+separate	500	off_g4	off	reduction	1	derived	less_g3	0	0
+separate	501	on_g10	on	immediate succession	1	derived	upon_g2	0	0
+separate	502	on_g14	on	dependence	1	derived	on_g6	199	410
+separate	503	on_g4	on	calendar time	2	derived	during_g1	15	26
+separate	504	on_g5	on	state or activity	1	derived	in_g5	40	68
+separate	505	on_g8	on	channel	1	derived	via_g2	14	19
+separate	506	on_g9	on	membership	2	derived	in_g3	0	0
+separate	507	onto_g1	onto	movement to a surface	1	derived	to_g1 on_g1	2	2
+separate	508	or_g2	or	exclusive choice	1	derived	either_g1 not_g1 both_g1	0	0
+separate	509	or_g4	or	approximation	2	derived	or_g1 about_g2	0	0
+separate	510	other_g2	other	remainder	1	derived	all_g2 except_g1	8	15
+separate	511	other_g3	other	reciprocal counterpart	1	derived	other_g1 each_g2	8	18
+separate	512	ought_g1	ought	duty	1	derived	should_g1	0	0
+separate	513	ought_g2	ought	expectation	1	derived	should_g2	0	0
+separate	514	our_g1	our	associated with us	1	derived	we_g1 of_g16	6	7
+separate	515	out_g1	out	outward motion	2	derived	from_g1 inside_g1 to_g1 outside_g1	15	31
+separate	516	out_g10	out	absence from place	2	derived	not_g1 at_g1	0	0
+separate	517	out_g6	out	removal	1	derived	from_g3	0	0
+separate	518	out_g7	out	material	2	derived	from_g5	0	0
+separate	519	out_g9	out	proportion	2	derived	in_g12	0	0
+separate	520	outside_g2	outside	nonmembership	2	derived	not_g1 in_g3	0	0
+separate	521	outside_g3	outside	exception	1	derived	except_g1	0	0
+separate	522	outside_g4	outside	time exclusion	2	derived	not_g1 during_g1	0	0
+separate	523	over_g1	over	higher position	2	derived	above_g1	0	0
+separate	524	over_g10	over	distribution	1	derived	throughout_g2	5	7
+separate	525	over_g2	over	covering	2	derived	on_g1 across_g2	49	80
+separate	526	over_g3	over	crossing	2	derived	across_g1 above_g1	0	0
+separate	527	over_g4	over	greater value	2	derived	above_g2	16	22
+separate	528	over_g5	over	time span	2	derived	during_g1	23	37
+separate	529	over_g6	over	control	1	derived	under_g2	45	73
+separate	530	over_g7	over	topic or dispute	2	derived	about_g1	5	13
+separate	531	past_g2	past	later time	2	derived	after_g1	0	0
+separate	532	past_g3	past	excess	3	derived	over_g4	0	0
+separate	533	per_g2	per	according to	1	derived	by_g8	0	0
+separate	534	rather_g1	rather	alternative	1	derived	than_g2	0	0
+separate	535	since_g2	since	reason	2	derived	because_g1	0	0
+separate	536	so_g2	so	purpose	1	derived	to_g4	94	148
+separate	537	some_g3	some	approximate	2	derived	about_g2	3	5
+separate	538	some_g4	some	considerable	1	derived	much_g1	0	0
+separate	539	such_g3	such	degree	1	derived	so_g3	1	2
+separate	540	than_g1	than	comparison standard	1	derived	to_g6	793	1431
+separate	541	that_g1	that	restriction	1	derived	which_g1	11256	18628
+separate	542	that_g4	that	discourse reference	1	derived	this_g2	84	155
+separate	543	that_g7	that	intended outcome	2	derived	so_g2	15	23
+separate	544	their_g2	their	associated with one person	1	derived	they_g2 of_g16	48	93
+separate	545	them_g2	them	one person	1	derived	they_g2	21	43
+separate	546	they_g1	they	identified group	1	derived	those_g2	30	44
+separate	547	this_g1	this	proximal reference	1	derived	the_g1 near_g1 i_g1	0	0
+separate	548	though_g2	though	afterthought	3	derived	but_g1	0	0
+separate	549	through_g3	through	means or intermediary	1	derived	via_g2	16	24
+separate	550	through_g6	through	cause	2	derived	because_g1	0	0
+separate	551	throughout_g1	throughout	full duration	2	derived	during_g1 all_g2	9	13
+separate	552	to_g14	to	prospective requirement	2	derived	must_g1	127	202
+separate	553	toward_g1	toward	direction	1	derived	towards_g1	49	85
+separate	554	toward_g2	toward	attitude target	1	derived	towards_g2	5	6
+separate	555	toward_g3	toward	approximate time	1	derived	before_g1 near_g2	0	0
+separate	556	toward_g4	toward	contribution	1	derived	towards_g4	0	0
+separate	557	towards_g3	towards	approximate time	2	derived	toward_g3	0	0
+separate	558	under_g1	under	lower position	1	derived	below_g1	14	24
+separate	559	under_g3	under	condition	1	derived	in_g5	41	77
+separate	560	under_g4	under	lower value	2	derived	less_g1	6	12
+separate	561	under_g6	under	period of rule	2	derived	during_g1 under_g2	0	0
+separate	562	under_g7	under	in progress	1	derived	be_g4 be_g5	5	9
+separate	563	underneath_g1	underneath	lower position	2	derived	beneath_g1	2	2
+separate	564	until_g1	until	ending time	3	derived	before_g1 throughout_g1	48	88
+separate	565	until_g2	until	earliest occurrence	1	derived	not_g1 before_g1	1	1
+separate	566	up_g1	up	upward motion	2	derived	toward_g1 above_g1	20	32
+separate	567	up_g3	up	completion	1	derived	through_g5	0	0
+separate	568	up_g4	up	approach	1	derived	to_g1 near_g1	0	0
+separate	569	up_g6	up	upper bound	1	derived	not_g1 more_g1	0	0
+separate	570	upon_g1	upon	surface	1	derived	on_g1	0	0
+separate	571	upon_g3	upon	dependence	1	derived	on_g6	6	7
+separate	572	upon_g5	upon	repeated addition	2	derived	after_g2 another_g1	0	0
+separate	573	us_g1	us	speaker group	1	derived	we_g1	0	0
+separate	574	we_g2	we	inclusive group	1	derived	i_g1 and_g2 you_g1	0	0
+separate	575	what_g1	what	thing satisfying a description	2	derived	the_g3 that_g1	109	167
+separate	576	whatever_g1	whatever	free selection	3	derived	any_g2 what_g1	0	0
+separate	577	whenever_g1	whenever	every occasion	2	derived	every_g1 when_g1	0	0
+separate	578	whenever_g2	whenever	free time choice	1	derived	any_g2 when_g1	0	0
+separate	579	where_g1	where	place specified	2	derived	at_g1 which_g1	794	1348
+separate	580	wherein_g2	wherein	respect	2	derived	in_g6 what_g2	0	0
+separate	581	which_g2	which	additional information	2	derived	and_g1 that_g4	35	55
+separate	582	while_g1	while	time overlap	2	derived	during_g1	148	246
+separate	583	while_g2	while	contrast	3	derived	but_g1	3	5
+separate	584	while_g3	while	concession	2	derived	although_g1	0	0
+separate	585	who_g4	who	person selected	1	derived	the_g1 who_g1	0	0
+separate	586	whoever_g1	whoever	person satisfying a condition	1	derived	who_g1 any_g2	0	0
+separate	587	whom_g1	whom	person restriction	1	derived	who_g1	76	111
+separate	588	whom_g2	whom	additional information	1	derived	who_g2	1	1
+separate	589	whom_g3	whom	question	1	derived	who_g3	0	0
+separate	590	whom_g4	whom	person selected	2	derived	who_g4	0	0
+separate	591	whose_g1	whose	associated referent	2	derived	that_g1 of_g16	836	1575
+separate	592	whose_g2	whose	question of association	1	derived	who_g3 of_g16	0	0
+separate	593	why_g1	why	reason question	2	derived	what_g2 because_g1	0	0
+separate	594	will_g6	will	command	2	derived	will_g1 must_g1	0	0
+separate	595	with_g12	with	parting	1	derived	from_g3	2	6
+separate	596	with_g13	with	comparison	1	derived	to_g6	118	218
+separate	597	with_g2	with	possession or feature	2	derived	have_g1	1312	2992
+separate	598	with_g5	with	cause	2	derived	because_g1	0	0
+separate	599	with_g6	with	material or contents	1	derived	of_g3	589	1039
+separate	600	with_g7	with	other participant	1	derived	between_g4	76	159
+separate	601	with_g8	with	target or concern	2	derived	toward_g2	541	795
+separate	602	within_g1	within	enclosure	2	derived	inside_g1	20	34
+separate	603	within_g3	within	membership	2	derived	in_g3	0	0
+separate	604	without_g1	without	absence	3	derived	not_g1 with_g2	28	56
+separate	605	without_g2	without	unaccompanied	1	derived	not_g1 with_g1	2	2
+separate	606	without_g4	without	absent circumstance	2	derived	and_g1 not_g1	237	412
+separate	607	without_g5	without	outside	1	derived	outside_g1	0	0
+separate	608	your_g1	your	associated with the addressee	1	derived	you_g1 of_g16	0	0
+separate	609	your_g2	your	generic association	1	derived	you_g2 of_g16	54	95
+separate	610	yourself_g3	yourself	generic reflexive	1	derived	oneself_g1	0	0
+separate	611	a_g3	a	classification	2	derived	in_g3	33128	53817
+separate	612	about_g4	about	imminence	2	derived	after_g1 near_g2	2	2
+separate	613	above_g4	above	superior rank	2	derived	over_g6	0	0
+separate	614	across_g3	across	opposite side	2	derived	beyond_g1	0	0
+separate	615	after_g6	after	despite	3	derived	despite_g1	0	0
+separate	616	against_g5	against	comparison	2	derived	with_g13	0	0
+separate	617	all_g1	all	universal distribution	2	derived	every_g1	75	111
+separate	618	an_g3	an	classification	3	derived	a_g3	6343	10678
+separate	619	as_g2	as	degree comparison	2	derived	not_g1 less_g2	230	361
+separate	620	as_g4	as	time	3	derived	while_g1	0	0
+separate	621	as_g5	as	reason	3	derived	since_g2	0	0
+separate	622	at_g3	at	target	2	derived	toward_g1	90	152
+separate	623	at_g6	at	cause	2	derived	because_g1	0	0
+separate	624	at_g7	at	respect	2	derived	in_g6	23	46
+separate	625	be_g6	be	prospect or requirement	2	derived	must_g1	0	0
+separate	626	because_g2	because	justification	3	derived	since_g2	0	0
+separate	627	behind_g4	behind	support	2	derived	for_g8	0	0
+separate	628	below_g2	below	lower value	2	derived	less_g1	14	21
+separate	629	below_g4	below	lower rank	3	derived	above_g4	0	0
+separate	630	beside_g1	beside	adjacent	2	derived	by_g3	1	1
+separate	631	beside_g2	beside	comparison	2	derived	with_g13	0	0
+separate	632	between_g3	between	scalar range	3	derived	above_g2 and_g1 below_g2	8	8
+separate	633	beyond_g3	beyond	excess	4	derived	past_g3	2	3
+separate	634	but_g3	but	restriction	2	derived	no_g1 other_g1	1	2
+separate	635	by_g13	by	characterizing feature	3	derived	with_g2	1174	2161
+separate	636	by_g15	by	independent action	2	derived	without_g2	15	19
+separate	637	by_g2	by	means	2	derived	through_g3	1930	3155
+separate	638	for_g14	for	explanation	4	derived	because_g2	0	0
+separate	639	for_g5	for	reason	4	derived	because_g2	534	1192
+separate	640	have_g3	have	obligation	2	derived	must_g1	0	0
+separate	641	have_g6	have	feature or part	3	derived	with_g2	0	0
+separate	642	having_g3	having	obligation	3	derived	have_g3	0	0
+separate	643	having_g6	having	feature or part	4	derived	have_g6	0	0
+separate	644	how_g1	how	manner question	3	derived	what_g2 by_g2	0	0
+separate	645	in_g1	in	interior	2	derived	inside_g1	138	230
+separate	646	in_g14	in	entry	3	derived	to_g1 in_g1	0	0
+separate	647	in_g15	in	circumstances	2	derived	under_g3	0	0
+separate	648	in_g17	in	cause or occasion	3	derived	by_g2	0	0
+separate	649	into_g1	into	motion inside	4	derived	in_g14	164	354
+separate	650	it_g1	it	identified thing	2	derived	that_g4	871	1358
+separate	651	its_g1	its	associated with it	3	derived	it_g1 of_g16	1794	3180
+separate	652	most_g2	most	highest degree	2	derived	no_g1 other_g1 more_g2	1	1
+separate	653	most_g4	most	greatest amount	2	derived	no_g1 other_g1 more_g1	0	0
+separate	654	near_g4	near	approaching state	3	derived	about_g4	0	0
+separate	655	no_g2	no	reply	2	derived	not_g1 that_g4	0	0
+separate	656	of_g1	of	part and whole	4	derived	have_g6	3266	5151
+separate	657	of_g20	of	possessed quality	4	derived	have_g6	0	0
+separate	658	of_g6	of	property bearer	4	derived	have_g6	737	1202
+separate	659	off_g7	off	free from duty	2	derived	not_g1 on_g5	0	0
+separate	660	ones_g1	one's	generic association	2	derived	your_g2	423	783
+separate	661	onto_g3	onto	access or outlook	2	derived	to_g1 toward_g1	1	1
+separate	662	out_g2	out	outside limits	5	derived	beyond_g3	0	0
+separate	663	since_g3	since	intervening period	2	derived	during_g1 after_g1 that_g4	0	0
+separate	664	so_g4	so	substitute	2	derived	that_g4	1	1
+separate	665	such_g4	such	identity in a role	2	derived	as_g1 that_g4	3	6
+separate	666	their_g1	their	associated with a group	2	derived	they_g1 of_g16	154	247
+separate	667	them_g1	them	identified group	2	derived	they_g1	30	42
+separate	668	through_g1	through	path through an interior	5	derived	into_g1 out_g1 in_g1	162	261
+separate	669	through_g2	through	duration	3	derived	throughout_g1	2	4
+separate	670	to_g5	to	range endpoint	4	derived	until_g1	411	835
+separate	671	to_g7	to	orientation	2	derived	toward_g1	234	344
+separate	672	to_g8	to	target of a relation	2	derived	toward_g2	3497	4908
+separate	673	us_g2	us	inclusive group	2	derived	we_g2	0	0
+separate	674	versus_g2	versus	contrast	3	derived	against_g5	0	0
+separate	675	via_g1	via	route	6	derived	through_g1	3	3
+separate	676	when_g3	when	general condition	3	derived	whenever_g1	146	278
+separate	677	when_g4	when	overlap	3	derived	while_g1	0	0
+separate	678	where_g3	where	case or condition	3	derived	in_g15 which_g1	0	0
+separate	679	whereas_g1	whereas	contrast	4	derived	while_g2	1	1
+separate	680	whereby_g1	whereby	means	3	derived	by_g2 which_g1	76	116
+separate	681	wherein_g1	wherein	interior or setting	3	derived	in_g1 which_g1	0	0
+separate	682	why_g2	why	reason specified	5	derived	for_g5 which_g1	0	0
+separate	683	with_g10	with	circumstance	3	derived	in_g15	0	0
+separate	684	with_g3	with	instrument	3	derived	by_g2	21	30
+separate	685	with_g9	with	coincidence	4	derived	when_g4	0	0
+separate	686	without_g3	without	unused instrument	4	derived	not_g1 with_g3	0	0
+separate	687	by_g5	by	route	7	derived	via_g1	0	0
+separate	688	if_g1	if	condition	4	derived	every_g1 where_g3	78	127
+separate	689	if_g4	if	imagined comparison	5	derived	as_g3 if_g1	505	929
+separate	690	in_g7	in	medium	4	derived	with_g3	80	148
+separate	691	like_g4	like	hypothetical appearance	6	derived	if_g4	0	0
+separate	692	of_g25	of	spatial reference	3	derived	to_g7	387	601
+separate	693	on_g7	on	target	3	derived	to_g8	0	0
+separate	694	or_g5	or	otherwise	5	derived	if_g1 not_g1	0	0
+separate	695	should_g3	should	tentative condition	5	derived	if_g1 may_g1	0	0
+separate	696	through_g4	through	inclusive endpoint	5	derived	to_g5 and_g1 in_g4	2	6
+separate	697	unless_g1	unless	exception to condition	5	derived	if_g1 not_g1	10	18
+separate	698	upon_g4	upon	target	4	derived	on_g7	2	2
+separate	699	where_g4	where	contrast	5	derived	whereas_g1	0	0
+separate	700	whether_g2	whether	irrespective of choice	5	derived	both_g1 if_g1 not_g1	0	0
+separate	701	as_g11	as	hypothetical comparison	6	derived	if_g4	510	941
+separate	702	could_g5	could	conditional ability	5	derived	can_g1 if_g1	0	0
+separate	703	except_g2	except	conditional exception	6	derived	unless_g1	1	3
+given	1	do_g1	do	support	0	given		54	94
+given	2	a_g3	a	classification	1	derived	member_s2 class_s1	33128	53817
+given	3	a_g4	a	unit	1	derived	one_s3 unit_s1	47	79
+given	4	about_g1	about	topic	1	derived	topic_s1	118	240
+given	5	about_g2	about	approximation	1	derived	approximately_s1	37	64
+given	6	above_g1	above	greater height	1	derived	above_s4	29	42
+given	7	above_g3	above	earlier text	1	derived	above_s2	0	0
+given	8	across_g3	across	opposite side	1	derived	opposite_s2 side_s3	0	0
+given	9	after_g1	after	later time	1	derived	later_s3	157	243
+given	10	after_g2	after	later position	1	derived	sequence_s1 later_s1	0	0
+given	11	after_g4	after	model or namesake	1	derived	example_s3	19	33
+given	12	against_g1	against	opposition	1	derived	opposition_s1	40	91
+given	13	against_g4	against	background	1	derived	contrast_s1 surface_s2	0	0
+given	14	against_g5	against	comparison	1	derived	standard_s1 comparison_s2	0	0
+given	15	all_g2	all	totality	1	derived	whole_s1	3	5
+given	16	all_g3	all	complete degree	1	derived	all_s3	0	0
+given	17	along_g1	along	lengthwise course	1	derived	route_s1 direction_s1	21	29
+given	18	along_g3	along	accompaniment	1	derived	along_s2	12	19
+given	19	along_g4	along	progress	1	derived	progress_s1 sequence_s1	0	0
+given	20	an_g3	an	classification	2	derived	a_g3	6343	10678
+given	21	an_g4	an	unit	2	derived	a_g4	2	3
+given	22	and_g2	and	group formation	1	derived	group_s1 jointly_s2	32	45
+given	23	and_g5	and	addition	1	derived	sum_s2	21	123
+given	24	another_g2	another	different instance	1	derived	another_s1	255	407
+given	25	any_g3	any	degree	1	derived	any_s2	4	5
+given	26	around_g1	around	surrounding	1	derived	surround_s2	49	87
+given	27	around_g2	around	approximation	1	derived	approximately_s1	20	26
+given	28	around_g4	around	circular path	1	derived	circular_s3	26	41
+given	29	around_g5	around	avoidance	1	derived	route_s1 avoidance_s1	0	0
+given	30	around_g6	around	nearby presence	1	derived	proximity_s2	0	0
+given	31	as_g1	as	role or class	1	derived	role_s1	1346	2559
+given	32	as_g2	as	degree comparison	1	derived	equality_s1 degree_s1	230	361
+given	33	as_g6	as	example	1	derived	example_s1	179	276
+given	34	as_g8	as	classification by judgment	1	derived	refer_s3	159	301
+given	35	at_g1	at	location	1	derived	location_s1 point_s2	239	380
+given	36	at_g2	at	time	1	derived	point_in_time_s1	161	255
+given	37	at_g3	at	target	1	derived	target_s1	90	152
+given	38	at_g4	at	rate or level	1	derived	level_s1 value_s1	54	85
+given	39	at_g6	at	cause	1	derived	stimulus_s1	0	0
+given	40	at_g8	at	occasion	2	derived	event_s1 at_g1	0	0
+given	41	be_g1	be	predication	1	derived	be_s2	18	20
+given	42	be_g2	be	identity	1	derived	same_s3	0	0
+given	43	be_g3	be	existence	1	derived	exist_s1	0	0
+given	44	be_g4	be	passive	1	derived	patient_s2 event_s1	1577	2535
+given	45	be_g5	be	progressive	1	derived	progressive_tense_s1	7	16
+given	46	be_g6	be	prospect or requirement	1	derived	plan_s1	0	0
+given	47	be_g7	be	location	1	derived	location_s1	0	0
+given	48	because_g1	because	cause	1	derived	cause_s1	111	200
+given	49	because_g2	because	justification	1	derived	reason_s1	0	0
+given	50	been_g1	been	predication	2	derived	be_g1	0	0
+given	51	been_g2	been	identity	2	derived	be_g2	0	0
+given	52	been_g3	been	existence	2	derived	be_g3	0	0
+given	53	been_g4	been	passive	2	derived	be_g4	426	670
+given	54	been_g5	been	progressive	2	derived	be_g5	0	0
+given	55	been_g6	been	visit	1	derived	visit_s1	0	0
+given	56	been_g7	been	location	2	derived	be_g7	0	0
+given	57	before_g1	before	earlier time	1	derived	earlier_s2	140	235
+given	58	before_g2	before	prior position	2	derived	after_g2	0	0
+given	59	before_g3	before	front	1	derived	front_s1 location_s1	0	0
+given	60	before_g4	before	priority	1	derived	priority_s1	0	0
+given	61	before_g5	before	presence	2	derived	at_g1 person_s1	11	17
+given	62	behind_g1	behind	rear side	1	derived	rear_s2 location_s1	5	13
+given	63	behind_g2	behind	lag	1	derived	later_s3 plan_s1	0	0
+given	64	behind_g3	behind	responsibility	1	derived	cause_s1	0	0
+given	65	behind_g4	behind	support	1	derived	support_s2	0	0
+given	66	behind_g5	behind	earlier experience	1	derived	past_s1	0	0
+given	67	being_g1	being	predication	2	derived	be_g1 state_s2	10	17
+given	68	being_g2	being	identity	2	derived	be_g2 state_s2	0	0
+given	69	being_g3	being	existence	2	derived	be_g3	0	0
+given	70	being_g4	being	passive	2	derived	be_g4	644	1023
+given	71	being_g5	being	ongoing behavior	2	derived	be_g1 behavior_s1	0	0
+given	72	being_g7	being	location	2	derived	be_g7	0	0
+given	73	below_g1	below	lower position	1	derived	below_s1	23	35
+given	74	below_g3	below	later text	1	derived	below_s2	0	0
+given	75	beneath_g1	beneath	lower position	2	derived	below_g1	12	29
+given	76	beside_g2	beside	comparison	1	derived	comparison_s2	0	0
+given	77	between_g1	between	spatial interval	1	derived	location_s1 boundary_s2 two_s1	145	234
+given	78	between_g4	between	interaction	1	derived	interaction_s1 group_s1	188	300
+given	79	between_g5	between	comparison or choice	1	derived	comparison_s2	34	53
+given	80	beyond_g1	beyond	far side	1	derived	beyond_s2	0	0
+given	81	beyond_g2	beyond	later time	2	derived	after_g1	0	0
+given	82	beyond_g4	beyond	addition	1	derived	beyond_s3	0	0
+given	83	both_g2	both	pair together	1	derived	both_s1	0	0
+given	84	by_g1	by	agent	1	derived	agent_s6	1381	2142
+given	85	by_g10	by	dimensions or multiplication	1	derived	multiplication_s3	0	0
+given	86	by_g11	by	authorship	1	derived	author_s1	13	17
+given	87	by_g12	by	cause	1	derived	cause_s1	575	1000
+given	88	by_g13	by	characterizing feature	1	derived	attribute_s2	1174	2161
+given	89	by_g2	by	means	1	derived	means_s1	1930	3155
+given	90	by_g4	by	deadline	1	derived	deadline_s1	6	9
+given	91	by_g6	by	amount of change	1	derived	difference_s5 change_s1	0	0
+given	92	by_g7	by	standard or basis	1	derived	standard_s1	62	112
+given	93	can_g1	can	ability	1	derived	able_s1	53	91
+given	94	can_g2	can	possibility	1	derived	possible_s3	874	1374
+given	95	can_g4	can	request	2	derived	can_g1 request_s2	0	0
+given	96	could_g1	could	ability in the past	2	derived	can_g1 past_s1	1	2
+given	97	could_g2	could	tentative possibility	2	derived	can_g2 uncertainty_s2	15	22
+given	98	could_g4	could	polite request	3	derived	can_g4 polite_s1	0	0
+given	99	did_g1	did	support	1	derived	do_g1 past_s1	7	9
+given	100	do_g3	do	emphasis	1	derived	emphasize_s2 true_s3	0	0
+given	101	do_g4	do	perform	1	derived	perform_s1 action_s1	0	0
+given	102	does_g1	does	support	1	derived	do_g1 present_s1	174	279
+given	103	does_g3	does	emphasis	2	derived	do_g3 present_s1	0	0
+given	104	does_g4	does	perform	2	derived	do_g4 present_s1	0	0
+given	105	each_g1	each	individual distribution	1	derived	each_s1	382	647
+given	106	each_g2	each	reciprocity	1	derived	reciprocity_s1	75	132
+given	107	either_g2	either	each of two	2	derived	each_g1 two_s1	50	89
+given	108	especially_g1	especially	greater extent	1	derived	especially_s1	1	2
+given	109	especially_g2	especially	focused example	1	derived	example_s1 relevant_s1	1485	2340
+given	110	especially_g3	especially	special purpose	1	derived	especially_s2 intended_s1	0	0
+given	111	every_g1	every	universal	1	derived	every_s1	64	102
+given	112	every_g2	every	regular recurrence	1	derived	every_s2	41	64
+given	113	except_g1	except	exclusion	1	derived	exclude_s3	42	70
+given	114	few_g1	few	low count	1	derived	small_s3 number_s1	29	45
+given	115	for_g1	for	purpose or function	1	derived	purpose_s2	2313	3986
+given	116	for_g10	for	comparison standard	1	derived	respect_s1 standard_s1	0	0
+given	117	for_g11	for	scheduled time	2	derived	at_g2 plan_s1	0	0
+given	118	for_g12	for	distance	1	derived	distance_s3	0	0
+given	119	for_g14	for	explanation	2	derived	because_g2	0	0
+given	120	for_g15	for	suitability	1	derived	suitable_s1	129	189
+given	121	for_g16	for	object sought	1	derived	goal_s1	92	142
+given	122	for_g17	for	occasion	2	derived	for_g1 event_s1	0	0
+given	123	for_g2	for	beneficiary	1	derived	beneficiary_s2	0	0
+given	124	for_g3	for	duration	1	derived	duration_s1	86	158
+given	125	for_g4	for	exchange	1	derived	exchange_s3	2	6
+given	126	for_g5	for	reason	1	derived	reason_s1	534	1192
+given	127	for_g8	for	support	1	derived	support_s2	0	0
+given	128	for_g9	for	representation or substitution	1	derived	agent_s2	303	645
+given	129	from_g1	from	place of origin	1	derived	origin_s1	368	601
+given	130	from_g10	from	viewpoint	1	derived	position_s3	9	16
+given	131	from_g11	from	distance reference	2	derived	distance_s3 at_g1	39	55
+given	132	from_g2	from	starting time	1	derived	starting_point_s1 time_s5	219	417
+given	133	from_g3	from	separation	1	derived	separation_s2	279	497
+given	134	from_g4	from	cause	2	derived	because_g1	499	803
+given	135	from_g5	from	material	1	derived	material_s1 change_s1	203	315
+given	136	from_g6	from	distinction	1	derived	difference_s1 comparison_s2	138	232
+given	137	from_g7	from	prevention	1	derived	prevention_s1	29	60
+given	138	from_g8	from	informational source	1	derived	source_s5	10	14
+given	139	from_g9	from	range start	1	derived	starting_point_s1 scale_s1	220	444
+given	140	have_g1	have	possession	1	derived	have_s2	0	0
+given	141	have_g2	have	perfect	1	derived	perfect_tense_s1	130	219
+given	142	have_g3	have	obligation	1	derived	require_s1	0	0
+given	143	have_g4	have	causative	1	derived	have_s14	0	0
+given	144	have_g5	have	experience	1	derived	have_s4	0	0
+given	145	have_g6	have	feature or part	1	derived	have_s3	0	0
+given	146	have_g8	have	relationship	1	derived	have_s8	0	0
+given	147	have_g9	have	consumption	1	derived	have_s7	0	0
+given	148	having_g1	having	possession	2	derived	have_g1	0	0
+given	149	having_g2	having	perfect	2	derived	have_g2	84	138
+given	150	having_g3	having	obligation	2	derived	have_g3	0	0
+given	151	having_g4	having	causative	2	derived	have_g4	0	0
+given	152	having_g5	having	experience	2	derived	have_g5	0	0
+given	153	having_g6	having	feature or part	2	derived	have_g6	0	0
+given	154	having_g8	having	relationship	2	derived	have_g8	0	0
+given	155	having_g9	having	consumption	2	derived	have_g9	0	0
+given	156	i_g1	i	speaker	1	derived	speaker_s1	9	11
+given	157	if_g1	if	condition	1	derived	condition_s2	78	127
+given	158	in_g1	in	interior	1	derived	contain_s2	138	230
+given	159	in_g10	in	delay	1	derived	delay_s1	0	0
+given	160	in_g11	in	clothing	1	derived	wear_s3	0	0
+given	161	in_g13	in	arrangement	1	derived	arrangement_s2	106	182
+given	162	in_g15	in	circumstances	2	derived	if_g1 circumstance_s1	0	0
+given	163	in_g16	in	manner	1	derived	manner_s1	1976	2900
+given	164	in_g17	in	cause or occasion	2	derived	by_g2	0	0
+given	165	in_g2	in	geographic location	2	derived	in_g1 area_s1	2640	5031
+given	166	in_g3	in	membership	1	derived	member_s2	0	0
+given	167	in_g5	in	state	2	derived	be_g1 state_s2	114	206
+given	168	in_g6	in	field or respect	1	derived	respect_s1	508	882
+given	169	in_g7	in	medium	1	derived	medium_s1	80	148
+given	170	in_g8	in	activity	1	derived	activity_s1 participant_s1	470	793
+given	171	in_g9	in	completion time	1	derived	duration_s1 end_s2	0	0
+given	172	inside_g1	inside	interior	1	derived	interior_s1	14	20
+given	173	inside_g3	inside	group membership	2	derived	in_g3	0	0
+given	174	into_g2	into	change of state	1	derived	change_s1 state_s2	155	280
+given	175	into_g3	into	division	1	derived	division_s2 change_s1	152	253
+given	176	into_g4	into	collision	1	derived	collision_s2	2	4
+given	177	into_g5	into	inquiry	2	derived	about_g1 inquiry_s1	9	20
+given	178	into_g6	into	membership	2	derived	into_g2 in_g3	0	0
+given	179	into_g8	into	interest	1	derived	attention_s1 topic_s1	0	0
+given	180	is_g1	is	predication	2	derived	be_g1 present_s1	34	44
+given	181	is_g2	is	identity	2	derived	be_g2 present_s1	0	0
+given	182	is_g3	is	existence	2	derived	be_g3 present_s1	1	1
+given	183	is_g4	is	passive	2	derived	be_g4 present_s1	3145	5066
+given	184	is_g5	is	progressive	2	derived	be_g5 present_s1	156	253
+given	185	is_g6	is	planned or required event	2	derived	be_g6 present_s1	2	1
+given	186	is_g7	is	location	2	derived	be_g7 present_s1	0	0
+given	187	less_g1	less	smaller amount	1	derived	less_s1	6	8
+given	188	less_g2	less	lower degree	1	derived	less_s1	2	4
+given	189	less_g3	less	subtraction	1	derived	difference_s5	0	0
+given	190	like_g1	like	similarity	1	derived	similarity_s1	187	350
+given	191	like_g2	like	example	1	derived	example_s1	0	0
+given	192	like_g3	like	manner	2	derived	like_g1 manner_s1	0	0
+given	193	little_g1	little	low amount	1	derived	small_s3 quantity_s1	4	8
+given	194	little_g3	little	low degree	1	derived	small_s3 degree_s1	0	0
+given	195	many_g1	many	large count	1	derived	large_s2 number_s1	540	1054
+given	196	may_g1	may	possibility	1	derived	possibility_s2	87	145
+given	197	may_g2	may	permission	1	derived	allow_s2	0	0
+given	198	may_g4	may	wish	1	derived	wish_s2	0	0
+given	199	might_g1	might	possibility	2	derived	may_g1 uncertainty_s2	16	29
+given	200	might_g2	might	permission request	2	derived	may_g2 request_s2 polite_s1	0	0
+given	201	might_g4	might	wish	2	derived	may_g4 wish_s1	0	0
+given	202	might_g5	might	suggestion	3	derived	might_g1 suggestion_s2	0	0
+given	203	more_g1	more	greater quantity	1	derived	greater_s1 quantity_s1	198	303
+given	204	more_g2	more	greater degree	1	derived	greater_s1 degree_s1	19	37
+given	205	more_g3	more	additional	1	derived	additional_s1	0	0
+given	206	most_g2	most	highest degree	1	derived	most_s3	1	1
+given	207	most_g3	most	intensifying	1	derived	high_s1 degree_s1	0	0
+given	208	much_g1	much	large amount	1	derived	large_s2 quantity_s1	60	97
+given	209	much_g2	much	high degree	1	derived	large_s2 degree_s1	10	21
+given	210	must_g1	must	obligation	1	derived	obligation_s1	4	7
+given	211	must_g2	must	inference	1	derived	inference_s1 evidence_s1 necessary_s2	0	0
+given	212	must_g3	must	necessity	1	derived	necessary_s3	0	0
+given	213	near_g1	near	spatial proximity	1	derived	small_s3 distance_s3	4	6
+given	214	near_g2	near	temporal proximity	1	derived	small_s3 interval_s1	0	0
+given	215	near_g3	near	approximate value	1	derived	small_s3 difference_s5	0	0
+given	216	near_g4	near	approaching state	2	derived	near_g2 state_s2	0	0
+given	217	no_g1	no	empty selection	1	derived	no_s3	488	801
+given	218	no_g2	no	reply	1	derived	no_s1	0	0
+given	219	not_g1	not	negation	1	derived	not_s1	1	1
+given	220	nothing_g1	nothing	absence	2	derived	no_g1 entity_s1	0	0
+given	221	of_g1	of	part and whole	1	derived	part_s1 whole_s1	3266	5151
+given	222	of_g10	of	origin	1	derived	origin_s1	1094	2448
+given	223	of_g11	of	kind specified	1	derived	kind_s1 class_s1	1355	2394
+given	224	of_g12	of	cause	2	derived	because_g1	485	829
+given	225	of_g13	of	measure value	1	derived	measure_s2 value_s1	13	17
+given	226	of_g14	of	identifying name	2	derived	be_g2 name_s1	279	556
+given	227	of_g15	of	personal relation	1	derived	relation_s1 person_s1	762	1332
+given	228	of_g16	of	selected relation	1	derived	relation_s1 context_s2	1840	2956
+given	229	of_g17	of	collection makeup	1	derived	group_s1 member_s2	4916	9032
+given	230	of_g19	of	domain association	1	derived	relevant_s1 relation_s1	2094	2724
+given	231	of_g2	of	subset or member	1	derived	member_s2 group_s1	4192	6765
+given	232	of_g20	of	possessed quality	2	derived	have_g6	0	0
+given	233	of_g21	of	removal	2	derived	from_g3 removal_s1	49	88
+given	234	of_g23	of	content specification	2	derived	be_g2 content_s2	2582	4829
+given	235	of_g24	of	dimension measured	1	derived	unit_s1 quantity_s1	483	775
+given	236	of_g25	of	spatial reference	3	derived	from_g11 direction_s2	387	601
+given	237	of_g3	of	measure or contents	1	derived	quantity_s1 substance_s1	679	1164
+given	238	of_g4	of	material	1	derived	material_s1	389	574
+given	239	of_g5	of	owner	1	derived	own_s1	101	166
+given	240	of_g6	of	property bearer	1	derived	attribute_s2	737	1202
+given	241	of_g7	of	agent	1	derived	agent_s6	0	0
+given	242	of_g8	of	affected participant	1	derived	patient_s2 action_s1	644	1024
+given	243	of_g9	of	topic or depicted subject	1	derived	subject_s2	273	433
+given	244	off_g1	off	detachment	1	derived	away_s4	4	5
+given	245	off_g2	off	deactivation	1	derived	off_s2	0	0
+given	246	off_g4	off	reduction	1	derived	reduction_s1	0	0
+given	247	off_g5	off	departure	1	derived	departure_s1	0	0
+given	248	off_g6	off	cancellation	1	derived	off_s4	0	0
+given	249	off_g7	off	free from duty	1	derived	off_s6	0	0
+given	250	off_g8	off	deviation	1	derived	difference_s2 standard_s1	0	0
+given	251	on_g1	on	surface contact	1	derived	surface_s2 contact_s3	115	179
+given	252	on_g10	on	immediate succession	2	derived	after_g1 next_s1	0	0
+given	253	on_g12	on	continuation	2	derived	after_g1 activity_s1	0	0
+given	254	on_g13	on	active state	2	derived	not_g1 off_g2	0	0
+given	255	on_g14	on	dependence	1	derived	means_s2	199	410
+given	256	on_g15	on	aboard	2	derived	at_g1 travel_s1	0	0
+given	257	on_g2	on	support	1	derived	support_s7	0	0
+given	258	on_g3	on	topic	1	derived	topic_s1	36	65
+given	259	on_g5	on	state or activity	3	derived	in_g5	40	68
+given	260	on_g6	on	basis	1	derived	basis_s1	312	504
+given	261	on_g7	on	target	1	derived	patient_s2	0	0
+given	262	on_g8	on	channel	1	derived	medium_s1	14	19
+given	263	on_g9	on	membership	2	derived	in_g3	0	0
+given	264	or_g3	or	reformulation	1	derived	same_s3 identify_s2	0	0
+given	265	or_g5	or	otherwise	2	derived	if_g1 not_g1	0	0
+given	266	other_g1	other	distinct	1	derived	other_s1	4	8
+given	267	other_g2	other	remainder	2	derived	all_g2 except_g1	8	15
+given	268	other_g3	other	reciprocal counterpart	2	derived	other_g1 each_g2	8	18
+given	269	others_g1	others	different individuals	2	derived	other_g1 plural_s2	83	149
+given	270	others_g2	others	remainder	3	derived	other_g2 plural_s2	12	20
+given	271	ought_g1	ought	duty	1	derived	obligation_s1	0	0
+given	272	ought_g2	ought	expectation	1	derived	probable_s2 normal_s2	0	0
+given	273	out_g10	out	absence from place	1	derived	absent_s2	0	0
+given	274	out_g11	out	excluded	1	derived	out_s7	0	0
+given	275	out_g3	out	unavailable	2	derived	no_g1 available_s1	0	0
+given	276	out_g4	out	extinguished	1	derived	stop_s1 operation_s1	0	0
+given	277	out_g5	out	disclosed	1	derived	disclosure_s1 public_s3	0	0
+given	278	out_g6	out	removal	1	derived	removal_s1	0	0
+given	279	out_g7	out	material	2	derived	from_g5	0	0
+given	280	out_g8	out	motive	2	derived	for_g5 motive_s1	0	0
+given	281	out_g9	out	proportion	2	derived	of_g2	0	0
+given	282	outside_g1	outside	exterior	1	derived	exterior_s1	15	29
+given	283	outside_g2	outside	nonmembership	2	derived	not_g1 in_g3	0	0
+given	284	outside_g3	outside	exception	2	derived	except_g1	0	0
+given	285	over_g1	over	higher position	2	derived	above_g1	0	0
+given	286	over_g10	over	distribution	1	derived	over_s4	5	7
+given	287	over_g2	over	covering	1	derived	cover_s1	49	80
+given	288	over_g4	over	greater value	2	derived	more_g1	16	22
+given	289	over_g5	over	time span	1	derived	over_s5	23	37
+given	290	over_g6	over	control	1	derived	control_s1	45	73
+given	291	over_g7	over	topic or dispute	2	derived	about_g1	5	13
+given	292	over_g9	over	completion	1	derived	over_s2	0	0
+given	293	past_g1	past	passing	1	derived	past_s6	0	0
+given	294	past_g2	past	later time	2	derived	after_g1	0	0
+given	295	past_g3	past	excess	3	derived	over_g4	0	0
+given	296	past_g4	past	minute offset	2	derived	after_g1 interval_s1	0	0
+given	297	past_g5	past	earlier time	1	derived	past_s4	0	0
+given	298	per_g1	per	unit rate	2	derived	each_g1 unit_s1	65	95
+given	299	provided_g1	provided	proviso	2	derived	if_g1 require_s1	6	12
+given	300	rather_g1	rather	alternative	1	derived	instead_s1	0	0
+given	301	rather_g2	rather	degree	1	derived	rather_s2	0	0
+given	302	rather_g3	rather	preference	1	derived	preference_s2	0	0
+given	303	rather_g4	rather	correction	2	derived	or_g3 more_g2 precise_s1	0	0
+given	304	should_g1	should	advice or duty	1	derived	desirable_s1 rule_s1	3	4
+given	305	should_g2	should	expectation	1	derived	probable_s2 normal_s2	0	0
+given	306	should_g3	should	tentative condition	2	derived	if_g1 may_g1	0	0
+given	307	since_g2	since	reason	2	derived	because_g1	0	0
+given	308	so_g2	so	purpose	1	derived	purpose_s1	94	148
+given	309	so_g3	so	degree	1	derived	degree_s1 high_s1	29	37
+given	310	some_g1	some	existential	1	derived	some_s1	576	1067
+given	311	some_g3	some	approximate	1	derived	approximately_s1	3	5
+given	312	some_g4	some	considerable	1	derived	some_s2	0	0
+given	313	something_g1	something	unspecified thing	2	derived	some_g1 entity_s1	2178	3938
+given	314	something_g2	something	approximate extent	2	derived	some_g1 degree_s1	0	0
+given	315	such_g2	such	example	1	derived	example_s1 class_s1	43	69
+given	316	such_g3	such	degree	1	derived	such_s1	1	2
+given	317	than_g1	than	comparison standard	1	derived	standard_s1 comparison_s2	793	1431
+given	318	than_g2	than	preference or exclusion	1	derived	instead_s1	268	435
+given	319	that_g2	that	proposition	1	derived	proposition_s1 content_s2	184	292
+given	320	that_g3	that	distal reference	1	derived	demonstrative_s1 far_s2	76	124
+given	321	that_g6	that	result marker	2	derived	that_g2 result_s1	58	82
+given	322	that_g7	that	intended outcome	2	derived	so_g2	15	23
+given	323	the_g1	the	unique reference	1	derived	unique_s3 relevant_s1	4070	7197
+given	324	the_g2	the	familiar reference	1	derived	identify_s1 context_s1	231	359
+given	325	the_g3	the	maximal collection	2	derived	all_g2 relevant_s1	5234	8587
+given	326	the_g4	the	kind	2	derived	the_g1 kind_s1	0	0
+given	327	they_g1	they	identified group	3	derived	the_g3 plural_s2	30	44
+given	328	they_g2	they	one person	2	derived	the_g2 person_s1 one_s3	19	36
+given	329	they_g3	they	unspecified people	2	derived	some_g1 person_s1 plural_s2	0	0
+given	330	this_g1	this	proximal reference	2	derived	demonstrative_s1 near_g1	0	0
+given	331	this_g2	this	discourse reference	2	derived	the_g2 context_s1	202	412
+given	332	this_g3	this	degree	3	derived	this_g1 degree_s1	0	0
+given	333	those_g1	those	distal plurality	2	derived	that_g3 plural_s2	0	0
+given	334	those_g2	those	identified set	3	derived	the_g3 plural_s2	129	234
+given	335	through_g1	through	path through an interior	2	derived	through_s4 inside_g1	162	261
+given	336	through_g2	through	duration	1	derived	through_s3	2	4
+given	337	through_g3	through	means or intermediary	1	derived	means_s1	16	24
+given	338	through_g5	through	completion	1	derived	through_s5	0	0
+given	339	through_g6	through	cause	2	derived	because_g1	0	0
+given	340	throughout_g1	throughout	full duration	1	derived	throughout_s1	9	13
+given	341	throughout_g2	throughout	entire area	2	derived	in_g1 every_g1 part_s1	40	113
+given	342	to_g1	to	destination	1	derived	destination_s1	15	30
+given	343	to_g10	to	time before	2	derived	before_g1 interval_s1	0	0
+given	344	to_g11	to	experiencer	1	derived	experience_s3	0	0
+given	345	to_g12	to	extent	1	derived	degree_s1 result_s1	27	55
+given	346	to_g13	to	attachment	1	derived	connect_s1	243	399
+given	347	to_g14	to	prospective requirement	1	derived	plan_s1	127	202
+given	348	to_g15	to	unexpected outcome	2	derived	after_g1 result_s1	0	0
+given	349	to_g16	to	correspondence	3	derived	per_g1 unit_s1	0	0
+given	350	to_g2	to	recipient	1	derived	recipient_s1	110	167
+given	351	to_g3	to	event complement	1	derived	action_s1 content_s2	2358	4277
+given	352	to_g4	to	purpose	1	derived	purpose_s1	2358	3946
+given	353	to_g5	to	range endpoint	1	derived	limit_s2	411	835
+given	354	to_g6	to	comparison or ratio	1	derived	comparison_s2	734	1249
+given	355	to_g7	to	orientation	1	derived	direction_s2	234	344
+given	356	to_g8	to	target of a relation	1	derived	relation_s1 semantic_role_s1	3497	4908
+given	357	to_g9	to	resulting state	1	derived	change_s1 state_s2	31	64
+given	358	toward_g1	toward	direction	1	derived	direction_s2	49	85
+given	359	toward_g2	toward	attitude target	1	derived	aim_s3 relation_s1	5	6
+given	360	toward_g3	toward	approximate time	2	derived	before_g1 near_g2	0	0
+given	361	toward_g4	toward	contribution	2	derived	for_g1 part_s1	0	0
+given	362	towards_g1	towards	direction	2	derived	toward_g1	3	13
+given	363	towards_g2	towards	attitude target	2	derived	toward_g2	2	4
+given	364	towards_g3	towards	approximate time	3	derived	toward_g3	0	0
+given	365	towards_g4	towards	contribution	3	derived	toward_g4	0	0
+given	366	under_g1	under	lower position	2	derived	below_g1	14	24
+given	367	under_g2	under	authority	1	derived	control_s1	62	127
+given	368	under_g3	under	condition	1	derived	circumstance_s1	41	77
+given	369	under_g4	under	lower value	2	derived	less_g1	6	12
+given	370	under_g5	under	classification	2	derived	in_g3 class_s1	2	2
+given	371	under_g7	under	in progress	2	derived	be_g4 be_g5	5	9
+given	372	underneath_g1	underneath	lower position	3	derived	beneath_g1	2	2
+given	373	underneath_g2	underneath	concealed aspect	2	derived	behind_g1 cover_s3	0	0
+given	374	unless_g1	unless	exception to condition	2	derived	if_g1 not_g1	10	18
+given	375	until_g1	until	ending time	2	derived	to_g5 duration_s1	48	88
+given	376	until_g2	until	earliest occurrence	2	derived	not_g1 before_g1	1	1
+given	377	up_g1	up	upward motion	1	derived	up_s5	20	32
+given	378	up_g2	up	increase	1	derived	increase_s2	0	0
+given	379	up_g3	up	completion	2	derived	all_g3 finished_s2	0	0
+given	380	up_g4	up	approach	2	derived	to_g1 near_g1	0	0
+given	381	up_g5	up	along a route	2	derived	along_g1 direction_s2	0	0
+given	382	up_g6	up	upper bound	1	derived	limit_s1	0	0
+given	383	up_g7	up	responsibility	1	derived	responsibility_s2 choose_s1	0	0
+given	384	up_g8	up	elapsed	2	derived	over_g9 period_s1	0	0
+given	385	upon_g1	upon	surface	2	derived	on_g1	0	0
+given	386	upon_g2	upon	immediate succession	2	derived	after_g1 next_s1	5	8
+given	387	upon_g3	upon	dependence	2	derived	on_g6	6	7
+given	388	upon_g4	upon	target	2	derived	on_g7	2	2
+given	389	versus_g1	versus	opponent	1	derived	opposition_s2	0	0
+given	390	versus_g2	versus	contrast	1	derived	comparison_s2	0	0
+given	391	via_g1	via	route	3	derived	through_g1	3	3
+given	392	via_g2	via	means or channel	2	derived	by_g2	8	13
+given	393	was_g1	was	predication	2	derived	be_g1 past_s1	3	4
+given	394	was_g2	was	identity	2	derived	be_g2 past_s1	0	0
+given	395	was_g3	was	existence	2	derived	be_g3 past_s1	0	0
+given	396	was_g4	was	passive	2	derived	be_g4 past_s1	418	751
+given	397	was_g5	was	progressive	2	derived	be_g5 past_s1	6	8
+given	398	was_g6	was	planned or required event	2	derived	be_g6 past_s1	0	0
+given	399	was_g7	was	location	2	derived	be_g7 past_s1	0	0
+given	400	we_g1	we	speaker group	2	derived	i_g1 in_g3 group_s1	0	0
+given	401	were_g1	were	predication	2	derived	be_g1 past_s1	3	3
+given	402	were_g2	were	identity	2	derived	be_g2 past_s1	0	0
+given	403	were_g3	were	existence	2	derived	be_g3 past_s1	0	0
+given	404	were_g4	were	passive	2	derived	be_g4 past_s1	100	167
+given	405	were_g5	were	progressive	2	derived	be_g5 past_s1	9	13
+given	406	were_g6	were	planned or required event	2	derived	be_g6 past_s1	0	0
+given	407	were_g7	were	location	2	derived	be_g7 past_s1	0	0
+given	408	were_g8	were	unreal supposition	2	derived	if_g1 possible_s3 be_g1	0	0
+given	409	what_g2	what	question about identity	1	derived	question_s2 identify_s1 entity_s1	7	12
+given	410	what_g3	what	exclamation	2	derived	so_g3 emphasize_s2	0	0
+given	411	whatever_g2	whatever	concession	2	derived	every_g1 possible_s3 if_g1	0	0
+given	412	when_g2	when	time question	2	derived	what_g2 time_s5	0	0
+given	413	when_g3	when	general condition	2	derived	if_g1 every_g1 event_s1	146	278
+given	414	when_g4	when	overlap	2	derived	at_g2 event_s1	0	0
+given	415	whenever_g1	whenever	every occasion	3	derived	when_g3	0	0
+given	416	where_g2	where	place question	2	derived	what_g2 location_s1	6	7
+given	417	where_g3	where	case or condition	2	derived	if_g1	0	0
+given	418	wherein_g2	wherein	respect	2	derived	in_g6 what_g2	0	0
+given	419	which_g3	which	selection question	2	derived	what_g2 choose_s1 group_s1	3	6
+given	420	while_g1	while	time overlap	3	derived	when_g4	148	246
+given	421	who_g3	who	question	2	derived	what_g2 person_s1	0	0
+given	422	whoever_g2	whoever	concession	3	derived	whatever_g2 person_s1	0	0
+given	423	whom_g3	whom	question	3	derived	who_g3	0	0
+given	424	whose_g2	whose	question of association	3	derived	who_g3 of_g16	0	0
+given	425	why_g1	why	reason question	2	derived	what_g2 reason_s2	0	0
+given	426	will_g1	will	future	1	derived	future_s1	7	13
+given	427	will_g2	will	willingness	1	derived	willingness_s1	0	0
+given	428	will_g3	will	habit	1	derived	habit_s1	0	0
+given	429	will_g4	will	prediction	1	derived	probable_s2 evidence_s1	0	0
+given	430	will_g5	will	request	2	derived	will_g2 request_s2	0	0
+given	431	will_g6	will	command	2	derived	will_g1 must_g1	0	0
+given	432	with_g1	with	accompaniment	1	derived	together_s4	84	135
+given	433	with_g10	with	circumstance	1	derived	circumstance_s1	0	0
+given	434	with_g11	with	agreement	1	derived	consistent_s1	37	61
+given	435	with_g12	with	parting	2	derived	from_g3	2	6
+given	436	with_g13	with	comparison	1	derived	comparison_s2	118	218
+given	437	with_g14	with	addition	2	derived	and_g2 add_s2	0	0
+given	438	with_g2	with	possession or feature	2	derived	have_g1	1312	2992
+given	439	with_g3	with	instrument	1	derived	instrument_s2	21	30
+given	440	with_g4	with	manner	1	derived	manner_s1	37	64
+given	441	with_g5	with	cause	2	derived	because_g1	0	0
+given	442	with_g6	with	material or contents	1	derived	content_s1	589	1039
+given	443	with_g7	with	other participant	1	derived	interaction_s1 partner_s2	76	159
+given	444	with_g8	with	target or concern	2	derived	to_g8	541	795
+given	445	with_g9	with	coincidence	1	derived	simultaneous_s1	0	0
+given	446	within_g1	within	enclosure	2	derived	in_g1	20	34
+given	447	within_g2	within	time limit	2	derived	by_g4 interval_s1	4	17
+given	448	within_g3	within	membership	2	derived	in_g3	0	0
+given	449	within_g4	within	tolerance	2	derived	not_g1 more_g1 difference_s5	9	24
+given	450	within_g5	within	spatial limit	3	derived	within_g4 distance_s3	0	0
+given	451	without_g1	without	absence	2	derived	no_g1 have_g6	28	56
+given	452	without_g2	without	unaccompanied	2	derived	not_g1 with_g1	2	2
+given	453	without_g3	without	unused instrument	2	derived	not_g1 with_g3	0	0
+given	454	without_g4	without	absent circumstance	2	derived	not_g1 with_g10	237	412
+given	455	without_g5	without	outside	2	derived	outside_g1	0	0
+given	456	would_g1	would	future in the past	2	derived	after_g1 past_s1	0	0
+given	457	would_g2	would	willingness	2	derived	will_g2 past_s1	0	0
+given	458	would_g3	would	past habit	2	derived	will_g3 past_s1	0	0
+given	459	would_g4	would	tentative inference	2	derived	will_g4 uncertainty_s2	0	0
+given	460	would_g5	would	conditional result	2	derived	if_g1 predict_s1	2	4
+given	461	would_g6	would	polite request	3	derived	will_g5 polite_s1	0	0
+given	462	you_g1	you	addressee	1	derived	addressee_s1	0	0
+given	463	your_g1	your	associated with the addressee	2	derived	you_g1 of_g16	0	0
+given	464	yourself_g1	yourself	reflexive	2	derived	you_g1 same_s3	108	198
+given	465	yourself_g2	yourself	emphatic	2	derived	you_g1 emphasize_s1	1	2
+given	466	a_g1	a	instance	2	derived	some_g1 one_s3	4430	7342
+given	467	a_g2	a	generic	3	derived	a_g1 typically_s1 kind_s1	0	0
+given	468	a_g5	a	rate	3	derived	per_g1	14	25
+given	469	about_g3	about	surrounding	2	derived	around_g1	0	0
+given	470	about_g4	about	imminence	2	derived	after_g1 near_g2	2	2
+given	471	above_g2	above	greater value	2	derived	more_g1	6	6
+given	472	above_g4	above	superior rank	2	derived	more_g2 level_s2	0	0
+given	473	across_g1	across	crossing	2	derived	from_g1 to_g1 side_s3 other_g1	6	8
+given	474	across_g2	across	distribution	2	derived	over_g10	1	6
+given	475	after_g3	after	following in space	2	derived	behind_g1 movement_s2	0	0
+given	476	after_g5	after	pursuit	2	derived	for_g16	0	0
+given	477	against_g2	against	contact	2	derived	contact_s3 on_g1	16	25
+given	478	against_g3	against	protection	2	derived	for_g1 protection_s1	38	53
+given	479	against_g6	against	violation	2	derived	not_g1 consistent_s1	0	0
+given	480	against_g7	against	anticipation	2	derived	for_g1 possible_s3	0	0
+given	481	against_g8	against	competitor	2	derived	competition_s3 other_g1	0	0
+given	482	all_g1	all	universal distribution	2	derived	every_g1	75	111
+given	483	along_g2	along	beside a route	2	derived	on_g1 route_s1	0	0
+given	484	among_g1	among	surrounded	2	derived	between_g1 plural_s2	0	0
+given	485	among_g2	among	membership	2	derived	in_g3	4	8
+given	486	among_g4	among	interaction	2	derived	between_g4 group_s1	0	0
+given	487	an_g1	an	instance	3	derived	a_g1	509	908
+given	488	an_g2	an	generic	4	derived	a_g2	0	0
+given	489	an_g5	an	rate	4	derived	a_g5	0	0
+given	490	another_g1	another	additional instance	3	derived	a_g1 additional_s1	0	0
+given	491	any_g1	any	unrestricted existential	2	derived	some_g1 unspecified_s1	42	83
+given	492	any_g2	any	free choice	2	derived	each_g1 choose_s1	2491	3690
+given	493	anything_g1	anything	existential thing	3	derived	any_g1 entity_s1	0	0
+given	494	anything_g2	anything	free choice	3	derived	any_g2 entity_s1	76	114
+given	495	are_g1	are	predication	2	derived	be_g1 present_s1	8	7
+given	496	are_g2	are	identity	2	derived	be_g2 present_s1	0	0
+given	497	are_g3	are	existence	2	derived	be_g3 present_s1	2	1
+given	498	are_g4	are	passive	2	derived	be_g4 present_s1	1115	1905
+given	499	are_g5	are	progressive	2	derived	be_g5 present_s1	48	73
+given	500	are_g6	are	planned or required event	2	derived	be_g6 present_s1	1	2
+given	501	are_g7	are	location	2	derived	be_g7 present_s1	0	0
+given	502	around_g3	around	scattered locations	3	derived	in_g2 plural_s2 location_s1	0	0
+given	503	as_g3	as	similar manner	2	derived	like_g1 manner_s1	0	0
+given	504	as_g4	as	time	3	derived	when_g4	0	0
+given	505	as_g5	as	reason	2	derived	because_g2	0	0
+given	506	as_g9	as	result	2	derived	so_g3 result_s1	192	320
+given	507	at_g5	at	activity	2	derived	in_g8	0	0
+given	508	at_g7	at	respect	2	derived	in_g6	23	46
+given	509	below_g2	below	lower value	2	derived	less_g1	14	21
+given	510	below_g4	below	lower rank	3	derived	above_g4	0	0
+given	511	beneath_g2	beneath	lower rank	4	derived	below_g4	0	0
+given	512	beneath_g3	beneath	unworthy	3	derived	below_g2 standard_s1 worthy_s2	0	0
+given	513	beside_g1	beside	adjacent	2	derived	near_g1 side_s3	1	1
+given	514	beside_g3	beside	irrelevance	2	derived	not_g1 relevant_s1	0	0
+given	515	besides_g1	besides	addition	3	derived	with_g14	0	0
+given	516	besides_g2	besides	exception	2	derived	except_g1	0	0
+given	517	between_g6	between	distribution	2	derived	into_g3 each_g1	5	7
+given	518	beyond_g3	beyond	excess	2	derived	more_g1 limit_s1	2	3
+given	519	both_g1	both	pairwise distribution	3	derived	all_g1 two_s1	0	0
+given	520	but_g2	but	exception	2	derived	except_g1	8	20
+given	521	but_g3	but	restriction	2	derived	no_g1 other_g1	1	2
+given	522	by_g14	by	passing	2	derived	past_g1	0	0
+given	523	by_g15	by	independent action	3	derived	without_g2	15	19
+given	524	by_g3	by	proximity	3	derived	beside_g1	0	0
+given	525	by_g5	by	route	4	derived	via_g1	0	0
+given	526	by_g8	by	unit or grouping	3	derived	per_g1 unit_s1	0	0
+given	527	can_g3	can	permission	2	derived	have_g1 permission_s1	0	0
+given	528	could_g3	could	permission	3	derived	can_g3 past_s1	0	0
+given	529	could_g5	could	conditional ability	2	derived	can_g1 if_g1	0	0
+given	530	did_g3	did	emphasis	2	derived	do_g3 past_s1	0	0
+given	531	did_g4	did	perform	2	derived	do_g4 past_s1	0	0
+given	532	during_g1	during	within a period	3	derived	period_s1 when_g4	118	194
+given	533	during_g2	during	whole period	2	derived	throughout_g1	3	6
+given	534	either_g1	either	choice	3	derived	any_g2 two_s1	325	539
+given	535	except_g2	except	conditional exception	3	derived	unless_g1	1	3
+given	536	few_g2	few	small positive count	2	derived	some_g1 few_g1	53	123
+given	537	for_g13	for	event participant	2	derived	semantic_role_s1 to_g3	16	19
+given	538	for_g6	for	intended recipient	2	derived	to_g2 intended_s1	0	0
+given	539	for_g7	for	destination	2	derived	to_g1 intended_s1	0	0
+given	540	had_g1	had	possession	2	derived	have_g1 past_s1	0	0
+given	541	had_g2	had	perfect	2	derived	have_g2 past_s1	13	22
+given	542	had_g3	had	obligation	2	derived	have_g3 past_s1	0	0
+given	543	had_g4	had	causative	2	derived	have_g4 past_s1	0	0
+given	544	had_g5	had	experience	2	derived	have_g5 past_s1	0	0
+given	545	had_g6	had	feature or part	2	derived	have_g6 past_s1	0	0
+given	546	had_g8	had	relationship	2	derived	have_g8 past_s1	0	0
+given	547	had_g9	had	consumption	2	derived	have_g9 past_s1	0	0
+given	548	has_g1	has	possession	2	derived	have_g1 present_s1	0	0
+given	549	has_g2	has	perfect	2	derived	have_g2 present_s1	365	580
+given	550	has_g3	has	obligation	2	derived	have_g3 present_s1	0	0
+given	551	has_g4	has	causative	2	derived	have_g4 present_s1	0	0
+given	552	has_g5	has	experience	2	derived	have_g5 present_s1	0	0
+given	553	has_g6	has	feature or part	2	derived	have_g6 present_s1	0	0
+given	554	has_g8	has	relationship	2	derived	have_g8 present_s1	0	0
+given	555	has_g9	has	consumption	2	derived	have_g9 present_s1	0	0
+given	556	he_g1	he	masculine referent	2	derived	the_g2 person_s1 masculine_s1	273	585
+given	557	him_g1	him	masculine referent	3	derived	he_g1	90	149
+given	558	himself_g1	himself	reflexive	3	derived	he_g1 same_s3	29	49
+given	559	himself_g2	himself	emphatic	3	derived	he_g1 emphasize_s1	1	1
+given	560	his_g1	his	associated with him	3	derived	he_g1 of_g16	850	1758
+given	561	how_g1	how	manner question	2	derived	what_g2 manner_s1	0	0
+given	562	how_g2	how	degree question	2	derived	what_g2 degree_s1	18	26
+given	563	how_g4	how	exclamation	3	derived	what_g3	0	0
+given	564	if_g4	if	imagined comparison	2	derived	like_g1 possible_s3	505	929
+given	565	if_g5	if	counterfactual	3	derived	if_g1 not_g1 real_s4 would_g5	0	0
+given	566	in_g12	in	proportion	2	derived	of_g2 proportion_s1	1	1
+given	567	in_g14	in	entry	2	derived	to_g1 in_g1	0	0
+given	568	in_g4	in	time interval	4	derived	during_g1	1630	3306
+given	569	inside_g2	inside	time limit	3	derived	within_g2	0	0
+given	570	into_g1	into	motion inside	3	derived	in_g14	164	354
+given	571	into_g7	into	extension in time	4	derived	after_g1 beginning_s2 during_g1	0	0
+given	572	it_g1	it	identified thing	2	derived	the_g2 entity_s1	871	1358
+given	573	it_g2	it	impersonal	2	derived	not_g1 participant_s1	0	0
+given	574	it_g3	it	anticipated content	2	derived	that_g2	70	113
+given	575	it_g4	it	identification	2	derived	the_g1 identify_s1	0	0
+given	576	its_g1	its	associated with it	3	derived	it_g1 of_g16	1794	3180
+given	577	itself_g1	itself	reflexive	3	derived	it_g1 same_s3	51	90
+given	578	itself_g2	itself	emphatic	3	derived	it_g1 emphasize_s1	17	22
+given	579	like_g4	like	hypothetical appearance	3	derived	if_g4	0	0
+given	580	little_g2	little	small positive amount	2	derived	some_g1 little_g1	0	0
+given	581	most_g1	most	majority	2	derived	more_g1 not_g1	96	156
+given	582	most_g4	most	greatest amount	2	derived	no_g1 other_g1 more_g1	0	0
+given	583	my_g1	my	associated with the speaker	2	derived	i_g1 of_g16	2	3
+given	584	neither_g1	neither	zero of two	2	derived	no_g1 two_s1	37	58
+given	585	no_g3	no	degree	2	derived	not_g1 any_g3	2	3
+given	586	nor_g1	nor	joint denial	3	derived	neither_g1	36	60
+given	587	nothing_g2	nothing	zero degree	3	derived	no_g3	0	0
+given	588	of_g18	of	time association	5	derived	in_g4	68	118
+given	589	of_g22	of	fractional time	3	derived	to_g10	0	0
+given	590	off_g3	off	nearby location	2	derived	near_g1 not_g1 on_g1	31	69
+given	591	on_g11	on	border location	4	derived	by_g3 boundary_s2	102	171
+given	592	on_g4	on	calendar time	4	derived	during_g1	15	26
+given	593	ones_g1	one's	generic association	3	derived	any_g2 person_s1 of_g16	423	783
+given	594	oneself_g1	oneself	generic reflexive	3	derived	any_g2 person_s1 same_s3	80	183
+given	595	onto_g1	onto	movement to a surface	2	derived	to_g1 on_g1	2	2
+given	596	onto_g2	onto	transfer of responsibility	2	derived	to_g2 responsibility_s1	0	0
+given	597	onto_g3	onto	access or outlook	2	derived	to_g1 toward_g1	1	1
+given	598	or_g1	or	inclusive alternatives	2	derived	some_g1 true_s3	2893	3768
+given	599	or_g2	or	exclusive choice	4	derived	either_g1 not_g1 both_g1	0	0
+given	600	or_g4	or	approximation	3	derived	or_g1 about_g2	0	0
+given	601	our_g1	our	associated with us	3	derived	we_g1 of_g16	6	7
+given	602	out_g1	out	outward motion	2	derived	from_g1 inside_g1 to_g1 outside_g1	15	31
+given	603	out_g2	out	outside limits	3	derived	beyond_g3	0	0
+given	604	outside_g4	outside	time exclusion	4	derived	not_g1 during_g1	0	0
+given	605	over_g3	over	crossing	3	derived	across_g1 above_g1	0	0
+given	606	over_g8	over	repetition	4	derived	another_g1 event_s1	0	0
+given	607	per_g2	per	according to	4	derived	by_g8	0	0
+given	608	she_g1	she	feminine referent	2	derived	the_g2 person_s1 feminine_s1	64	108
+given	609	since_g1	since	starting time	2	derived	from_g2 throughout_g1	45	101
+given	610	some_g2	some	unspecified particular	3	derived	a_g1 unspecified_s1	104	191
+given	611	that_g4	that	discourse reference	2	derived	the_g2 context_s1	84	155
+given	612	that_g5	that	degree	3	derived	that_g4 degree_s1	0	0
+given	613	the_g5	the	covariation	4	derived	as_g4 degree_s1 relation_s1	1	1
+given	614	their_g1	their	associated with a group	4	derived	they_g1 of_g16	154	247
+given	615	their_g2	their	associated with one person	3	derived	they_g2 of_g16	48	93
+given	616	them_g1	them	identified group	4	derived	they_g1	30	42
+given	617	them_g2	them	one person	3	derived	they_g2	21	43
+given	618	themselves_g1	themselves	reflexive group	4	derived	they_g1 same_s3	26	45
+given	619	themselves_g2	themselves	emphatic group	4	derived	they_g1 emphasize_s1	4	6
+given	620	themselves_g3	themselves	singular reflexive	3	derived	they_g2 same_s3	0	0
+given	621	these_g1	these	proximal plurality	3	derived	this_g1 plural_s2	0	0
+given	622	these_g2	these	discourse plurality	3	derived	this_g2 plural_s2	7	14
+given	623	under_g6	under	period of rule	4	derived	during_g1 under_g2	0	0
+given	624	upon_g5	upon	repeated addition	4	derived	after_g2 another_g1	0	0
+given	625	us_g1	us	speaker group	3	derived	we_g1	0	0
+given	626	we_g2	we	inclusive group	2	derived	i_g1 and_g2 you_g1	0	0
+given	627	whatever_g3	whatever	emphatic absence of restriction	3	derived	any_g1 emphasize_s1	0	0
+given	628	whether_g1	whether	open alternatives	3	derived	question_s2 or_g1 not_g1	17	29
+given	629	whether_g2	whether	irrespective of choice	4	derived	both_g1 if_g1 not_g1	0	0
+given	630	you_g2	you	generic person	3	derived	any_g2 person_s1	209	395
+given	631	your_g2	your	generic association	4	derived	ones_g1	54	95
+given	632	yourself_g3	yourself	generic reflexive	4	derived	oneself_g1	0	0
+given	633	about_g5	about	scattered locations	4	derived	around_g3	0	0
+given	634	among_g3	among	distribution	3	derived	between_g6 plural_s2	6	12
+given	635	and_g1	and	conjunction	4	derived	both_g1 true_s3	16206	31485
+given	636	and_g3	and	sequence	5	derived	and_g1 after_g1	56	115
+given	637	and_g4	and	consequence	5	derived	and_g1 result_s1	43	75
+given	638	as_g10	as	proportional change	4	derived	as_g4 change_s1 relation_s1	0	0
+given	639	as_g11	as	hypothetical comparison	3	derived	if_g4	510	941
+given	640	between_g2	between	time interval	5	derived	after_g1 and_g1 before_g1	45	73
+given	641	between_g3	between	scalar range	5	derived	above_g2 and_g1 below_g2	8	8
+given	642	but_g1	but	contrast	5	derived	and_g1 contrast_s1	334	599
+given	643	but_g4	but	correction	5	derived	and_g1 contrast_s1 not_g1	54	76
+given	644	by_g9	by	time during	4	derived	during_g1	0	0
+given	645	despite_g1	despite	concession	5	derived	and_g1 contrast_s1 normal_s2	14	29
+given	646	do_g2	do	substitute	3	derived	that_g4 action_s1	0	0
+given	647	does_g2	does	substitute	4	derived	do_g2 present_s1	0	0
+given	648	either_g3	either	negative addition	5	derived	and_g1 not_g1 additional_s1	0	0
+given	649	except_g3	except	qualification	6	derived	but_g1	7	11
+given	650	for_g18	for	concession	6	derived	despite_g1	0	0
+given	651	have_g7	have	continuing perfect	3	derived	since_g1 state_s2	0	0
+given	652	having_g7	having	continuing perfect	4	derived	have_g7	0	0
+given	653	her_g1	her	feminine referent	3	derived	she_g1	29	43
+given	654	her_g2	her	associated with her	3	derived	she_g1 of_g16	141	269
+given	655	herself_g1	herself	reflexive	3	derived	she_g1 same_s3	3	3
+given	656	herself_g2	herself	emphatic	3	derived	she_g1 emphasize_s1	0	0
+given	657	if_g2	if	indirect question	4	derived	whether_g1	0	0
+given	658	less_g4	less	still less	4	derived	nor_g1 less_g2 probable_s2	0	0
+given	659	oneself_g2	oneself	generic emphasis	4	derived	you_g2 emphasize_s1	0	0
+given	660	since_g3	since	intervening period	4	derived	during_g1 after_g1 that_g4	0	0
+given	661	so_g1	so	consequence	5	derived	and_g1 result_s1	0	0
+given	662	so_g4	so	substitute	3	derived	that_g4	1	1
+given	663	so_g5	so	agreement	5	derived	and_g1 same_s3 additional_s1	0	0
+given	664	such_g1	such	kind	3	derived	that_g4 kind_s1	34	56
+given	665	such_g4	such	identity in a role	3	derived	as_g1 that_g4	3	6
+given	666	that_g1	that	restriction	5	derived	and_g1 same_s3	11256	18628
+given	667	though_g1	though	concession	6	derived	but_g1 normal_s2	6	15
+given	668	though_g2	though	afterthought	6	derived	but_g1	0	0
+given	669	through_g4	through	inclusive endpoint	5	derived	to_g5 and_g1 in_g4	2	6
+given	670	us_g2	us	inclusive group	3	derived	we_g2	0	0
+given	671	what_g1	what	thing satisfying a description	6	derived	the_g1 that_g1 entity_s1	109	167
+given	672	whatever_g1	whatever	free selection	7	derived	any_g2 what_g1	0	0
+given	673	whereas_g1	whereas	contrast	5	derived	and_g1 contrast_s1	1	1
+given	674	which_g1	which	restriction	5	derived	and_g1 same_s3	2818	4420
+given	675	which_g2	which	additional information	5	derived	and_g1 that_g4	35	55
+given	676	while_g2	while	contrast	6	derived	but_g1	3	5
+given	677	while_g3	while	concession	7	derived	though_g1	0	0
+given	678	who_g1	who	person restriction	6	derived	person_s1 that_g1	5700	10562
+given	679	who_g2	who	additional information	5	derived	and_g1 same_s3 person_s1	5	5
+given	680	who_g4	who	person selected	7	derived	the_g1 who_g1	0	0
+given	681	whoever_g1	whoever	person satisfying a condition	7	derived	who_g1 any_g2	0	0
+given	682	whom_g1	whom	person restriction	7	derived	who_g1	76	111
+given	683	whom_g2	whom	additional information	6	derived	who_g2	1	1
+given	684	whom_g4	whom	person selected	8	derived	who_g4	0	0
+given	685	whose_g1	whose	associated referent	6	derived	that_g1 of_g16	836	1575
+given	686	whose_g3	whose	additional association	5	derived	and_g1 same_s3 of_g16	3	5
+given	687	why_g2	why	reason specified	6	derived	for_g5 which_g1	0	0
+given	688	after_g6	after	despite	6	derived	despite_g1	0	0
+given	689	although_g1	although	concession	7	derived	though_g1	34	59
+given	690	as_g7	as	concession	7	derived	though_g1	0	0
+given	691	did_g2	did	substitute	4	derived	do_g2 past_s1	0	0
+given	692	had_g7	had	continuing perfect	4	derived	have_g7 past_s1	0	0
+given	693	has_g7	has	continuing perfect	4	derived	have_g7 present_s1	0	0
+given	694	how_g3	how	manner specified	6	derived	the_g1 manner_s1 that_g1	20	42
+given	695	if_g3	if	concessive qualification	7	derived	though_g1	3	3
+given	696	may_g3	may	concession	7	derived	may_g1 though_g1	0	0
+given	697	might_g3	might	concession	7	derived	might_g1 though_g1	0	0
+given	698	when_g1	when	time specified	6	derived	at_g2 which_g1	39	50
+given	699	whenever_g2	whenever	free time choice	7	derived	any_g2 when_g1	0	0
+given	700	where_g1	where	place specified	6	derived	at_g1 which_g1	794	1348
+given	701	where_g4	where	contrast	6	derived	whereas_g1	0	0
+given	702	whereby_g1	whereby	means	6	derived	by_g2 which_g1	76	116
+given	703	wherein_g1	wherein	interior or setting	6	derived	in_g1 which_g1	0	0
+matched	1	across_g1	across	crossing	0	forced		6	8
+matched	2	an_g1	an	instance	0	cycle		509	908
+matched	3	any_g1	any	unrestricted existential	0	forced		42	83
+matched	4	are_g1	are	predication	0	forced		8	7
+matched	5	are_g4	are	passive	0	forced		1115	1905
+matched	6	be_g4	be	passive	0	forced		1577	2535
+matched	7	between_g1	between	spatial interval	0	forced		145	234
+matched	8	by_g1	by	agent	0	forced		1381	2142
+matched	9	by_g12	by	cause	0	cycle		575	1000
+matched	10	do_g1	do	support	0	given		54	94
+matched	11	either_g1	either	choice	0	forced		325	539
+matched	12	especially_g2	especially	focused example	0	cycle		1485	2340
+matched	13	for_g13	for	event participant	0	forced		16	19
+matched	14	for_g4	for	exchange	0	forced		2	6
+matched	15	from_g9	from	range start	0	forced		220	444
+matched	16	has_g2	has	perfect	0	forced		365	580
+matched	17	his_g1	his	associated with him	0	cycle		850	1758
+matched	18	into_g1	into	motion inside	0	cycle		164	354
+matched	19	into_g5	into	inquiry	0	forced		9	20
+matched	20	is_g1	is	predication	0	forced		34	44
+matched	21	is_g4	is	passive	0	forced		3145	5066
+matched	22	is_g5	is	progressive	0	forced		156	253
+matched	23	may_g1	may	possibility	0	cycle		87	145
+matched	24	of_g11	of	kind specified	0	cycle		1355	2394
+matched	25	of_g16	of	selected relation	0	forced		1840	2956
+matched	26	of_g2	of	subset or member	0	cycle		4192	6765
+matched	27	of_g3	of	measure or contents	0	forced		679	1164
+matched	28	on_g3	on	topic	0	cycle		36	65
+matched	29	on_g6	on	basis	0	cycle		312	504
+matched	30	or_g1	or	inclusive alternatives	0	cycle		2893	3768
+matched	31	others_g1	others	different individuals	0	cycle		83	149
+matched	32	she_g1	she	feminine referent	0	cycle		64	108
+matched	33	some_g1	some	existential	0	cycle		576	1067
+matched	34	some_g2	some	unspecified particular	0	forced		104	191
+matched	35	that_g2	that	proposition	0	forced		184	292
+matched	36	the_g1	the	unique reference	0	forced		4070	7197
+matched	37	the_g2	the	familiar reference	0	forced		231	359
+matched	38	this_g2	this	discourse reference	0	forced		202	412
+matched	39	those_g2	those	identified set	0	cycle		129	234
+matched	40	though_g1	though	concession	0	cycle		6	15
+matched	41	to_g1	to	destination	0	cycle		15	30
+matched	42	to_g3	to	event complement	0	forced		2358	4277
+matched	43	to_g9	to	resulting state	0	cycle		31	64
+matched	44	towards_g2	towards	attitude target	0	cycle		2	4
+matched	45	via_g2	via	means or channel	0	cycle		8	13
+matched	46	what_g2	what	question about identity	0	forced		7	12
+matched	47	who_g1	who	person restriction	0	forced		5700	10562
+matched	48	without_g2	without	unaccompanied	0	cycle		2	2
+matched	49	yourself_g1	yourself	reflexive	0	cycle		108	198
+matched	50	a_g1	a	instance	1	derived	an_g1	4430	7342
+matched	51	about_g1	about	topic	1	derived	on_g3	118	240
+matched	52	after_g1	after	later time	1	derived	later_s3	157	243
+matched	53	against_g1	against	opposition	1	derived	opposed_s1	40	91
+matched	54	although_g1	although	concession	1	derived	though_g1	34	59
+matched	55	among_g2	among	membership	1	derived	of_g2	4	8
+matched	56	any_g3	any	degree	1	derived	any_s2	4	5
+matched	57	anything_g1	anything	existential thing	1	derived	any_g1 entity_s1	0	0
+matched	58	around_g1	around	surrounding	1	derived	surround_s2	49	87
+matched	59	as_g7	as	concession	1	derived	though_g1	0	0
+matched	60	at_g2	at	time	1	derived	point_in_time_s1	161	255
+matched	61	at_g6	at	cause	1	derived	stimulus_s1	0	0
+matched	62	be_g1	be	predication	1	derived	be_s2	18	20
+matched	63	be_g2	be	identity	1	derived	same_s3	0	0
+matched	64	be_g3	be	existence	1	derived	exist_s1	0	0
+matched	65	be_g7	be	location	1	derived	location_s1	0	0
+matched	66	because_g1	because	cause	1	derived	by_g12	111	200
+matched	67	been_g1	been	predication	2	derived	be_g1	0	0
+matched	68	been_g2	been	identity	2	derived	be_g2	0	0
+matched	69	been_g3	been	existence	2	derived	be_g3	0	0
+matched	70	been_g4	been	passive	1	derived	be_g4	426	670
+matched	71	been_g7	been	location	2	derived	be_g7	0	0
+matched	72	before_g1	before	earlier time	2	derived	after_g1	140	235
+matched	73	behind_g3	behind	responsibility	1	derived	by_g1	0	0
+matched	74	being_g3	being	existence	2	derived	be_g3	0	0
+matched	75	being_g4	being	passive	1	derived	be_g4	644	1023
+matched	76	being_g5	being	ongoing behavior	2	derived	be_g1 behavior_s1	0	0
+matched	77	being_g7	being	location	2	derived	be_g7	0	0
+matched	78	beyond_g2	beyond	later time	2	derived	after_g1	0	0
+matched	79	but_g1	but	contrast	2	derived	although_g1	334	599
+matched	80	by_g10	by	dimensions or multiplication	1	derived	multiplication_s3	0	0
+matched	81	by_g15	by	independent action	1	derived	without_g2	15	19
+matched	82	by_g4	by	deadline	3	derived	at_g2 or_g1 before_g1	6	9
+matched	83	by_g7	by	standard or basis	1	derived	on_g6	62	112
+matched	84	can_g2	can	possibility	1	derived	may_g1	874	1374
+matched	85	despite_g1	despite	concession	2	derived	although_g1	14	29
+matched	86	except_g3	except	qualification	3	derived	but_g1	7	11
+matched	87	for_g16	for	object sought	1	derived	goal_s1	92	142
+matched	88	for_g18	for	concession	3	derived	despite_g1	0	0
+matched	89	for_g3	for	duration	1	derived	duration_s1	86	158
+matched	90	from_g4	from	cause	2	derived	because_g1	499	803
+matched	91	have_g1	have	possession	1	derived	have_s2	0	0
+matched	92	have_g3	have	obligation	1	derived	require_s1	0	0
+matched	93	having_g1	having	possession	2	derived	have_g1	0	0
+matched	94	having_g3	having	obligation	2	derived	have_g3	0	0
+matched	95	her_g1	her	feminine referent	1	derived	she_g1	29	43
+matched	96	her_g2	her	associated with her	1	derived	she_g1 of_g16	141	269
+matched	97	herself_g1	herself	reflexive	1	derived	she_g1 same_s3	3	3
+matched	98	how_g2	how	degree question	1	derived	what_g2 degree_s1	18	26
+matched	99	if_g3	if	concessive qualification	1	derived	though_g1	3	3
+matched	100	in_g10	in	delay	2	derived	after_g1 duration_s1	0	0
+matched	101	in_g14	in	entry	1	derived	into_g1	0	0
+matched	102	in_g3	in	membership	1	derived	of_g2	0	0
+matched	103	inside_g3	inside	group membership	2	derived	in_g3	0	0
+matched	104	into_g2	into	change of state	1	derived	to_g9	155	280
+matched	105	into_g3	into	division	2	derived	into_g2 part_s1	152	253
+matched	106	into_g6	into	membership	2	derived	into_g2 in_g3	0	0
+matched	107	it_g1	it	identified thing	1	derived	the_g2 entity_s1	871	1358
+matched	108	it_g3	it	anticipated content	1	derived	that_g2	70	113
+matched	109	its_g1	its	associated with it	2	derived	it_g1 of_g16	1794	3180
+matched	110	itself_g1	itself	reflexive	2	derived	it_g1 same_s3	51	90
+matched	111	less_g3	less	subtraction	1	derived	difference_s5	0	0
+matched	112	many_g1	many	large count	1	derived	large_s2 number_s1	540	1054
+matched	113	may_g3	may	concession	1	derived	may_g1 though_g1	0	0
+matched	114	much_g2	much	high degree	1	derived	large_s2 degree_s1	10	21
+matched	115	must_g1	must	obligation	2	derived	have_g3	4	7
+matched	116	not_g1	not	negation	1	derived	not_s1	1	1
+matched	117	of_g12	of	cause	2	derived	because_g1	485	829
+matched	118	of_g23	of	content specification	1	derived	of_g11 action_s1	2582	4829
+matched	119	of_g4	of	material	1	derived	material_s1	389	574
+matched	120	of_g5	of	owner	1	derived	own_s1	101	166
+matched	121	of_g7	of	agent	1	derived	by_g1	0	0
+matched	122	of_g8	of	affected participant	1	derived	be_g4	644	1024
+matched	123	of_g9	of	topic or depicted subject	2	derived	about_g1	273	433
+matched	124	off_g4	off	reduction	2	derived	less_g3	0	0
+matched	125	on_g14	on	dependence	1	derived	on_g6	199	410
+matched	126	on_g8	on	channel	1	derived	via_g2	14	19
+matched	127	on_g9	on	membership	2	derived	in_g3	0	0
+matched	128	other_g1	other	distinct	2	derived	not_g1 same_s3	4	8
+matched	129	out_g7	out	material	2	derived	of_g4	0	0
+matched	130	out_g9	out	proportion	1	derived	of_g2	0	0
+matched	131	outside_g2	outside	nonmembership	2	derived	not_g1 in_g3	0	0
+matched	132	over_g10	over	distribution	1	derived	over_s4	5	7
+matched	133	over_g6	over	control	1	derived	control_s1	45	73
+matched	134	over_g7	over	topic or dispute	2	derived	about_g1	5	13
+matched	135	past_g2	past	later time	2	derived	after_g1	0	0
+matched	136	past_g4	past	minute offset	2	derived	after_g1 interval_s1	0	0
+matched	137	past_g5	past	earlier time	1	derived	past_s4	0	0
+matched	138	rather_g2	rather	degree	1	derived	some_g1 degree_s1	0	0
+matched	139	should_g1	should	advice or duty	1	derived	desirable_s1 rule_s1	3	4
+matched	140	since_g2	since	reason	2	derived	because_g1	0	0
+matched	141	something_g1	something	unspecified thing	1	derived	some_g1 entity_s1	2178	3938
+matched	142	something_g2	something	approximate extent	1	derived	some_g1 degree_s1	0	0
+matched	143	that_g4	that	discourse reference	1	derived	this_g2	84	155
+matched	144	that_g5	that	degree	2	derived	that_g4 degree_s1	0	0
+matched	145	they_g1	they	identified group	1	derived	those_g2	30	44
+matched	146	though_g2	though	afterthought	3	derived	but_g1	0	0
+matched	147	through_g3	through	means or intermediary	1	derived	via_g2	16	24
+matched	148	through_g6	through	cause	2	derived	because_g1	0	0
+matched	149	to_g10	to	time before	3	derived	before_g1 interval_s1	0	0
+matched	150	to_g11	to	experiencer	1	derived	judgment_s1	0	0
+matched	151	to_g13	to	attachment	1	derived	connect_s1	243	399
+matched	152	to_g14	to	prospective requirement	3	derived	must_g1	127	202
+matched	153	to_g7	to	orientation	1	derived	direction_s2	234	344
+matched	154	toward_g1	toward	direction	1	derived	direction_s2	49	85
+matched	155	toward_g2	toward	attitude target	1	derived	towards_g2	5	6
+matched	156	towards_g1	towards	direction	2	derived	toward_g1	3	13
+matched	157	under_g2	under	authority	2	derived	over_g6	62	127
+matched	158	until_g2	until	earliest occurrence	3	derived	not_g1 before_g1	1	1
+matched	159	upon_g3	upon	dependence	1	derived	on_g6	6	7
+matched	160	when_g2	when	time question	1	derived	what_g2 time_s5	0	0
+matched	161	where_g2	where	place question	1	derived	what_g2 location_s1	6	7
+matched	162	while_g2	while	contrast	3	derived	but_g1	3	5
+matched	163	while_g3	while	concession	2	derived	although_g1	0	0
+matched	164	who_g4	who	person selected	1	derived	the_g1 who_g1	0	0
+matched	165	whoever_g1	whoever	person satisfying a condition	1	derived	the_g1 who_g1	0	0
+matched	166	whom_g1	whom	person restriction	1	derived	who_g1	76	111
+matched	167	whom_g4	whom	person selected	2	derived	who_g4	0	0
+matched	168	why_g1	why	reason question	2	derived	what_g2 because_g1	0	0
+matched	169	with_g11	with	agreement	1	derived	consistent_s1	37	61
+matched	170	with_g2	with	possession or feature	2	derived	have_g1	1312	2992
+matched	171	with_g5	with	cause	2	derived	because_g1	0	0
+matched	172	with_g6	with	material or contents	1	derived	of_g3	589	1039
+matched	173	with_g8	with	target or concern	2	derived	toward_g2	541	795
+matched	174	within_g2	within	time limit	4	derived	by_g4 interval_s1	4	17
+matched	175	within_g3	within	membership	2	derived	in_g3	0	0
+matched	176	without_g1	without	absence	3	derived	not_g1 with_g2	28	56
+matched	177	a_g3	a	classification	2	derived	in_g3	33128	53817
+matched	178	about_g3	about	surrounding	2	derived	around_g1	0	0
+matched	179	above_g4	above	superior rank	2	derived	over_g6	0	0
+matched	180	across_g2	across	distribution	2	derived	over_g10	1	6
+matched	181	after_g5	after	pursuit	2	derived	for_g16	0	0
+matched	182	after_g6	after	despite	3	derived	despite_g1	0	0
+matched	183	against_g6	against	violation	2	derived	not_g1 consistent_s1	0	0
+matched	184	all_g2	all	totality	3	derived	whole_s1	3	5
+matched	185	all_g3	all	complete degree	4	derived	all_g2 degree_s1	0	0
+matched	186	an_g3	an	classification	3	derived	a_g3	6343	10678
+matched	187	and_g1	and	conjunction	2	derived	not_g1 or_g1	16206	31485
+matched	188	and_g3	and	sequence	3	derived	and_g1 after_g1	56	115
+matched	189	another_g2	another	different instance	3	derived	a_g1 other_g1	255	407
+matched	190	as_g5	as	reason	3	derived	since_g2	0	0
+matched	191	as_g8	as	classification by judgment	2	derived	be_g1 judgment_s1	159	301
+matched	192	at_g1	at	location	2	derived	be_g7	239	380
+matched	193	at_g3	at	target	2	derived	toward_g1	90	152
+matched	194	be_g6	be	prospect or requirement	3	derived	must_g1	0	0
+matched	195	because_g2	because	justification	3	derived	since_g2	0	0
+matched	196	below_g4	below	lower rank	3	derived	above_g4	0	0
+matched	197	beneath_g2	beneath	lower rank	4	derived	below_g4	0	0
+matched	198	beside_g3	beside	irrelevance	2	derived	not_g1 relevant_s1	0	0
+matched	199	between_g2	between	time interval	3	derived	after_g1 and_g1 before_g1	45	73
+matched	200	by_g13	by	characterizing feature	3	derived	with_g2	1174	2161
+matched	201	by_g2	by	means	2	derived	through_g3	1930	3155
+matched	202	can_g1	can	ability	2	derived	have_g1 capability_s1	53	91
+matched	203	do_g2	do	substitute	2	derived	that_g4 action_s1	0	0
+matched	204	except_g1	except	exclusion	3	derived	exclude_s3	42	70
+matched	205	for_g14	for	explanation	4	derived	because_g2	0	0
+matched	206	for_g5	for	reason	4	derived	because_g2	534	1192
+matched	207	for_g8	for	support	2	derived	not_g1 against_g1	0	0
+matched	208	from_g5	from	material	2	derived	of_g4	203	315
+matched	209	have_g6	have	feature or part	3	derived	with_g2	0	0
+matched	210	having_g6	having	feature or part	4	derived	have_g6	0	0
+matched	211	how_g1	how	manner question	3	derived	what_g2 by_g2	0	0
+matched	212	in_g17	in	cause or occasion	3	derived	by_g2	0	0
+matched	213	inside_g2	inside	time limit	5	derived	within_g2	0	0
+matched	214	must_g3	must	necessity	2	derived	not_g1 can_g2	0	0
+matched	215	neither_g1	neither	zero of two	2	derived	not_g1 either_g1	37	58
+matched	216	no_g1	no	empty selection	2	derived	not_g1 some_g1	488	801
+matched	217	no_g2	no	reply	2	derived	not_g1 that_g4	0	0
+matched	218	no_g3	no	degree	2	derived	not_g1 any_g3	2	3
+matched	219	nor_g1	nor	joint denial	3	derived	neither_g1	36	60
+matched	220	nothing_g1	nothing	absence	3	derived	no_g1 entity_s1	0	0
+matched	221	nothing_g2	nothing	zero degree	3	derived	no_g3	0	0
+matched	222	of_g1	of	part and whole	3	derived	part_s1 whole_s1	3266	5151
+matched	223	of_g17	of	collection makeup	4	derived	of_g2 group_s1	4916	9032
+matched	224	of_g20	of	possessed quality	4	derived	have_g6	0	0
+matched	225	of_g22	of	fractional time	4	derived	to_g10	0	0
+matched	226	of_g25	of	spatial reference	2	derived	to_g7	387	601
+matched	227	of_g6	of	property bearer	4	derived	have_g6	737	1202
+matched	228	onto_g3	onto	access or outlook	2	derived	to_g1 toward_g1	1	1
+matched	229	or_g2	or	exclusive choice	3	derived	or_g1 not_g1 and_g1	0	0
+matched	230	other_g2	other	remainder	4	derived	all_g2 except_g1	8	15
+matched	231	ought_g1	ought	duty	2	derived	should_g1	0	0
+matched	232	out_g10	out	absence from place	3	derived	not_g1 at_g1	0	0
+matched	233	out_g2	out	outside limits	3	derived	outside_g2	0	0
+matched	234	outside_g3	outside	exception	4	derived	except_g1	0	0
+matched	235	per_g2	per	according to	2	derived	with_g11	0	0
+matched	236	so_g4	so	substitute	2	derived	that_g4	1	1
+matched	237	that_g1	that	restriction	3	derived	and_g1 same_s3	11256	18628
+matched	238	that_g6	that	result marker	4	derived	that_g2 result_s1	58	82
+matched	239	the_g3	the	maximal collection	4	derived	all_g2 relevant_s1	5234	8587
+matched	240	their_g1	their	associated with a group	2	derived	they_g1 of_g16	154	247
+matched	241	them_g1	them	identified group	2	derived	they_g1	30	42
+matched	242	themselves_g1	themselves	reflexive group	2	derived	they_g1 same_s3	26	45
+matched	243	throughout_g2	throughout	entire area	3	derived	across_g2	40	113
+matched	244	to_g12	to	extent	4	derived	degree_s1 result_s1	27	55
+matched	245	to_g15	to	unexpected outcome	4	derived	after_g1 result_s1	0	0
+matched	246	to_g8	to	target of a relation	2	derived	toward_g2	3497	4908
+matched	247	what_g1	what	thing satisfying a description	4	derived	the_g1 that_g1 entity_s1	109	167
+matched	248	whereas_g1	whereas	contrast	4	derived	while_g2	1	1
+matched	249	which_g1	which	restriction	3	derived	and_g1 same_s3	2818	4420
+matched	250	which_g2	which	additional information	3	derived	and_g1 that_g4	35	55
+matched	251	which_g3	which	selection question	4	derived	what_g2 choose_s1 group_s1	3	6
+matched	252	who_g2	who	additional information	4	derived	and_g1 same_s3 person_s1	5	5
+matched	253	who_g3	who	question	4	derived	what_g2 person_s1	0	0
+matched	254	whom_g2	whom	additional information	5	derived	who_g2	1	1
+matched	255	whom_g3	whom	question	5	derived	who_g3	0	0
+matched	256	whose_g1	whose	associated referent	4	derived	that_g1 of_g16	836	1575
+matched	257	whose_g2	whose	question of association	5	derived	who_g3 of_g16	0	0
+matched	258	whose_g3	whose	additional association	3	derived	and_g1 same_s3 of_g16	3	5
+matched	259	why_g2	why	reason specified	5	derived	for_g5 which_g1	0	0
+matched	260	with_g3	with	instrument	3	derived	by_g2	21	30
+matched	261	without_g3	without	unused instrument	4	derived	not_g1 with_g3	0	0
+matched	262	without_g4	without	absent circumstance	3	derived	and_g1 not_g1	237	412
+matched	263	all_g1	all	universal distribution	3	derived	no_g1 not_g1	75	111
+matched	264	and_g4	and	consequence	4	derived	and_g1 result_s1	43	75
+matched	265	as_g9	as	result	5	derived	that_g6	192	320
+matched	266	at_g8	at	occasion	4	derived	event_s1 at_g1	0	0
+matched	267	before_g5	before	presence	4	derived	at_g1 person_s1	11	17
+matched	268	behind_g4	behind	support	3	derived	for_g8	0	0
+matched	269	besides_g2	besides	exception	4	derived	except_g1	0	0
+matched	270	between_g5	between	comparison or choice	4	derived	or_g2 choose_s1	34	53
+matched	271	but_g2	but	exception	4	derived	except_g1	8	20
+matched	272	but_g3	but	restriction	3	derived	no_g1 other_g1	1	2
+matched	273	every_g1	every	universal	3	derived	no_g1 not_g1	64	102
+matched	274	from_g3	from	separation	4	derived	away_s4	279	497
+matched	275	have_g2	have	perfect	4	derived	before_g1 event_s1 relevant_s1	130	219
+matched	276	having_g2	having	perfect	5	derived	have_g2	84	138
+matched	277	in_g7	in	medium	4	derived	with_g3	80	148
+matched	278	it_g4	it	identification	4	derived	the_g1 identify_s1	0	0
+matched	279	off_g1	off	detachment	4	derived	away_s4	4	5
+matched	280	on_g7	on	target	3	derived	to_g8	0	0
+matched	281	out_g6	out	removal	5	derived	from_g3	0	0
+matched	282	so_g1	so	consequence	5	derived	and_g4	0	0
+matched	283	upon_g4	upon	target	4	derived	on_g7	2	2
+matched	284	when_g1	when	time specified	4	derived	at_g2 which_g1	39	50
+matched	285	when_g4	when	overlap	4	derived	at_g2 event_s1	0	0
+matched	286	whenever_g1	whenever	every occasion	5	derived	every_g1 when_g1	0	0
+matched	287	where_g1	where	place specified	4	derived	at_g1 which_g1	794	1348
+matched	288	where_g4	where	contrast	5	derived	whereas_g1	0	0
+matched	289	whereby_g1	whereby	means	4	derived	by_g2 which_g1	76	116
+matched	290	while_g1	while	time overlap	5	derived	when_g4	148	246
+matched	291	with_g12	with	parting	5	derived	from_g3	2	6
+matched	292	with_g9	with	coincidence	5	derived	when_g4	0	0
+matched	293	any_g2	any	free choice	4	derived	every_g1 choose_s1	2491	3690
+matched	294	anything_g2	anything	free choice	5	derived	any_g2 entity_s1	76	114
+matched	295	as_g4	as	time	5	derived	when_g4	0	0
+matched	296	during_g1	during	within a period	5	derived	period_s1 when_g4	118	194
+matched	297	each_g1	each	individual distribution	5	derived	every_g1 individual_s3	382	647
+matched	298	every_g2	every	regular recurrence	6	derived	each_g1 period_s1	41	64
+matched	299	in_g4	in	time interval	6	derived	during_g1	1630	3306
+matched	300	in_g8	in	activity	5	derived	activity_s1 participant_s1	470	793
+matched	301	it_g2	it	impersonal	5	derived	not_g1 participant_s1	0	0
+matched	302	of_g18	of	time association	7	derived	in_g4	68	118
+matched	303	on_g12	on	continuation	5	derived	after_g1 activity_s1	0	0
+matched	304	on_g4	on	calendar time	6	derived	during_g1	15	26
+matched	305	on_g5	on	state or activity	6	derived	in_g8	40	68
+matched	306	ones_g1	one's	generic association	5	derived	any_g2 person_s1 of_g16	423	783
+matched	307	oneself_g1	oneself	generic reflexive	5	derived	any_g2 person_s1 same_s3	80	183
+matched	308	outside_g4	outside	time exclusion	6	derived	not_g1 during_g1	0	0
+matched	309	over_g5	over	time span	6	derived	during_g1	23	37
+matched	310	per_g1	per	unit rate	6	derived	each_g1 unit_s1	65	95
+matched	311	since_g3	since	intervening period	6	derived	during_g1 after_g1 that_g4	0	0
+matched	312	so_g2	so	purpose	5	derived	purpose_s1	94	148
+matched	313	that_g7	that	intended outcome	6	derived	so_g2	15	23
+matched	314	throughout_g1	throughout	full duration	6	derived	during_g1 all_g2	9	13
+matched	315	to_g16	to	correspondence	7	derived	per_g1 unit_s1	0	0
+matched	316	to_g4	to	purpose	5	derived	purpose_s1	2358	3946
+matched	317	under_g6	under	period of rule	6	derived	during_g1 under_g2	0	0
+matched	318	until_g1	until	ending time	7	derived	before_g1 throughout_g1	48	88
+matched	319	whatever_g1	whatever	free selection	5	derived	any_g2 what_g1	0	0
+matched	320	when_g3	when	general condition	6	derived	whenever_g1	146	278
+matched	321	whenever_g2	whenever	free time choice	5	derived	any_g2 when_g1	0	0
+matched	322	you_g2	you	generic person	5	derived	any_g2 person_s1	209	395
+matched	323	your_g2	your	generic association	6	derived	ones_g1	54	95
+matched	324	yourself_g3	yourself	generic reflexive	6	derived	oneself_g1	0	0
+matched	325	a_g5	a	rate	7	derived	per_g1	14	25
+matched	326	an_g5	an	rate	8	derived	a_g5	0	0
+matched	327	at_g5	at	activity	6	derived	in_g8	0	0
+matched	328	be_g5	be	progressive	6	derived	during_g1 action_s1	7	16
+matched	329	been_g5	been	progressive	7	derived	be_g5	0	0
+matched	330	behind_g5	behind	earlier experience	6	derived	past_s1	0	0
+matched	331	being_g1	being	predication	6	derived	be_g1 state_s2	10	17
+matched	332	being_g2	being	identity	6	derived	be_g2 state_s2	0	0
+matched	333	between_g6	between	distribution	6	derived	into_g3 each_g1	5	7
+matched	334	by_g8	by	unit or grouping	7	derived	per_g1 unit_s1	0	0
+matched	335	by_g9	by	time during	6	derived	during_g1	0	0
+matched	336	could_g1	could	ability in the past	6	derived	can_g1 past_s1	1	2
+matched	337	did_g1	did	support	6	derived	do_g1 past_s1	7	9
+matched	338	did_g2	did	substitute	6	derived	do_g2 past_s1	0	0
+matched	339	do_g4	do	perform	6	derived	perform_s1 action_s1	0	0
+matched	340	during_g2	during	whole period	7	derived	throughout_g1	3	6
+matched	341	for_g1	for	purpose or function	6	derived	to_g4	2313	3986
+matched	342	for_g17	for	occasion	7	derived	for_g1 event_s1	0	0
+matched	343	had_g1	had	possession	6	derived	have_g1 past_s1	0	0
+matched	344	had_g2	had	perfect	6	derived	have_g2 past_s1	13	22
+matched	345	had_g3	had	obligation	6	derived	have_g3 past_s1	0	0
+matched	346	had_g6	had	feature or part	6	derived	have_g6 past_s1	0	0
+matched	347	how_g3	how	manner specified	6	derived	the_g1 manner_s1 that_g1	20	42
+matched	348	in_g1	in	interior	6	derived	contain_s2	138	230
+matched	349	in_g12	in	proportion	7	derived	per_g1	1	1
+matched	350	in_g16	in	manner	6	derived	manner_s1	1976	2900
+matched	351	in_g2	in	geographic location	7	derived	in_g1 area_s1	2640	5031
+matched	352	in_g5	in	state	6	derived	be_g1 state_s2	114	206
+matched	353	inside_g1	inside	interior	7	derived	in_g1	14	20
+matched	354	into_g4	into	collision	6	derived	to_g1 contact_s2	2	4
+matched	355	of_g15	of	personal relation	6	derived	relation_s1 person_s1	762	1332
+matched	356	of_g19	of	domain association	6	derived	relevant_s1 relation_s1	2094	2724
+matched	357	of_g21	of	removal	6	derived	from_g3 removal_s1	49	88
+matched	358	off_g2	off	deactivation	7	derived	off_s2	0	0
+matched	359	off_g7	off	free from duty	7	derived	not_g1 on_g5	0	0
+matched	360	on_g13	on	active state	8	derived	not_g1 off_g2	0	0
+matched	361	out_g11	out	excluded	6	derived	not_g1 possible_s3	0	0
+matched	362	out_g3	out	unavailable	6	derived	no_g1 available_s1	0	0
+matched	363	outside_g1	outside	exterior	8	derived	not_g1 inside_g1	15	29
+matched	364	such_g1	such	kind	6	derived	that_g4 kind_s1	34	56
+matched	365	such_g3	such	degree	6	derived	such_s1	1	2
+matched	366	the_g4	the	kind	6	derived	the_g1 kind_s1	0	0
+matched	367	the_g5	the	covariation	6	derived	as_g4 degree_s1 relation_s1	1	1
+matched	368	through_g2	through	duration	7	derived	throughout_g1	2	4
+matched	369	to_g5	to	range endpoint	8	derived	until_g1	411	835
+matched	370	toward_g4	toward	contribution	7	derived	for_g1 part_s1	0	0
+matched	371	towards_g4	towards	contribution	8	derived	toward_g4	0	0
+matched	372	under_g3	under	condition	7	derived	in_g5	41	77
+matched	373	under_g7	under	in progress	7	derived	be_g4 be_g5	5	9
+matched	374	up_g6	up	upper bound	6	derived	limit_s1	0	0
+matched	375	was_g1	was	predication	6	derived	be_g1 past_s1	3	4
+matched	376	was_g2	was	identity	6	derived	be_g2 past_s1	0	0
+matched	377	was_g3	was	existence	6	derived	be_g3 past_s1	0	0
+matched	378	was_g4	was	passive	6	derived	be_g4 past_s1	418	751
+matched	379	was_g5	was	progressive	7	derived	be_g5 past_s1	6	8
+matched	380	was_g6	was	planned or required event	6	derived	be_g6 past_s1	0	0
+matched	381	was_g7	was	location	6	derived	be_g7 past_s1	0	0
+matched	382	were_g1	were	predication	6	derived	be_g1 past_s1	3	3
+matched	383	were_g2	were	identity	6	derived	be_g2 past_s1	0	0
+matched	384	were_g3	were	existence	6	derived	be_g3 past_s1	0	0
+matched	385	were_g4	were	passive	6	derived	be_g4 past_s1	100	167
+matched	386	were_g5	were	progressive	7	derived	be_g5 past_s1	9	13
+matched	387	were_g6	were	planned or required event	6	derived	be_g6 past_s1	0	0
+matched	388	were_g7	were	location	6	derived	be_g7 past_s1	0	0
+matched	389	wherein_g1	wherein	interior or setting	7	derived	in_g1 which_g1	0	0
+matched	390	with_g1	with	accompaniment	6	derived	together_s4	84	135
+matched	391	with_g4	with	manner	7	derived	in_g16	37	64
+matched	392	within_g1	within	enclosure	7	derived	in_g1	20	34
+matched	393	without_g5	without	outside	9	derived	outside_g1	0	0
+matched	394	would_g1	would	future in the past	6	derived	after_g1 past_s1	0	0
+matched	395	against_g7	against	anticipation	7	derived	for_g1 possible_s3	0	0
+matched	396	along_g3	along	accompaniment	7	derived	with_g1	12	19
+matched	397	among_g1	among	surrounded	7	derived	in_g1 group_s1	0	0
+matched	398	as_g1	as	role or class	7	derived	be_g1 function_s2	1346	2559
+matched	399	as_g10	as	proportional change	8	derived	as_g4 change_s1 relation_s1	0	0
+matched	400	both_g2	both	pair together	8	derived	both_s1	0	0
+matched	401	by_g6	by	amount of change	8	derived	difference_s5 change_s1	0	0
+matched	402	can_g3	can	permission	7	derived	have_g1 permission_s1	0	0
+matched	403	could_g3	could	permission	8	derived	can_g3 past_s1	0	0
+matched	404	did_g4	did	perform	7	derived	do_g4 past_s1	0	0
+matched	405	especially_g3	especially	special purpose	7	derived	for_g1 specific_s3	0	0
+matched	406	for_g2	for	beneficiary	8	derived	benefit_s2 recipient_s1	0	0
+matched	407	for_g9	for	representation or substitution	8	derived	instead_s1	303	645
+matched	408	from_g10	from	viewpoint	7	derived	position_s3	9	16
+matched	409	have_g8	have	relationship	7	derived	of_g15	0	0
+matched	410	having_g8	having	relationship	8	derived	have_g8	0	0
+matched	411	herself_g2	herself	emphatic	8	derived	she_g1 emphasize_s1	0	0
+matched	412	in_g15	in	circumstances	8	derived	under_g3	0	0
+matched	413	in_g6	in	field or respect	7	derived	of_g19	508	882
+matched	414	itself_g2	itself	emphatic	8	derived	it_g1 emphasize_s1	17	22
+matched	415	less_g1	less	smaller amount	8	derived	less_s1	6	8
+matched	416	less_g2	less	lower degree	8	derived	less_s1	2	4
+matched	417	less_g4	less	still less	9	derived	nor_g1 less_g2 probable_s2	0	0
+matched	418	like_g1	like	similarity	8	derived	similarity_s1	187	350
+matched	419	like_g3	like	manner	9	derived	like_g1 manner_s1	0	0
+matched	420	may_g2	may	permission	8	derived	can_g3	0	0
+matched	421	more_g1	more	greater quantity	9	derived	less_g1 comparison_s2	198	303
+matched	422	more_g2	more	greater degree	9	derived	less_g2 comparison_s2	19	37
+matched	423	more_g3	more	additional	8	derived	add_s2 quantity_s1	0	0
+matched	424	most_g1	most	majority	10	derived	more_g1 not_g1	96	156
+matched	425	most_g2	most	highest degree	10	derived	no_g1 other_g1 more_g2	1	1
+matched	426	most_g4	most	greatest amount	10	derived	no_g1 other_g1 more_g1	0	0
+matched	427	much_g1	much	large amount	8	derived	large_s2 quantity_s1	60	97
+matched	428	of_g13	of	measure value	8	derived	measure_s2 value_s1	13	17
+matched	429	of_g24	of	dimension measured	8	derived	unit_s1 quantity_s1	483	775
+matched	430	on_g10	on	immediate succession	8	derived	after_g1 next_s1	0	0
+matched	431	oneself_g2	oneself	generic emphasis	8	derived	you_g2 emphasize_s1	0	0
+matched	432	ought_g2	ought	expectation	8	derived	probable_s2 normal_s2	0	0
+matched	433	over_g4	over	greater value	10	derived	more_g1	16	22
+matched	434	past_g3	past	excess	11	derived	over_g4	0	0
+matched	435	rather_g1	rather	alternative	8	derived	instead_s1	0	0
+matched	436	should_g2	should	expectation	9	derived	ought_g2	0	0
+matched	437	some_g4	some	considerable	9	derived	much_g1	0	0
+matched	438	such_g4	such	identity in a role	8	derived	as_g1 that_g4	3	6
+matched	439	than_g2	than	preference or exclusion	9	derived	rather_g1	268	435
+matched	440	themselves_g2	themselves	emphatic group	8	derived	they_g1 emphasize_s1	4	6
+matched	441	they_g2	they	one person	8	derived	the_g2 person_s1 one_s3	19	36
+matched	442	through_g4	through	inclusive endpoint	9	derived	to_g5 and_g1 in_g4	2	6
+matched	443	to_g2	to	recipient	8	derived	recipient_s1	110	167
+matched	444	to_g6	to	comparison or ratio	8	derived	comparison_s2	734	1249
+matched	445	under_g4	under	lower value	9	derived	less_g1	6	12
+matched	446	under_g5	under	classification	10	derived	in_g3 class_s1	2	2
+matched	447	up_g2	up	increase	10	derived	change_s1 more_g1	0	0
+matched	448	upon_g2	upon	immediate succession	9	derived	on_g10	5	8
+matched	449	versus_g2	versus	contrast	8	derived	comparison_s2	0	0
+matched	450	whatever_g3	whatever	emphatic absence of restriction	8	derived	any_g1 emphasize_s1	0	0
+matched	451	where_g3	where	case or condition	9	derived	in_g15 which_g1	0	0
+matched	452	wherein_g2	wherein	respect	8	derived	in_g6 what_g2	0	0
+matched	453	will_g3	will	habit	10	derived	usually_s1 behavior_s1	0	0
+matched	454	will_g4	will	prediction	8	derived	probable_s2 evidence_s1	0	0
+matched	455	with_g10	with	circumstance	9	derived	in_g15	0	0
+matched	456	with_g13	with	comparison	9	derived	to_g6	118	218
+matched	457	within_g4	within	tolerance	10	derived	not_g1 more_g1 difference_s5	9	24
+matched	458	would_g3	would	past habit	11	derived	will_g3 past_s1	0	0
+matched	459	a_g4	a	unit	8	derived	one_s3 unit_s1	47	79
+matched	460	above_g1	above	greater height	10	derived	height_s1 more_g1	29	42
+matched	461	above_g2	above	greater value	10	derived	more_g1	6	6
+matched	462	after_g4	after	model or namesake	9	derived	like_g1	19	33
+matched	463	against_g5	against	comparison	10	derived	with_g13	0	0
+matched	464	an_g4	an	unit	9	derived	a_g4	2	3
+matched	465	another_g1	another	additional instance	9	derived	one_s3 more_g3	0	0
+matched	466	around_g6	around	nearby presence	8	derived	proximity_s2	0	0
+matched	467	as_g2	as	degree comparison	9	derived	not_g1 less_g2	230	361
+matched	468	as_g3	as	similar manner	10	derived	like_g3	0	0
+matched	469	at_g7	at	respect	8	derived	in_g6	23	46
+matched	470	been_g6	been	visit	10	derived	to_g1 trip_s1	0	0
+matched	471	before_g3	before	front	10	derived	front_s1 location_s1	0	0
+matched	472	before_g4	before	priority	10	derived	more_g2 important_s1	0	0
+matched	473	behind_g1	behind	rear side	11	derived	before_g3	5	13
+matched	474	below_g1	below	lower position	11	derived	above_g1	23	35
+matched	475	below_g2	below	lower value	9	derived	less_g1	14	21
+matched	476	beneath_g1	beneath	lower position	12	derived	below_g1	12	29
+matched	477	beside_g2	beside	comparison	10	derived	with_g13	0	0
+matched	478	between_g3	between	scalar range	11	derived	above_g2 and_g1 below_g2	8	8
+matched	479	between_g4	between	interaction	10	derived	interaction_s1 group_s1	188	300
+matched	480	beyond_g3	beyond	excess	12	derived	past_g3	2	3
+matched	481	by_g11	by	authorship	10	derived	by_g1 authorship_s1	13	17
+matched	482	especially_g1	especially	greater extent	10	derived	more_g2 other_g1	1	2
+matched	483	for_g6	for	intended recipient	9	derived	to_g2 intended_s1	0	0
+matched	484	for_g7	for	destination	8	derived	to_g1 intended_s1	0	0
+matched	485	from_g1	from	place of origin	9	derived	origin_s1	368	601
+matched	486	from_g6	from	distinction	8	derived	difference_s1 comparison_s2	138	232
+matched	487	from_g8	from	informational source	10	derived	source_s5	10	14
+matched	488	had_g8	had	relationship	8	derived	have_g8 past_s1	0	0
+matched	489	have_g4	have	causative	10	derived	have_s14	0	0
+matched	490	having_g4	having	causative	11	derived	have_g4	0	0
+matched	491	if_g1	if	condition	10	derived	every_g1 where_g3	78	127
+matched	492	if_g4	if	imagined comparison	11	derived	as_g3 if_g1	505	929
+matched	493	like_g4	like	hypothetical appearance	12	derived	if_g4	0	0
+matched	494	near_g1	near	spatial proximity	10	derived	proximity_s1	4	6
+matched	495	of_g10	of	origin	10	derived	from_g1	1094	2448
+matched	496	or_g5	or	otherwise	11	derived	if_g1 not_g1	0	0
+matched	497	out_g1	out	outward motion	10	derived	from_g1 inside_g1 to_g1 outside_g1	15	31
+matched	498	over_g1	over	higher position	11	derived	above_g1	0	0
+matched	499	over_g3	over	crossing	11	derived	across_g1 above_g1	0	0
+matched	500	over_g8	over	repetition	10	derived	another_g1 event_s1	0	0
+matched	501	provided_g1	provided	proviso	11	derived	if_g1 require_s1	6	12
+matched	502	should_g3	should	tentative condition	11	derived	if_g1 may_g1	0	0
+matched	503	than_g1	than	comparison standard	9	derived	to_g6	793	1431
+matched	504	their_g2	their	associated with one person	9	derived	they_g2 of_g16	48	93
+matched	505	them_g2	them	one person	9	derived	they_g2	21	43
+matched	506	themselves_g3	themselves	singular reflexive	9	derived	they_g2 same_s3	0	0
+matched	507	these_g2	these	discourse plurality	11	derived	this_g2 plural_s2	7	14
+matched	508	they_g3	they	unspecified people	11	derived	some_g1 person_s1 plural_s2	0	0
+matched	509	through_g1	through	path through an interior	11	derived	into_g1 out_g1 in_g1	162	261
+matched	510	under_g1	under	lower position	12	derived	below_g1	14	24
+matched	511	underneath_g1	underneath	lower position	13	derived	beneath_g1	2	2
+matched	512	unless_g1	unless	exception to condition	11	derived	if_g1 not_g1	10	18
+matched	513	up_g1	up	upward motion	11	derived	toward_g1 above_g1	20	32
+matched	514	up_g4	up	approach	11	derived	to_g1 near_g1	0	0
+matched	515	versus_g1	versus	opponent	11	derived	opposition_s2	0	0
+matched	516	via_g1	via	route	12	derived	through_g1	3	3
+matched	517	were_g8	were	unreal supposition	11	derived	if_g1 possible_s3 be_g1	0	0
+matched	518	whatever_g2	whatever	concession	11	derived	every_g1 possible_s3 if_g1	0	0
+matched	519	whoever_g2	whoever	concession	12	derived	whatever_g2 person_s1	0	0
+matched	520	will_g1	will	future	12	derived	future_s1	7	13
+matched	521	will_g6	will	command	13	derived	will_g1 must_g1	0	0
+matched	522	with_g7	with	other participant	11	derived	between_g4	76	159
+matched	523	against_g8	against	competitor	12	derived	versus_g1	0	0
+matched	524	among_g3	among	distribution	11	derived	between_g6 plural_s2	6	12
+matched	525	among_g4	among	interaction	11	derived	between_g4 group_s1	0	0
+matched	526	and_g2	and	group formation	12	derived	group_s1 jointly_s2	32	45
+matched	527	and_g5	and	addition	12	derived	sum_s2	21	123
+matched	528	around_g3	around	scattered locations	11	derived	in_g2 plural_s2 location_s1	0	0
+matched	529	as_g11	as	hypothetical comparison	12	derived	if_g4	510	941
+matched	530	at_g4	at	rate or level	13	derived	level_s1 value_s1	54	85
+matched	531	behind_g2	behind	lag	10	derived	later_s3 plan_s1	0	0
+matched	532	below_g3	below	later text	13	derived	below_s2	0	0
+matched	533	beneath_g3	beneath	unworthy	13	derived	below_g2 standard_s1 worthy_s2	0	0
+matched	534	by_g3	by	proximity	11	derived	near_g1	0	0
+matched	535	by_g5	by	route	13	derived	via_g1	0	0
+matched	536	can_g4	can	request	12	derived	can_g1 request_s2	0	0
+matched	537	could_g2	could	tentative possibility	13	derived	can_g2 uncertainty_s2	15	22
+matched	538	could_g5	could	conditional ability	11	derived	can_g1 if_g1	0	0
+matched	539	do_g3	do	emphasis	13	derived	emphasize_s2 true_s3	0	0
+matched	540	each_g2	each	reciprocity	13	derived	reciprocity_s1	75	132
+matched	541	except_g2	except	conditional exception	12	derived	unless_g1	1	3
+matched	542	few_g1	few	low count	10	derived	small_s3 number_s1	29	45
+matched	543	few_g2	few	small positive count	11	derived	some_g1 few_g1	53	123
+matched	544	for_g10	for	comparison standard	13	derived	than_g1 standard_s1	0	0
+matched	545	for_g11	for	scheduled time	10	derived	at_g2 plan_s1	0	0
+matched	546	for_g15	for	suitability	13	derived	suitable_s1	129	189
+matched	547	had_g4	had	causative	11	derived	have_g4 past_s1	0	0
+matched	548	if_g2	if	indirect question	13	derived	question_s2 or_g1 not_g1	0	0
+matched	549	in_g13	in	arrangement	13	derived	arrangement_s2	106	182
+matched	550	in_g9	in	completion time	14	derived	duration_s1 end_s2	0	0
+matched	551	into_g7	into	extension in time	14	derived	after_g1 beginning_s2 during_g1	0	0
+matched	552	like_g2	like	example	14	derived	example_s1	0	0
+matched	553	little_g1	little	low amount	10	derived	small_s3 quantity_s1	4	8
+matched	554	little_g2	little	small positive amount	11	derived	some_g1 little_g1	0	0
+matched	555	little_g3	little	low degree	10	derived	small_s3 degree_s1	0	0
+matched	556	may_g4	may	wish	13	derived	wish_s2	0	0
+matched	557	might_g1	might	possibility	13	derived	may_g1 uncertainty_s2	16	29
+matched	558	might_g2	might	permission request	14	derived	may_g2 request_s2 polite_s1	0	0
+matched	559	might_g3	might	concession	14	derived	might_g1 though_g1	0	0
+matched	560	might_g4	might	wish	14	derived	may_g4 wish_s1	0	0
+matched	561	most_g3	most	intensifying	14	derived	high_s1 degree_s1	0	0
+matched	562	must_g2	must	inference	14	derived	inference_s1 evidence_s1 necessary_s2	0	0
+matched	563	near_g2	near	temporal proximity	10	derived	small_s3 interval_s1	0	0
+matched	564	near_g3	near	approximate value	10	derived	small_s3 difference_s5	0	0
+matched	565	near_g4	near	approaching state	11	derived	near_g2 state_s2	0	0
+matched	566	off_g5	off	departure	13	derived	departure_s1	0	0
+matched	567	on_g1	on	surface contact	14	derived	surface_s2 contact_s3	115	179
+matched	568	on_g15	on	aboard	14	derived	at_g1 travel_s1	0	0
+matched	569	onto_g1	onto	movement to a surface	15	derived	to_g1 on_g1	2	2
+matched	570	onto_g2	onto	transfer of responsibility	14	derived	to_g2 responsibility_s1	0	0
+matched	571	other_g3	other	reciprocal counterpart	14	derived	other_g1 each_g2	8	18
+matched	572	others_g2	others	remainder	11	derived	other_g2 plural_s2	12	20
+matched	573	out_g4	out	extinguished	14	derived	out_s6	0	0
+matched	574	out_g5	out	disclosed	11	derived	disclosure_s1 public_s3	0	0
+matched	575	over_g2	over	covering	15	derived	on_g1 across_g2	49	80
+matched	576	over_g9	over	completion	13	derived	over_s2	0	0
+matched	577	past_g1	past	passing	14	derived	past_s6	0	0
+matched	578	so_g3	so	degree	14	derived	degree_s1 high_s1	29	37
+matched	579	some_g3	some	approximate	14	derived	approximately_s1	3	5
+matched	580	such_g2	such	example	14	derived	example_s1 class_s1	43	69
+matched	581	through_g5	through	completion	14	derived	through_s5	0	0
+matched	582	toward_g3	toward	approximate time	11	derived	before_g1 near_g2	0	0
+matched	583	towards_g3	towards	approximate time	12	derived	toward_g3	0	0
+matched	584	underneath_g2	underneath	concealed aspect	14	derived	behind_g1 cover_s3	0	0
+matched	585	up_g3	up	completion	15	derived	through_g5	0	0
+matched	586	up_g8	up	elapsed	14	derived	over_g9 period_s1	0	0
+matched	587	upon_g1	upon	surface	15	derived	on_g1	0	0
+matched	588	what_g3	what	exclamation	15	derived	so_g3 emphasize_s2	0	0
+matched	589	whether_g1	whether	open alternatives	14	derived	if_g2	17	29
+matched	590	will_g2	will	willingness	13	derived	intention_s3	0	0
+matched	591	will_g5	will	request	14	derived	will_g2 request_s2	0	0
+matched	592	with_g14	with	addition	13	derived	and_g2 add_s2	0	0
+matched	593	within_g5	within	spatial limit	14	derived	within_g4 distance_s3	0	0
+matched	594	would_g2	would	willingness	14	derived	will_g2 past_s1	0	0
+matched	595	would_g4	would	tentative inference	13	derived	will_g4 uncertainty_s2	0	0
+matched	596	would_g5	would	conditional result	14	derived	if_g1 predict_s1	2	4
+matched	597	would_g6	would	polite request	15	derived	will_g5 polite_s1	0	0
+matched	598	a_g2	a	generic	13	derived	a_g1 typically_s1 kind_s1	0	0
+matched	599	about_g2	about	approximation	11	derived	near_g3	37	64
+matched	600	about_g4	about	imminence	11	derived	after_g1 near_g2	2	2
+matched	601	about_g5	about	scattered locations	12	derived	around_g3	0	0
+matched	602	after_g3	after	following in space	14	derived	behind_g1 movement_s2	0	0
+matched	603	against_g2	against	contact	15	derived	contact_s3 on_g1	16	25
+matched	604	along_g1	along	lengthwise course	14	derived	route_s1 direction_s1	21	29
+matched	605	along_g2	along	beside a route	15	derived	on_g1 route_s1	0	0
+matched	606	an_g2	an	generic	14	derived	a_g2	0	0
+matched	607	around_g2	around	approximation	12	derived	about_g2	20	26
+matched	608	around_g4	around	circular path	14	derived	around_g1 movement_s2	26	41
+matched	609	as_g6	as	example	15	derived	such_g2	179	276
+matched	610	beside_g1	beside	adjacent	12	derived	by_g3	1	1
+matched	611	besides_g1	besides	addition	14	derived	with_g14	0	0
+matched	612	beyond_g1	beyond	far side	15	derived	past_g1	0	0
+matched	613	beyond_g4	beyond	addition	15	derived	besides_g1	0	0
+matched	614	by_g14	by	passing	15	derived	past_g1	0	0
+matched	615	could_g4	could	polite request	14	derived	can_g4 polite_s1	0	0
+matched	616	did_g3	did	emphasis	14	derived	do_g3 past_s1	0	0
+matched	617	for_g12	for	distance	14	derived	distance_s3	0	0
+matched	618	from_g11	from	distance reference	14	derived	distance_s3 at_g1	39	55
+matched	619	from_g7	from	prevention	14	derived	prevention_s1	29	60
+matched	620	has_g1	has	possession	15	derived	have_g1 present_s1	0	0
+matched	621	has_g3	has	obligation	15	derived	have_g3 present_s1	0	0
+matched	622	has_g4	has	causative	15	derived	have_g4 present_s1	0	0
+matched	623	has_g6	has	feature or part	15	derived	have_g6 present_s1	0	0
+matched	624	has_g8	has	relationship	15	derived	have_g8 present_s1	0	0
+matched	625	have_g5	have	experience	14	derived	have_s4	0	0
+matched	626	having_g5	having	experience	15	derived	have_g5	0	0
+matched	627	how_g4	how	exclamation	16	derived	what_g3	0	0
+matched	628	if_g5	if	counterfactual	15	derived	if_g1 not_g1 real_s4 would_g5	0	0
+matched	629	in_g11	in	clothing	15	derived	with_g2 clothing_s1	0	0
+matched	630	into_g8	into	interest	15	derived	attention_s1 topic_s1	0	0
+matched	631	is_g2	is	identity	15	derived	be_g2 present_s1	0	0
+matched	632	is_g3	is	existence	15	derived	be_g3 present_s1	1	1
+matched	633	is_g6	is	planned or required event	15	derived	be_g6 present_s1	2	1
+matched	634	is_g7	is	location	15	derived	be_g7 present_s1	0	0
+matched	635	might_g5	might	suggestion	15	derived	might_g1 suggestion_s2	0	0
+matched	636	of_g14	of	identifying name	16	derived	be_g2 name_s1	279	556
+matched	637	off_g3	off	nearby location	15	derived	near_g1 not_g1 on_g1	31	69
+matched	638	off_g6	off	cancellation	16	derived	off_s4	0	0
+matched	639	on_g11	on	border location	15	derived	by_g3 boundary_s2	102	171
+matched	640	on_g2	on	support	15	derived	support_s7	0	0
+matched	641	or_g3	or	reformulation	16	derived	same_s3 identify_s2	0	0
+matched	642	or_g4	or	approximation	12	derived	or_g1 about_g2	0	0
+matched	643	rather_g4	rather	correction	17	derived	or_g3 more_g2 precise_s1	0	0
+matched	644	so_g5	so	agreement	15	derived	and_g1 same_s3 additional_s1	0	0
+matched	645	up_g5	up	along a route	15	derived	along_g1 direction_s2	0	0
+matched	646	you_g1	you	addressee	15	derived	addressee_s1	0	0
+matched	647	your_g1	your	associated with the addressee	16	derived	you_g1 of_g16	0	0
+matched	648	yourself_g2	yourself	emphatic	16	derived	you_g1 personally_s4	1	2
+matched	649	across_g3	across	opposite side	16	derived	beyond_g1	0	0
+matched	650	after_g2	after	later position	15	derived	sequence_s1 later_s1	0	0
+matched	651	against_g3	against	protection	15	derived	for_g1 protection_s1	38	53
+matched	652	against_g4	against	background	15	derived	contrast_s1 surface_s2	0	0
+matched	653	along_g4	along	progress	15	derived	progress_s1 sequence_s1	0	0
+matched	654	are_g2	are	identity	15	derived	be_g2 present_s1	0	0
+matched	655	are_g3	are	existence	15	derived	be_g3 present_s1	2	1
+matched	656	are_g5	are	progressive	15	derived	be_g5 present_s1	48	73
+matched	657	are_g6	are	planned or required event	15	derived	be_g6 present_s1	1	2
+matched	658	are_g7	are	location	15	derived	be_g7 present_s1	0	0
+matched	659	around_g5	around	avoidance	15	derived	route_s1 avoidance_s1	0	0
+matched	660	before_g2	before	prior position	16	derived	after_g2	0	0
+matched	661	both_g1	both	pairwise distribution	15	derived	each_g1 two_s1	0	0
+matched	662	but_g4	but	correction	15	derived	and_g1 contrast_s1 not_g1	54	76
+matched	663	does_g1	does	support	15	derived	do_g1 present_s1	174	279
+matched	664	does_g2	does	substitute	15	derived	do_g2 present_s1	0	0
+matched	665	does_g3	does	emphasis	15	derived	do_g3 present_s1	0	0
+matched	666	does_g4	does	perform	15	derived	do_g4 present_s1	0	0
+matched	667	either_g2	either	each of two	16	derived	both_g1	50	89
+matched	668	either_g3	either	negative addition	15	derived	and_g1 not_g1 additional_s1	0	0
+matched	669	from_g2	from	starting time	15	derived	starting_point_s1 time_s5	219	417
+matched	670	had_g5	had	experience	15	derived	have_g5 past_s1	0	0
+matched	671	has_g5	has	experience	15	derived	have_g5 present_s1	0	0
+matched	672	have_g9	have	consumption	17	derived	have_s7	0	0
+matched	673	having_g9	having	consumption	18	derived	have_g9	0	0
+matched	674	he_g1	he	masculine referent	17	derived	the_g2 person_s1 masculine_s1	273	585
+matched	675	him_g1	him	masculine referent	18	derived	he_g1	90	149
+matched	676	himself_g1	himself	reflexive	18	derived	he_g1 same_s3	29	49
+matched	677	himself_g2	himself	emphatic	18	derived	he_g1 emphasize_s1	1	1
+matched	678	i_g1	i	speaker	16	derived	speaker_s1	9	11
+matched	679	my_g1	my	associated with the speaker	17	derived	i_g1 of_g16	2	3
+matched	680	off_g8	off	deviation	16	derived	difference_s2 standard_s1	0	0
+matched	681	out_g8	out	motive	16	derived	for_g5 motive_s1	0	0
+matched	682	rather_g3	rather	preference	16	derived	preference_s2	0	0
+matched	683	since_g1	since	starting time	16	derived	from_g2 throughout_g1	45	101
+matched	684	that_g3	that	distal reference	17	derived	the_g1 far_s2 i_g1	76	124
+matched	685	this_g1	this	proximal reference	17	derived	the_g1 near_g1 i_g1	0	0
+matched	686	this_g3	this	degree	18	derived	this_g1 degree_s1	0	0
+matched	687	those_g1	those	distal plurality	18	derived	that_g3 plural_s2	0	0
+matched	688	up_g7	up	responsibility	16	derived	responsibility_s2 choose_s1	0	0
+matched	689	upon_g5	upon	repeated addition	16	derived	after_g2 another_g1	0	0
+matched	690	we_g1	we	speaker group	17	derived	i_g1 in_g3 group_s1	0	0
+matched	691	we_g2	we	inclusive group	17	derived	i_g1 and_g2 you_g1	0	0
+matched	692	whether_g2	whether	irrespective of choice	16	derived	both_g1 if_g1 not_g1	0	0
+matched	693	above_g3	above	earlier text	17	derived	before_g2	0	0
+matched	694	had_g9	had	consumption	18	derived	have_g9 past_s1	0	0
+matched	695	has_g9	has	consumption	18	derived	have_g9 present_s1	0	0
+matched	696	have_g7	have	continuing perfect	17	derived	since_g1 state_s2	0	0
+matched	697	having_g7	having	continuing perfect	18	derived	have_g7	0	0
+matched	698	our_g1	our	associated with us	18	derived	we_g1 of_g16	6	7
+matched	699	these_g1	these	proximal plurality	18	derived	this_g1 plural_s2	0	0
+matched	700	us_g1	us	speaker group	18	derived	we_g1	0	0
+matched	701	us_g2	us	inclusive group	18	derived	we_g2	0	0
+matched	702	had_g7	had	continuing perfect	18	derived	have_g7 past_s1	0	0
+matched	703	has_g7	has	continuing perfect	18	derived	have_g7 present_s1	0	0
+all_readings	1	across_g1	across	crossing	0	forced		6	8
+all_readings	2	after_g3	after	following in space	0	forced		0	0
+all_readings	3	against_g2	against	contact	0	forced		16	25
+all_readings	4	against_g3	against	protection	0	forced		38	53
+all_readings	5	against_g4	against	background	0	forced		0	0
+all_readings	6	an_g1	an	instance	0	cycle		509	908
+all_readings	7	an_g2	an	generic	0	cycle		0	0
+all_readings	8	an_g4	an	unit	0	cycle		2	3
+all_readings	9	and_g2	and	group formation	0	forced		32	45
+all_readings	10	and_g5	and	addition	0	forced		21	123
+all_readings	11	another_g1	another	additional instance	0	forced		0	0
+all_readings	12	any_g1	any	unrestricted existential	0	forced		42	83
+all_readings	13	are_g1	are	predication	0	forced		8	7
+all_readings	14	are_g2	are	identity	0	forced		0	0
+all_readings	15	are_g3	are	existence	0	forced		2	1
+all_readings	16	are_g4	are	passive	0	forced		1115	1905
+all_readings	17	are_g5	are	progressive	0	forced		48	73
+all_readings	18	are_g6	are	planned or required event	0	forced		1	2
+all_readings	19	are_g7	are	location	0	forced		0	0
+all_readings	20	around_g3	around	scattered locations	0	cycle		0	0
+all_readings	21	as_g1	as	role or class	0	forced		1346	2559
+all_readings	22	as_g10	as	proportional change	0	forced		0	0
+all_readings	23	at_g4	at	rate or level	0	forced		54	85
+all_readings	24	at_g8	at	occasion	0	forced		0	0
+all_readings	25	be_g4	be	passive	0	forced		1577	2535
+all_readings	26	before_g2	before	prior position	0	cycle		0	0
+all_readings	27	behind_g1	behind	rear side	0	cycle		5	13
+all_readings	28	between_g1	between	spatial interval	0	forced		145	234
+all_readings	29	between_g3	between	scalar range	0	cycle		8	8
+all_readings	30	between_g4	between	interaction	0	cycle		188	300
+all_readings	31	both_g1	both	pairwise distribution	0	cycle		0	0
+all_readings	32	but_g4	but	correction	0	forced		54	76
+all_readings	33	by_g1	by	agent	0	forced		1381	2142
+all_readings	34	by_g11	by	authorship	0	forced		13	17
+all_readings	35	by_g12	by	cause	0	cycle		575	1000
+all_readings	36	by_g6	by	amount of change	0	forced		0	0
+all_readings	37	can_g4	can	request	0	forced		0	0
+all_readings	38	do_g1	do	support	0	given		54	94
+all_readings	39	either_g1	either	choice	0	forced		325	539
+all_readings	40	either_g3	either	negative addition	0	forced		0	0
+all_readings	41	for_g10	for	comparison standard	0	forced		0	0
+all_readings	42	for_g11	for	scheduled time	0	forced		0	0
+all_readings	43	for_g12	for	distance	0	forced		0	0
+all_readings	44	for_g13	for	event participant	0	forced		16	19
+all_readings	45	for_g15	for	suitability	0	forced		129	189
+all_readings	46	for_g2	for	beneficiary	0	forced		0	0
+all_readings	47	for_g4	for	exchange	0	forced		2	6
+all_readings	48	for_g6	for	intended recipient	0	forced		0	0
+all_readings	49	for_g7	for	destination	0	forced		0	0
+all_readings	50	for_g9	for	representation or substitution	0	forced		303	645
+all_readings	51	from_g1	from	place of origin	0	forced		368	601
+all_readings	52	from_g10	from	viewpoint	0	forced		9	16
+all_readings	53	from_g11	from	distance reference	0	forced		39	55
+all_readings	54	from_g3	from	separation	0	forced		279	497
+all_readings	55	from_g6	from	distinction	0	forced		138	232
+all_readings	56	from_g7	from	prevention	0	forced		29	60
+all_readings	57	from_g8	from	informational source	0	forced		10	14
+all_readings	58	from_g9	from	range start	0	forced		220	444
+all_readings	59	has_g1	has	possession	0	forced		0	0
+all_readings	60	has_g2	has	perfect	0	forced		365	580
+all_readings	61	has_g3	has	obligation	0	forced		0	0
+all_readings	62	has_g4	has	causative	0	forced		0	0
+all_readings	63	has_g5	has	experience	0	forced		0	0
+all_readings	64	has_g6	has	feature or part	0	forced		0	0
+all_readings	65	has_g7	has	continuing perfect	0	forced		0	0
+all_readings	66	has_g8	has	relationship	0	forced		0	0
+all_readings	67	has_g9	has	consumption	0	forced		0	0
+all_readings	68	his_g1	his	associated with him	0	cycle		850	1758
+all_readings	69	how_g3	how	manner specified	0	forced		20	42
+all_readings	70	in_g11	in	clothing	0	forced		0	0
+all_readings	71	in_g13	in	arrangement	0	forced		106	182
+all_readings	72	in_g4	in	time interval	0	cycle		1630	3306
+all_readings	73	in_g5	in	state	0	forced		114	206
+all_readings	74	in_g8	in	activity	0	forced		470	793
+all_readings	75	in_g9	in	completion time	0	forced		0	0
+all_readings	76	into_g5	into	inquiry	0	forced		9	20
+all_readings	77	into_g7	into	extension in time	0	forced		0	0
+all_readings	78	into_g8	into	interest	0	forced		0	0
+all_readings	79	is_g1	is	predication	0	forced		34	44
+all_readings	80	is_g2	is	identity	0	forced		0	0
+all_readings	81	is_g3	is	existence	0	forced		1	1
+all_readings	82	is_g4	is	passive	0	forced		3145	5066
+all_readings	83	is_g5	is	progressive	0	forced		156	253
+all_readings	84	is_g6	is	planned or required event	0	forced		2	1
+all_readings	85	is_g7	is	location	0	forced		0	0
+all_readings	86	like_g3	like	manner	0	cycle		0	0
+all_readings	87	may_g1	may	possibility	0	cycle		87	145
+all_readings	88	more_g2	more	greater degree	0	cycle		19	37
+all_readings	89	must_g2	must	inference	0	forced		0	0
+all_readings	90	near_g1	near	spatial proximity	0	cycle		4	6
+all_readings	91	near_g2	near	temporal proximity	0	cycle		0	0
+all_readings	92	near_g3	near	approximate value	0	cycle		0	0
+all_readings	93	of_g11	of	kind specified	0	forced		1355	2394
+all_readings	94	of_g14	of	identifying name	0	forced		279	556
+all_readings	95	of_g15	of	personal relation	0	cycle		762	1332
+all_readings	96	of_g16	of	selected relation	0	forced		1840	2956
+all_readings	97	of_g19	of	domain association	0	cycle		2094	2724
+all_readings	98	of_g2	of	subset or member	0	cycle		4192	6765
+all_readings	99	of_g21	of	removal	0	forced		49	88
+all_readings	100	of_g24	of	dimension measured	0	forced		483	775
+all_readings	101	of_g3	of	measure or contents	0	forced		679	1164
+all_readings	102	on_g1	on	surface contact	0	forced		115	179
+all_readings	103	on_g11	on	border location	0	forced		102	171
+all_readings	104	on_g13	on	active state	0	cycle		0	0
+all_readings	105	on_g15	on	aboard	0	forced		0	0
+all_readings	106	on_g2	on	support	0	forced		0	0
+all_readings	107	on_g3	on	topic	0	cycle		36	65
+all_readings	108	on_g6	on	basis	0	cycle		312	504
+all_readings	109	or_g1	or	inclusive alternatives	0	cycle		2893	3768
+all_readings	110	or_g3	or	reformulation	0	forced		0	0
+all_readings	111	others_g1	others	different individuals	0	forced		83	149
+all_readings	112	others_g2	others	remainder	0	forced		12	20
+all_readings	113	outside_g1	outside	exterior	0	cycle		15	29
+all_readings	114	over_g9	over	completion	0	forced		0	0
+all_readings	115	past_g1	past	passing	0	cycle		0	0
+all_readings	116	per_g1	per	unit rate	0	cycle		65	95
+all_readings	117	she_g1	she	feminine referent	0	cycle		64	108
+all_readings	118	since_g1	since	starting time	0	cycle		45	101
+all_readings	119	so_g1	so	consequence	0	cycle		0	0
+all_readings	120	so_g3	so	degree	0	forced		29	37
+all_readings	121	so_g5	so	agreement	0	forced		0	0
+all_readings	122	some_g1	some	existential	0	cycle		576	1067
+all_readings	123	some_g2	some	unspecified particular	0	forced		104	191
+all_readings	124	some_g4	some	considerable	0	cycle		0	0
+all_readings	125	such_g2	such	example	0	cycle		43	69
+all_readings	126	that_g2	that	proposition	0	forced		184	292
+all_readings	127	that_g3	that	distal reference	0	forced		76	124
+all_readings	128	the_g1	the	unique reference	0	forced		4070	7197
+all_readings	129	the_g2	the	familiar reference	0	forced		231	359
+all_readings	130	the_g4	the	kind	0	forced		0	0
+all_readings	131	the_g5	the	covariation	0	forced		1	1
+all_readings	132	this_g1	this	proximal reference	0	cycle		0	0
+all_readings	133	this_g2	this	discourse reference	0	forced		202	412
+all_readings	134	those_g2	those	identified set	0	cycle		129	234
+all_readings	135	though_g1	though	concession	0	cycle		6	15
+all_readings	136	through_g5	through	completion	0	forced		0	0
+all_readings	137	to_g1	to	destination	0	forced		15	30
+all_readings	138	to_g2	to	recipient	0	forced		110	167
+all_readings	139	to_g3	to	event complement	0	forced		2358	4277
+all_readings	140	to_g4	to	purpose	0	cycle		2358	3946
+all_readings	141	to_g6	to	comparison or ratio	0	forced		734	1249
+all_readings	142	to_g9	to	resulting state	0	cycle		31	64
+all_readings	143	towards_g2	towards	attitude target	0	cycle		2	4
+all_readings	144	up_g7	up	responsibility	0	forced		0	0
+all_readings	145	upon_g2	upon	immediate succession	0	cycle		5	8
+all_readings	146	via_g2	via	means or channel	0	cycle		8	13
+all_readings	147	what_g2	what	question about identity	0	forced		7	12
+all_readings	148	what_g3	what	exclamation	0	forced		0	0
+all_readings	149	who_g1	who	person restriction	0	forced		5700	10562
+all_readings	150	with_g1	with	accompaniment	0	forced		84	135
+all_readings	151	with_g4	with	manner	0	cycle		37	64
+all_readings	152	within_g5	within	spatial limit	0	forced		0	0
+all_readings	153	you_g1	you	addressee	0	forced		0	0
+all_readings	154	a_g1	a	instance	1	derived	an_g1	4430	7342
+all_readings	155	a_g2	a	generic	1	derived	an_g2	0	0
+all_readings	156	a_g4	a	unit	1	derived	an_g4	47	79
+all_readings	157	a_g5	a	rate	1	derived	per_g1	14	25
+all_readings	158	about_g1	about	topic	1	derived	on_g3	118	240
+all_readings	159	about_g2	about	approximation	1	derived	near_g3	37	64
+all_readings	160	about_g5	about	scattered locations	1	derived	around_g3	0	0
+all_readings	161	above_g3	above	earlier text	1	derived	before_g2	0	0
+all_readings	162	after_g1	after	later time	1	derived	later_s3	157	243
+all_readings	163	after_g2	after	later position	1	derived	before_g2	0	0
+all_readings	164	against_g1	against	opposition	1	derived	opposed_s1	40	91
+all_readings	165	along_g3	along	accompaniment	1	derived	with_g1	12	19
+all_readings	166	although_g1	although	concession	1	derived	though_g1	34	59
+all_readings	167	among_g2	among	membership	1	derived	of_g2	4	8
+all_readings	168	an_g5	an	rate	2	derived	a_g5	0	0
+all_readings	169	and_g4	and	consequence	1	derived	so_g1	43	75
+all_readings	170	any_g3	any	degree	1	derived	some_g1 degree_s1	4	5
+all_readings	171	anything_g1	anything	existential thing	1	derived	any_g1 entity_s1	0	0
+all_readings	172	around_g1	around	surrounding	1	derived	surround_s2	49	87
+all_readings	173	around_g2	around	approximation	2	derived	about_g2	20	26
+all_readings	174	around_g6	around	nearby presence	1	derived	near_g1	0	0
+all_readings	175	as_g3	as	similar manner	1	derived	like_g3	0	0
+all_readings	176	as_g6	as	example	1	derived	such_g2	179	276
+all_readings	177	as_g7	as	concession	1	derived	though_g1	0	0
+all_readings	178	at_g2	at	time	1	derived	point_in_time_s1	161	255
+all_readings	179	at_g5	at	activity	1	derived	in_g8	0	0
+all_readings	180	at_g6	at	cause	1	derived	stimulus_s1	0	0
+all_readings	181	be_g1	be	predication	1	derived	be_s2	18	20
+all_readings	182	be_g2	be	identity	1	derived	same_s3	0	0
+all_readings	183	be_g3	be	existence	1	derived	exist_s1	0	0
+all_readings	184	be_g7	be	location	1	derived	location_s1	0	0
+all_readings	185	because_g1	because	cause	1	derived	by_g12	111	200
+all_readings	186	been_g1	been	predication	2	derived	be_g1	0	0
+all_readings	187	been_g2	been	identity	2	derived	be_g2	0	0
+all_readings	188	been_g3	been	existence	2	derived	be_g3	0	0
+all_readings	189	been_g4	been	passive	1	derived	be_g4	426	670
+all_readings	190	been_g7	been	location	2	derived	be_g7	0	0
+all_readings	191	before_g1	before	earlier time	2	derived	after_g1	140	235
+all_readings	192	before_g3	before	front	1	derived	behind_g1	0	0
+all_readings	193	before_g4	before	priority	1	derived	more_g2 important_s1	0	0
+all_readings	194	behind_g3	behind	responsibility	1	derived	by_g1	0	0
+all_readings	195	being_g3	being	existence	2	derived	be_g3	0	0
+all_readings	196	being_g4	being	passive	1	derived	be_g4	644	1023
+all_readings	197	being_g5	being	ongoing behavior	2	derived	be_g1 behavior_s1	0	0
+all_readings	198	being_g7	being	location	2	derived	be_g7	0	0
+all_readings	199	below_g3	below	later text	2	derived	after_g2	0	0
+all_readings	200	beyond_g1	beyond	far side	1	derived	past_g1	0	0
+all_readings	201	beyond_g2	beyond	later time	2	derived	after_g1	0	0
+all_readings	202	but_g1	but	contrast	2	derived	although_g1	334	599
+all_readings	203	by_g10	by	dimensions or multiplication	1	derived	multiplication_s3	0	0
+all_readings	204	by_g14	by	passing	1	derived	past_g1	0	0
+all_readings	205	by_g3	by	proximity	1	derived	near_g1	0	0
+all_readings	206	by_g4	by	deadline	3	derived	at_g2 or_g1 before_g1	6	9
+all_readings	207	by_g7	by	standard or basis	1	derived	on_g6	62	112
+all_readings	208	by_g8	by	unit or grouping	1	derived	per_g1 unit_s1	0	0
+all_readings	209	by_g9	by	time during	1	derived	in_g4	0	0
+all_readings	210	can_g2	can	possibility	1	derived	may_g1	874	1374
+all_readings	211	despite_g1	despite	concession	2	derived	although_g1	14	29
+all_readings	212	during_g1	during	within a period	1	derived	in_g4	118	194
+all_readings	213	either_g2	either	each of two	1	derived	both_g1	50	89
+all_readings	214	except_g3	except	qualification	3	derived	but_g1	7	11
+all_readings	215	for_g1	for	purpose or function	1	derived	to_g4	2313	3986
+all_readings	216	for_g16	for	object sought	1	derived	goal_s1	92	142
+all_readings	217	for_g18	for	concession	3	derived	despite_g1	0	0
+all_readings	218	for_g3	for	duration	1	derived	duration_s1	86	158
+all_readings	219	from_g2	from	starting time	1	derived	since_g1	219	417
+all_readings	220	from_g4	from	cause	2	derived	because_g1	499	803
+all_readings	221	have_g1	have	possession	1	derived	have_s2	0	0
+all_readings	222	have_g3	have	obligation	1	derived	require_s1	0	0
+all_readings	223	have_g8	have	relationship	1	derived	of_g15	0	0
+all_readings	224	having_g1	having	possession	2	derived	have_g1	0	0
+all_readings	225	having_g3	having	obligation	2	derived	have_g3	0	0
+all_readings	226	having_g8	having	relationship	2	derived	have_g8	0	0
+all_readings	227	her_g1	her	feminine referent	1	derived	she_g1	29	43
+all_readings	228	her_g2	her	associated with her	1	derived	she_g1 of_g16	141	269
+all_readings	229	herself_g1	herself	reflexive	1	derived	she_g1 same_s3	3	3
+all_readings	230	how_g2	how	degree question	1	derived	what_g2 degree_s1	18	26
+all_readings	231	how_g4	how	exclamation	1	derived	what_g3	0	0
+all_readings	232	if_g3	if	concessive qualification	1	derived	though_g1	3	3
+all_readings	233	in_g10	in	delay	2	derived	after_g1 duration_s1	0	0
+all_readings	234	in_g12	in	proportion	1	derived	per_g1	1	1
+all_readings	235	in_g16	in	manner	1	derived	with_g4	1976	2900
+all_readings	236	in_g3	in	membership	1	derived	of_g2	0	0
+all_readings	237	in_g6	in	field or respect	1	derived	of_g19	508	882
+all_readings	238	inside_g3	inside	group membership	2	derived	in_g3	0	0
+all_readings	239	into_g2	into	change of state	1	derived	to_g9	155	280
+all_readings	240	into_g3	into	division	2	derived	into_g2 part_s1	152	253
+all_readings	241	into_g6	into	membership	2	derived	into_g2 in_g3	0	0
+all_readings	242	it_g1	it	identified thing	1	derived	the_g2 entity_s1	871	1358
+all_readings	243	it_g3	it	anticipated content	1	derived	that_g2	70	113
+all_readings	244	its_g1	its	associated with it	2	derived	it_g1 of_g16	1794	3180
+all_readings	245	itself_g1	itself	reflexive	2	derived	it_g1 same_s3	51	90
+all_readings	246	less_g2	less	lower degree	1	derived	more_g2	2	4
+all_readings	247	less_g3	less	subtraction	1	derived	difference_s5	0	0
+all_readings	248	like_g2	like	example	1	derived	such_g2	0	0
+all_readings	249	many_g1	many	large count	1	derived	large_s2 number_s1	540	1054
+all_readings	250	may_g3	may	concession	1	derived	may_g1 though_g1	0	0
+all_readings	251	most_g3	most	intensifying	1	derived	so_g3	0	0
+all_readings	252	much_g2	much	high degree	1	derived	large_s2 degree_s1	10	21
+all_readings	253	must_g1	must	obligation	2	derived	have_g3	4	7
+all_readings	254	not_g1	not	negation	1	derived	not_s1	1	1
+all_readings	255	of_g10	of	origin	1	derived	from_g1	1094	2448
+all_readings	256	of_g12	of	cause	2	derived	because_g1	485	829
+all_readings	257	of_g13	of	measure value	1	derived	at_g4	13	17
+all_readings	258	of_g18	of	time association	1	derived	in_g4	68	118
+all_readings	259	of_g23	of	content specification	1	derived	of_g11 action_s1	2582	4829
+all_readings	260	of_g25	of	spatial reference	1	derived	from_g11 direction_s2	387	601
+all_readings	261	of_g4	of	material	1	derived	material_s1	389	574
+all_readings	262	of_g5	of	owner	1	derived	own_s1	101	166
+all_readings	263	of_g7	of	agent	1	derived	by_g1	0	0
+all_readings	264	of_g8	of	affected participant	1	derived	be_g4	644	1024
+all_readings	265	of_g9	of	topic or depicted subject	2	derived	about_g1	273	433
+all_readings	266	off_g1	off	detachment	1	derived	from_g3 on_g1	4	5
+all_readings	267	off_g2	off	deactivation	2	derived	not_g1 on_g13	0	0
+all_readings	268	off_g3	off	nearby location	2	derived	near_g1 not_g1 on_g1	31	69
+all_readings	269	off_g4	off	reduction	2	derived	less_g3	0	0
+all_readings	270	on_g10	on	immediate succession	1	derived	upon_g2	0	0
+all_readings	271	on_g14	on	dependence	1	derived	on_g6	199	410
+all_readings	272	on_g4	on	calendar time	2	derived	during_g1	15	26
+all_readings	273	on_g5	on	state or activity	1	derived	in_g5	40	68
+all_readings	274	on_g8	on	channel	1	derived	via_g2	14	19
+all_readings	275	on_g9	on	membership	2	derived	in_g3	0	0
+all_readings	276	onto_g1	onto	movement to a surface	1	derived	to_g1 on_g1	2	2
+all_readings	277	or_g2	or	exclusive choice	2	derived	either_g1 not_g1 both_g1	0	0
+all_readings	278	or_g4	or	approximation	2	derived	or_g1 about_g2	0	0
+all_readings	279	other_g1	other	distinct	2	derived	not_g1 same_s3	4	8
+all_readings	280	out_g6	out	removal	1	derived	from_g3	0	0
+all_readings	281	out_g7	out	material	2	derived	of_g4	0	0
+all_readings	282	out_g9	out	proportion	2	derived	in_g12	0	0
+all_readings	283	outside_g2	outside	nonmembership	2	derived	not_g1 in_g3	0	0
+all_readings	284	outside_g4	outside	time exclusion	2	derived	not_g1 during_g1	0	0
+all_readings	285	over_g5	over	time span	2	derived	during_g1	23	37
+all_readings	286	over_g7	over	topic or dispute	2	derived	about_g1	5	13
+all_readings	287	past_g2	past	later time	2	derived	after_g1	0	0
+all_readings	288	past_g4	past	minute offset	2	derived	after_g1 interval_s1	0	0
+all_readings	289	past_g5	past	earlier time	1	derived	past_s4	0	0
+all_readings	290	per_g2	per	according to	2	derived	by_g8	0	0
+all_readings	291	rather_g2	rather	degree	1	derived	some_g1 degree_s1	0	0
+all_readings	292	rather_g4	rather	correction	1	derived	or_g3 more_g2 precise_s1	0	0
+all_readings	293	should_g1	should	advice or duty	1	derived	desirable_s1 rule_s1	3	4
+all_readings	294	since_g2	since	reason	2	derived	because_g1	0	0
+all_readings	295	so_g2	so	purpose	1	derived	to_g4	94	148
+all_readings	296	some_g3	some	approximate	2	derived	about_g2	3	5
+all_readings	297	something_g1	something	unspecified thing	1	derived	some_g1 entity_s1	2178	3938
+all_readings	298	something_g2	something	approximate extent	1	derived	some_g1 degree_s1	0	0
+all_readings	299	such_g3	such	degree	1	derived	so_g3	1	2
+all_readings	300	than_g1	than	comparison standard	1	derived	to_g6	793	1431
+all_readings	301	that_g4	that	discourse reference	1	derived	this_g2	84	155
+all_readings	302	that_g5	that	degree	2	derived	that_g4 degree_s1	0	0
+all_readings	303	that_g7	that	intended outcome	2	derived	so_g2	15	23
+all_readings	304	they_g1	they	identified group	1	derived	those_g2	30	44
+all_readings	305	this_g3	this	degree	1	derived	this_g1 degree_s1	0	0
+all_readings	306	though_g2	though	afterthought	3	derived	but_g1	0	0
+all_readings	307	through_g3	through	means or intermediary	1	derived	via_g2	16	24
+all_readings	308	through_g6	through	cause	2	derived	because_g1	0	0
+all_readings	309	to_g10	to	time before	3	derived	before_g1 interval_s1	0	0
+all_readings	310	to_g11	to	experiencer	1	derived	judgment_s1	0	0
+all_readings	311	to_g13	to	attachment	1	derived	connect_s1	243	399
+all_readings	312	to_g14	to	prospective requirement	3	derived	must_g1	127	202
+all_readings	313	to_g16	to	correspondence	1	derived	per_g1 unit_s1	0	0
+all_readings	314	to_g7	to	orientation	1	derived	direction_s2	234	344
+all_readings	315	toward_g1	toward	direction	1	derived	direction_s2	49	85
+all_readings	316	toward_g2	toward	attitude target	1	derived	towards_g2	5	6
+all_readings	317	toward_g3	toward	approximate time	3	derived	before_g1 near_g2	0	0
+all_readings	318	toward_g4	toward	contribution	2	derived	for_g1 part_s1	0	0
+all_readings	319	towards_g1	towards	direction	2	derived	toward_g1	3	13
+all_readings	320	towards_g3	towards	approximate time	4	derived	toward_g3	0	0
+all_readings	321	towards_g4	towards	contribution	3	derived	toward_g4	0	0
+all_readings	322	under_g3	under	condition	1	derived	in_g5	41	77
+all_readings	323	until_g2	until	earliest occurrence	3	derived	not_g1 before_g1	1	1
+all_readings	324	up_g3	up	completion	1	derived	through_g5	0	0
+all_readings	325	up_g4	up	approach	1	derived	to_g1 near_g1	0	0
+all_readings	326	upon_g1	upon	surface	1	derived	on_g1	0	0
+all_readings	327	upon_g3	upon	dependence	1	derived	on_g6	6	7
+all_readings	328	upon_g5	upon	repeated addition	2	derived	after_g2 another_g1	0	0
+all_readings	329	when_g2	when	time question	1	derived	what_g2 time_s5	0	0
+all_readings	330	where_g2	where	place question	1	derived	what_g2 location_s1	6	7
+all_readings	331	wherein_g2	wherein	respect	2	derived	in_g6 what_g2	0	0
+all_readings	332	while_g1	while	time overlap	2	derived	during_g1	148	246
+all_readings	333	while_g2	while	contrast	3	derived	but_g1	3	5
+all_readings	334	while_g3	while	concession	2	derived	although_g1	0	0
+all_readings	335	who_g4	who	person selected	1	derived	the_g1 who_g1	0	0
+all_readings	336	whoever_g1	whoever	person satisfying a condition	1	derived	the_g1 who_g1	0	0
+all_readings	337	whom_g1	whom	person restriction	1	derived	who_g1	76	111
+all_readings	338	whom_g4	whom	person selected	2	derived	who_g4	0	0
+all_readings	339	why_g1	why	reason question	2	derived	what_g2 because_g1	0	0
+all_readings	340	with_g11	with	agreement	1	derived	consistent_s1	37	61
+all_readings	341	with_g12	with	parting	1	derived	from_g3	2	6
+all_readings	342	with_g13	with	comparison	1	derived	to_g6	118	218
+all_readings	343	with_g14	with	addition	1	derived	and_g2 add_s2	0	0
+all_readings	344	with_g2	with	possession or feature	2	derived	have_g1	1312	2992
+all_readings	345	with_g5	with	cause	2	derived	because_g1	0	0
+all_readings	346	with_g6	with	material or contents	1	derived	of_g3	589	1039
+all_readings	347	with_g7	with	other participant	1	derived	between_g4	76	159
+all_readings	348	with_g8	with	target or concern	2	derived	toward_g2	541	795
+all_readings	349	within_g2	within	time limit	4	derived	by_g4 interval_s1	4	17
+all_readings	350	within_g3	within	membership	2	derived	in_g3	0	0
+all_readings	351	without_g1	without	absence	3	derived	not_g1 with_g2	28	56
+all_readings	352	without_g2	without	unaccompanied	2	derived	not_g1 with_g1	2	2
+all_readings	353	without_g5	without	outside	1	derived	outside_g1	0	0
+all_readings	354	your_g1	your	associated with the addressee	1	derived	you_g1 of_g16	0	0
+all_readings	355	yourself_g1	yourself	reflexive	1	derived	you_g1 same_s3	108	198
+all_readings	356	a_g3	a	classification	2	derived	in_g3	33128	53817
+all_readings	357	about_g3	about	surrounding	2	derived	around_g1	0	0
+all_readings	358	about_g4	about	imminence	2	derived	after_g1 near_g2	2	2
+all_readings	359	across_g3	across	opposite side	2	derived	beyond_g1	0	0
+all_readings	360	after_g5	after	pursuit	2	derived	for_g16	0	0
+all_readings	361	after_g6	after	despite	3	derived	despite_g1	0	0
+all_readings	362	against_g5	against	comparison	2	derived	with_g13	0	0
+all_readings	363	against_g6	against	violation	2	derived	not_g1 consistent_s1	0	0
+all_readings	364	an_g3	an	classification	3	derived	a_g3	6343	10678
+all_readings	365	and_g1	and	conjunction	2	derived	not_g1 or_g1	16206	31485
+all_readings	366	and_g3	and	sequence	3	derived	and_g1 after_g1	56	115
+all_readings	367	another_g2	another	different instance	3	derived	a_g1 other_g1	255	407
+all_readings	368	as_g2	as	degree comparison	2	derived	not_g1 less_g2	230	361
+all_readings	369	as_g4	as	time	3	derived	while_g1	0	0
+all_readings	370	as_g5	as	reason	3	derived	since_g2	0	0
+all_readings	371	as_g8	as	classification by judgment	2	derived	be_g1 judgment_s1	159	301
+all_readings	372	at_g1	at	location	2	derived	be_g7	239	380
+all_readings	373	at_g3	at	target	2	derived	toward_g1	90	152
+all_readings	374	at_g7	at	respect	2	derived	in_g6	23	46
+all_readings	375	be_g5	be	progressive	2	derived	during_g1 action_s1	7	16
+all_readings	376	be_g6	be	prospect or requirement	3	derived	must_g1	0	0
+all_readings	377	because_g2	because	justification	3	derived	since_g2	0	0
+all_readings	378	been_g5	been	progressive	3	derived	be_g5	0	0
+all_readings	379	beside_g1	beside	adjacent	2	derived	by_g3	1	1
+all_readings	380	beside_g2	beside	comparison	2	derived	with_g13	0	0
+all_readings	381	beside_g3	beside	irrelevance	2	derived	not_g1 relevant_s1	0	0
+all_readings	382	besides_g1	besides	addition	2	derived	with_g14	0	0
+all_readings	383	between_g2	between	time interval	3	derived	after_g1 and_g1 before_g1	45	73
+all_readings	384	between_g5	between	comparison or choice	3	derived	or_g2 choose_s1	34	53
+all_readings	385	beyond_g4	beyond	addition	3	derived	besides_g1	0	0
+all_readings	386	by_g13	by	characterizing feature	3	derived	with_g2	1174	2161
+all_readings	387	by_g15	by	independent action	3	derived	without_g2	15	19
+all_readings	388	by_g2	by	means	2	derived	through_g3	1930	3155
+all_readings	389	can_g1	can	ability	2	derived	have_g1 capability_s1	53	91
+all_readings	390	do_g2	do	substitute	2	derived	that_g4 action_s1	0	0
+all_readings	391	especially_g1	especially	greater extent	3	derived	more_g2 other_g1	1	2
+all_readings	392	especially_g3	especially	special purpose	2	derived	for_g1 specific_s3	0	0
+all_readings	393	for_g14	for	explanation	4	derived	because_g2	0	0
+all_readings	394	for_g5	for	reason	4	derived	because_g2	534	1192
+all_readings	395	for_g8	for	support	2	derived	not_g1 against_g1	0	0
+all_readings	396	from_g5	from	material	2	derived	of_g4	203	315
+all_readings	397	have_g6	have	feature or part	3	derived	with_g2	0	0
+all_readings	398	having_g6	having	feature or part	4	derived	have_g6	0	0
+all_readings	399	how_g1	how	manner question	3	derived	what_g2 by_g2	0	0
+all_readings	400	in_g15	in	circumstances	2	derived	under_g3	0	0
+all_readings	401	in_g17	in	cause or occasion	3	derived	by_g2	0	0
+all_readings	402	inside_g1	inside	interior	2	derived	not_g1 outside_g1	14	20
+all_readings	403	inside_g2	inside	time limit	5	derived	within_g2	0	0
+all_readings	404	must_g3	must	necessity	2	derived	not_g1 can_g2	0	0
+all_readings	405	near_g4	near	approaching state	3	derived	about_g4	0	0
+all_readings	406	neither_g1	neither	zero of two	2	derived	not_g1 either_g1	37	58
+all_readings	407	no_g1	no	empty selection	2	derived	not_g1 some_g1	488	801
+all_readings	408	no_g2	no	reply	2	derived	not_g1 that_g4	0	0
+all_readings	409	no_g3	no	degree	2	derived	not_g1 any_g3	2	3
+all_readings	410	nor_g1	nor	joint denial	3	derived	neither_g1	36	60
+all_readings	411	nothing_g1	nothing	absence	3	derived	no_g1 entity_s1	0	0
+all_readings	412	nothing_g2	nothing	zero degree	3	derived	no_g3	0	0
+all_readings	413	of_g1	of	part and whole	4	derived	have_g6	3266	5151
+all_readings	414	of_g20	of	possessed quality	4	derived	have_g6	0	0
+all_readings	415	of_g22	of	fractional time	4	derived	to_g10	0	0
+all_readings	416	of_g6	of	property bearer	4	derived	have_g6	737	1202
+all_readings	417	off_g7	off	free from duty	2	derived	not_g1 on_g5	0	0
+all_readings	418	onto_g3	onto	access or outlook	2	derived	to_g1 toward_g1	1	1
+all_readings	419	ought_g1	ought	duty	2	derived	should_g1	0	0
+all_readings	420	out_g1	out	outward motion	3	derived	from_g1 inside_g1 to_g1 outside_g1	15	31
+all_readings	421	out_g10	out	absence from place	3	derived	not_g1 at_g1	0	0
+all_readings	422	out_g2	out	outside limits	3	derived	outside_g2	0	0
+all_readings	423	since_g3	since	intervening period	2	derived	during_g1 after_g1 that_g4	0	0
+all_readings	424	so_g4	so	substitute	2	derived	that_g4	1	1
+all_readings	425	such_g4	such	identity in a role	2	derived	as_g1 that_g4	3	6
+all_readings	426	that_g1	that	restriction	3	derived	and_g1 same_s3	11256	18628
+all_readings	427	that_g6	that	result marker	4	derived	that_g2 result_s1	58	82
+all_readings	428	their_g1	their	associated with a group	2	derived	they_g1 of_g16	154	247
+all_readings	429	them_g1	them	identified group	2	derived	they_g1	30	42
+all_readings	430	themselves_g1	themselves	reflexive group	2	derived	they_g1 same_s3	26	45
+all_readings	431	to_g12	to	extent	4	derived	degree_s1 result_s1	27	55
+all_readings	432	to_g15	to	unexpected outcome	4	derived	after_g1 result_s1	0	0
+all_readings	433	to_g8	to	target of a relation	2	derived	toward_g2	3497	4908
+all_readings	434	under_g7	under	in progress	3	derived	be_g4 be_g5	5	9
+all_readings	435	versus_g2	versus	contrast	3	derived	against_g5	0	0
+all_readings	436	what_g1	what	thing satisfying a description	4	derived	the_g1 that_g1 entity_s1	109	167
+all_readings	437	when_g4	when	overlap	3	derived	while_g1	0	0
+all_readings	438	whereas_g1	whereas	contrast	4	derived	while_g2	1	1
+all_readings	439	which_g1	which	restriction	3	derived	and_g1 same_s3	2818	4420
+all_readings	440	which_g2	which	additional information	3	derived	and_g1 that_g4	35	55
+all_readings	441	who_g2	who	additional information	4	derived	and_g1 same_s3 person_s1	5	5
+all_readings	442	who_g3	who	question	4	derived	what_g2 person_s1	0	0
+all_readings	443	whom_g2	whom	additional information	5	derived	who_g2	1	1
+all_readings	444	whom_g3	whom	question	5	derived	who_g3	0	0
+all_readings	445	whose_g1	whose	associated referent	4	derived	that_g1 of_g16	836	1575
+all_readings	446	whose_g2	whose	question of association	5	derived	who_g3 of_g16	0	0
+all_readings	447	whose_g3	whose	additional association	3	derived	and_g1 same_s3 of_g16	3	5
+all_readings	448	why_g2	why	reason specified	5	derived	for_g5 which_g1	0	0
+all_readings	449	with_g10	with	circumstance	3	derived	in_g15	0	0
+all_readings	450	with_g3	with	instrument	3	derived	by_g2	21	30
+all_readings	451	with_g9	with	coincidence	4	derived	when_g4	0	0
+all_readings	452	within_g1	within	enclosure	3	derived	inside_g1	20	34
+all_readings	453	without_g3	without	unused instrument	4	derived	not_g1 with_g3	0	0
+all_readings	454	without_g4	without	absent circumstance	3	derived	and_g1 not_g1	237	412
+all_readings	455	all_g1	all	universal distribution	3	derived	no_g1 not_g1	75	111
+all_readings	456	as_g9	as	result	5	derived	that_g6	192	320
+all_readings	457	before_g5	before	presence	4	derived	at_g1 person_s1	11	17
+all_readings	458	behind_g4	behind	support	3	derived	for_g8	0	0
+all_readings	459	but_g3	but	restriction	3	derived	no_g1 other_g1	1	2
+all_readings	460	every_g1	every	universal	3	derived	no_g1 not_g1	64	102
+all_readings	461	in_g1	in	interior	3	derived	inside_g1	138	230
+all_readings	462	in_g14	in	entry	4	derived	to_g1 in_g1	0	0
+all_readings	463	in_g2	in	geographic location	4	derived	in_g1 area_s1	2640	5031
+all_readings	464	in_g7	in	medium	4	derived	with_g3	80	148
+all_readings	465	into_g1	into	motion inside	5	derived	in_g14	164	354
+all_readings	466	most_g2	most	highest degree	3	derived	no_g1 other_g1 more_g2	1	1
+all_readings	467	on_g7	on	target	3	derived	to_g8	0	0
+all_readings	468	through_g1	through	path through an interior	6	derived	into_g1 out_g1 in_g1	162	261
+all_readings	469	throughout_g2	throughout	entire area	4	derived	in_g1 every_g1 part_s1	40	113
+all_readings	470	upon_g4	upon	target	4	derived	on_g7	2	2
+all_readings	471	via_g1	via	route	7	derived	through_g1	3	3
+all_readings	472	when_g1	when	time specified	4	derived	at_g2 which_g1	39	50
+all_readings	473	whenever_g1	whenever	every occasion	5	derived	every_g1 when_g1	0	0
+all_readings	474	where_g1	where	place specified	4	derived	at_g1 which_g1	794	1348
+all_readings	475	where_g3	where	case or condition	4	derived	in_g15 which_g1	0	0
+all_readings	476	where_g4	where	contrast	5	derived	whereas_g1	0	0
+all_readings	477	whereby_g1	whereby	means	4	derived	by_g2 which_g1	76	116
+all_readings	478	wherein_g1	wherein	interior or setting	4	derived	in_g1 which_g1	0	0
+all_readings	479	across_g2	across	distribution	5	derived	throughout_g2	1	6
+all_readings	480	all_g2	all	totality	4	derived	every_g1 part_s1	3	5
+all_readings	481	all_g3	all	complete degree	5	derived	all_g2 degree_s1	0	0
+all_readings	482	any_g2	any	free choice	4	derived	every_g1 choose_s1	2491	3690
+all_readings	483	anything_g2	anything	free choice	5	derived	any_g2 entity_s1	76	114
+all_readings	484	by_g5	by	route	8	derived	via_g1	0	0
+all_readings	485	during_g2	during	whole period	5	derived	all_g2 in_g4	3	6
+all_readings	486	if_g1	if	condition	5	derived	every_g1 where_g3	78	127
+all_readings	487	if_g4	if	imagined comparison	6	derived	as_g3 if_g1	505	929
+all_readings	488	like_g4	like	hypothetical appearance	7	derived	if_g4	0	0
+all_readings	489	on_g12	on	continuation	5	derived	after_g1 activity_s1	0	0
+all_readings	490	ones_g1	one's	generic association	5	derived	any_g2 person_s1 of_g16	423	783
+all_readings	491	oneself_g1	oneself	generic reflexive	5	derived	any_g2 person_s1 same_s3	80	183
+all_readings	492	or_g5	or	otherwise	6	derived	if_g1 not_g1	0	0
+all_readings	493	over_g10	over	distribution	5	derived	throughout_g2	5	7
+all_readings	494	over_g2	over	covering	6	derived	on_g1 across_g2	49	80
+all_readings	495	provided_g1	provided	proviso	6	derived	if_g1 require_s1	6	12
+all_readings	496	should_g3	should	tentative condition	6	derived	if_g1 may_g1	0	0
+all_readings	497	the_g3	the	maximal collection	5	derived	all_g2 relevant_s1	5234	8587
+all_readings	498	throughout_g1	throughout	full duration	5	derived	during_g1 all_g2	9	13
+all_readings	499	unless_g1	unless	exception to condition	6	derived	if_g1 not_g1	10	18
+all_readings	500	until_g1	until	ending time	6	derived	before_g1 throughout_g1	48	88
+all_readings	501	whatever_g1	whatever	free selection	5	derived	any_g2 what_g1	0	0
+all_readings	502	when_g3	when	general condition	6	derived	whenever_g1	146	278
+all_readings	503	whenever_g2	whenever	free time choice	5	derived	any_g2 when_g1	0	0
+all_readings	504	whether_g2	whether	irrespective of choice	6	derived	both_g1 if_g1 not_g1	0	0
+all_readings	505	you_g2	you	generic person	5	derived	any_g2 person_s1	209	395
+all_readings	506	your_g2	your	generic association	6	derived	ones_g1	54	95
+all_readings	507	yourself_g3	yourself	generic reflexive	6	derived	oneself_g1	0	0
+all_readings	508	as_g11	as	hypothetical comparison	7	derived	if_g4	510	941
+all_readings	509	could_g5	could	conditional ability	6	derived	can_g1 if_g1	0	0
+all_readings	510	except_g1	except	exclusion	8	derived	exclude_s3	42	70
+all_readings	511	except_g2	except	conditional exception	7	derived	unless_g1	1	3
+all_readings	512	other_g2	other	remainder	9	derived	all_g2 except_g1	8	15
+all_readings	513	outside_g3	outside	exception	9	derived	except_g1	0	0
+all_readings	514	through_g2	through	duration	6	derived	throughout_g1	2	4
+all_readings	515	to_g5	to	range endpoint	7	derived	until_g1	411	835
+all_readings	516	which_g3	which	selection question	8	derived	what_g2 choose_s1 group_s1	3	6
+all_readings	517	among_g1	among	surrounded	8	derived	in_g1 group_s1	0	0
+all_readings	518	among_g4	among	interaction	8	derived	between_g4 group_s1	0	0
+all_readings	519	besides_g2	besides	exception	9	derived	except_g1	0	0
+all_readings	520	but_g2	but	exception	9	derived	except_g1	8	20
+all_readings	521	for_g17	for	occasion	9	derived	for_g1 event_s1	0	0
+all_readings	522	have_g2	have	perfect	9	derived	before_g1 event_s1 relevant_s1	130	219
+all_readings	523	having_g2	having	perfect	10	derived	have_g2	84	138
+all_readings	524	it_g4	it	identification	9	derived	the_g1 identify_s1	0	0
+all_readings	525	of_g17	of	collection makeup	8	derived	of_g2 group_s1	4916	9032
+all_readings	526	over_g6	over	control	9	derived	control_s1	45	73
+all_readings	527	over_g8	over	repetition	9	derived	another_g1 event_s1	0	0
+all_readings	528	through_g4	through	inclusive endpoint	8	derived	to_g5 and_g1 in_g4	2	6
+all_readings	529	under_g2	under	authority	10	derived	over_g6	62	127
+all_readings	530	under_g6	under	period of rule	11	derived	during_g1 under_g2	0	0
+all_readings	531	up_g8	up	elapsed	9	derived	over_g9 period_s1	0	0
+all_readings	532	versus_g1	versus	opponent	9	derived	opposition_s2	0	0
+all_readings	533	yourself_g2	yourself	emphatic	9	derived	you_g1 personally_s4	1	2
+all_readings	534	above_g4	above	superior rank	10	derived	over_g6	0	0
+all_readings	535	against_g8	against	competitor	10	derived	versus_g1	0	0
+all_readings	536	being_g1	being	predication	9	derived	be_g1 state_s2	10	17
+all_readings	537	being_g2	being	identity	9	derived	be_g2 state_s2	0	0
+all_readings	538	below_g4	below	lower rank	11	derived	above_g4	0	0
+all_readings	539	beneath_g2	beneath	lower rank	12	derived	below_g4	0	0
+all_readings	540	each_g1	each	individual distribution	10	derived	every_g1 individual_s3	382	647
+all_readings	541	each_g2	each	reciprocity	11	derived	each_g1 other_g1 both_g1 direction_s2	75	132
+all_readings	542	every_g2	every	regular recurrence	11	derived	each_g1 period_s1	41	64
+all_readings	543	have_g7	have	continuing perfect	9	derived	since_g1 state_s2	0	0
+all_readings	544	having_g7	having	continuing perfect	10	derived	have_g7	0	0
+all_readings	545	it_g2	it	impersonal	9	derived	not_g1 participant_s1	0	0
+all_readings	546	other_g3	other	reciprocal counterpart	12	derived	other_g1 each_g2	8	18
+all_readings	547	out_g11	out	excluded	13	derived	not_g1 possible_s3	0	0
+all_readings	548	out_g3	out	unavailable	13	derived	no_g1 available_s1	0	0
+all_readings	549	such_g1	such	kind	13	derived	that_g4 kind_s1	34	56
+all_readings	550	up_g6	up	upper bound	13	derived	limit_s1	0	0
+all_readings	551	was_g1	was	predication	13	derived	be_g1 past_s1	3	4
+all_readings	552	was_g2	was	identity	13	derived	be_g2 past_s1	0	0
+all_readings	553	was_g3	was	existence	13	derived	be_g3 past_s1	0	0
+all_readings	554	was_g4	was	passive	13	derived	be_g4 past_s1	418	751
+all_readings	555	was_g5	was	progressive	13	derived	be_g5 past_s1	6	8
+all_readings	556	was_g6	was	planned or required event	13	derived	be_g6 past_s1	0	0
+all_readings	557	was_g7	was	location	13	derived	be_g7 past_s1	0	0
+all_readings	558	were_g1	were	predication	13	derived	be_g1 past_s1	3	3
+all_readings	559	were_g2	were	identity	13	derived	be_g2 past_s1	0	0
+all_readings	560	were_g3	were	existence	13	derived	be_g3 past_s1	0	0
+all_readings	561	were_g4	were	passive	13	derived	be_g4 past_s1	100	167
+all_readings	562	were_g5	were	progressive	13	derived	be_g5 past_s1	9	13
+all_readings	563	were_g6	were	planned or required event	13	derived	be_g6 past_s1	0	0
+all_readings	564	were_g7	were	location	13	derived	be_g7 past_s1	0	0
+all_readings	565	were_g8	were	unreal supposition	13	derived	if_g1 possible_s3 be_g1	0	0
+all_readings	566	whatever_g2	whatever	concession	13	derived	every_g1 possible_s3 if_g1	0	0
+all_readings	567	whoever_g2	whoever	concession	14	derived	whatever_g2 person_s1	0	0
+all_readings	568	would_g1	would	future in the past	13	derived	after_g1 past_s1	0	0
+all_readings	569	against_g7	against	anticipation	13	derived	for_g1 possible_s3	0	0
+all_readings	570	behind_g5	behind	earlier experience	13	derived	past_s1	0	0
+all_readings	571	between_g6	between	distribution	11	derived	into_g3 each_g1	5	7
+all_readings	572	can_g3	can	permission	13	derived	have_g1 permission_s1	0	0
+all_readings	573	could_g1	could	ability in the past	13	derived	can_g1 past_s1	1	2
+all_readings	574	could_g3	could	permission	14	derived	can_g3 past_s1	0	0
+all_readings	575	did_g1	did	support	13	derived	do_g1 past_s1	7	9
+all_readings	576	did_g2	did	substitute	13	derived	do_g2 past_s1	0	0
+all_readings	577	do_g4	do	perform	13	derived	perform_s1 action_s1	0	0
+all_readings	578	had_g1	had	possession	13	derived	have_g1 past_s1	0	0
+all_readings	579	had_g2	had	perfect	13	derived	have_g2 past_s1	13	22
+all_readings	580	had_g3	had	obligation	13	derived	have_g3 past_s1	0	0
+all_readings	581	had_g6	had	feature or part	13	derived	have_g6 past_s1	0	0
+all_readings	582	had_g7	had	continuing perfect	13	derived	have_g7 past_s1	0	0
+all_readings	583	had_g8	had	relationship	13	derived	have_g8 past_s1	0	0
+all_readings	584	into_g4	into	collision	13	derived	to_g1 contact_s2	2	4
+all_readings	585	less_g1	less	smaller amount	14	derived	less_s1	6	8
+all_readings	586	like_g1	like	similarity	14	derived	similarity_s1	187	350
+all_readings	587	may_g2	may	permission	14	derived	can_g3	0	0
+all_readings	588	more_g1	more	greater quantity	15	derived	less_g1 comparison_s2	198	303
+all_readings	589	more_g3	more	additional	14	derived	add_s2 quantity_s1	0	0
+all_readings	590	most_g1	most	majority	16	derived	more_g1 not_g1	96	156
+all_readings	591	most_g4	most	greatest amount	16	derived	no_g1 other_g1 more_g1	0	0
+all_readings	592	much_g1	much	large amount	14	derived	large_s2 quantity_s1	60	97
+all_readings	593	oneself_g2	oneself	generic emphasis	16	derived	you_g2 emphasize_s1	0	0
+all_readings	594	ought_g2	ought	expectation	16	derived	probable_s2 normal_s2	0	0
+all_readings	595	over_g4	over	greater value	16	derived	more_g1	16	22
+all_readings	596	past_g3	past	excess	17	derived	over_g4	0	0
+all_readings	597	rather_g1	rather	alternative	16	derived	instead_s1	0	0
+all_readings	598	should_g2	should	expectation	17	derived	ought_g2	0	0
+all_readings	599	than_g2	than	preference or exclusion	17	derived	rather_g1	268	435
+all_readings	600	themselves_g2	themselves	emphatic group	16	derived	they_g1 emphasize_s1	4	6
+all_readings	601	they_g2	they	one person	14	derived	the_g2 person_s1 one_s3	19	36
+all_readings	602	under_g4	under	lower value	15	derived	less_g1	6	12
+all_readings	603	under_g5	under	classification	16	derived	in_g3 class_s1	2	2
+all_readings	604	up_g2	up	increase	16	derived	change_s1 more_g1	0	0
+all_readings	605	whatever_g3	whatever	emphatic absence of restriction	16	derived	any_g1 emphasize_s1	0	0
+all_readings	606	will_g3	will	habit	16	derived	usually_s1 behavior_s1	0	0
+all_readings	607	will_g4	will	prediction	16	derived	probable_s2 evidence_s1	0	0
+all_readings	608	within_g4	within	tolerance	16	derived	not_g1 more_g1 difference_s5	9	24
+all_readings	609	would_g3	would	past habit	17	derived	will_g3 past_s1	0	0
+all_readings	610	above_g1	above	greater height	16	derived	height_s1 more_g1	29	42
+all_readings	611	above_g2	above	greater value	16	derived	more_g1	6	6
+all_readings	612	after_g4	after	model or namesake	15	derived	like_g1	19	33
+all_readings	613	been_g6	been	visit	16	derived	to_g1 trip_s1	0	0
+all_readings	614	below_g1	below	lower position	17	derived	above_g1	23	35
+all_readings	615	below_g2	below	lower value	15	derived	less_g1	14	21
+all_readings	616	beneath_g1	beneath	lower position	18	derived	below_g1	12	29
+all_readings	617	beyond_g3	beyond	excess	18	derived	past_g3	2	3
+all_readings	618	both_g2	both	pair together	14	derived	both_s1	0	0
+all_readings	619	did_g4	did	perform	14	derived	do_g4 past_s1	0	0
+all_readings	620	especially_g2	especially	focused example	16	derived	such_g2 emphasize_s1	1485	2340
+all_readings	621	few_g1	few	low count	16	derived	small_s3 number_s1	29	45
+all_readings	622	few_g2	few	small positive count	17	derived	some_g1 few_g1	53	123
+all_readings	623	have_g4	have	causative	16	derived	have_s14	0	0
+all_readings	624	having_g4	having	causative	17	derived	have_g4	0	0
+all_readings	625	herself_g2	herself	emphatic	16	derived	she_g1 emphasize_s1	0	0
+all_readings	626	itself_g2	itself	emphatic	16	derived	it_g1 emphasize_s1	17	22
+all_readings	627	less_g4	less	still less	16	derived	nor_g1 less_g2 probable_s2	0	0
+all_readings	628	little_g1	little	low amount	16	derived	small_s3 quantity_s1	4	8
+all_readings	629	little_g2	little	small positive amount	17	derived	some_g1 little_g1	0	0
+all_readings	630	little_g3	little	low degree	16	derived	small_s3 degree_s1	0	0
+all_readings	631	over_g1	over	higher position	17	derived	above_g1	0	0
+all_readings	632	over_g3	over	crossing	17	derived	across_g1 above_g1	0	0
+all_readings	633	their_g2	their	associated with one person	15	derived	they_g2 of_g16	48	93
+all_readings	634	them_g2	them	one person	15	derived	they_g2	21	43
+all_readings	635	themselves_g3	themselves	singular reflexive	15	derived	they_g2 same_s3	0	0
+all_readings	636	these_g1	these	proximal plurality	18	derived	this_g1 plural_s2	0	0
+all_readings	637	these_g2	these	discourse plurality	18	derived	this_g2 plural_s2	7	14
+all_readings	638	they_g3	they	unspecified people	18	derived	some_g1 person_s1 plural_s2	0	0
+all_readings	639	those_g1	those	distal plurality	18	derived	that_g3 plural_s2	0	0
+all_readings	640	under_g1	under	lower position	18	derived	below_g1	14	24
+all_readings	641	underneath_g1	underneath	lower position	19	derived	beneath_g1	2	2
+all_readings	642	up_g1	up	upward motion	17	derived	toward_g1 above_g1	20	32
+all_readings	643	among_g3	among	distribution	18	derived	between_g6 plural_s2	6	12
+all_readings	644	behind_g2	behind	lag	18	derived	later_s3 plan_s1	0	0
+all_readings	645	beneath_g3	beneath	unworthy	19	derived	below_g2 standard_s1 worthy_s2	0	0
+all_readings	646	could_g2	could	tentative possibility	19	derived	can_g2 uncertainty_s2	15	22
+all_readings	647	do_g3	do	emphasis	19	derived	emphasize_s2 true_s3	0	0
+all_readings	648	had_g4	had	causative	17	derived	have_g4 past_s1	0	0
+all_readings	649	if_g2	if	indirect question	19	derived	question_s2 or_g1 not_g1	0	0
+all_readings	650	may_g4	may	wish	19	derived	wish_s2	0	0
+all_readings	651	might_g1	might	possibility	19	derived	may_g1 uncertainty_s2	16	29
+all_readings	652	might_g3	might	concession	20	derived	might_g1 though_g1	0	0
+all_readings	653	might_g4	might	wish	20	derived	may_g4 wish_s1	0	0
+all_readings	654	off_g5	off	departure	19	derived	departure_s1	0	0
+all_readings	655	out_g4	out	extinguished	19	derived	stop_s1 operation_s1	0	0
+all_readings	656	out_g5	out	disclosed	18	derived	disclosure_s1 public_s3	0	0
+all_readings	657	underneath_g2	underneath	concealed aspect	19	derived	behind_g1 cover_s3	0	0
+all_readings	658	whether_g1	whether	open alternatives	20	derived	if_g2	17	29
+all_readings	659	will_g1	will	future	19	derived	future_s1	7	13
+all_readings	660	will_g2	will	willingness	19	derived	intention_s3	0	0
+all_readings	661	will_g5	will	request	20	derived	will_g2 request_s2	0	0
+all_readings	662	will_g6	will	command	20	derived	will_g1 must_g1	0	0
+all_readings	663	would_g2	would	willingness	20	derived	will_g2 past_s1	0	0
+all_readings	664	would_g4	would	tentative inference	19	derived	will_g4 uncertainty_s2	0	0
+all_readings	665	would_g5	would	conditional result	19	derived	if_g1 predict_s1	2	4
+all_readings	666	along_g1	along	lengthwise course	19	derived	route_s1 direction_s1	21	29
+all_readings	667	along_g2	along	beside a route	19	derived	on_g1 route_s1	0	0
+all_readings	668	along_g4	along	progress	19	derived	progress_s1 sequence_s1	0	0
+all_readings	669	did_g3	did	emphasis	20	derived	do_g3 past_s1	0	0
+all_readings	670	if_g5	if	counterfactual	20	derived	if_g1 not_g1 real_s4 would_g5	0	0
+all_readings	671	up_g5	up	along a route	20	derived	along_g1 direction_s2	0	0
+all_readings	672	around_g4	around	circular path	21	derived	around_g1 movement_s2	26	41
+all_readings	673	around_g5	around	avoidance	21	derived	route_s1 avoidance_s1	0	0
+all_readings	674	could_g4	could	polite request	22	derived	can_g4 polite_s1	0	0
+all_readings	675	does_g1	does	support	22	derived	do_g1 present_s1	174	279
+all_readings	676	does_g2	does	substitute	22	derived	do_g2 present_s1	0	0
+all_readings	677	does_g3	does	emphasis	22	derived	do_g3 present_s1	0	0
+all_readings	678	does_g4	does	perform	22	derived	do_g4 present_s1	0	0
+all_readings	679	have_g5	have	experience	21	derived	have_s4	0	0
+all_readings	680	having_g5	having	experience	22	derived	have_g5	0	0
+all_readings	681	i_g1	i	speaker	23	derived	speaker_s1	9	11
+all_readings	682	might_g2	might	permission request	22	derived	may_g2 request_s2 polite_s1	0	0
+all_readings	683	might_g5	might	suggestion	22	derived	might_g1 suggestion_s2	0	0
+all_readings	684	my_g1	my	associated with the speaker	24	derived	i_g1 of_g16	2	3
+all_readings	685	off_g6	off	cancellation	22	derived	off_s4	0	0
+all_readings	686	onto_g2	onto	transfer of responsibility	21	derived	to_g2 responsibility_s1	0	0
+all_readings	687	out_g8	out	motive	23	derived	for_g5 motive_s1	0	0
+all_readings	688	rather_g3	rather	preference	23	derived	preference_s2	0	0
+all_readings	689	we_g1	we	speaker group	24	derived	i_g1 in_g3 group_s1	0	0
+all_readings	690	we_g2	we	inclusive group	24	derived	i_g1 and_g2 you_g1	0	0
+all_readings	691	would_g6	would	polite request	22	derived	will_g5 polite_s1	0	0
+all_readings	692	had_g5	had	experience	22	derived	have_g5 past_s1	0	0
+all_readings	693	have_g9	have	consumption	24	derived	have_s7	0	0
+all_readings	694	having_g9	having	consumption	25	derived	have_g9	0	0
+all_readings	695	he_g1	he	masculine referent	24	derived	the_g2 person_s1 masculine_s1	273	585
+all_readings	696	him_g1	him	masculine referent	25	derived	he_g1	90	149
+all_readings	697	himself_g1	himself	reflexive	25	derived	he_g1 same_s3	29	49
+all_readings	698	himself_g2	himself	emphatic	25	derived	he_g1 emphasize_s1	1	1
+all_readings	699	off_g8	off	deviation	24	derived	difference_s2 standard_s1	0	0
+all_readings	700	our_g1	our	associated with us	25	derived	we_g1 of_g16	6	7
+all_readings	701	us_g1	us	speaker group	25	derived	we_g1	0	0
+all_readings	702	us_g2	us	inclusive group	25	derived	we_g2	0	0
+all_readings	703	had_g9	had	consumption	25	derived	have_g9 past_s1	0	0

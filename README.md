@@ -1,10 +1,16 @@
-# The acyclic dictionary · Mathematical edition
+# The acyclic dictionary · Grammar experiment
 
 > **Evaluation and archival repository.** Anyone constructing the dictionary or writing its construction code must work in a separate, isolated environment. Do not give this repository, its history, or its links to the builder. See the [29 December separation policy](research/amendments/2026-12-29-isolation.md) for the exposure declaration and handoff procedure.
 
 **Which meanings must a reader already know to learn the rest of a language from its definitions?**
 
 A research project proposed by Jason K. Resch. The dictionary links words to the meanings used in each definition. Required links form an acyclic graph.
+
+## Explore grammar by meaning
+
+[Open the experiment](grammar/README.md) · [Starting senses](grammar/results/Guide.md#starting-meanings) · [Look up a grammar word](grammar/results/Guide.md#index) · [Download the offline reader](https://github.com/jasonkresch/acyclic-dictionary/raw/refs/heads/grammar-senses/grammar/results/Grammar.html)
+
+This branch explores 703 proposed meanings of 163 grammar words. The ordinary dictionary and the published site are unchanged. The experiment treats undecided readings explicitly and defers sentence order.
 
 ## Read the dictionary
 
