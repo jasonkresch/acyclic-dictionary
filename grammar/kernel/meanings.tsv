@@ -1,0 +1,303 @@
+id	definition	requires	note
+and_g1	Require every claim in the coordination to hold.	every_g1	The coordinated clauses supply the domain. With shared words, first read each clause with the shared material restored.
+and_g2	Take the named participants as parts of one whole to which the predicate applies.	whole_s2	No separate assertion about each part.
+and_g5	Add the named numbers together.	add_s2 number_s1	Applies to the sum reading.
+or_g1	Require some claim in the coordination to hold. More than one can hold.	some_g1	The alternatives come from the construction. No exclusive limit.
+or_g3	Treat the second expression as another description of the very same referent.	same_s3	The two descriptions are given by the coordinated phrases.
+but_g1	Affirm both descriptions while marking that the first would normally lead one to expect otherwise about the second.	and_g1 not_g1 normal_s2	The contrast can concern a local expectation or an argument. Neither description is denied.
+but_g4	Deny the first description and affirm the second in its place.	and_g1 not_g1	The corrective construction marks the alternatives. Count an overt negation only once.
+either_g1	Offer one alternative and one other. At least one is acceptable.	or_g1 a_g1 other_g1	Exactly two alternatives are presented. Excluding joint acceptance can be contextual.
+either_g3	Take the preceding denial as given and deny the current case as well.	and_g1 not_g1 that_g4	The denial within the current clause is counted once.
+if_g1	Admit no relevant case in which the premise holds but the conclusion fails.	no_g1 not_g1	The premise restricts the case domain. Context supplies which situations count, including imagined ones. No claim that the premise holds.
+if_g2	Present a claim and its denial as the alternatives to be settled.	what_g2 or_g1 not_g1	The embedded question asks which alternative holds. The two alternatives supply possible answers without asserting either.
+if_g4	Compare what happens with what would happen under the stated supposition.	like_g1 if_g1	The comparison concerns the salient features of the imagined situation. No commitment to its actuality.
+though_g1	Accept the first fact and the main claim even though the first normally suggests the denial of the main claim.	and_g1 normal_s2 not_g1	The concessive clause supplies the background fact. Context determines the expectation.
+because_g1	Give what caused the reported event to happen.	cause_s6	The clause after because supplies the cause.
+so_g3	Indicate a degree large for this comparison or large enough for the stated consequence.	large_s2 degree_s1	A following result clause can set the threshold.
+so_g5	Apply the same predicate to a further participant as well.	and_g1 same_s3 other_g1	The preceding predicate is understood with the new subject.
+all_g2	Take the amount or collection with no relevant part left out.	no_g1 not_g1 part_s1	The claim can apply to the combined total. It need not hold of the parts separately.
+some_g1	Require that qualifying instances or a qualifying amount exist in the given range.	exist_s1	The noun fixes the range and the predicate supplies the test. Existence is evaluated inside the local scope, with no upper bound or implication of actuality outside it.
+some_g2	Introduce a particular instance without identifying it for the hearer.	a_g1 not_g1 identify_s1	The speaker may know the identity.
+each_g1	Take the members one at a time. There must be no member for which the claim fails.	no_g1 not_g1	A test on a single candidate enforces distribution even when a group reading is available elsewhere.
+each_g2	Within the group, give each participant a different member as counterpart and apply the relation back in the reverse direction.	each_g1 other_g1	The two roles come from the governing predicate. Larger groups may allow chains or weaker mutuality. Interpret the phrase “each other” once.
+any_g1	Test for some qualifying instance over the full relevant range, with no favored subclass.	some_g1 all_g2	A question, denial or condition takes scope over this test.
+both_g1	Apply the claim to each of the pair.	each_g1 pair_s2	The pair consists of candidates of the relevant kind.
+both_g1	Take one candidate and one other as the entire pair and apply the test to each.	each_g1 a_g1 other_g1	The noun supplies individual candidates. Exactly two positions are in view.
+both_g2	Take the specified pair together for a single predication.	and_g2 pair_s2	The construction supplies the pairing.
+both_g2	Take one participant and one other together as the pair.	and_g2 a_g1 other_g1	A single claim is made about the pair.
+more_g1	The first amount covers the comparison amount with some additional extent left over.	add_s2 some_g1 extent_s1	On an additive scale the first equals the standard plus a nonzero increment. For counts use whole units.
+more_g2	The property reaches a degree higher on its scale than the comparison degree.	degree_s1 more_g1	Compare the ranks of the two degrees. The intervals between ranks need not be equal.
+more_g3	Add the stated increment to what is already counted or measured.	add_s2	The base can be understood from context.
+few_g1	The count falls short of the number taken as normal or sufficient here.	less_g1 number_s1 normal_s2	The benchmark is contextual. A zero count is compatible with the claim.
+much_g1	The extent measured by the noun counts as large in context.	large_s2 extent_s1	The expression supplies the dimension, including a mass or duration.
+another_g1	Add an instance to those already in view.	a_g1 add_s2	The head noun fixes the kind.
+others_g1	Refer to individuals distinct from those already considered, with the choice left open.	other_g1 some_g1	The plural inflection requires more than one. The individuals need not exhaust the remainder.
+others_g2	Take all the remaining individuals in view.	other_g2 the_g3	Plural marking requires more than one.
+little_g1	The measured extent falls short of what counts as normal or sufficient here.	less_g1 normal_s2 extent_s1	The noun supplies the scale. No positive amount is guaranteed.
+little_g3	The degree falls below the contextual standard for an appreciable effect.	less_g2 normal_s2	The comparison class determines the low threshold.
+a_g1	Introduce an instance meeting the description, without ruling out further instances.	some_g1	The count noun supplies a singular candidate. Singularity of that candidate places no upper bound on the total number of matches.
+a_g2	Use an instance under normal circumstances to characterize the kind.	a_g1 normal_s2	The noun supplies the kind. A generic statement allows exceptions.
+a_g3	Say of the subject that it is an instance of the class named by the predicate noun.	be_g1	This is class predication. In a definition the headword supplies the understood subject. The count noun supplies singular number.
+a_g4	Count a single instance of the specified unit.	a_g1 unit_s1	The singular measure expression supplies one unit as the quantity.
+the_g1	Presuppose a relevant match for the description and require every relevant match to be that same individual.	some_g1 every_g1 same_s3 relevant_s1	The description is evaluated in the local context. Existence and uniqueness are background requirements.
+the_g2	Pick out what the participants already have in mind under the description.	same_s3 have_in_mind_s1	The intended referent must be recoverable in common. A prior mention or an evident association can supply it.
+the_g4	Identify the kind itself by its generic description.	the_g1 a_g2	The predicate concerns the kind as a whole, even if it cannot apply to an individual.
+the_g5	Link changes in the two degrees so that change on the first scale tracks change on the second.	as_g10 degree_s1	The paired comparatives fix direction. No constant ratio is required.
+i_g1	Pick out the person producing this communication.	communication_s2 human_s1	In writing use the author. In direct quotation use the quoted voice. The communicative situation supplies the source.
+you_g1	Pick out the person or people to whom this communication is directed.	communication_s2 human_s1	The communicative situation supplies the intended audience. A bystander need not be included.
+you_g2	Apply the description to an arbitrary human in the indicated situation, viewed as the addressee.	any_g2 human_s1	The second-person perspective comes from the form. No particular listener is required to meet the description.
+he_g1	Retrieve the person in view using the form conventionally associated with men and boys.	the_g2 human_s1 male_s6	The person’s designation governs this usage. There is no inference about anatomy. The convention can extend to animals.
+he_g1	Retrieve the person in view using the conventionally masculine form of reference.	the_g2 human_s1 male_s4	The lexical sense gives the customary association with male referents. Use the person's designation. This convention makes no claim about the individual’s biological characteristics. It can extend to animals.
+she_g1	Retrieve the person in view using the form conventionally associated with women and girls.	the_g2 human_s1 female_s5	The person’s designation governs this usage. There is no inference about anatomy. Animals and personifications can also take the form.
+she_g1	Retrieve the person in view using the conventionally feminine form of reference.	the_g2 human_s1 female_s3	The lexical sense gives the customary association with female referents. Use the person's designation. This convention makes no claim about the individual’s biological characteristics. It can extend to animals and personifications.
+it_g1	Refer again to the same entity already in focus.	same_s3 entity_s1 attention_s1	The antecedent or shared situation fixes the referent. An event or fact can be treated as an entity here.
+it_g2	Apply the predicate to the situation at hand with no separate individual standing for this subject.	be_g1	The predicate supplies the conditions described. The written subject fills a required grammatical position and adds no entity.
+they_g1	Retrieve the group of participants already identified in context.	the_g3 group_s1	Plurality is carried by agreement with the intended group. A predicate can distribute over its members.
+they_g2	Refer to the individual in view without specifying gender.	the_g2 human_s1	For a bound pronoun the relevant individual varies with the antecedent. Singular interpretation comes from that antecedent.
+they_g3	Attribute the claim to some people whose identities are left open.	some_g1 human_s1	The construction supplies plural reference.
+oneself_g2	Draw attention to the direct involvement of the person in the general case.	you_g2 attention_s1	The emphatic construction singles out the participant, without excluding help.
+yourself_g2	Focus attention on the direct involvement of the person addressed.	you_g1 attention_s1	The form emphasizes involvement without excluding assistance.
+himself_g2	Draw attention to the identified person’s own involvement.	he_g1 attention_s1	The focus is on the person designated by “he”. No implication that help was absent.
+herself_g2	Draw attention to the identified person’s own involvement.	she_g1 attention_s1	The focus is on the person designated by “she”. No implication that help was absent.
+itself_g2	Direct attention to the identified item in its own right.	it_g1 attention_s1	The emphatic construction contrasts it with what is merely associated with it.
+themselves_g2	Direct attention to the identified participants’ own involvement.	they_g1 attention_s1	Direct participation does not imply that nobody else helped.
+this_g2	Pick up the same item or thought now at the center of attention.	attention_s1 same_s3	Its identity is recoverable from the discourse.
+that_g2	Take what the following clause would state as the content supplied to the governing expression.	statement_s1	Embedding the statement does not commit the current speaker to its truth.
+that_g3	Point out a particular item as farther from the speaker than the immediate region of attention.	the_g1 i_g1 farther_s4	The speaker establishes the reference point. Distance may be construed in terms of attention.
+that_g4	Pick up the same item, event or claim to which attention has just been drawn.	same_s3 attention_s1	The preceding discourse or a gesture supplies the target.
+these_g1	Indicate the nearby group or items in immediate focus.	this_g1 group_s1	The plural form extends the pointing relation over multiple items.
+these_g2	Pick up the group of items currently in focus.	this_g2 group_s1	The plural form requires multiple items.
+those_g1	Indicate the more distant items as a group.	that_g3 group_s1	Distance may be physical or in attention. The form is plural.
+those_g2	Take the relevant individuals satisfying the added description.	the_g3 that_g1	A restrictive phrase can supply the test. The form is plural.
+whatever_g2	Keep the conclusion fixed for every outcome that could occur under the conditions in view.	every_g1 if_g1 can_g2	The outcome clause supplies the alternatives.
+whatever_g3	Draw attention to the full range covered by the claim, with no exception set aside.	any_g1 attention_s1	This use strengthens the surrounding denial or unrestricted choice.
+what_g2	Request information identifying the thing in question or telling what it is.	question_s1 identify_s1 entity_s1	For an embedded question the answer may be sought or reported.
+what_g2	Leave the identity or nature of the thing open for an answer to supply.	identify_s1 entity_s1	Question syntax makes the open position a request for identification in a direct question. Embedding need not request a reply.
+what_g3	Call attention to a remarkable degree of the quality with a display of feeling.	so_g3 attention_s1 feeling_s1	The exclamation supplies the speaker’s reaction, typically surprise.
+who_g1	Limit the human candidates to those meeting the further description.	human_s1 that_g1	The clause supplies the test on the person in the indicated role.
+who_g2	Add a further claim about the same human already identified.	and_g1 same_s3 human_s1	The additional claim does not restrict the initial choice.
+whose_g2	Ask for the identity of the person or thing linked in the indicated way.	what_g2 of_g16	The governing noun supplies the relevant relation, often possession.
+which_g2	Add a claim about the same identified item or fact.	and_g1 same_s3	The antecedent supplies the item. The extra clause does not narrow its reference.
+which_g3	Ask which member of the given range satisfies the description.	what_g2 in_g3	The alternatives are contextually restricted. A factual answer need not express a preference.
+when_g4	Locate the two occurrences so that they have some time in common.	time_s5 same_s3 some_g1	The relevant scale determines how precisely to match the times.
+how_g3	Identify the way the stated action takes place.	the_g1 in_g16	The clause supplies the description of the action.
+whenever_g1	Apply the claim at every time at which the stated condition holds.	every_g1 at_g2	The clause restricts the times considered.
+be_g4	Say of the subject what the corresponding active description says of its object or another selected participant. Keep that participant the same when recasting the clause.	be_g1 same_s3	In “the parcel was delivered”, the parcel fills the object slot of “deliver”. The active subject may be implicit or supplied by a phrase beginning with “by”. The verb fixes the role, which need not undergo change.
+be_g5	Place the reference time during the unfolding action, without asserting its completion.	during_g1 action_s1 not_g1	The predicate supplies the activity. An interruption can prevent completion.
+being_g1	Treat bearing the indicated quality or belonging to the indicated class as the condition under discussion.	be_g1	The nonfinite form lets that predication itself be evaluated. No independent tense.
+being_g2	Treat the identity under the two descriptions as the condition under discussion.	be_g2	The nonfinite form introduces no independent tense.
+is_g1	Attribute the indicated quality or class in the present frame.	be_g1 present_s17	The present frame includes habitual or general claims. Agreement is marked by the form.
+is_g2	Identify the two descriptions as referring to the same thing in the present frame.	be_g2 present_s17	The present frame includes habitual or general claims. Agreement is marked by the form.
+is_g3	Affirm the existence of a qualifying instance in the present frame.	be_g3 present_s17	The present frame includes habitual or general claims. Agreement is marked by the form.
+is_g4	Describe the event from the selected participant’s role in the present frame.	be_g4 present_s17	The present frame includes habitual or general claims. Agreement is marked by the form.
+is_g5	Present the activity as in progress in the present frame.	be_g5 present_s17	The present frame includes habitual or general claims. Agreement is marked by the form.
+is_g6	Treat the prospective event as arranged or required in the present frame.	be_g6 present_s17	The present frame includes habitual or general claims. Agreement is marked by the form.
+is_g7	Locate the subject in the indicated place in the present frame.	be_g7 present_s17	The present frame includes habitual or general claims. Agreement is marked by the form.
+are_g1	Attribute the indicated quality or class in the present frame.	be_g1 present_s17	The present frame includes habitual or general claims. Agreement is marked by the form.
+are_g2	Identify the two descriptions as referring to the same thing in the present frame.	be_g2 present_s17	The present frame includes habitual or general claims. Agreement is marked by the form.
+are_g3	Affirm the existence of a qualifying instance in the present frame.	be_g3 present_s17	The present frame includes habitual or general claims. Agreement is marked by the form.
+are_g4	Describe the event from the selected participant’s role in the present frame.	be_g4 present_s17	The present frame includes habitual or general claims. Agreement is marked by the form.
+are_g5	Present the activity as in progress in the present frame.	be_g5 present_s17	The present frame includes habitual or general claims. Agreement is marked by the form.
+are_g6	Treat the prospective event as arranged or required in the present frame.	be_g6 present_s17	The present frame includes habitual or general claims. Agreement is marked by the form.
+are_g7	Locate the subject in the indicated place in the present frame.	be_g7 present_s17	The present frame includes habitual or general claims. Agreement is marked by the form.
+was_g1	Attribute the indicated quality or class in the past frame.	be_g1 past_s4	The reference time precedes the current one. This does not imply that the situation has ceased.
+was_g2	Identify the two descriptions as referring to the same thing in the past frame.	be_g2 past_s4	The reference time precedes the current one. This does not imply that the situation has ceased.
+was_g3	Affirm the existence of a qualifying instance in the past frame.	be_g3 past_s4	The reference time precedes the current one. This does not imply that the situation has ceased.
+was_g4	Describe the event from the selected participant’s role in the past frame.	be_g4 past_s4	The reference time precedes the current one. This does not imply that the situation has ceased.
+was_g5	Present the activity as in progress in the past frame.	be_g5 past_s4	The reference time precedes the current one. This does not imply that the situation has ceased.
+was_g6	Treat the prospective event as arranged or required in the past frame.	be_g6 past_s4	The reference time precedes the current one. This does not imply that the situation has ceased.
+was_g7	Locate the subject in the indicated place in the past frame.	be_g7 past_s4	The reference time precedes the current one. This does not imply that the situation has ceased.
+were_g1	Attribute the indicated quality or class in the past frame.	be_g1 past_s4	The reference time precedes the current one. This does not imply that the situation has ceased.
+were_g2	Identify the two descriptions as referring to the same thing in the past frame.	be_g2 past_s4	The reference time precedes the current one. This does not imply that the situation has ceased.
+were_g3	Affirm the existence of a qualifying instance in the past frame.	be_g3 past_s4	The reference time precedes the current one. This does not imply that the situation has ceased.
+were_g4	Describe the event from the selected participant’s role in the past frame.	be_g4 past_s4	The reference time precedes the current one. This does not imply that the situation has ceased.
+were_g5	Present the activity as in progress in the past frame.	be_g5 past_s4	The reference time precedes the current one. This does not imply that the situation has ceased.
+were_g6	Treat the prospective event as arranged or required in the past frame.	be_g6 past_s4	The reference time precedes the current one. This does not imply that the situation has ceased.
+were_g7	Locate the subject in the indicated place in the past frame.	be_g7 past_s4	The reference time precedes the current one. This does not imply that the situation has ceased.
+were_g8	Take the stated condition as a supposition about the subject.	be_g1 if_g1	The special form marks remoteness in this construction. It need not place the condition in past time.
+have_g4	Bring it about that the indicated person performs the action.	cause_s6 do_g4	The construction presents the subject as arranging the action.
+have_g5	Undergo the experience indicated by the complement.	experience_s8	The complement supplies the state, sensation or event.
+have_g6	Identify what the bearer has as a part or feature.	have_s2 part_s1	The complement distinguishes a constituent from a property. No ownership is required.
+have_g7	Present the condition as holding from the earlier point through the reference time.	since_g1 be_g1	The underlying predicate is stative here. Continuity depends on the type of state.
+have_g9	Eat or drink what the complement names.	eat_s1 or_g1 drink_s6	The complement distinguishes food from drink. No habit or repeated occasion is required.
+has_g1	Identify what the subject possesses in the present frame.	have_g1 present_s17	The present frame includes habitual or general claims. Agreement is marked by the form.
+has_g2	Relate a previous occurrence to a point of reference in the present frame.	have_g2 present_s17	The present frame includes habitual or general claims. Agreement is marked by the form.
+has_g3	Treat the action as obligatory in the present frame.	have_g3 present_s17	The present frame includes habitual or general claims. Agreement is marked by the form.
+has_g4	Arrange for the named person to act in the present frame.	have_g4 present_s17	The present frame includes habitual or general claims. Agreement is marked by the form.
+has_g5	Attribute the stated experience to the subject in the present frame.	have_g5 present_s17	The present frame includes habitual or general claims. Agreement is marked by the form.
+has_g6	Ascribe the feature or part to its bearer in the present frame.	have_g6 present_s17	The present frame includes habitual or general claims. Agreement is marked by the form.
+has_g7	Present a state as continuing up to a reference point in the present frame.	have_g7 present_s17	The present frame includes habitual or general claims. Agreement is marked by the form.
+has_g8	Identify the personal relationship in the present frame.	have_g8 present_s17	The present frame includes habitual or general claims. Agreement is marked by the form.
+has_g9	Describe taking the specified food or drink in the present frame.	have_g9 present_s17	The present frame includes habitual or general claims. Agreement is marked by the form.
+had_g1	Identify what the subject possesses in the past frame.	have_g1 past_s4	The reference time precedes the current one. This does not imply that the situation has ceased.
+had_g2	Relate a previous occurrence to a point of reference in the past frame.	have_g2 past_s4	The reference time precedes the current one. This does not imply that the situation has ceased.
+had_g3	Treat the action as obligatory in the past frame.	have_g3 past_s4	The reference time precedes the current one. This does not imply that the situation has ceased.
+had_g4	Arrange for the named person to act in the past frame.	have_g4 past_s4	The reference time precedes the current one. This does not imply that the situation has ceased.
+had_g5	Attribute the stated experience to the subject in the past frame.	have_g5 past_s4	The reference time precedes the current one. This does not imply that the situation has ceased.
+had_g6	Ascribe the feature or part to its bearer in the past frame.	have_g6 past_s4	The reference time precedes the current one. This does not imply that the situation has ceased.
+had_g7	Present a state as continuing up to a reference point in the past frame.	have_g7 past_s4	The reference time precedes the current one. This does not imply that the situation has ceased.
+had_g8	Identify the personal relationship in the past frame.	have_g8 past_s4	The reference time precedes the current one. This does not imply that the situation has ceased.
+had_g9	Describe taking the specified food or drink in the past frame.	have_g9 past_s4	The reference time precedes the current one. This does not imply that the situation has ceased.
+do_g1	Keep exactly the same predicate and participants when carrying the finite marking on a separate verb.	same_s3	A question or denial comes from the surrounding construction. This is a description of grammatical identity, with no additional action.
+do_g2	Use the same predicate supplied by the preceding words with the subject now indicated.	same_s3	The event tokens and participants can differ. Identity concerns the omitted description.
+do_g3	Call attention to the positive statement as a rejection of its denial.	attention_s1 statement_s1 not_g1	The denial can be merely anticipated. Stress on the auxiliary supplies the emphasis.
+do_g4	Treat the subject as carrying out the action named by the complement.	action_s1	The complement names the task. This is the action sense, distinct from auxiliary support.
+does_g1	Keep the predicate intact in the question or denial in the present frame.	do_g1 present_s17	The present frame includes habitual or general claims. Agreement is marked by the form.
+does_g2	Recover the predicate from the preceding description in the present frame.	do_g2 present_s17	The present frame includes habitual or general claims. Agreement is marked by the form.
+does_g3	Insist that the claim holds in the present frame.	do_g3 present_s17	The present frame includes habitual or general claims. Agreement is marked by the form.
+does_g4	Describe performing the named task in the present frame.	do_g4 present_s17	The present frame includes habitual or general claims. Agreement is marked by the form.
+did_g1	Keep the predicate intact in the question or denial in the past frame.	do_g1 past_s4	The reference time precedes the current one. This does not imply that the situation has ceased.
+did_g2	Recover the predicate from the preceding description in the past frame.	do_g2 past_s4	The reference time precedes the current one. This does not imply that the situation has ceased.
+did_g3	Insist that the claim holds in the past frame.	do_g3 past_s4	The reference time precedes the current one. This does not imply that the situation has ceased.
+did_g4	Describe performing the named task in the past frame.	do_g4 past_s4	The reference time precedes the current one. This does not imply that the situation has ceased.
+can_g2	Allow that the event is capable of happening under the circumstances in view.	capability_s1 happen_s1	Capability is assessed for the situation. It need not be a skill of the subject.
+could_g1	Place the capability at an earlier time.	can_g1 past_s4	The capability may persist.
+could_g2	Offer the possibility without committing to certainty.	can_g2 not_g1 certainty_s1	The modal marks the speaker's limited commitment.
+could_g3	Locate permission at the earlier time under discussion.	can_g3 past_s4	This is the past reading. A supposition can instead supply the frame.
+could_g3	Present permission as available if the contemplated conditions hold.	can_g3 if_g1	The hypothetical frame is supplied explicitly or by context.
+could_g4	Make the request indirectly by considering whether the person could act if willing to do so.	can_g4 if_g1 choose_s1	The hypothetical framing leaves the choice to the addressee. Courtesy is a conventional use in this setting.
+will_g1	Present the event as lying after now.	after_g1 now_s5	This locates the event in a prediction. It does not guarantee fulfillment.
+will_g2	Express readiness to carry out the action if asked.	agree_s2 action_s1	A willingness can be conditional and does not imply that an agreement has already been made.
+will_g3	Describe the conduct as characteristic for the participant.	normal_s2 behavior_s1	The event need not happen on every occasion.
+would_g1	Place the event later than an earlier reference time.	after_g1 past_s4	The event can itself be past relative to the speaker.
+would_g2	Place readiness to act in the earlier situation.	will_g2 past_s4	The surrounding words can deny that anyone was willing.
+would_g2	Indicate readiness to act in the situation supposed.	will_g2 if_g1	The condition may remain implicit.
+would_g3	Describe the conduct as characteristic in an earlier period.	will_g3 past_s4	The pattern need not extend to the present.
+would_g5	Give the consequence in the situations selected by the hypothetical premise.	if_g1	The modal form marks the hypothetical frame. Which alternatives count and whether the premise is contrary to fact depend on context.
+would_g6	Seek the action by asking about willingness under an understood supposition.	will_g5 if_g1	The hypothetical framing can soften the request. Courtesy comes from that use of the construction.
+must_g1	The applicable rule requires the action.	rule_s1 require_s1	The source of the requirement is context dependent.
+must_g2	Present a judgment as the only conclusion possible given the evidence.	evidence_s1 judgment_s1 must_g3	Necessity applies relative to the available evidence. The judgment can turn out to be mistaken.
+may_g2	Treat the action as allowed by the person or authority whose agreement matters.	agree_s2 action_s1	The permission can already be in force or can be given by speaking.
+may_g4	Express a desire for the stated outcome.	desire_s6	The event is wished for, without a prediction that it will occur.
+might_g1	Present the possibility without a claim to certainty.	may_g1 not_g1 certainty_s1	The remoteness of the form can signal caution.
+might_g2	Ask whether permission would be given under the circumstances contemplated.	may_g2 if_g1 request_s2	The hypothetical framing conventionally softens the request.
+might_g5	Put forward a possible action for the listener to consider taking.	might_g1 consider_s2	The advisory force comes from offering the possibility in this context.
+should_g2	Judge the outcome to be what would normally happen, without claiming certainty.	normal_s2 judgment_s1 not_g1 certainty_s1	A standard course of events supplies the expectation.
+of_g1	Give the thing of which the first expression names a part.	part_s1	The noun specifies the part. The complement fills the other place in the part relation.
+of_g2	Take the indicated individuals as instances drawn from the named class or restricted list.	a_g3	Treat a list as the class of entries on it. A numeral or other selector supplies the size of the selection.
+of_g3	Identify what makes up the contents or measured portion named first.	form_s18	The first noun supplies the container or measure. In “a cup of tea”, the tea makes up the measured portion.
+of_g6	Give the bearer that has the stated quality.	have_s2	The first noun names a property, so possession here is abstract.
+of_g7	Identify who does the action named by the first expression.	do_g4	The performer fills the active subject position.
+of_g8	Identify the item on which the named action is performed.	do_g4 same_s3	The noun supplies an action with an object role. The complement identifies that same object in the corresponding active clause.
+of_g11	Identify the broader class to which every instance of the specified kind belongs.	a_g3 every_g1	The first noun marks a kind or variety. The second supplies its classification, without requiring that every member of the broader class be of this kind.
+of_g13	Supply the numerical value for the dimension named first.	value_s1	The complement gives the unit when one is needed.
+of_g14	Give a name for the very same individual or place described by the preceding noun.	same_s3	The second expression is a name in this construction.
+of_g15	Supply the person required by the stated family or social tie.	of_g16 human_s1	The first noun specifies the tie, as in a friend of Jo.
+of_g16	Supply the missing term of the description already given. In “independent of the lock”, the lock is what the independence is assessed against.	predicate_s1	The governing predicate supplies the relation and its direction. With possessives the noun or the shared situation must make the relation recoverable.
+of_g17	Identify the members that together make up the named collection.	form_s18	The first noun specifies a collection, the second its membership or kind of member. This reverses a partitive selection.
+of_g19	Limit the description to what pertains to the named field or subject.	pertain_s1	In a glossary, the complement can be the domain of application.
+of_g21	Specify what the person is caused to cease having.	cause_s6 not_g1 have_g1	The verb of deprivation or relief supplies the change. The possession can be abstract.
+in_g1	Locate the item in the space enclosed by the container.	enclose_s2	The complement supplies the enclosure. An open box can bound a space without sealing it.
+in_g3	Count the subject as an instance of the named class or as one on the specified roster.	a_g3	A group name supplies its membership class, as “choir” does in “in the choir”.
+in_g4	Place the occurrence at a time belonging to the stated interval.	interval_s1 at_g2	The type of event determines whether its onset, some portion or its full extent is located there.
+in_g5	Describe the subject by attributing the condition named in the complement.	be_g1	For example, “in danger” attributes the condition of being endangered. The noun supplies the condition.
+in_g6	Name the field or aspect relevant to the stated judgment.	relevant_s1	Scope is restricted to that aspect. A difference in size need not be a difference in color.
+in_g8	Identify the activity in which the subject has a part to play.	activity_s1 part_s1	The governing expression supplies the manner of participation.
+in_g9	Give the duration from the start of a task to its completion.	duration_s1 end_s3	The event supplies the task and the completion point.
+in_g11	Identify what the person wears, sometimes by a color or material.	wear_s5	When a color stands for a garment the context supplies the garment.
+in_g12	Specify the total number from which the indicated count is taken.	of_g2 number_s1	The surrounding numbers distinguish this ratio from mere selection.
+in_g13	Give the pattern according to which the items are arranged.	arrange_s1	The complement specifies the configuration.
+in_g15	Give the circumstances in which the claim applies.	if_g1	The complement restricts the relevant situations. No causal connection follows.
+in_g16	Attribute the indicated quality to the way the action unfolds.	action_s1 be_g1	For “speaking in haste”, it is the speaking that is hasty. Syntax identifies the event being modified.
+to_g1	Give the location at the end of the motion as described or intended.	location_s1 end_s3	Whether that end was reached depends on the motion predicate and its scope.
+to_g2	Supply the participant who comes to have what is given or communicated.	give_s2	The transfer predicate determines the thing given and whether the transfer succeeds.
+to_g3	Supply the action or state described by the following predicate as a complement of the governing expression.	predicate_s1	In “hope to leave”, leaving is what is hoped for. The governor and syntax determine the understood subject. No separate assertion that the leaving occurred.
+to_g4	Give the goal pursued by the action.	goal_s1	The infinitive specifies the intended outcome, which need not occur.
+to_g5	Supply the limit reached by the span on the indicated scale.	extent_s1	Scale order is supplied by the construction. Inclusion of the endpoint depends on use.
+to_g6	Specify the degree, count or amount against which the first is compared.	degree_s1	The comparison expression supplies the scale or the two quantities. In a ratio the second quantity supplies the base.
+to_g8	Supply the target required by the stated relation or response.	of_g16	The governing expression assigns the direction. In “react to a sound”, the sound is what elicits the reaction.
+to_g9	Indicate what the subject becomes as the change takes place.	become_s1	The governing verb supplies the process and its scope.
+to_g15	Report what happened next as the outcome, often an unexpected one.	after_g1 happen_s1	The sequence is presented retrospectively. Surprise may come from the circumstances. Causation is not required.
+for_g1	Give the goal an action or a use of the object is meant to serve.	goal_s1	An intended function can be described even if the object is never used.
+for_g2	Identify the intended recipient of the benefit of the action.	benefit_s2 to_g2	Whether the participant actually benefits is left open.
+for_g4	Give what is offered or received in exchange for the other item.	exchange_s4	The governing expression determines the direction of the exchange.
+for_g4	Identify what one side gives in return for what that side receives.	give_s2 receive_s1	The exchange construction pairs the two transfers. The governing verb fixes who gives which item.
+for_g6	Name the person intended to receive the item or message.	to_g2 intend_s1	Actual receipt is left open.
+for_g7	Name the intended destination.	to_g1 intend_s1	The journey need not be completed.
+for_g9	Identify what the first expression or item represents in this use.	form_s18	The noun or governing expression supplies the mode of representation, as with a sign standing for an idea.
+for_g9	Specify the other participant in whose place the subject performs the indicated action.	do_g4 other_g1	The context supplies the assignment of the task to the other participant. This is substitution.
+for_g10	Set the domain whose normal value provides the comparison standard.	in_g6 normal_s2	Age can fix the relevant height standard, for example.
+for_g12	Give the linear extent of the path traversed or occupied.	length_s1	The path fixes how the distance is measured.
+for_g13	Identify the named participant with the understood subject of the following infinitive.	to_g3 same_s3	The infinitive specifies its subject's role. Action by that participant is not asserted independently.
+for_g15	Specify whose needs or which requirements the item is suited to meet.	satisfy_s3 require_s1	The governing expression supplies the assessment of suitability. The complement supplies the use or intended user.
+by_g1	Identify who does the action described from the other participant’s viewpoint.	do_g4	In an active paraphrase this participant is the subject. This reading concerns performers.
+by_g2	Specify how the stated result is brought about, by giving the procedure or means that produces it.	cause_s6 result_s1	The complement supplies a method or instrument. Accidental causes have their own reading.
+by_g6	Give the numerical difference between the earlier value and what it becomes.	difference_s5 become_s1	The predicate supplies the direction of change.
+by_g7	Identify the criterion that governs how the stated task or assessment is carried out.	rule_s1	In “sorting by color”, the rule is to use color to determine the groups.
+by_g11	Name the participant who created the work.	by_g1 form_s17	The noun supplies the work. A poem, for example, need not have been written for pay.
+with_g1	Group the indicated companion with the participant for the stated occurrence.	and_g2 event_s1	Shared presence suffices. The companion need not perform the action.
+with_g2	Attribute the specified possession, part or property to its bearer.	have_s2	The noun fixes the kind of possession, including abstract features.
+with_g7	Name the other party to the interaction.	of_g16 mutual_s2	The governing expression supplies the kind of reciprocal involvement.
+on_g1	Place the item so that it touches the specified surface.	touch_s13 surface_s2	No assumption that the surface carries weight.
+on_g2	Specify the surface that bears the object's weight where the two touch.	on_g1 weight_s1	This is the physical support reading. Orientation is supplied by the situation.
+on_g6	Give what the stated belief, decision or dependence rests on.	foundation_s1	Foundation here has its abstract sense of a basis.
+on_g10	Place the event immediately after the one named, taking the latter as its immediate predecessor.	after_g1 previous_s1	Immediacy is assessed on the relevant time scale.
+on_g11	Locate the item next to the outer boundary of the indicated physical feature.	by_g3 surface_s2	The relevant part of a river's boundary is its bank. The scale of the place determines proximity.
+on_g15	Place the participant inside the vehicle or supported on it as a passenger or load.	in_g1 or_g1 on_g2	The travel context supplies the vehicle and distinguishes riding it from simply touching it.
+at_g4	Specify the value occupied on the scale in question.	degree_s1 value_s1	The dimension and any unit come from the surrounding description.
+from_g1	Give the location at which the described movement or existence begins.	beginning_s1 location_s1	The starting location can remain a place of origin after movement ends.
+from_g2	Indicate the time at which the span starts.	beginning_s1 time_s5	No claim of continuation until now.
+from_g6	Identify the second term that differs from the first in the relevant respect.	other_g1 in_g6	Distinctness here concerns the compared features or values. The comparison expression supplies the dimension.
+from_g7	Name the event that the intervention causes not to happen.	cause_s6 not_g1 happen_s1	The preventive predicate introduces the intervention. A mere failure to happen is insufficient.
+from_g8	Identify the source responsible for the statement being reported.	statement_s1 by_g1	The source can be the maker of the statement or a quoted source. This reading concerns a message.
+from_g9	Give the first limit of the ordered range.	first_s13	Scale and direction are given by the surrounding description. The limit need not itself be included.
+from_g10	Identify whose judgment supplies the viewpoint for the assessment.	judgment_s1	The complement gives the evaluating perspective.
+from_g11	Give the location used as a reference when specifying distance.	distance_s1 at_g1	The measure expression supplies the distance.
+into_g2	Name what the changing item becomes.	become_s1	The governing event supplies the transformation.
+into_g4	Give the item reached and struck by the moving object.	to_g1 touch_s13	The motion supplies the impact. The point of contact is the attained endpoint.
+into_g5	Identify what the inquiry is about.	about_g1	The governing noun or verb supplies the investigation.
+into_g7	Continue past the start of the named period so that part of the activity occurs during it.	after_g1 beginning_s1 during_g1	The earlier activity is understood to persist across the boundary.
+into_g8	Present the subject as taking a keen and favorable interest in the stated topic.	about_g1 attention_s1 favorable_s1	In this informal construction, attention is motivated by interest.
+onto_g2	Identify the participant who takes on the duty as a result of the transfer.	to_g2 must_g1	The transfer verb supplies the change in the person responsible.
+before_g2	Place the first item earlier in the ordering, directly or through intermediate positions.	previous_s1	Follow the preceding position repeatedly in a discrete order. This explanation assumes a finite gap between positions.
+after_g3	Follow the other participant in motion behind them.	follow_s1 move_s6	The verb specifies the movement.
+about_g1	Name what the discussion, text or thought pertains to.	pertain_s1	The message supplies the relation to its subject matter.
+under_g5	Specify the class or heading under which the item is filed.	in_g3	The filing expression supplies the classification task.
+over_g9	Treat the concluding part of the event as already past.	end_s3 past_s4	The surrounding clause fixes the time of assessment.
+through_g5	Take the task or process to its concluding part and finish it.	to_g5 end_s3	The endpoint is measured in progress through the task.
+among_g3	Distribute shares to the members of the named group.	between_g6 group_s1	The construction permits several recipients without specifying equal shares.
+between_g1	Locate the item within the intervening space along the direct span from one landmark to the other.	from_g1 to_g1 location_s1 in_g1	The landmarks are distinct. The context supplies the axis, width and boundary convention of the span.
+between_g4	Identify the distinct participants linked to one another by the named interaction.	each_g2	The governing noun specifies the relationship. Its participants may have different roles.
+of_g23	Give the content of the description by naming the very act, process or property in question.	be_g2	The first noun classifies the content. In “the act of signing”, the act is the signing itself.
+of_g24	Specify what the stated unit measures.	unit_s1	The concept of a unit already includes the dimension measured. The complement fills that position.
+around_g3	Distribute the activity or items over different locations in the indicated area.	in_g2 location_s1 other_g1	No common center or particular route is required.
+around_g4	Follow a course curving about the central item or region.	around_g1 move_s6	The motion can cover only part of the course.
+around_g5	Take an indirect path with the goal of keeping clear of the obstacle, leaving its interior untraversed.	move_s6 not_g1 through_g1 goal_s1	The obstacle supplies the region to be skirted. The path departs from the direct course.
+across_g1	Traverse the stated space from a boundary location to its counterpart on the other side.	from_g1 to_g1 location_s1 other_g1	The shape and direction of traversal determine the opposed limits. The path cuts through the region between them.
+beyond_g1	Locate the item on the farther side of the landmark along the relevant line of sight.	farther_s4 location_s1	The observer or reference frame fixes which direction counts as farther.
+behind_g2	Place the required stage of progress later than expected by the normal schedule.	later_s3 normal_s2	The indicated schedule supplies the expected time.
+behind_g5	Treat an experience as belonging to the person's past.	past_s4	The reference time is the time currently in view.
+beside_g1	Place the item next to the reference item in the adjacent space.	near_g1 abut_s1	The spaces are adjacent. The items need not touch.
+underneath_g2	Specify what lies concealed by the apparent feature and cannot be perceived from that feature alone.	not_g1 perceive_s2	The outward appearance is given by the complement. The spatial image describes concealment.
+within_g5	Constrain spatial distance to be no greater than the stated amount.	within_g4 distance_s1	The distance is measured from the specified reference point.
+along_g1	Follow the course of the stated feature in its lengthwise direction.	length_s1 direction_s2	This can include following turns in a road.
+along_g2	Locate the items next to the feature at positions distributed over its length.	length_s1 by_g3	The roadside reading permits gaps.
+along_g4	Specify the degree of progress reached in the task or course.	progress_s1 degree_s1	The activity supplies the scale of completion.
+against_g2	Describe contact in which the object rests or bears some of its weight against the indicated surface.	on_g1 weight_s1	The governing verb supplies the posture. This is the resting use.
+against_g3	Indicate the threatened occurrence that the action or object is meant to prevent.	for_g1 from_g7	The purpose can be protective even if it fails.
+against_g4	Give the visible background from which the item is perceived as distinct.	other_g1 perceive_s2	The complement supplies the background. The contrast may concern brightness, color or shape.
+against_g7	Specify a possible event for which preparations are made.	for_g1 can_g2	The governing expression gives the preparation.
+against_g8	Name the opposing participant in the stated contest.	opposed_s1 other_g1	The contest is supplied by the governing expression.
+than_g2	Identify the option passed over when the first is chosen in preference to it.	choose_s1 not_g1	In “rather than”, the alternatives are contrasted. The rejected option can still be chosen on another occasion.
+as_g1	Attribute the stated role or class to the participant for purposes of the described activity.	be_g1	The predicate noun gives the role. No claim of a permanent occupation.
+as_g3	Match the relevant features of the way the model action was performed.	like_g1 in_g16	The clause provides the model. Similarity concerns manner.
+as_g10	Match what one degree becomes as the other changes over the same progression.	as_g4 degree_s1 become_s1	The clauses fix the direction of each change. A fixed numerical ratio is unnecessary.
+like_g1	Say that the things compared have some features that count as the same for the present purpose.	some_g1 same_s3 relevant_s1	Apply identity to the relevant feature descriptions at the contextual level of detail, never to the objects themselves.
+out_g4	Say of a fire or flame that it was burning and is no longer burning.	past_s4 not_g1 burn_s8	The flame reading presupposes prior activity.
+out_g4	Say of a light that it was operating and no longer is.	past_s4 not_g1 operation_s1	The device reading presupposes earlier operation.
+out_g8	Specify the feeling that moves the person to act.	cause_s6 action_s1 feeling_s1	This reading of “out of” concerns an internal motive, as in “out of fear”.
+out_g11	Exclude the option from the possibilities currently open.	not_g1 can_g2	Context can restrict the possibilities to acceptable choices.
+per_g2	Use the indicated instruction or rule as the governing standard.	by_g7	The complement supplies the standard for compliance.
+up_g2	Indicate that the amount becomes greater than it was.	become_s1 more_g1	The scale is supplied by the subject.
+up_g7	Identify the person with power to make the indicated choice.	choose_s1 power_s1	The phrase “up to” specifies who decides.
+off_g5	Mark the beginning of movement away from the starting location.	beginning_s1 move_s6 from_g1	The motion is understood as departure.
+off_g6	Indicate that a previously planned event no longer figures in the plan.	past_s4 plan_s1 not_g1	Cancellation concerns the scheduled occurrence. A later replacement is possible.
+off_g8	Measure the difference between an actual value and the expected one.	difference_s5 normal_s2	Calibration or context supplies the norm. The error may be in either direction.
+past_g1	Move near the reference point and continue to the far side of it.	move_s6 by_g3 beyond_g1	The path fixes the direction in which the landmark is passed.
+near_g1	Locate the item at a distance small on the scale relevant to the landmark.	little_g1 distance_s1	The scale varies with the setting.
+near_g2	Locate the event within a short interval on either side of the stated time.	little_g1 interval_s1	The length treated as short depends on the event.
+near_g3	Require only a small absolute difference from the specified value.	little_g1 difference_s5	Use the magnitude of the difference. Either direction of deviation is allowed.
+especially_g2	Draw attention to a member of the wider class as particularly important here.	in_g3 important_s1 attention_s1	The importance concerns the current point. It does not require that the member itself be exceptional.
+such_g1	Use the description already in view to classify the present instances.	that_g4 a_g3	The repeated description identifies their kind. They need not be the individuals previously mentioned.
+such_g2	Give a member to illustrate the class just mentioned.	in_g3	This is the joint reading of “such as”. The member is presented as an example, without a claim that the list is complete.
+rather_g3	Express greater willingness to take one course than the alternative.	will_g2 more_g2	The preference can remain hypothetical.

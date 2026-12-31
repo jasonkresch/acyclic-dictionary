@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The English kernel · Acyclic Dictionary</title>
+<style>
+:root{--ink:#193832;--pine:#0e6251;--paper:#f7f7f1;--line:#d7e1d8;--muted:#526a63;--tint:#e6f2eb;--gold:#874b11;--wheat:#fbf1de;--serif:Georgia,'Times New Roman',serif}
+*{box-sizing:border-box}
+body{color:var(--ink);background:var(--paper);font:16px/1.5 system-ui,sans-serif;margin:0}
+main{max-width:1230px;margin:auto;padding:0 24px 42px}
+header,nav,.row,.find,.tabs,.pager{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}
+header{padding:20px 0;border-bottom:1px solid var(--line)}
+.brand{font:23px var(--serif);letter-spacing:-.6px}.brand b{color:var(--pine);font-weight:400}
+a{color:var(--pine);text-underline-offset:4px;cursor:pointer}a:hover{color:#804413}
+nav a,.button,button{font:600 14px system-ui,sans-serif;display:inline-flex;align-items:center;min-height:41px;padding:9px 14px;border-radius:9px;text-decoration:none;color:var(--pine);border:1px solid transparent;cursor:pointer;background:none}
+nav a[aria-current],.button:hover,button:hover{background:var(--tint);color:var(--pine)}
+button,.button{background:white;border:1px solid var(--line)}
+button:disabled{cursor:default;opacity:.45}
+input,select{padding:10px 12px;font:inherit;color:var(--ink);background:white;border:1px solid var(--line);border-radius:9px;max-width:100%;min-height:45px}
+input[type=range]{accent-color:var(--pine);width:100%;margin:0;padding:0}
+:focus-visible{outline:3px solid #27806d;outline-offset:2px}
+form{flex:1;display:flex;gap:7px;position:relative;min-width:230px}form input{width:100%;min-width:0}
+.find{margin:21px 0;gap:18px}.find span{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+form button{background:var(--pine);color:#fff}
+#hits{position:absolute;left:0;right:0;top:calc(100% + 3px);z-index:20;background:white;box-shadow:0 10px 40px #1e372a22;max-height:380px;overflow:auto;border-radius:9px}
+h1,h2,h3,p,blockquote{margin:0}h1,h2{font:normal 41px/1.15 var(--serif);letter-spacing:-1px}h2{font-size:30px}h3{font-weight:600;font-size:17px}
+p+p,details>p,.group{margin-top:12px}.muted,small,.small{color:var(--muted);font-size:14px;line-height:1.5}
+.mono{font:13px ui-monospace,monospace;color:var(--muted)}.tag,.cap{font-size:11px;font-weight:650;letter-spacing:.11em;text-transform:uppercase}
+.tag{color:var(--pine);background:var(--tint);padding:6px 8px;border-radius:6px;display:inline-block;letter-spacing:.04em}
+.gold{color:var(--gold);background:var(--wheat)}.cap{color:var(--muted)}
+section,.card{background:white;border-radius:14px;border:1px solid var(--line);padding:21px;min-width:0;overflow-wrap:anywhere}
+#content{min-height:300px}.desc{color:var(--muted);max-width:84ch;margin:10px 0 20px}
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:18px 0}
+.metrics a,.metrics div{display:block;background:white;padding:15px 18px;border-radius:12px;border:1px solid var(--line);text-decoration:none;color:var(--muted);font-size:14px}
+.metrics strong{display:block;font:35px var(--serif);color:var(--pine)}
+.metrics a:first-child{background:#174e42;color:#d3e6dc}.metrics a:first-child strong{color:white}
+.rows{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line);margin-top:12px}
+.entry{display:flex;gap:10px;align-items:center;text-decoration:none;color:var(--ink);line-height:1.35;border-bottom:1px solid var(--line);padding:11px 9px;min-width:0;overflow-wrap:anywhere}
+.entry:hover{background:var(--tint)}.entry b{font:19px var(--serif)}.entry small{display:block;font-size:13px}.entry>span:first-child{flex:1;min-width:0}
+.entry .num{text-align:right;color:var(--muted);font-size:12px;white-space:nowrap}
+.pane{display:grid;grid-template-columns:1fr 2fr 1fr;gap:15px;align-items:start}.pane>aside{padding:17px 12px}.pane aside h3{padding:0 7px 8px}
+.pane>article{padding:23px 25px}.pane h1{font-size:clamp(36px,4.5vw,56px);margin-top:10px}
+.explain{font:23px/1.54 var(--serif);margin-top:20px}
+.explain a{color:inherit;text-decoration-color:#80af9c;text-decoration-thickness:1px}
+.explain .gram{color:var(--pine)}
+.explain button{font:inherit;display:inline;padding:0;min-height:auto;vertical-align:baseline;border:none;border-radius:1px;text-decoration:underline dotted #ad7135;text-underline-offset:4px;color:var(--gold)}
+blockquote{border-left:3px solid #a6cabe;padding:3px 14px;margin:20px 0;font:italic 20px/1.5 var(--serif);color:var(--pine)}
+.formula{background:var(--tint);border-radius:9px;margin-top:16px;padding:15px}.formula b{display:block;font:22px/1.5 var(--serif)}
+#variant{width:100%;margin-top:15px}.pager{border-top:1px solid var(--line);padding-top:15px;margin:21px 0 0}.pager a{font-size:14px}.tier{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:15px}.tier div{border-left:3px solid var(--pine);padding-left:10px}
+.tier strong{font:26px var(--serif);display:block}
+details{border-top:1px solid var(--line);padding-top:13px;margin-top:16px}summary{cursor:pointer;color:var(--pine);font-weight:600;font-size:14px}
+footer{font-size:14px;color:var(--muted);margin:24px 0}pre{white-space:pre-wrap;overflow-wrap:anywhere;max-width:100%}
+.pills{display:flex;gap:7px;flex-wrap:wrap;margin-top:12px}.pills a{padding:7px 12px;background:var(--tint);border-radius:9px;text-decoration:none}
+@media(max-width:910px){.pane{grid-template-columns:1fr 1fr}.pane article{grid-column:1/-1;grid-row:1}.rows{grid-template-columns:repeat(2,minmax(0,1fr))}.metrics{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){main{padding:0 12px 25px}header{gap:12px;padding:15px 0 9px}.brand{font-size:21px}nav{gap:3px}nav a,.button,button{font-size:13px;padding:8px 10px}form{min-width:100%}.find{gap:10px;margin:14px 0}.find span{font-size:14px}.rows,.pane{grid-template-columns:1fr}.pane article,section,.card{padding:15px}.metrics a,.metrics div{padding:11px}.metrics strong{font-size:29px}.metrics{gap:7px}h1{font-size:35px}.explain{font-size:21px}.tier{font-size:13px}.row{gap:7px}select{width:100%}.entry{padding:9px 6px}}
+</style></head>
+<body><main>
+<header><div class="brand">Acyclic Dictionary &nbsp; / &nbsp; <b>English kernel</b></div>
+<nav><a href="#kernel" id="nk">Starting set</a><a href="#every_g1" id="ne">Explore</a><a href="#lessons" id="nl">Lessons</a></nav></header>
+<div class="find"><form id="form" autocomplete="off"><input id="search" type="search" aria-label="Find a spelling or sense" placeholder="Find a word or sense, e.g. have or to_g3" disabled>
+<button id="go" disabled>Find</button><div id="hits"></div></form>
+<span><small>Try</small> <a href="#of_g1">of</a> <a href="#who_g1">who</a> <a href="#person_s4">person</a> <a href="#to_g3">to</a> <a href="#water_s1">water</a></span></div>
+<div id="content" aria-live="polite"><section><h2>Opening the lessons…</h2><p>The dictionary is stored in this file.</p></section></div>
+<footer>Exploratory edition · Jason K. Resch’s Acyclic Dictionary · English and grammar
+<details><summary>What does it mean to learn a definition?</summary>
+<p>Supply the starting meanings, physical and mathematical inputs, and the ability to interpret English phrases. A definition becomes available once every named prerequisite is available. This is a test of a proposed dependency graph. The definitions, examples, sense choices and rules still carry information.</p>
+<p>An open tag is a grammatical use with no settled reading or a form outside the grammar list. The main count assumes these uses are understood. The second count removes every lesson with an open tag anywhere on its path. Neither count tests comprehension or establishes a universal minimum.</p></details>
+<details><summary>Credits and licenses</summary><pre id="credits"></pre></details></footer>
+</main><script type="application/octet-stream" id="packed">@@PAYLOAD@@</script><script>
+'use strict';
+const $=id=>document.getElementById(id), fmt=x=>x.toLocaleString('en-US');
+const esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+let D,L,P,H,F,R,A,U,O,idx,spell,gram,plain,kernel,lesson,offset,firstHit,last,here;
+const norm=s=>s.trim().toLowerCase().replaceAll('_',' ');
+const word=i=>D.names[i]||D.labels[i].replace(/_[gs]\d+$/,'').replaceAll('_',' ');
+const desc=i=>D.details[i]?.[0]||D.pos[P[i]];
+const href=i=>'#'+encodeURIComponent(D.labels[i]);
+const gramId=i=>!!D.details[i];
+const total=i=>D.totals[i];const gap=i=>F[i]&3;
+const tag=i=>F[i]&4?'Start':F[i]&8?'Model':!H[i]?'Open input':'Level '+H[i];
+const tone=i=>F[i]&4||!H[i]&&!(F[i]&8)?' gold':'';
+const item=(i,side='')=>'<a class="entry" href="'+href(i)+'"><span><b>'+esc(word(i))+'</b><small>'+esc(desc(i))+'</small></span><span class="num">'+esc(side||tag(i))+'</span></a>';
+const pills=list=>'<div class="pills">'+list.map(i=>'<a href="'+href(i)+'">'+esc(word(i))+' · '+esc(desc(i))+'</a>').join('')+'</div>';
+function unpack(bytes){
+ const v=new DataView(bytes.buffer,bytes.byteOffset,bytes.byteLength);let at=4+v.getUint32(0,true);
+ D=JSON.parse(new TextDecoder().decode(bytes.subarray(4,at)));
+ const N=D.labels.length;
+ function read(){let a=0,s=0,b;do{if(at>=bytes.length)throw Error('Short data');b=bytes[at++];a|=(b&127)<<s;s+=7}while(b&128);return a}
+ const col=()=>Uint32Array.from({length:N},read);
+ [L,P,H,F,R]=[col(),col(),col(),col(),col()];
+ A=[];const spans=D.spans=[],deps=[];
+ for(let j=0;j<D.gloss.length;j++){
+  const n=read(), t=[], d=new Set();let end=0;
+  for(let k=0;k<n;k++){let a=end+read();end=a+read();let target=read();t.push(a,end,target);if(target>=2)d.add(target-2)}
+  for(let k=read();k>0;k--)d.add(read());
+  spans.push(t);deps.push([...d]);
+ }
+ if(at!==bytes.length)throw Error('Data length mismatch');
+ U=Array.from({length:N},()=>[]);O=[];idx=new Map();spell=new Map();
+ let edges=0;gram=[];plain=[];
+ for(let i=0;i<N;i++){
+  A[i]=deps[L[i]];O.push(i);idx.set(D.labels[i],i);
+  const w=norm(word(i));if(!spell.has(w))spell.set(w,[]);spell.get(w).push(i);
+  if(gramId(i))gram.push(i);
+  for(const j of A[i]){if(!(H[j]<H[i]))throw Error('Invalid lesson order');U[j].push(i);edges++}
+  if(F[i]&4&&!gramId(i))plain.push(i);
+ }
+ if(edges!==D.edges||idx.size!==N)throw Error('Invalid link count');
+ for(const list of spell.values())if(list.length>1)list.sort((a,b)=>Number(gramId(b))-Number(gramId(a))||parseInt(D.labels[a].split(/_[sg](?=\d+$)/).pop())-parseInt(D.labels[b].split(/_[sg](?=\d+$)/).pop()));
+ O.sort((a,b)=>H[a]-H[b]);D.rank=new Uint32Array(N);O.forEach((i,k)=>D.rank[i]=k);
+ for(const u of U)if(u.length>1)u.sort((a,b)=>R[b]-R[a]||a-b);
+ kernel='all';lesson='all';offset=0;last=idx.get('every_g1');
+}
+function search(q){
+ q=q.toLowerCase().trim();if(!q)return [];
+ if(idx.has(q))return [idx.get(q)];
+ q=norm(q);const hits=(spell.get(q)||[]).slice();
+ for(const [w,a] of spell){if(hits.length>=22)break;if(w!==q&&w.startsWith(q))hits.push(...a)}
+ return hits.slice(0,30)
+}
+function variants(i){return spell.get(norm(word(i)))}
+function gloss(i){
+ const t=D.gloss[L[i]],ts=D.spans[L[i]];
+ if(!ts.length)return esc(t);
+ const s=Array.from(t);let b=0,out='';
+ for(let x=0;x<ts.length;x+=3){
+  const a=ts[x],z=ts[x+1],j=ts[x+2]-2,lit=esc(s.slice(a,z).join(''));
+  out+=esc(s.slice(b,a).join(''));
+  if(j>=0)out+='<a class="'+(gramId(j)?'gram':'word')+'" href="'+href(j)+'" title="'+esc(D.labels[j]+' · '+desc(j))+'">'+lit+'</a>';
+  else out+='<button data-gap="'+x+'" title="Unresolved form">'+lit+'</button>';
+  b=z
+ }
+ return out+esc(s.slice(b).join(''))
+}
+function gapPanel(i,x){
+ const ts=D.spans[L[i]],t=Array.from(D.gloss[L[i]]).slice(ts[x],ts[x+1]).join('');
+ const options=(spell.get(norm(t))||[]).filter(gramId);
+ return '<h3>'+esc(t)+'</h3><p class="small">'+(options.length?'The definition leaves the exact reading open. Explore the candidates.':'This form falls outside the grammar inventory. Its interpretation remains an assumption.')+'</p>'+pills(options)
+}
+function side(i,forward,n=8){
+ const a=forward?U[i]:A[i], more=a.length>n;
+ return '<h3>'+(forward?'Learn next':'Learn first')+' · '+fmt(a.length)+'</h3>'+
+ (a.length?a.slice(0,n).map(j=>item(j,forward?fmt(R[j])+' reach':'')).join(''):'<p class="small">'+(forward?'No direct dependents.':F[i]&4?'This sense is supplied.':F[i]&8?'This model meaning is supplied.':'Only open tags remain.')+'</p>')+
+ (more?'<button class="group" data-more="'+(forward?1:0)+'" data-n="'+(n+24)+'">Show more</button>':'')
+}
+function info(i){
+ let f=D.details[i],alt=variants(i),ex=f?.[1],notation=D.notation[i];
+ const rank=D.rank[i];
+ let b='<div class="row"><span class="tag'+tone(i)+'">'+tag(i)+'</span><span class="mono">'+esc(D.labels[i])+'</span></div><h1>'+esc(word(i))+'</h1>';
+ b+=alt.length>1?'<select aria-label="Choose a sense" id="variant">'+alt.map(j=>'<option value="'+j+'" '+(i===j?'selected':'')+'>'+esc((gramId(j)?'Grammar · '+desc(j):desc(j)+' · '+D.gloss[L[j]].slice(0,75))+' · '+D.labels[j])+'</option>').join('')+'</select>':'<p class="muted">'+esc(desc(i))+'</p>';
+ b+='<p class="explain">'+gloss(i)+'</p><div id="gapinfo"></div>';
+ if(ex)b+='<blockquote>'+esc(ex)+'</blockquote>';
+ if(D.notes[i])b+='<p class="small group">'+esc(D.notes[i])+'</p>';
+ if(notation)b+='<div class="formula"><b>'+esc(notation[0])+'</b><p class="small">'+esc(notation[1])+'</p></div>';
+ if(F[i]&4)b+='<p class="small group">The explanation describes a starting meaning. This order assumes the learner knows it.</p>';
+ if(gap(i))b+='<p class="small group"><span class="tag gold">Open</span> This path includes '+(gap(i)===3?'both undecided and unlisted uses':gap(i)===2?'an unlisted form':'an undecided use')+'. Dotted words show open uses here.</p>';
+ b+='<div class="tier"><div><strong>'+fmt(rank+1)+'</strong>in lesson order</div><div><strong>'+fmt(R[i])+'</strong>later senses reached</div></div>';
+ if(D.old[i])b+='<details><summary>Another wording</summary><p>'+esc(D.old[i])+'</p></details>';
+ const roots=new Set(),seen=new Set([i]),pending=[i];for(const j of pending){if(F[j]&12)roots.add(j);for(const k of A[j])if(!seen.has(k)){seen.add(k);pending.push(k)}}
+ if(A[i].length)b+='<details><summary>Foundations on this path · '+roots.size+'</summary>'+pills([...roots].sort((a,b)=>R[b]-R[a]))+'</details>';
+ b+='<div class="pager">'+(rank?'<a href="'+href(O[rank-1])+'">← Earlier</a>':'<span></span>')+'<a href="#lessons">All lessons</a>'+(rank+1<O.length?'<a href="'+href(O[rank+1])+'">Later →</a>':'')+'</div>';
+ return '<div class="pane"><aside class="card" id="pre">'+side(i,false)+'</aside><article class="card">'+b+'</article><aside class="card" id="post">'+side(i,true)+'</aside></div>'
+}
+function select(id,pairs,cur){return '<select id="'+id+'" aria-label="Filter meanings">'+pairs.map(([k,v])=>'<option value="'+k+'" '+(k===cur?'selected':'')+'>'+v+'</option>').join('')+'</select>'}
+function figures(n){let all=total(n),strict=D.clean[n];return '<div class="tier"><div><strong>'+fmt(all)+' · '+(100*all/O.length).toFixed(2)+'%</strong>reachable with open uses assumed</div><div><strong>'+fmt(strict)+'</strong>without any open tag on the path</div></div>'}
+function foundation(){
+ let size=D.start.length;
+ const options=[['all','All English starts'],['plain','Ordinary starts'],['grammar','Grammar starts'],['given','Model inputs']];
+ const group=kernel==='given'?D.given:D.start.filter(j=>kernel==='all'||(kernel==='grammar')===gramId(j));
+ return '<h1>The English kernel</h1><p class="desc">Begin with the supplied meanings. Follow the definitions to see what becomes possible at each step. One spelling can have several starting meanings.</p>'+
+ '<div class="metrics">'+[[size,'English starts','all'],[plain.length,'ordinary senses','plain'],[size-plain.length,'grammar senses','grammar'],[D.given.length,'additional model inputs','given']].map(([n,t,v])=>'<a href="#kernel" data-type="'+v+'"><strong>'+n+'</strong>'+t+'</a>').join('')+'</div>'+
+ '<section><div class="row"><h3 id="quantity">'+size+' of '+size+' English starts</h3><a href="#lessons">Browse '+fmt(O.length)+' lessons ↗</a></div>'+
+ '<input type="range" aria-label="Number of starting senses supplied" id="scale" value="'+size+'" min="0" max="'+size+'"><div id="figures">'+figures(size)+'</div>'+
+ '<p class="small group">The slider supplies starts in order of downstream reach. Both counts include the model inputs. An open use has no settled reading or lies outside the grammar list. The counts measure named links, assuming the learner understands how the meanings combine.</p></section>'+
+ '<section class="group"><div class="row"><h2>'+group.length+' meanings</h2>'+select('filter',options,kernel)+'</div><p class="small group">Select a meaning to explore it. The number alongside it counts all downstream senses that use it, directly or indirectly.</p><div class="rows">'+group.map(i=>item(i,fmt(R[i]))).join('')+'</div></section>'
+}
+function lessons(){
+ const options=[['all','All meanings'],['grammar','All grammar senses'],['clean','No open tags on path'],['open','Open tags on path']];
+ const group=lesson==='all'?O:O.filter(i=>lesson==='grammar'?gramId(i):lesson==='open'?gap(i):!gap(i));
+ const end=Math.min(group.length,offset+30);
+ return '<h1>Lesson order</h1><p class="desc">Every named prerequisite comes earlier. The level counts the longest chain back to a starting point. Select any entry to follow its links.</p><section><div class="row"><h3>'+fmt(offset+1)+'–'+fmt(end)+' of '+fmt(group.length)+'</h3>'+select('study',options,lesson)+'</div><div class="rows">'+group.slice(offset,end).map(i=>item(i)).join('')+'</div>'+
+ '<div class="pager"><button data-turn="-30" '+(offset?'':'disabled')+'>← Previous</button><label>Go to <input type="number" style="width:108px" min="1" max="'+group.length+'" value="'+(offset+1)+'" id="jump"></label><button data-turn="30" '+(end<group.length?'':'disabled')+'>Next →</button></div></section>'
+}
+function render(){
+ const h=location.hash.slice(1);let key='';try{key=decodeURIComponent(h)}catch{}
+ const i=idx.get(key);
+ if(i!==undefined)last=i;
+ $('ne').href=href(last);$('hits').innerHTML='';$('search').value='';firstHit=undefined;
+ let a=i!==undefined?'ne':h==='lessons'?'nl':'nk';
+ for(const k of ['nk','ne','nl']){if(k===a)$(k).setAttribute('aria-current','page');else $(k).removeAttribute('aria-current')}
+ here=i;$('content').innerHTML=i!==undefined?info(i):h==='lessons'?lessons():foundation();
+ document.title=(i!==undefined?word(i):'The English kernel')+' · Acyclic Dictionary';
+ window.scrollTo(0,0)
+}
+function listen(){
+ $('go').disabled=$('search').disabled=false;
+ $('form').onsubmit=e=>{e.preventDefault();if(firstHit!==undefined){$('hits').innerHTML='';location.hash=href(firstHit)}};
+ $('search').oninput=e=>{const list=search(e.target.value);firstHit=list[0];$('hits').innerHTML=list.length?list.map(i=>item(i,D.labels[i])).join(''):e.target.value?'<p class="small" style="padding:14px">No matching word.</p>':''};
+ $('search').onkeydown=e=>{if(e.key==='Escape')$('hits').innerHTML=''};
+ document.addEventListener('click',e=>{
+  if(!e.target.closest('#form')||e.target.closest('#hits a'))$('hits').innerHTML='';
+  const b=e.target.closest('button,[data-type]');if(!b)return;const d=b.dataset;
+  if(d.type){e.preventDefault();kernel=d.type;$('content').innerHTML=foundation()}
+  if(d.turn){offset=Math.max(0,offset+Number(d.turn));render()}
+  if(d.more)$(d.more==='1'?'post':'pre').innerHTML=side(here,d.more==='1',Number(d.n));
+  if(d.gap)$('gapinfo').innerHTML=gapPanel(here,+d.gap)
+ });
+ $('content').oninput=e=>{if(e.target.id==='scale'){const n=+e.target.value;$('quantity').textContent=n+' of '+D.start.length+' English starts';$('figures').innerHTML=figures(n)}};
+ $('content').onchange=e=>{
+  const {id,value}=e.target;
+  if(id==='variant')location.hash=href(+value);
+  if(id==='filter'){kernel=value;$('content').innerHTML=foundation()}
+  if(id==='study'){lesson=value;offset=0;render()}
+  if(id==='jump'){offset=Math.max(0,Math.min(+e.target.max-1,Math.floor(Number(value)||1)-1));render()}
+ };
+ window.addEventListener('hashchange',render)
+}
+async function boot(){
+ try{
+ const node=$('packed'),bytes=Uint8Array.from(atob(node.textContent.trim()),c=>c.charCodeAt(0));node.remove();
+ const pipe=new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'));
+ unpack(new Uint8Array(await new Response(pipe).arrayBuffer()));
+ $('credits').textContent=Object.entries(D.licences).map(([k,v])=>k+'\n\n'+v).join('\n\n');
+ listen();render()
+ }catch(e){$('content').textContent='Unable to open this copy. Use a current browser with gzip support. '+e.message;throw e}
+}
+boot();
+</script></body></html>

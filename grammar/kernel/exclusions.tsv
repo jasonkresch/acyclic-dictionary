@@ -1,0 +1,25 @@
+id	requires	reason
+if_g2	question_s2 or_g1 not_g1	The lexical sense is a subject matter at issue. It does not supply a question about which alternative holds.
+each_g2	each_g1 other_g1 both_g1 direction_s2	The lexical direction concerns orientation or motion in space. A reciprocal predicate can exchange its participants without spatial motion.
+any_g3	any_s2	The gloss to any degree or extent repeats the same operator and leaves the positive difference unexplained.
+yourself_g2	you_g1 personally_s4	Doing something in person can be emphasized even if others helped. This lexical sense explicitly excludes everyone else.
+what_g2	question_s2 identify_s1 entity_s1	This sense of question is the subject matter at issue. It cannot by itself give a request or an open position for an answer.
+who_g4	whoever_g1	An unrestricted choice among people does not in general select the particular person intended by the free relative.
+whose_g2	who_g3 of_g16	A person-only question wrongly rules out a nonhuman possessor or related thing.
+which_g3	what_g2 choose_s1 group_s1	Identifying the member that satisfies a test does not require making a decision between alternatives.
+whether_g1	question_s2 or_g1 not_g1	This lexical sense of question names a topic at issue, leaving the interrogative interpretation unexplained.
+to_g2	recipient_s2	This role allows any animate nonagent involved in an event, even when nothing is transferred.
+to_g3	action_s1 content_s2	This lexical content is the subject of a communication. An infinitival complement can specify an intended action without a communication.
+to_g3	state_s2 content_s2	A state can complement a capacity or attitude without being the subject of a communication.
+to_g6	proportion_s1	A part divided by its whole gives a specific proportion. The second term of a ratio can instead be another part.
+to_g15	after_g1 result_s1	The result sense requires causation. A discovery on returning can follow the return without the earlier event causing the discovered situation.
+by_g11	author_s1	This writer works professionally for pay. Authorship does not require professional status or payment.
+on_g15	at_g1 travel_s1	A traveler can be at a train while still on the platform. Being aboard requires presence on or in the vehicle, even when it is stationary.
+into_g4	collision_s2	A collision need not be an accident or violent. Those extra conditions are part of the lexical sense.
+into_g7	after_g1 beginning_s2 during_g1	The lexical beginning is the scheduled start. The following interval can have an actual start without any schedule.
+through_g5	to_g5 end_s1	This end can be either spatial extremity. It does not distinguish completion from the start of a task.
+across_g1	from_g1 to_g1 side_s3 other_g1	The given side is the left or right half of a body. A spatial crossing need not involve a body or those halves.
+across_g3	opposite_s2 side_s3	The given side is a body half. It does not supply the opposite edge of a space such as a street.
+beside_g1	near_g1 side_s3	The given side is the left or right half of a body. The adjacent object can be a building or road without such halves.
+per_g2	by_g8	The cited by marks a counting or charging unit. Following instructions instead involves a governing standard.
+up_g7	responsibility_s2 choose_s1	A person's sphere of activity does not establish that the person has the power to decide this particular matter.
