@@ -208,25 +208,25 @@ async function run(){
    const prior=fs.readFileSync(path.join(work,check.review.category?'source.html':'prior.html'),'utf8');
    if(check.review.category){
      assert.equal(D.length,206944);
-     assert.equal(CR.new.size,3);assert.equal(CR.moved.size,500-check.starts);
+     assert.equal(CR.new.size,3);assert(!('review' in CR));assert(!pExtra('categories'));
      assert.equal(CR.geo.length,202);
      for(const {i,j} of CR.geo)assert(D[i].d.includes(j),D[i].l);
-     for(const i of CR.moved)assert(!D[i].s&&D[i].d.length);
+     assert.equal(D.filter(d=>d.s).length,check.starts);
      for(const width of [390,1440]){
        $('canvas').clientWidth=width-56;
-       pRoute('#view-categories');assert.equal(P.id,'categories');
-       categorySelect('tail');categoryMove(20);assert($('categoryResults').innerHTML.includes('21–40'));
-       categorySelect('moved');CR.query='sage_s3';categoryRows();
-       assert($('categoryResults').innerHTML.includes('sage_s3'));
+       pRoute('#view-countries');assert.equal(P.id,'countries');
+       categorySelect('all');categoryMove(20);assert($('categoryResults').innerHTML.includes('21–40'));
+       categorySelect('continent_s1');assert($('categoryResults').innerHTML.includes('1–7 of 7'));
+       categorySelect('country_s1');assert($('categoryResults').innerHTML.includes('1–20 of 195'));
        enter('sage_s3');assert(!D[cur].s);
        click(pageHTML(),/onclick="(go[(][0-9]+[)])">genus Salvia</i);
        assert.equal(cur,id('genus_salvia_s1'));assert(!D[cur].d.includes(id('sage_s3')));
        assert(pageHTML().includes('Example only') && pageHTML().includes('>sage</button>'));
-       pOpen('categories');categorySelect('geo');CR.query='France';categoryRows();
+       pOpen('countries');categorySelect('country_s1');CR.query='France';categoryRows();
        assert($('categoryResults').innerHTML.includes('france_s1'));
        enter('france_s1');assert(D[cur].d.includes(id('europe_s1')));
        click(pageHTML(),/onclick="(go[(][0-9]+[)])">country</);assert.equal(cur,id('country_s1'));
-       for(const i of CR.new){enter(D[i].l);assert(pageHTML().includes('Editorial addition'))}
+       for(const i of CR.new){enter(D[i].l);assert(pageHTML().includes('Editorial entry'))}
      }
    }else assert.equal(packed(prior)===$('dataset').frozen,true,'Packed graph, primary annotations and coverage must be identical');
    assert.equal(P.direct.size,1101);

@@ -1,0 +1,34 @@
+# Acyclic Dictionary release checklist
+
+Use the HTML intended for publication. Check the release at desktop width and phone width in a clean browser session. If a check fails, record the sense, width and steps, fix the underlying issue, and repeat the checks.
+
+## Run the tests
+
+1. Run `sh reader/category/build.sh` from the repository root using the [reproduction instructions](category/). This verifies the packaged graph and runs the DOM tests.
+2. With Playwright and Chromium available, run `node reader/browser.cjs dictionary/Acyclic-Dictionary-Shared.html`. Set `CHROME_BIN` for a system Chromium if needed. This uses mouse and simulated touch input with the network disabled.
+3. Open [Reader checks](https://jasonkresch.github.io/acyclic-dictionary/dictionary/Reader-Checks.html) and select **Run checks**. Expect every row to pass at 1440 and 390 pixels. These tests run inside browser frames. For a local run, serve the repository over HTTP and open `dictionary/Reader-Checks.html`.
+4. Verify the public reader after deployment and the downloaded file offline. Confirm the displayed counts and exported rows match [release data](../results/category/summary.json). Repeat manual touch checks on a phone when available.
+
+## Navigation and layout
+
+- [ ] The reader loads without errors. The definition contains working links, the sense dropdown is visible and the tree is present. Changing modes and returning to Plain restores all three.
+- [ ] Search for `bank_s1`, switch to `bank_s2`, and verify the definition, tree and URL change together. Test back, forward, refresh and a direct sense link.
+- [ ] In `organism_s1`, follow **living** to `alive_s1` and **having** to `have_s2`. In `manner_s1`, **performed** opens `perform_s1`. The sentence reads normally.
+- [ ] Click and tap **to** in `act_s2`, **of** in `group_s1`, and both in `addition_s2`. Each opens the correct grammar form, including in desktop view.
+- [ ] In `have_s2`, **sense** opens `sense_s2`. In `concrete_s4`, **senses** opens `sense_s3`. Inspect sense links distinguishes lookups and prerequisites.
+- [ ] Prerequisites appear left and dependents right. Expand, collapse, change levels, zoom, fit and navigate nodes. Check start, grammar and kernel indicators. The page does not overflow on a phone.
+- [ ] Try all five dependent orderings. The samples use real direct dependents, avoid repeated aliases, and change with the ordering. Check the searchable full list.
+
+## Meanings, examples and notation
+
+- [ ] In `beer_s1`, **hops** opens `hops_s1`. Beer is an optional example there, absent from the prerequisite tree. Check the analogous links from `sage_s3` to *Salvia* and from `aquatic_mammal_s1` to the whale example.
+- [ ] In `whole_s2`, **one** is clickable and goes to `one_s8`. The number sense `one_s1` shows successor notation. `not_s1` shows negation and NAND. `unpaired_s1` uses pair notation without a sock prerequisite.
+- [ ] The water entry links to hydrogen and the mathematical kernel. The kernel opens as a selectable node with notation and dependents. Check the electron equations, particle tab, grammar guide and audit filters.
+- [ ] The countries index shows 195 countries and seven continents. France as a state links to country and Europe. Europe links to continent. The author sense stays separate.
+
+## Coverage and publication
+
+- [ ] Rank zero explains the supplied model and grammar inputs. Check thresholds, slider, rank box, search, all-terminals toggle, the three percentage measures, exported table and final 100% row. The standalone coverage page agrees.
+- [ ] Check every dependency points to a lower depth, all 38 grammar scenarios agree with independent recomputation, and all start counts match the current graph.
+- [ ] Confirm the reader, index, navigation and landing page contain only the current edition. There are no superseded rankings or former-start badges.
+- [ ] Verify credits, notices, offline startup, shareable deep links and the release digest. On GitHub Pages check the deployed revision and use a fresh load to rule out stale cached content.

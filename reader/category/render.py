@@ -45,35 +45,39 @@ new=sorted(forms-{r[1] for r in audit['forms']})
 print('New forms',new)
 for k,key in enumerate(new,2495):
     if key.isdecimal():desc=['literal','quantity',key,'The numeral denotes this integer. A date also requires a calendar.']
-    else:desc=['uncertain','language','','Newly tagged in a revised definition. Its construction needs review.']
+    else:desc=['uncertain','language','','Its use in this construction needs review.']
     audit['forms'].append([k,key,*desc])
 audit['summary']=data['summary']
-audit['review']=data['review']
 audit['places']=data.get('places',[])
 audit['extras']=data['extras']
 encoded=b64(gzip.compress(js(audit).encode(),compresslevel=9,mtime=0))
 html=html[:a]+'const readerNotes='+js(notes)+';\nconst encodedAudit=[\n'+',\n'.join("'"+s+"'" for s in array(encoded))+"\n].join('');\n"+(here/'view.js').read_text()+'\n'+html[c:]
-swap('const {senses,forms,summary,scope}=await new Response(stream).json();','const {senses,forms,summary,scope,review,places,extras}=await new Response(stream).json(); Object.assign(CR,{review,places,extras});categoryInit();')
+swap('const {senses,forms,summary,scope}=await new Response(stream).json();','const {senses,forms,summary,scope,places,extras}=await new Response(stream).json(); Object.assign(CR,{places,extras});categoryInit();')
 swap('const f=GR.rows[n];','const f=GR.by.get(key);')
 swap('MA.words.size!==531','MA.words.size!=='+str(n+31))
 swap('all 500 starts','all '+str(n)+' starts')
 swap('all 2,495 forms',f'all {len(forms):,} forms')
 swap('the 500 English starts','the '+str(n)+' English starts')
 swap('The 500 supplied','The '+str(n)+' supplied')
-swap('The 100 most frequent forms','The 100 most frequent forms from the original audit')
+swap('The 100 most frequent forms','A sample of 100 common forms')
 swap('The published graph is unchanged.','These assessments add no prerequisites.')
 swap('[0,100,200,300,400,500].map',js(data['ranks'])+'.map')
 swap('const k=MA.rank/100,','const k='+js(data['ranks'])+'.indexOf(MA.rank),')
 swap('rank:300};','rank:'+str(min(300,n))+'};')
-swap("16:'Supplementary lookup'","16:'Supplementary lookup',17:'Category review'")
-swap("if(Object.hasOwn(MA.pages,P.id))","if(P.id==='categories'||P.id==='countries')return categoryPage();\n if(Object.hasOwn(MA.pages,P.id))")
-swap("page==='coverage'?'coverage':","(page==='coverage'||P.id==='categories'||P.id==='countries')?'coverage':")
+swap("16:'Supplementary lookup'","16:'Supplementary lookup',17:'Editorial reading'")
+swap("if(Object.hasOwn(MA.pages,P.id))","if(P.id==='countries')return categoryPage();\n if(Object.hasOwn(MA.pages,P.id))")
+swap("page==='coverage'?'coverage':","(page==='coverage'||P.id==='countries')?'coverage':")
 swap('<div class="definition">${html}</div>','<div class="definition">${html}</div>${categoryFlag(i)}')
-swap('<h1>How much can you define?</h1>',"""<h1>How much can you define?</h1>${pLink('categories','Review former starts and countries ↗')}""")
+swap('<h1>How much can you define?</h1>',"""<h1>How much can you define?</h1>${pLink('countries','Countries and continents ↗')}""")
 swap("fmt(D.length)+' senses'","fmt(D.length)+' senses · "+str(len(data['extras']))+" editorial additions'")
 swap('${fmt(c.n)} WordNet senses','${fmt(c.n)} senses')
 swap("P.direct.has(i)?'Formula inputs':'Other inputs'","P.direct.has(i)?'Formula inputs':missing.every(j=>CR.cats.has(j))?'Category':'Other inputs'")
 swap('All dictionary data, code and fonts', 'The geographic index uses <a href="https://github.com/mledoze/countries">mledoze/countries</a> under the <a href="https://opendatacommons.org/licenses/odbl/1-0/">Open Database License</a>. The <a href="https://github.com/jasonkresch/acyclic-dictionary/blob/mathematical-kernel/reader/category/countries.tsv">adapted country index</a> is available under the same license. Three modern state senses are editorial additions.</p><p>All dictionary data, code and fonts')
+swap('const get=(k,d)=>{try{', "const checking=location.search==='?checks=1';\nconst get=(k,d)=>{if(checking)return d;try{")
+swap('put=(k,v)=>{try{', 'put=(k,v)=>{if(checking)return true;try{')
+swap('Research archive and code ↗','Method and code ↗')
+swap('tree/mathematical-kernel/reader">Method','tree/mathematical-kernel/reader/category">Method')
+swap('The tree and coverage use the original inputs for those entries.','Only required inputs count toward coverage.')
 dest.mkdir(parents=True,exist_ok=True)
 (dest/'Acyclic-Dictionary-Shared.html').write_text(html)
 with gzip.open(w/'data.gz','rb') as f:

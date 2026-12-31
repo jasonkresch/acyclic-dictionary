@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reader checks · Acyclic Dictionary</title>
+<style>
+*{box-sizing:border-box}body{background:#f7f6ef;color:#173e32;margin:0;font:16px/1.5 system-ui,sans-serif}
+main{margin:6vh auto;max-width:960px;padding:0 18px}header{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+h1{font:500 clamp(36px,6vw,58px)/1.1 Georgia,serif;margin:.4em 0}p{max-width:72ch}a{color:#14674d;text-underline-offset:4px}button{background:#14543f;color:white;padding:12px 22px;border:0;border-radius:10px;font:600 16px system-ui;cursor:pointer}button:disabled{opacity:.68}
+table{background:white;border-collapse:collapse;width:100%;border-top:2px solid #185c44}
+th,td{text-align:left;vertical-align:top;padding:12px 8px;border-bottom:1px solid #d1dfd9;overflow-wrap:anywhere}
+td:nth-child(n+2){width:22%}td.ok{color:#14543f;font-weight:600}td.fail{color:#9d3426;background:#fff0eb}#status{font-weight:600}small{display:block;color:#526962;font-weight:400;margin-top:3px}
+#stage{height:0;overflow:hidden;position:absolute;top:0;left:0;width:1px}iframe{border:0}
+@media(max-width:520px){th,td{font-size:13px;padding:10px 5px}td:nth-child(n+2){width:23%}}
+</style></head>
+<body><main>
+<a href="Acyclic-Dictionary-Shared.html">← Acyclic Dictionary</a>
+<header><h1>Reader checks</h1><button id="run">Run checks</button></header>
+<p>Exercise the published reader at two screen widths. Each run uses the dictionary in this directory. The tests check rendered controls, navigation and data. They cannot judge the accuracy of every definition.</p>
+<p id="status" role="status">Ready to test</p>
+<table><thead><tr><th>Feature</th><th>1440 px</th><th>390 px</th></tr></thead><tbody id="checks"></tbody></table>
+<p><small>These checks simulate clicks in two browser layouts. A separate release checklist covers touch input, browser history and downloaded files.</small></p>
+</main><div id="stage" aria-hidden="true"></div>
+<script>
+const run=document.querySelector('#run'),statusLine=document.querySelector('#status'),stage=document.querySelector('#stage');
+let frame,doc,win;
+const el=s=>doc.querySelector(s),all=s=>[...doc.querySelectorAll(s)],page=()=>el('#page').innerText;
+function check(v,msg){if(!v)throw Error(msg)}
+function word(root,text){return all(root+' button').find(b=>b.textContent.trim()===text)}
+function hit(b){
+ if(typeof b==='string')b=el(b);
+ check(b&&!b.disabled&&b.getClientRects().length,'Missing or hidden control');
+ b.scrollIntoView({block:'center',inline:'center',behavior:'instant'});
+ const r=b.getBoundingClientRect(),x=r.left+r.width/2,y=r.top+r.height/2;
+ const top=doc.elementFromPoint(x,y);
+ check(b.contains(top),'Blocked control · '+(b.textContent.trim()||b.id).slice(0,30));
+ b.click()
+}
+function change(e,value,type='change'){e.value=value;e.dispatchEvent(new win.Event(type,{bubbles:true}))}
+function sense(id){check(el('.sensePick span')?.textContent===id,'Expected '+id)}
+function openWord(id){
+ const q=el('#mainFind input');check(q,'Search missing');
+ change(q,id,'input');q.dispatchEvent(new win.KeyboardEvent('keydown',{key:'Enter',bubbles:true,cancelable:true}));sense(id)
+}
+function follow(id,term,target){openWord(id);hit(word('.definition',term));sense(target)}
+function tag(id,term){
+ openWord(id);hit(word('.definition',term));
+ check(el('.pHeading h1')?.innerText.toLowerCase()===term,'Grammar link · '+term);
+ hit('[aria-label="Previous entry"]');sense(id)
+}
+const tests=[
+ ['Sense selector and linked definition',()=>{openWord('bank_s1');const p=el('#sensePicker');check(p?.options.length>1&&p.offsetWidth>0,'No sense choices');change(p,p.options[1].value);sense('bank_s2');follow('organism_s1','living','alive_s1');hit(word('.definition','having'));sense('have_s2')}],
+ ['Two-way tree and expansion',()=>{openWord('organism_s1');check(el('#graph')?.offsetHeight>0&&el('.pNode.left')&&el('.pNode.right'),'Tree missing');check(el('.pNode.left').getBoundingClientRect().left<el('.pNode.right').getBoundingClientRect().left,'Reversed tree');check(doc.documentElement.scrollWidth<=win.innerWidth+1,'Horizontal overflow');hit('[data-key="l0"] .pFold');check(el('[data-key="l00"]'),'Branch did not open');hit('#levels button');hit('[data-key="l0"] .pName');sense('alive_s1')}],
+ ['Grammar links in ordinary prose',()=>{tag('act_s2','to');tag('group_s1','of');tag('addition_s2','to');tag('addition_s2','of');tag('manner_s1','how')}],
+ ['Sense targets and inflected words',()=>{follow('have_s2','sense','sense_s2');follow('concrete_s4','senses','sense_s3');follow('manner_s1','performed','perform_s1');follow('sensation_s1','awareness','awareness_s2')}],
+ ['Five dependent orderings',()=>{openWord('have_s2');const choices=new Set;for(const k of ['usage','reach','examples','alpha','typical']){change(el('#treeRank'),k);const names=all('.pNode.right .pName').map(n=>n.textContent);check(new Set(names).size===4,'Wrong number of dependents');choices.add(names.join('|'))}check(choices.size>1,'Ranking unchanged')}],
+ ['One, negation and pairing',()=>{follow('whole_s2','one','one_s8');openWord('one_s1');check(page().includes('S(0)'),'One formula');openWord('not_s1');check(page().includes('¬true = false'),'NOT formula');openWord('unpaired_s1');check(page().includes('∖')&&!el('.definition').innerText.includes('sock'),'Pair reading');hit(word('.definition','pair'));sense('pair_s1')}],
+ ['Optional examples and active inputs',()=>{follow('beer_s1','hops','hops_s1');check(!el('.definition').innerText.includes('beer')&&!all('.pNode.left .pName').some(b=>b.textContent==='beer'),'Beer prerequisite');hit(word('.examples','beer'));sense('beer_s1');follow('sage_s3','genus Salvia','genus_salvia_s1');hit(word('.examples','sage'));sense('sage_s3');openWord('aquatic_mammal_s1');hit(word('.examples','whale'));sense('whale_s2')}],
+ ['Kernel and physical readings',()=>{openWord('electron_s1');check(page().includes('Particle physics'),'Particle notation');follow('water_s1','hydrogen','hydrogen_s1');openWord('water_s1');hit(all('.pNode.left .pName').find(n=>n.textContent.includes('Mathematical kernel')));check(el('h1').textContent==='Mathematical kernel','Kernel view')}],
+ ['Coverage, thresholds and rank search',()=>{hit('[data-page="coverage"]');check(el('#cvRow0').innerText.includes('83 model & grammar inputs'),'Rank zero');check(el('#cvSlider').max==='208'&&el('#cvRow208').textContent.includes('100.00%'),'Coverage total');check(all('.cvPills b').map(x=>x.textContent).join()==='178,189,191,195','Thresholds');hit('.cvTools input[type=number]' );change(el('#cvRank'),'200');check(el('#cvNow').innerText.includes('206,928'),'Rank 200');hit('.cvChart input[type=checkbox]');check(el('#cvSlider').max==='291','Terminal count');hit('.cvChart input[type=checkbox]');change(el('#cvFind'),'sensation_s1','input');hit('.cvCurrent button');sense('sensation_s1')}],
+ ['Countries, continents and direct links',()=>{hit('[data-page="coverage"]');hit(word('.cvHead','Countries and continents ↗'));hit(word('.maTabs','Continents'));check(el('#categoryResults').innerText.includes('1–7 of 7'),'Continents');hit(word('.maTabs','Countries'));check(el('#categoryResults').innerText.includes('1–20 of 195'),'Countries');change(el('.maTools input'),'france_s1','input');hit(word('#categoryResults','france_s1 ↗'));sense('france_s1');hit(word('.definition','country'));sense('country_s1');follow('europe_s1','continent','continent_s1')}],
+ ['Notation audit and grammar sensitivity',()=>{hit('[data-page="math"]');hit(word('#page','Audit all 208 starts ↗'));change(el('#maQuery'),'previous_s1','input');check(el('#maResults').innerText.includes('previous_s1'),'Audit search');hit('[data-page="math"]');hit(word('#page','Coverage test ↗'));change(el('#maScenario'),'published');change(el('#maRank'),'208');check(el('#maImpact').innerText.includes('206,944 of 206,944'),'Sensitivity')}],
+ ['Reading modes and current edition',()=>{openWord('sage_s3');for(const b of all('#modes button'))hit(b);hit('#modes button');sense('sage_s3');check(!/Former starting sense|Category review|Ranks 251/.test(page()),'Obsolete label');hit('[data-page="coverage"]');check(!/former starts/i.test(page()),'Obsolete review')}]
+];
+function reset(){const body=document.querySelector('#checks');body.replaceChildren();return tests.map(([title])=>{const tr=body.insertRow();tr.insertCell().textContent=title;return [tr.insertCell(),tr.insertCell()]})}
+reset();
+run.onclick=async()=>{
+ run.disabled=true;let passed=0;const cells=reset();
+ for(const [col,width] of [1440,390].entries()){
+  statusLine.textContent='Loading the '+width+' px reader…';
+  frame=document.createElement('iframe');frame.width=width;frame.height=width===390?844:940;
+  frame.src='Acyclic-Dictionary-Shared.html?checks=1#organism_s1';
+  stage.replaceChildren(frame);
+  try{
+   const until=Date.now()+90000;
+   while(!frame.contentDocument?.querySelector('#sensePicker')&&Date.now()<until)await new Promise(r=>setTimeout(r,200));
+   win=frame.contentWindow;doc=frame.contentDocument;check(doc&&el('#sensePicker'),'Reader did not open');
+   await doc.fonts.ready;
+   for(const [i,[name,test]] of tests.entries()){
+    statusLine.textContent=width+' px · '+name;
+    const c=cells[i][col];
+    try{test();c.textContent='Pass';c.className='ok';passed++}catch(e){c.textContent=e.message;c.className='fail'}
+    await new Promise(r=>setTimeout(r,25))
+   }
+  }catch(e){for(const row of cells){row[col].textContent=e.message;row[col].className='fail'}}
+  frame.remove()
+ }
+ statusLine.textContent=passed+' of '+(tests.length*2)+' checks passed';run.disabled=false;run.textContent='Run again'
+}
+</script></body></html>

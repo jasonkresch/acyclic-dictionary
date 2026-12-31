@@ -1,0 +1,32 @@
+# The public site serves only the active reader, its table, and browser checks.
+# Research materials, reproducibility inputs and source remain available in Git.
+exclude:
+  - README.md
+  - AGENTS.md
+  - archive
+  - data
+  - experiments
+  - formal
+  - kernel
+  - reader
+  - research
+  - results
+  - tests
+  - compare.py
+  - lexicon.py
+  - preserve.py
+  - dictionary/archive
+  - dictionary/reader
+  - dictionary/terms
+  - dictionary/SOURCES.md
+  - dictionary/Acyclic-Dictionary-Atlas.html
+  - dictionary/Acyclic-Dictionary-Compact.html
+  - dictionary/Acyclic-Dictionary-Coverage.html
+  - dictionary/Acyclic-Dictionary-Kernel.html
+  - dictionary/Acyclic-Dictionary-Paths.html
+  - dictionary/Acyclic-Dictionary-Pilot.html
+  - dictionary/Acyclic-Dictionary-Reduction.html
+  - dictionary/Acyclic-Dictionary-Refined-Coverage.html
+  - dictionary/Acyclic-Dictionary-Refined.html
+  - dictionary/Acyclic-Dictionary-Structure.html
+  - dictionary/Acyclic-Dictionary-WordNet.html

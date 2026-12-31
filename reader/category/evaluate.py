@@ -77,45 +77,14 @@ for scenario,hold in tests.items():
     sensitivity[scenario]=[row[k] for k in ranks]
 tsv('grammar.tsv',['scenario']+ranks,([key]+vals for key,vals in sensitivity.items()))
 tsv('coverage.tsv',['rank','label','downstream','direct','covered','fraction'],[[0,'model + grammar','-','-',coverage['lexical'][0],round(coverage['lexical'][0]/N,8)]]+[[rank[i],labels[i],reach,direct,coverage['lexical'][rank[i]],round(coverage['lexical'][rank[i]]/N,8)] for i,reach,direct,k in coverage['terms'] if k==0])
-report={r['label']:r for r in log['records']}
-diagnostic={r['label']:r for r in csv.DictReader((w/'diagnostic.tsv').open(),delimiter='\t')}
-review=[];rows=[]
-for k,label in enumerate(subjects,1):
-    i=index[label]
-    r=report[label];b=diagnostic[label]
-    assert (i in plan)==(r['status']=='accepted')==bool(graph[i])
-    reason=' '.join(a['reason'] for a in r['records']) or 'Restored all original word links.'
-    if not graph[i]:
-        reason=r['detail'].replace('ValueError source gaps: ', 'Missing a complete independent reading for ').replace('sense return: ', 'Return through a sense or synonym · ').replace('ValueError ', 'Review needed · ')
-        if label in {'armagnac_s1','cognac_s1','chianti_s1','rioja_s1','moselle_s1'}:
-            reason='The namesake region needs its own reading. A larger area would admit products of other origins.'
-    route=b['shortest_route'] or '-'
-    rows.append([k,label,b['reach'],route,'derived' if graph[i] else 'retained',depth[i],glosses[i],' '.join(labels[j] for j in graph[i]) or '-',reason])
-    review.append([i,route,reason])
-tsv('starts.tsv',['former_rank','label','former_reach','former_shortest_return','status','depth','reading','inputs','decision'],rows)
-tsv('changes.tsv',['label','action','reading','inputs','rationale'],([labels[i],report[labels[i]]['action'],glosses[i],' '.join(labels[j] for j in graph[i]),' '.join(x['reason'] for x in report[labels[i]]['records']) or 'Restore all original word links.'] for i in sorted(set(plan)|set(range(206941,N)))))
+tsv('starts.tsv',['rank','label','reading','downstream','direct'],([rank[i],labels[i],glosses[i],reach,direct] for i,reach,direct,k in coverage['terms'] if k==0))
 stats={k:c[k] for k in ('senses','edges','starts','models','unlinked','longest','mean','thresholds')}
-stats['old_senses']=206941
-stats['changed']=len(plan)
-stats['first_half_removed']=sum(index[l] in plan for l in subjects[:250])
-stats['last_half_removed']=sum(index[l] in plan for l in subjects[250:])
-stats['last_half_two_way']=sum(diagnostic[l]['shortest_edges']=='2' for l in subjects[250:])
-stats['former_longest']=max(prior)
-stats['former_mean']=sum(prior)/206941
 stats['at_200']=coverage['lexical'][min(200,n)]
-stats['at_200_original_labels']=sum((m&((1<<n)-1)).bit_length()<=200 for m in masks[:206941])
-stats['old_at_200']=read('info.json')['coverage']['lexical'][min(200,n)]
-stats['retained_tail']=[label for label in subjects[250:] if index[label] not in plan]
-stats['reinstated_without_rewording']=sum(report[l]['action']=='restore' and index[l] in plan for l in subjects)
-stats['individually_rewritten_starts']=500-n-stats['reinstated_without_rewording']
 stats['supplement_labels']=labels[206941:]
 stats['grammar_forms']=len(forms)
-stats['same_or_shorter']=sum(h<=prior[i] for i,h in enumerate(depth[:206941]))
-stats['longer']=206941-stats['same_or_shorter']
-stats['new_zero_input_senses']=sum(not ds and h>0 for ds,h in zip(graph,prior))
-assert stats['new_zero_input_senses']==0
-stats['selected']={l:[prior[index[l]],depth[index[l]],[labels[j] for j in graph[index[l]]]] for l in ['sage_s3','rosinweed_s2','france_s1','europe_s1','country_s1','continent_s1'] if l in index}
-summary={'terms':{i:[labels[i],glosses[i]] for i in term},'forms':sorted(forms),'ranks':ranks,'summary':sensitivity,'review':review,'extras':list(range(206941,N))}
+assert not any(not ds and h>0 for ds,h in zip(graph,prior))
+stats['selected']={l:{'depth':depth[index[l]],'inputs':[labels[j] for j in graph[index[l]]]} for l in ['sage_s3','rosinweed_s2','france_s1','europe_s1','country_s1','continent_s1']}
+summary={'terms':{i:[labels[i],glosses[i]] for i in term},'forms':sorted(forms),'ranks':ranks,'summary':sensitivity,'extras':list(range(206941,N))}
 places=[]
 rows=list(csv.DictReader((Path(__file__).parent/'countries.tsv').open(),delimiter='\t'))
 assert len(rows)==202 and len({r['label'] for r in rows})==202
