@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grammar · Acyclic Dictionary</title>
+<style>
+:root{--paper:#f8f8f4;--ink:#182f2a;--teal:#11604b;--mint:#e6f1e9;--line:#d8e0d8;--muted:#536961;--ochre:#89541d;--gold:#faf0dd;--serif:Georgia,serif}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 system-ui,sans-serif}main{max-width:1190px;margin:auto;padding:0 26px 24px}
+h1,h2,h3,p{margin:0}a{color:var(--teal);text-underline-offset:3px}button,input,select{font:inherit;color:inherit;border:1px solid var(--line);background:white;border-radius:8px;max-width:100%;min-height:42px;padding:8px 11px}
+select,button,summary{cursor:pointer}input:focus-visible,select:focus-visible,:focus-visible{outline:3px solid #277c6d;outline-offset:2px}
+header,.row,.head,nav,footer{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}header{padding:18px 0;border-bottom:1px solid var(--line);font:18px var(--serif)}
+.kicker,.tag,small{font:600 11px/1.45 system-ui,sans-serif;text-transform:uppercase;letter-spacing:.12em;color:var(--muted)}
+header a{font:14px system-ui,sans-serif}h1,h2{font:normal clamp(36px,5vw,54px)/1.1 var(--serif);letter-spacing:-.036em}h1{font-size:clamp(34px,4vw,45px)}
+.head{margin:22px 0 15px}.head label{display:grid;gap:4px}
+#scenario{color:var(--muted);font-size:15px;max-width:95ch}
+#numbers{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:18px 0}#numbers div{border-top:2px solid var(--teal);padding-top:8px;display:flex;align-items:center;gap:10px;line-height:1.25;color:var(--muted);font-size:14px}#numbers b{color:var(--teal);font:33px var(--serif)}
+#numbers div:first-child{border-color:var(--ochre)}#numbers div:first-child b{color:var(--ochre)}
+section,article{background:white;border:1px solid var(--line);border-radius:14px;min-width:0}
+.layout{display:grid;grid-template-columns:minmax(260px,31%) 1fr;align-items:start;gap:18px}#find,#kind{width:100%}#kind{font-size:14px}
+.filters{padding:16px;display:grid;gap:10px}.filters label{display:grid;gap:6px}
+#list{overflow:auto;max-height:min(60vh,650px);border-top:1px solid var(--line);border-radius:0 0 14px 14px}
+.item{display:flex;align-items:center;gap:11px;padding:9px 15px;border-bottom:1px solid #e8eee8;text-decoration:none;line-height:1.25;color:var(--ink)}
+.seq{font:12px monospace;min-width:23px;color:var(--muted)}.item strong{font:20px var(--serif)}.sub{display:block;color:var(--muted);font-size:13px}.item:hover,.chip:hover,button:hover:not(:disabled){background:#f0f6f0}.item[aria-current]{background:var(--mint);box-shadow:inset 4px 0 var(--teal)}.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--ochre);margin-left:auto;flex-shrink:0}
+article{padding:22px 26px}nav{border-bottom:1px solid var(--line);padding-bottom:13px;margin-bottom:18px}nav button{font-size:14px}button:disabled{opacity:.42;cursor:default}
+#detail{overflow-wrap:anywhere}.tag{border-radius:4px;padding:5px 9px;background:var(--mint);color:var(--teal)}.seed{background:var(--gold);color:var(--ochre)}
+.mono{font:13px monospace;color:var(--muted)}#sense{width:100%;margin:12px 0 16px}.gloss{font:22px/1.4 var(--serif)}blockquote{margin:13px 0;border-left:3px solid #8cae9e;padding:6px 14px;color:var(--teal);font:italic 21px/1.45 var(--serif)}
+h3{font-size:16px;margin:18px 0 6px}.note,#hint,footer,.empty{color:var(--muted);font-size:14px;line-height:1.55}.empty{padding:14px}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin:7px 0 9px}.chip{display:inline-grid;text-decoration:none;padding:6px 11px;border:1px solid var(--line);border-radius:9px;font:19px var(--serif);max-width:100%}.chip span{font:13px system-ui,sans-serif;color:var(--muted)}.chip.wn{border-style:dashed}.chip.wn b{font-weight:normal}
+details{border-top:1px solid var(--line);margin-top:15px;padding-top:12px}summary{font-size:15px;color:var(--teal);font-weight:600}details p{margin-top:9px}
+footer{padding:18px 0}#hint{margin-bottom:13px}mark{background:var(--gold);padding:0 2px}
+@media(max-width:750px){main{padding:0 13px 22px}.layout{display:flex;flex-direction:column;gap:12px}.layout>*{width:100%}.head{gap:10px;margin:16px 0 9px}.head label{width:100%}#numbers{grid-template-columns:repeat(2,1fr);margin:12px 0;gap:8px}#numbers b{font-size:25px}#numbers div{font-size:13px}.filters{display:grid;grid-template-columns:1fr 1fr;padding:11px;gap:6px}.filters label{min-width:0}.filters small{grid-column:1/-1}#list{max-height:133px}article{padding:14px}nav{gap:3px}nav button{font-size:13px;padding:6px}nav small{letter-spacing:.04em}header{padding:13px 0;gap:4px}header a{font-size:13px}.gloss{font-size:20px}.item{padding:7px 12px}.item strong{font-size:18px}#scenario{font-size:14px}}
+</style></head>
+<body><main>
+<header><span>Acyclic Dictionary &nbsp; / &nbsp; Grammar</span><a href="https://jasonkresch.github.io/acyclic-dictionary/dictionary/Acyclic-Dictionary-Shared.html#view-grammar" target="_blank" rel="noopener">WordNet reader ↗</a></header>
+<div class="head"><h1>How meanings build on one another</h1><label><small>What does the learner know?</small><select id="mode">
+<option value="matched">Follow word definitions</option><option value="all_readings">Require all uncertain readings</option><option value="given">Ordinary meanings supplied</option><option value="separate">Grammar alone</option></select></label></div>
+<p id="scenario"></p>
+<div id="numbers"></div>
+<div id="hint"><details><summary>How to read the counts</summary><p>A start is a meaning we supply before teaching the rest. The first count treats each meaning separately. The last count asks a different question. If knowing a spelling supplied <em>all</em> its senses, how many spellings would suffice?</p><p>The results apply to these proposed analyses. The prose explains a meaning to an English reader. Only the named prerequisites contribute to the calculation. Context, syntax and unclassified forms remain assumptions.</p><p id="quality"></p><div id="wordset"></div></details></div>
+<div class="layout">
+<section aria-label="Browse grammar">
+<div class="filters"><label><small>Search</small><input type="search" id="find" placeholder="Try to, every, by…" autocomplete="off"></label>
+<label><small>Show</small><select id="kind"><option value="all">Teaching order</option><option value="starts">Starting senses</option><option value="built">Derived senses</option><option value="alpha">Alphabetical</option></select></label>
+<small id="hits" aria-live="polite"></small></div>
+<div id="list"></div></section>
+<article id="entry"><nav><button id="prev">← Earlier</button><small id="step"></small><button id="next">Later →</button></nav><div id="detail" aria-live="polite"></div></article>
+</div>
+<footer><span>Exploratory grammar edition · English</span><span>Examples from the dictionary use Princeton WordNet 3.0 · <a href="https://wordnet.princeton.edu/license-and-commercial-use" target="_blank" rel="noopener">License ↗</a></span></footer>
+<details><summary>Credits and licenses</summary><pre style="white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px">@@NOTICES@@</pre></details></main><script type="application/json" id="data">@@DATA@@</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id), payload=JSON.parse($('data').textContent);
+const {rows,models,stats,lex}=payload, fmt=n=>n.toLocaleString('en-US');
+const text=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const modes={
+ matched:'Trace each ordinary meaning through its dictionary definition. Count a grammar link when the word in context has a proposed reading. Leave undecided uses open.',
+ all_readings:'Trace the same definitions. For each undecided use of a listed form, require every listed sense of that spelling. This intentionally overstates what a learner might need.',
+ given:'Assume every ordinary word sense is already understood. Count only the grammar needed to teach the remaining meanings.',
+ separate:'Use only explanations whose named prerequisites are themselves grammar senses. Supply a meaning whenever no such explanation is available.'};
+let mode, id, model, pos, roots;
+function link(g){return '#'+mode+'/'+encodeURIComponent(g)}
+function jump(g){location.hash=link(g)}
+function wordlink(g){return 'https://jasonkresch.github.io/acyclic-dictionary/dictionary/Acyclic-Dictionary-Shared.html#'+encodeURIComponent(g)}
+function chip(g){
+ const r=rows[g];
+ if(!r)return '<a class="chip wn" href="'+wordlink(g)+'" target="_blank" rel="noopener"><b>'+text(g.replace(/_s\d+$/,'').replaceAll('_',' '))+' ↗</b><span>'+text(g)+'</span></a>';
+ return '<a class="chip" href="'+link(g)+'">'+text(r.form)+'<span>'+text(r.reading)+'</span></a>'
+}
+const chips=gs=>'<div class="chips">'+gs.map(chip).join('')+'</div>';
+function index(){
+ const q=$('find').value.toLowerCase().trim(), f=$('kind').value;
+ const list=model.order.filter(g=>(f!=='starts'||roots.has(g))&&(f!=='built'||!roots.has(g))&&(!q||(rows[g].form+' '+g+' '+rows[g].reading+' '+rows[g].definition).toLowerCase().includes(q)));
+ if(f==='alpha'||q)list.sort((a,b)=>Number(rows[b].form===q)-Number(rows[a].form===q)||rows[a].form.localeCompare(rows[b].form,'en')||a.localeCompare(b,'en',{numeric:true}));
+ $('hits').textContent=list.length+' senses · ● starting sense';
+ $('list').innerHTML=list.map(g=>'<a class="item" href="'+link(g)+'" '+(g===id?'aria-current="true"':'')+'><span class="seq">'+pos.get(g)+'</span><span><strong>'+text(rows[g].form)+'</strong><span class="sub">'+text(rows[g].reading)+'</span></span>'+(roots.has(g)?'<span class="dot" aria-label="Starting sense"></span>':'')+'</a>').join('')||'<p class="empty">No matching senses. Try another spelling or filter.</p>'
+}
+function paint(){
+ let [m,g]=location.hash.slice(1).split('/');
+ try{g=decodeURIComponent(g)}catch{g=''}
+ mode=Object.hasOwn(models,m)?m:'matched';
+ id=Object.hasOwn(rows,g)?g:'to_g1';
+ $('mode').value=mode;model=models[mode];
+ pos=new Map(model.order.map((g,i)=>[g,i+1]));roots=new Set(model.starts);
+ const sequence=model.order,r=rows[id],n=pos.get(id), start=roots.has(id);
+ $('scenario').textContent=modes[mode];
+ const count=(v,low)=>v===low?String(v):low+'–'+v;
+ $('numbers').innerHTML=[[count(roots.size,model.lower),'starting senses'],[sequence.length-roots.size,'derived in this order'],[sequence.length,'total meanings'],[count(model.word_starts.length,model.word_lower),'if counted by spelling']].map(([v,d])=>'<div><b>'+v+'</b>'+d+'</div>').join('');
+ $('quality').textContent='The source marks '+fmt(stats.tagged)+' occurrences across stored definitions. '+fmt(stats.tokens.single+stats.tokens.context)+' have proposed readings, '+fmt(stats.tokens.ambiguous)+' remain undecided and '+fmt(stats.tokens.outside)+' fall outside the '+stats.grammar_forms+' spellings studied.';
+ $('wordset').innerHTML='<h3>One starting set when counting by spelling</h3>'+chips(model.word_starts.map(w=>Object.keys(rows).find(g=>rows[g].form===w))).replace(/<span>.*?<\/span>/g,'');
+ $('step').textContent='Step '+n+' of '+sequence.length;
+ $('prev').disabled=n===1;$('next').disabled=n===sequence.length;
+ const variants=Object.keys(rows).filter(g=>rows[g].form===r.form);
+ const users=sequence.filter(g=>model.selected[g].includes(id));
+ const supplied=model.selected[id], returns=model.returns[id]||[];
+ let reason='';
+ if(start)reason=r.requires==='-'?'This meaning is supplied directly. No decomposition has been proposed.':
+   mode==='separate'&&r.requires.split('|').every(a=>/_s[0-9]/.test(a))?'Each available explanation needs an ordinary word sense.':
+   model.mandatory.includes(id)?'Every eligible explanation leads back to this meaning.':
+   'Supplying this meaning breaks a cycle in this teaching order. Another order may be possible.';
+ const alts=r.requires==='-'?[]:r.requires.split('|').map(s=>s.trim().split(/\s+/));
+ const parts=supplied.filter(g=>!rows[g]);
+ let html='<div class="row"><h2>'+text(r.form)+'</h2><span class="tag '+(start?'seed':'')+'">'+(start?'Starting sense':'Level '+model.levels[id])+'</span></div>';
+ html+='<select aria-label="Choose a meaning" id="sense">'+variants.map((g,i)=>'<option value="'+g+'" '+(id===g?'selected':'')+'>'+(i+1)+' of '+variants.length+' · '+text(rows[g].reading)+'</option>').join('')+'</select>';
+ html+='<p class="gloss">'+text(r.definition)+'</p><blockquote>'+text(r.example)+'</blockquote>';
+ if(r.note)html+='<p class="note">'+text(r.note)+'</p>';
+ html+='<h3>'+(start?'Why start here?':'Learn first')+'</h3>'+(start?'<p>'+reason+'</p>':chips(supplied));
+ if(parts.length)html+='<p class="note">Dashed links open the exact ordinary sense in the online dictionary.</p>';
+ const words=[...new Set((start?alts.flat():parts).filter(g=>lex[g]))];
+ if(words.length)html+='<details><summary>Ordinary word meanings ('+words.length+')</summary>'+words.map(g=>'<p><a href="'+wordlink(g)+'" target="_blank" rel="noopener">'+text(g)+' ↗</a> &nbsp; '+text(lex[g])+'</p>').join('')+'</details>';
+ if(returns.length)html+='<details><summary>Where an explanation comes back to this sense</summary>'+returns.map(row=>chips(row)).join('')+'</details>';
+ if(!start&&model.needs[id].length)html+='<details><summary>Starting senses behind this meaning ('+model.needs[id].length+')</summary>'+chips(model.needs[id])+'</details>';
+ if(users.length)html+='<h3>Learn next</h3>'+chips(users);
+ if(alts.length&&(start||alts.length>1))html+='<details><summary>All proposed explanations</summary>'+alts.map(chips).join('')+'</details>';
+ html+='<details><summary>Dictionary matches · '+fmt(r.count)+'</summary><p class="note">Proposed readings in stored definitions. Shared definitions count once.</p>';
+ if(r.sample){
+ const [label,a,b,t]=r.sample;
+ html+='<p><a href="'+wordlink(label)+'" target="_blank" rel="noopener">'+text(label)+' ↗</a></p><p>'+text(t.slice(0,a))+'<mark>'+text(t.slice(a,b))+'</mark>'+text(t.slice(b))+'</p>'}
+ html+='</details><p class="mono" style="margin-top:16px">'+text(id)+'</p>';
+ $('detail').innerHTML=html;$('sense').onchange=e=>jump(e.target.value);index();
+ const item=$('list').querySelector('[aria-current]');
+ if(item)$('list').scrollTop=item.offsetTop-$('list').offsetTop-50;
+ document.title=r.form+' · '+r.reading+' · Acyclic Dictionary';
+}
+$('mode').onchange=e=>{mode=e.target.value;jump(id)};
+$('find').oninput=()=>{index();$('list').scrollTop=0};
+$('kind').onchange=()=>{index();$('list').scrollTop=0};
+$('prev').onclick=()=>jump(model.order[pos.get(id)-2]);
+$('next').onclick=()=>jump(model.order[pos.get(id)]);
+window.addEventListener('hashchange',paint);paint();
+</script></body></html>

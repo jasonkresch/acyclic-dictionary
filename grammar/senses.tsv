@@ -1,0 +1,704 @@
+id	form	reading	definition	example	requires	note
+not_g1	not	negation	Reverse the truth value of the claim in scope.	The door is not open.	not_s1 | negation_s3	Binary truth values assumed here.
+and_g1	and	conjunction	Require both claims to hold. Exclude either one being false.	It is cold and dry.	not_g1 or_g1 | both_g1 true_s3	De Morgan analysis applies to shared predication too.
+and_g2	and	group formation	Take the participants together as a group for one predication.	Sam and Eli carried the piano together.	group_s1 jointly_s2	Joint action need not hold separately.
+and_g3	and	sequence	Assert both events and place the second later.	She sat down and opened the book.	and_g1 after_g1	Order can be a contextual inference.
+and_g4	and	consequence	Assert both events and present the second as a result of the first.	The dam broke and the valley flooded.	and_g1 result_s1 | so_g1	Causality relies on context.
+and_g5	and	addition	Combine quantities by taking their sum.	Two and three make five.	sum_s2	
+or_g1	or	inclusive alternatives	At least one claim holds. Exclude their both being false.	You qualify if you teach or study or both.	not_g1 and_g1 | some_g1 true_s3	Truth over the set of alternatives.
+or_g2	or	exclusive choice	Accept one alternative and exclude their holding together.	Choose tea or coffee, just one.	or_g1 not_g1 and_g1 | either_g1 not_g1 both_g1	Exclusion may be pragmatic.
+or_g3	or	reformulation	Give a second description of the same thing.	The patella, or kneecap, protects the joint.	same_s3 identify_s2	
+or_g4	or	approximation	Use nearby alternatives to suggest an approximate value.	It took ten or eleven minutes.	or_g1 about_g2	
+or_g5	or	otherwise	State what follows if the first demand goes unmet.	Hurry or we will miss the train.	if_g1 not_g1 | unless_g1	Directive force belongs to the first demand.
+but_g1	but	contrast	Assert both claims while marking a contrast between them.	It is old but reliable.	and_g1 contrast_s1 | although_g1	Expectation varies with context.
+but_g2	but	exception	Remove the named case from the range of a claim.	Everyone but Ali left.	except_g1	
+but_g3	but	restriction	Exclude all alternatives beyond the stated limit.	There is but one road.	no_g1 other_g1	
+but_g4	but	correction	Reject one description and replace it with another.	It was not blue but green.	and_g1 contrast_s1 not_g1	The rejection can be expressed separately.
+nor_g1	nor	joint denial	Exclude the first possibility and the next one too.	Neither rain nor wind stopped us.	not_g1 or_g1 | and_g1 not_g1 | neither_g1	In a pair the negative is counted once.
+either_g1	either	choice	Allow at least one of the two alternatives.	Either route will do.	or_g1 two_s1 | any_g2 two_s1	A context may exclude taking both.
+either_g2	either	each of two	Apply the same description to each side of a pair.	Trees line either bank.	both_g1 | each_g1 two_s1	
+either_g3	either	negative addition	Add a second case to a negative claim.	I did not go either.	and_g1 not_g1 additional_s1	Includes the earlier denial as background.
+neither_g1	neither	zero of two	Exclude each of the two possibilities.	Neither key fits.	no_g1 two_s1 | not_g1 either_g1 | nor_g1	
+if_g1	if	condition	Consider the cases in which the premise holds and require the conclusion there.	If the switch is on, the lamp glows.	condition_s2 | every_g1 where_g3	The second reading quantifies over the cases meeting the premise. Counterfactual cases require a choice of relevant alternatives.
+if_g2	if	indirect question	Leave open which of a claim and its denial is true.	Ask if the gate is locked.	whether_g1 | question_s2 or_g1 not_g1	
+if_g3	if	concessive qualification	Grant a qualification without withdrawing the main claim.	The room is pleasant, if small.	though_g1	
+if_g4	if	imagined comparison	Use a hypothetical situation as the standard of resemblance.	She acted as if she knew the answer.	as_g3 if_g1 | like_g1 possible_s3	Joint meaning of “as if”.
+if_g5	if	counterfactual	Consider a departure from the facts and its imagined consequence.	If the glass had fallen, it would have broken.	if_g1 not_g1 real_s4 would_g5	Which hypothetical cases count as close is contextual.
+unless_g1	unless	exception to condition	Apply the consequence if the exception fails.	We walk unless it rains.	if_g1 not_g1	Leaves the exceptional case open.
+though_g1	though	concession	Grant a fact that would ordinarily count against the main claim.	Though tired, Jo finished.	although_g1 | but_g1 normal_s2	
+though_g2	though	afterthought	Add a contrasting observation to the preceding claim.	It is expensive. It lasts, though.	but_g1	
+although_g1	although	concession	Present two facts together despite an expectation that one would rule the other out.	Although it rained, we played.	and_g1 despite_g1 | though_g1	
+whereas_g1	whereas	contrast	Set two different facts side by side for comparison.	Al sings whereas Pat plays guitar.	and_g1 contrast_s1 | while_g2	
+because_g1	because	cause	Identify what brought an event about.	Ice melted because the room warmed.	cause_s1 | by_g12	
+because_g2	because	justification	Supply grounds for a belief or decision.	He must be home because the lights are on.	reason_s1 | since_g2	
+so_g1	so	consequence	Present the next event as a result of the first.	It rained, so the path flooded.	and_g1 result_s1 | and_g4	
+so_g2	so	purpose	Give the outcome intended by an action.	We whispered so the baby could sleep.	to_g4 | purpose_s1	
+so_g3	so	degree	Mark a degree high enough to stand out or yield the stated outcome.	It was so cold that the pond froze.	degree_s1 high_s1	A result clause can supply the threshold.
+so_g4	so	substitute	Recover a previously expressed proposition or property.	I hope so.	that_g4	Context supplies the missing content.
+so_g5	so	agreement	Affirm that the preceding claim also holds of another participant.	Jo swims and so do I.	and_g1 same_s3 additional_s1	
+provided_g1	provided	proviso	Make the stated condition a requirement for the offer.	You can go provided you call.	if_g1 require_s1	Lexical “supplied” is a separate use.
+all_g1	all	universal distribution	The claim holds for every member of the relevant group.	All guests signed in.	every_g1 | no_g1 not_g1	The guest list fixes the domain.
+all_g2	all	totality	Take the entire amount or group as a whole.	All the water spilled.	whole_s1 | all_s1 | every_g1 part_s1	
+all_g3	all	complete degree	Reach the full extent of the property.	The bread is all gone.	all_g2 degree_s1 | all_s3	
+every_g1	every	universal	No member of the specified class fails the test.	Every cup is clean.	no_g1 not_g1 | each_g1 | every_s1	Restrict the domain before testing.
+every_g2	every	regular recurrence	Repeat at each specified interval.	The bell rings every hour.	each_g1 period_s1 | every_s2	
+some_g1	some	existential	At least one member or a nonzero portion satisfies the description.	Some coins are silver.	not_g1 no_g1 | some_s1	No upper bound is entailed.
+some_g2	some	unspecified particular	Pick out an individual without identifying which one.	Some caller left this.	a_g1 unspecified_s1	
+some_g3	some	approximate	Give a quantity close to the stated value.	Some twenty guests arrived.	about_g2 | approximately_s1	
+some_g4	some	considerable	Indicate an appreciable amount.	It took some effort.	much_g1 | some_s2	Emphasis affects interpretation.
+each_g1	each	individual distribution	Consider every member separately and apply the claim to that member.	Each child got a ticket.	every_g1 individual_s3 | each_s1	
+each_g2	each	reciprocity	For members of a group, connect each to another in both directions.	They helped each other.	each_g1 other_g1 both_g1 direction_s2 | reciprocity_s1	Meaning of “each other”. Larger groups may allow partial reciprocity.
+any_g1	any	unrestricted existential	Test for even one qualifying instance within the question, denial or condition.	Did any bird land?	some_g1 unspecified_s1	Scope belongs to the surrounding claim.
+any_g2	any	free choice	Each choice from the relevant set is allowed without distinction.	Take any card.	every_g1 choose_s1 | each_g1 choose_s1	Permission or possibility is supplied by context.
+any_g3	any	degree	Admit a difference of even the smallest positive extent.	Is it any warmer?	some_g1 degree_s1 | any_s2	
+no_g1	no	empty selection	Deny that even one member of the specified class meets the description.	No bird landed.	not_g1 some_g1 | no_s3	
+no_g2	no	reply	Reject the proposal or deny the claim just presented.	No, I disagree.	not_g1 that_g4 | no_s1	
+no_g3	no	degree	Deny any positive difference on the indicated scale.	This is no better.	not_g1 any_g3	
+both_g1	both	pairwise distribution	Apply the claim to each member of a specified pair.	Both keys fit.	each_g1 two_s1 | all_g1 two_s1	
+both_g2	both	pair together	Take two specified participants as one group.	Both of us lifted it together.	and_g2 two_s1 | both_s1	
+more_g1	more	greater quantity	Exceed the comparison amount or count.	We need more flour than that.	greater_s1 quantity_s1 | less_g1 comparison_s2	In the converse analysis exchange the two arguments.
+more_g2	more	greater degree	Exceed the standard on the quality scale.	The second climb is more difficult.	greater_s1 degree_s1 | less_g2 comparison_s2	Converse with arguments exchanged.
+more_g3	more	additional	Add a further amount to what was already present.	Two more arrived.	additional_s1 | add_s2 quantity_s1	
+most_g1	most	majority	The qualifying members outnumber those remaining.	Most boats returned.	more_g1 not_g1	Finite counts or comparable amounts.
+most_g2	most	highest degree	No alternative in the comparison class has a higher degree.	The most difficult climb came last.	no_g1 other_g1 more_g2 | most_s3	
+most_g3	most	intensifying	Attribute an unusually high degree.	That was most generous.	so_g3 | high_s1 degree_s1	
+most_g4	most	greatest amount	No competitor exceeds this quantity.	Lee sold the most tickets.	no_g1 other_g1 more_g1	
+many_g1	many	large count	The number exceeds the contextual norm for a large count.	Many birds nested here.	large_s2 number_s1 | many_s1	
+few_g1	few	low count	The number falls below the expected or sufficient count.	Few listeners stayed.	small_s3 number_s1 | few_s2	No guarantee of a positive count.
+few_g2	few	small positive count	Some members qualify, in a small number.	A few listeners stayed.	some_g1 few_g1	Joint meaning of “a few”.
+much_g1	much	large amount	The amount counts as large for the circumstances.	Much work remains.	large_s2 quantity_s1 | much_s1	
+much_g2	much	high degree	The property or difference has considerable extent.	This is much faster.	large_s2 degree_s1 | much_s3	
+less_g1	less	smaller amount	The standard exceeds the amount in question.	We used less fuel.	more_g1 | less_s1	Exchange the arguments of the greater comparison.
+less_g2	less	lower degree	The standard exceeds the degree in question.	The slope is less steep.	more_g2 | less_s1	Exchange the arguments.
+less_g3	less	subtraction	Remove the stated amount from a total.	Pay the price less the deposit.	difference_s5	
+less_g4	less	still less	Extend a negative claim to a less plausible alternative.	He cannot walk, much less run.	nor_g1 less_g2 probable_s2	Joint meaning of “much less”.
+another_g1	another	additional instance	Add one further member of the same kind.	Take another biscuit.	a_g1 additional_s1 | one_s3 more_g3	
+another_g2	another	different instance	Select one distinct from the one under discussion.	Try another route.	a_g1 other_g1 | another_s1	
+other_g1	other	distinct	Exclude identity with the referent already in view.	Try the other door.	not_g1 same_s3 | other_s1	
+other_g2	other	remainder	Take what remains after the specified member or members are removed.	The other five stayed.	all_g2 except_g1	
+other_g3	other	reciprocal counterpart	Select a different participant in the mutual relation.	The two trust each other.	other_g1 each_g2	Interpreted with “each”.
+others_g1	others	different individuals	Pick out plural individuals distinct from those already considered.	Others objected.	other_g1 plural_s2	
+others_g2	others	remainder	Take the remaining participants as a group.	The others stayed.	other_g2 plural_s2	
+little_g1	little	low amount	The amount falls below the contextual norm.	Little fuel remained.	small_s3 quantity_s1 | little_s3	
+little_g2	little	small positive amount	Some quantity remains, though small.	A little milk was left.	some_g1 little_g1	Joint meaning of “a little”.
+little_g3	little	low degree	The extent of the property is small.	That helped little.	small_s3 degree_s1	
+a_g1	a	instance	Introduce one member of the described class, leaving other members possible.	A dog barked.	some_g1 one_s3 | an_g1	
+a_g2	a	generic	Present a normal member as representative of its kind.	A robin usually nests in spring.	a_g1 typically_s1 kind_s1 | an_g2	Allows exceptions.
+a_g3	a	classification	Attribute membership in the named class to the item being described.	A robin is a bird.	in_g3 | member_s2 class_s1 | an_g3	Also used for a defining class in a glossary.
+a_g4	a	unit	Give the count of a named unit as one.	Wait a minute.	one_s3 unit_s1 | an_g4	
+a_g5	a	rate	Assign the quantity to each standard unit.	They meet twice a week.	per_g1 | an_g5	
+an_g1	an	instance	Introduce a single example satisfying the description.	An owl called.	a_g1	
+an_g2	an	generic	Use a typical instance to characterize the kind.	An owl hunts by night.	a_g2	
+an_g3	an	classification	Place the item being described in the named class.	A whale is an animal.	a_g3	
+an_g4	an	unit	Count one unit of the stated measure.	Wait an hour.	a_g4	
+an_g5	an	rate	Relate a quantity to each unit.	They drove sixty miles an hour.	a_g5 | per_g1	
+the_g1	the	unique reference	Select the one relevant individual satisfying the description.	Close the only gate.	unique_s3 relevant_s1 | one_s3 no_g1 other_g1 relevant_s1	Uniqueness is assumed in the current context.
+the_g2	the	familiar reference	Retrieve the individual identified earlier or already known to the participants.	A fox ran by. The fox was limping.	the_g1 context_s1 | identify_s1 context_s1	Includes associative identification when context licenses it.
+the_g3	the	maximal collection	Take all the relevant members or the entire salient quantity.	The students gathered outside.	all_g2 relevant_s1	
+the_g4	the	kind	Refer to a whole kind through its identifying description.	The dodo is extinct.	the_g1 kind_s1	
+the_g5	the	covariation	Match the change in one degree with the change in another.	The faster we ran, the warmer we got.	as_g4 degree_s1 relation_s1	The direction and scale come from the paired comparisons.
+i_g1	i	speaker	Identify the person currently expressing the message.	I heard the bell.	speaker_s1	Includes a writer or a quoted speaker.
+we_g1	we	speaker group	Identify a group including the current speaker.	We live here.	i_g1 in_g3 group_s1	The addressee may or may not belong.
+we_g2	we	inclusive group	Join the speaker and the addressee in one group.	Shall we both go?	i_g1 and_g2 you_g1	
+you_g1	you	addressee	Identify the participant or participants being addressed.	You have a visitor.	addressee_s1	Number depends on context.
+you_g2	you	generic person	Invite the hearer to consider anyone in the given situation.	You need a key to get in.	any_g2 person_s1	Generic perspective, not a claim limited to the hearer.
+he_g1	he	masculine referent	Retrieve one person identified in context with masculine reference.	Lee arrived. He sat down.	the_g2 person_s1 masculine_s1	Gender follows the person's designation. Also extended to animals.
+she_g1	she	feminine referent	Retrieve one person identified in context with feminine reference.	Ana arrived. She sat down.	the_g2 person_s1 feminine_s1	Gender follows the person's designation. Also extended to animals and personifications.
+it_g1	it	identified thing	Retrieve the salient thing, event or fact already in view.	I found a key. It was rusty.	the_g2 entity_s1 | that_g4	The referent may also be an animal.
+it_g2	it	impersonal	Make a claim about conditions without identifying a particular participant.	It rained.	not_g1 participant_s1	No independent referent. The weather predicate supplies the content.
+it_g3	it	anticipated content	Hold a place for the event or claim being evaluated.	It is clear that the door is locked.	that_g2	The content may also be an event. No second referent.
+it_g4	it	identification	Direct attention to the item whose identity is being supplied.	It was Jo who rang.	the_g1 identify_s1	Focus depends on context.
+they_g1	they	identified group	Retrieve the plural participants already in view.	The doors opened. They creaked.	the_g3 plural_s2 | those_g2	
+they_g2	they	one person	Refer to a single person without selecting a gender.	A caller left their number. They will call again.	the_g2 person_s1 one_s3	Gender is left open.
+they_g3	they	unspecified people	Attribute something to people whose identities are left open.	They say snow is coming.	some_g1 person_s1 plural_s2	
+us_g1	us	speaker group	Refer to the same group that includes the speaker.	Show us the way.	we_g1	
+us_g2	us	inclusive group	Include the speaker together with the addressee.	Let us both stay.	we_g2	
+him_g1	him	masculine referent	Refer to the previously identified person designated with masculine reference.	I met him yesterday.	he_g1	
+her_g1	her	feminine referent	Refer to the previously identified person designated with feminine reference.	I met her yesterday.	she_g1	
+her_g2	her	associated with her	Identify something by its relation to the person designated as she.	Her train was late.	she_g1 of_g16	The relevant relation can be ownership, kinship, use or another association.
+them_g1	them	identified group	Refer to the same plural participants already in view.	I packed the books and sent them.	they_g1	
+them_g2	them	one person	Identify the individual in view without specifying gender.	If someone calls, thank them.	they_g2	
+oneself_g1	oneself	generic reflexive	Identify the person affected with the same arbitrary person already under discussion.	It helps to know oneself.	any_g2 person_s1 same_s3 | you_g2 same_s3	
+oneself_g2	oneself	generic emphasis	Emphasize personal involvement by the individual under consideration.	It is best to check the figures oneself.	you_g2 emphasize_s1	
+yourself_g1	yourself	reflexive	The addressee is the same individual in two roles.	Give yourself a break.	you_g1 same_s3	
+yourself_g2	yourself	emphatic	Single out the addressee as personally involved.	You saw it yourself.	you_g1 emphasize_s1 | you_g1 personally_s4	The second reading emphasizes direct involvement without an intermediary.
+yourself_g3	yourself	generic reflexive	Identify an arbitrary person with that same person in another role.	You can hurt yourself that way.	you_g2 same_s3 | oneself_g1	
+himself_g1	himself	reflexive	Identify the affected participant with the same man or boy already in view.	He cut himself.	he_g1 same_s3	
+himself_g2	himself	emphatic	Emphasize that the identified person took part in person.	He wrote it himself.	he_g1 emphasize_s1	
+herself_g1	herself	reflexive	Identify the affected participant with the same woman or girl already in view.	She taught herself.	she_g1 same_s3	
+herself_g2	herself	emphatic	Emphasize the identified person's direct involvement.	She wrote it herself.	she_g1 emphasize_s1	
+itself_g1	itself	reflexive	Give the same identified thing two roles in the event.	The door locked itself.	it_g1 same_s3	
+itself_g2	itself	emphatic	Focus on the identified thing in its own right.	The house itself was intact.	it_g1 emphasize_s1	
+themselves_g1	themselves	reflexive group	The identified participants fill both roles, collectively or individually.	They introduced themselves.	they_g1 same_s3	
+themselves_g2	themselves	emphatic group	Single out the participants as directly involved.	They built it themselves.	they_g1 emphasize_s1	
+themselves_g3	themselves	singular reflexive	Give the same individual two roles without specifying gender.	Each guest may serve themselves.	they_g2 same_s3	
+their_g1	their	associated with a group	Identify something through its relation to the group in view.	The players collected their bags.	they_g1 of_g16	The relation depends on what is described.
+their_g2	their	associated with one person	Relate something to the single person in view without specifying gender.	Each guest left their name.	they_g2 of_g16	
+our_g1	our	associated with us	Identify something through a relation to a group including the speaker.	Our train arrived.	we_g1 of_g16	
+his_g1	his	associated with him	Identify something through its relation to the person designated as he.	His brother called.	he_g1 of_g16	
+its_g1	its	associated with it	Identify something by its relation to the salient thing.	The boat lost its mast.	it_g1 of_g16	
+your_g1	your	associated with the addressee	Identify something through its relation to the addressee.	Your ticket is ready.	you_g1 of_g16	
+your_g2	your	generic association	Relate something to the arbitrary person in the situation.	Wear a hat to protect your head.	you_g2 of_g16 | ones_g1	
+my_g1	my	associated with the speaker	Identify something through its relation to the current speaker.	My sister called.	i_g1 of_g16	
+ones_g1	one's	generic association	Relate something to the same arbitrary individual under discussion.	One should keep one's promises.	any_g2 person_s1 of_g16 | your_g2	
+this_g1	this	proximal reference	Identify a single item near the speaker or at the current focus of attention.	This cup here is mine.	the_g1 near_g1 i_g1 | demonstrative_s1 near_g1	Nearness can concern attention.
+this_g2	this	discourse reference	Identify the item or proposition currently under discussion.	The gate broke. This delayed us.	the_g2 context_s1	
+this_g3	this	degree	Specify a degree by indicating a nearby sample or demonstrated extent.	I have never seen snow this deep.	this_g1 degree_s1	
+that_g1	that	restriction	Apply a further description to that same candidate and keep cases satisfying both descriptions.	Take the cup that has a chip.	and_g1 same_s3 | which_g1	
+that_g2	that	proposition	Supply a claim as the content of a thought, report or evaluation.	I believe that the gate is open.	proposition_s1 content_s2	Truth of the supplied claim is left open.
+that_g3	that	distal reference	Identify an item presented as apart from the speaker or current focus.	That house across the lake is ours.	the_g1 far_s2 i_g1 | demonstrative_s1 far_s2	Distance may be psychological.
+that_g4	that	discourse reference	Retrieve the salient statement, event or item just indicated.	The gate broke. That surprised us.	the_g2 context_s1 | this_g2	Focus differs from proximal “this”.
+that_g5	that	degree	Use a given or previously indicated degree as the standard.	I did not know it was that steep.	that_g4 degree_s1	
+that_g6	that	result marker	Supply the outcome for the degree already indicated.	It was so cold that the lake froze.	that_g2 result_s1	The realized outcome differs from an intended outcome.
+that_g7	that	intended outcome	Supply a goal without asserting its realization.	She whispered that no one might hear.	so_g2 | to_g4	
+these_g1	these	proximal plurality	Select the nearby or immediately indicated items as a group.	These shoes here are mine.	this_g1 plural_s2	
+these_g2	these	discourse plurality	Retrieve the currently discussed items as a group.	Three plans emerged. These all failed.	this_g2 plural_s2	
+those_g1	those	distal plurality	Select the items indicated at a distance.	Those hills look snowy.	that_g3 plural_s2	
+those_g2	those	identified set	Retrieve the relevant items satisfying the supplied description.	Those who applied received a reply.	the_g3 plural_s2	
+something_g1	something	unspecified thing	Introduce an unspecified entity satisfying the claim.	Something moved.	some_g1 entity_s1	
+something_g2	something	approximate extent	Indicate a limited or approximate degree.	It was something of a surprise.	some_g1 degree_s1	Joint meaning of “something of”.
+anything_g1	anything	existential thing	Test for even one thing within the surrounding question or denial.	Did anything move?	any_g1 entity_s1 | something_g1	Scope is supplied by context.
+anything_g2	anything	free choice	Leave the choice of thing unrestricted.	Choose anything.	any_g2 entity_s1	
+nothing_g1	nothing	absence	Deny that any relevant thing qualifies.	Nothing moved.	no_g1 entity_s1 | not_g1 something_g1	
+nothing_g2	nothing	zero degree	Deny any appreciable extent of resemblance or effect.	It looks nothing like silk.	no_g3	
+whatever_g1	whatever	free selection	Take any thing satisfying the given description.	Choose whatever fits.	any_g2 what_g1	
+whatever_g2	whatever	concession	Keep the claim true for every possible choice or outcome.	Whatever happens, we stay.	every_g1 possible_s3 if_g1	Quantifies over outcomes.
+whatever_g3	whatever	emphatic absence of restriction	Emphasize that no exception or qualification applies.	There was no evidence whatever.	any_g1 emphasize_s1	
+whoever_g1	whoever	person satisfying a condition	Select the person or any persons meeting the description.	Pay whoever holds the ticket.	who_g1 any_g2 | the_g1 who_g1	Uniqueness depends on context.
+whoever_g2	whoever	concession	Leave the outcome unchanged for any possible choice of person.	Whoever wins, we will celebrate.	whatever_g2 person_s1	
+what_g1	what	thing satisfying a description	Select the thing or things that meet the supplied description.	Take what you need.	the_g1 that_g1 entity_s1 | the_g3 that_g1	
+what_g2	what	question about identity	Seek the identity or nature of a thing.	What fell?	question_s2 identify_s1 entity_s1	
+what_g3	what	exclamation	Express surprise at the remarkable degree of a quality.	What a storm!	so_g3 emphasize_s2	
+who_g1	who	person restriction	Keep those people who meet the added description.	A driver who wins gets a prize.	person_s1 that_g1	
+who_g2	who	additional information	Add a claim about the same identified person.	Sam, who lives here, came home.	and_g1 same_s3 person_s1	
+who_g3	who	question	Seek the identity of a person.	Who rang?	what_g2 person_s1	
+who_g4	who	person selected	Select the person satisfying the description.	I invited who I wanted.	the_g1 who_g1 | whoever_g1	Informal usage.
+whom_g1	whom	person restriction	Limit the people considered to those filling the stated role.	The guest whom we met waved.	who_g1	
+whom_g2	whom	additional information	Add information about a person already identified.	Alex, whom I trust, agreed.	who_g2	
+whom_g3	whom	question	Ask for the identity of the person concerned.	Whom did you call?	who_g3	
+whom_g4	whom	person selected	Select the person filling the specified role.	Invite whom you please.	who_g4	
+whose_g1	whose	associated referent	Keep the same referent while describing something related to it.	Choose a tree whose leaves are red.	that_g1 of_g16	Ownership, part or another relation is supplied in context.
+whose_g2	whose	question of association	Ask which person or thing bears the indicated relation.	Whose coat is this?	who_g3 of_g16	
+whose_g3	whose	additional association	Add a fact about something related to an identified person or thing.	Pat, whose car broke down, walked.	and_g1 same_s3 of_g16	
+which_g1	which	restriction	Require the same item to satisfy the added description.	Take a path which leads uphill.	and_g1 same_s3 | that_g1	
+which_g2	which	additional information	Assert something further about the same identified thing or fact.	The roof leaked, which surprised me.	and_g1 that_g4	
+which_g3	which	selection question	Seek the identity of the choice from a given set.	Which path is shorter?	what_g2 choose_s1 group_s1	
+when_g1	when	time specified	Identify the time at which the stated event occurs.	I recall the day when we met.	at_g2 which_g1	
+when_g2	when	time question	Ask for the time of the event.	When did it start?	what_g2 time_s5	
+when_g3	when	general condition	Apply the consequence on each occasion meeting the condition.	When water freezes, it expands.	whenever_g1 | if_g1 every_g1 event_s1	
+when_g4	when	overlap	Locate an event at the time another event occurs.	She smiled when he arrived.	at_g2 event_s1 | while_g1	
+where_g1	where	place specified	Identify the place in which the event or state holds.	This is the town where I grew up.	in_g2 which_g1 | at_g1 which_g1	
+where_g2	where	place question	Ask for the location of the event or object.	Where is the key?	what_g2 location_s1	
+where_g3	where	case or condition	Limit a claim to cases satisfying a given description.	Where space is scarce, use shelves.	if_g1 | in_g15 which_g1	
+where_g4	where	contrast	Compare different outcomes in corresponding situations.	Where I saw a problem, Jo saw a chance.	whereas_g1	
+whether_g1	whether	open alternatives	Raise a question of which alternative holds, including a claim and its denial.	Ask whether it is safe.	question_s2 or_g1 not_g1 | if_g2	
+whether_g2	whether	irrespective of choice	Keep a conclusion fixed across both possibilities.	We go whether it rains or not.	both_g1 if_g1 not_g1	
+why_g1	why	reason question	Ask for the cause or justification of the event or belief.	Why did it fail?	what_g2 reason_s2 | what_g2 because_g1	
+why_g2	why	reason specified	Identify the grounds for a stated outcome.	Give a reason why the permit should stand.	for_g5 which_g1	
+how_g1	how	manner question	Ask by what method or in what way an event occurs.	How did you open it?	what_g2 manner_s1 | what_g2 by_g2	
+how_g2	how	degree question	Seek the extent of a specified property.	How deep is it?	what_g2 degree_s1	
+how_g3	how	manner specified	Identify the way the event happens.	Show me how it works.	the_g1 manner_s1 that_g1	
+how_g4	how	exclamation	Emphasize a remarkable degree.	How cold it is!	what_g3	
+whereby_g1	whereby	means	Identify the means by which the result comes about.	A system whereby members vote was adopted.	by_g2 which_g1	
+wherein_g1	wherein	interior or setting	Identify what contains or hosts the described occurrence.	She opened the box wherein the key lay.	in_g1 which_g1 | in_g15 which_g1	Physical or abstract container, according to the setting.
+wherein_g2	wherein	respect	Specify the respect in which a difference or problem occurs.	Explain wherein the error lies.	in_g6 what_g2	
+whenever_g1	whenever	every occasion	Apply the claim at each time meeting the condition.	Feed the lamb whenever it cries.	every_g1 when_g1 | when_g3	
+whenever_g2	whenever	free time choice	Let any suitable time count as acceptable.	Visit whenever you like.	any_g2 when_g1	
+be_g1	be	predication	Assign the indicated quality or class to a referent.	The coat may be warm.	be_s2	
+be_g2	be	identity	Identify two descriptions as picking out the same individual.	The caller could be Sam.	same_s3 | be_s3	
+be_g3	be	existence	Affirm that a qualifying instance exists.	There may be a leak.	exist_s1 | some_g1 entity_s1	Other expressions can qualify the assertion.
+be_g4	be	passive	View an event through the role affected or selected by the action, leaving its source optional.	The parcel will be delivered.	patient_s2 event_s1 | passive_voice_s1	Not every passive involves a change to a patient.
+be_g5	be	progressive	Present the reference time as internal to an unfolding action.	She may be reading.	during_g1 action_s1 | progressive_tense_s1	Completion is left open.
+be_g6	be	prospect or requirement	Present the event as fixed by an arrangement or a requirement.	The work may be due tomorrow.	to_g14 | plan_s1 | must_g1	A prospective interpretation belongs to an arrangement as a whole.
+be_g7	be	location	Assign a place to the referent.	The key may be here.	location_s1 | at_g1	
+being_g1	being	predication	Consider the condition of bearing a quality or class membership.	Being small was an advantage.	be_g1 state_s2	
+being_g2	being	identity	Consider the condition of being the same identified individual.	He denied being the caller.	be_g2 state_s2	
+being_g3	being	existence	Consider the presence of an instance.	There being no objections, we left.	be_g3	
+being_g4	being	passive	Consider the event from the affected participant's role.	She disliked being interrupted.	be_g4	
+being_g5	being	ongoing behavior	Present a quality as conduct on this occasion.	He is being rude.	be_g1 behavior_s1	The surrounding progressive gives the temporary perspective.
+being_g7	being	location	Consider someone or something occupying the place indicated.	Being here helps.	be_g7	
+been_g1	been	predication	Attribute the property within a situation already related to a later time.	The gate has been open for hours.	be_g1	The perfect supplies the time relation.
+been_g2	been	identity	Identify the same individual under two descriptions in the situation recalled.	It must have been Sam.	be_g2	
+been_g3	been	existence	Consider an instance in a situation extending back in time.	There has been a delay.	be_g3	
+been_g4	been	passive	Present the earlier event from the affected participant's perspective.	The parcel has been delivered.	be_g4	
+been_g5	been	progressive	Present an activity in progress during the interval under review.	She has been reading.	be_g5	
+been_g6	been	visit	Report a completed trip to the place in question.	I have been to Rome twice.	to_g1 trip_s1 | visit_s1	Return to the starting place is typical.
+been_g7	been	location	Locate the referent in the place indicated during the period under review.	I have been here for hours.	be_g7	
+is_g1	is	predication	Assign the property or class at the present or customary time.	The boat is white.	be_g1 present_s1	Number and agreement do not add a separate conceptual dependency.
+is_g2	is	identity	Identify two descriptions with the same referent at the present or customary time.	The winner is Lee.	be_g2 present_s1	
+is_g3	is	existence	Affirm the presence of a qualifying instance at the present or customary time.	There is a leak.	be_g3 present_s1	
+is_g4	is	passive	Present an action at the present or customary time from the affected participant's perspective.	The boat is inspected daily.	be_g4 present_s1	
+is_g5	is	progressive	Present an action as in progress at the present or customary time.	The boat is sinking.	be_g5 present_s1	
+is_g6	is	planned or required event	Locate the arrangement or requirement at the present or customary time, leaving the event prospective.	The boat is to sail at dawn.	be_g6 present_s1	
+is_g7	is	location	Locate the referent at the present or customary time.	The boat is in port.	be_g7 present_s1	
+are_g1	are	predication	Assign the property or class at the present or customary time.	The boats are white.	be_g1 present_s1	Number and agreement do not add a separate conceptual dependency.
+are_g2	are	identity	Identify two descriptions with the same referent at the present or customary time.	The winners are Lee and Jo.	be_g2 present_s1	
+are_g3	are	existence	Affirm the presence of a qualifying instance at the present or customary time.	There are leaks.	be_g3 present_s1	
+are_g4	are	passive	Present an action at the present or customary time from the affected participant's perspective.	The boats are inspected daily.	be_g4 present_s1	
+are_g5	are	progressive	Present an action as in progress at the present or customary time.	The boats are sinking.	be_g5 present_s1	
+are_g6	are	planned or required event	Locate the arrangement or requirement at the present or customary time, leaving the event prospective.	The boats are to sail at dawn.	be_g6 present_s1	
+are_g7	are	location	Locate the referent at the present or customary time.	The boats are in port.	be_g7 present_s1	
+was_g1	was	predication	Assign the property or class at the past time in view.	The boat was white.	be_g1 past_s1	Number and agreement do not add a separate conceptual dependency.
+was_g2	was	identity	Identify two descriptions with the same referent at the past time in view.	The winner was Lee.	be_g2 past_s1	
+was_g3	was	existence	Affirm the presence of a qualifying instance at the past time in view.	There was a leak.	be_g3 past_s1	
+was_g4	was	passive	Present an action at the past time in view from the affected participant's perspective.	The boat was inspected daily.	be_g4 past_s1	
+was_g5	was	progressive	Present an action as in progress at the past time in view.	The boat was sinking.	be_g5 past_s1	
+was_g6	was	planned or required event	Locate the arrangement or requirement at the past time in view, leaving the event prospective.	The boat was to sail at dawn.	be_g6 past_s1	
+was_g7	was	location	Locate the referent at the past time in view.	The boat was in port.	be_g7 past_s1	
+were_g1	were	predication	Assign the property or class at the past time in view.	The boats were white.	be_g1 past_s1	Number and agreement do not add a separate conceptual dependency.
+were_g2	were	identity	Identify two descriptions with the same referent at the past time in view.	The winners were Lee and Jo.	be_g2 past_s1	
+were_g3	were	existence	Affirm the presence of a qualifying instance at the past time in view.	There were leaks.	be_g3 past_s1	
+were_g4	were	passive	Present an action at the past time in view from the affected participant's perspective.	The boats were inspected daily.	be_g4 past_s1	
+were_g5	were	progressive	Present an action as in progress at the past time in view.	The boats were sinking.	be_g5 past_s1	
+were_g6	were	planned or required event	Locate the arrangement or requirement at the past time in view, leaving the event prospective.	The boats were to sail at dawn.	be_g6 past_s1	
+were_g7	were	location	Locate the referent at the past time in view.	The boats were in port.	be_g7 past_s1	
+were_g8	were	unreal supposition	Consider a state as hypothetical without locating it in the actual past.	If I were taller, I could reach it.	if_g1 possible_s3 be_g1	Counterfactual force depends on the larger supposition.
+have_g1	have	possession	Relate a holder to something in their possession.	They have a car.	have_s2 | of_g5	
+have_g2	have	perfect	Relate an earlier event to a time at which its occurrence matters.	They have finished.	before_g1 event_s1 relevant_s1 | perfect_tense_s1	Completed event here. Continuing states appear separately.
+have_g3	have	obligation	Treat an action as required by the circumstances or rules.	You have to stop.	must_g1 | require_s1	
+have_g4	have	causative	Arrange for someone to perform an action.	We have Lee check the accounts.	have_s14 | cause_s1 action_s1	
+have_g5	have	experience	Undergo the sensation, state or event described.	They have nightmares.	have_s4	
+have_g6	have	feature or part	Contain a part or bear the specified attribute.	Birds have wings.	have_s3 | with_g2	
+have_g7	have	continuing perfect	Extend a state from an earlier point through the reference time.	They have lived here since May.	since_g1 state_s2	
+have_g8	have	relationship	Stand in the indicated social or family relation.	I have a sister.	have_s8 | of_g15	
+have_g9	have	consumption	Take food or drink.	We have tea at noon.	have_s7	
+has_g1	has	possession	Relate a holder to something possessed in the present frame.	She has a map.	have_g1 present_s1	
+has_g2	has	perfect	Relate an earlier event to a later reference point in the present frame.	She has finished the job.	have_g2 present_s1	
+has_g3	has	obligation	Present an action as required in the present frame.	She has to wait.	have_g3 present_s1	
+has_g4	has	causative	Arrange for another person to act in the present frame.	She has Lee read aloud.	have_g4 present_s1	
+has_g5	has	experience	Undergo the named experience in the present frame.	She has a good day.	have_g5 present_s1	
+has_g6	has	feature or part	Bear the feature or part in question in the present frame.	She has blue eyes.	have_g6 present_s1	
+has_g7	has	continuing perfect	View a state as extending to the reference time in the present frame.	She has lived here since May.	have_g7 present_s1	
+has_g8	has	relationship	Stand in the specified relationship in the present frame.	She has a sister.	have_g8 present_s1	
+has_g9	has	consumption	Take food or drink in the present frame.	She has tea at noon.	have_g9 present_s1	
+had_g1	had	possession	Relate a holder to something possessed in a past frame.	She had a map.	have_g1 past_s1	
+had_g2	had	perfect	Relate an earlier event to a later reference point in a past frame.	She had finished the job.	have_g2 past_s1	
+had_g3	had	obligation	Present an action as required in a past frame.	She had to wait.	have_g3 past_s1	
+had_g4	had	causative	Arrange for another person to act in a past frame.	She had Lee read aloud.	have_g4 past_s1	
+had_g5	had	experience	Undergo the named experience in a past frame.	She had a good day.	have_g5 past_s1	
+had_g6	had	feature or part	Bear the feature or part in question in a past frame.	She had blue eyes.	have_g6 past_s1	
+had_g7	had	continuing perfect	View a state as extending to the reference time in a past frame.	She had lived here since May.	have_g7 past_s1	
+had_g8	had	relationship	Stand in the specified relationship in a past frame.	She had a sister.	have_g8 past_s1	
+had_g9	had	consumption	Take food or drink in a past frame.	She had tea at noon.	have_g9 past_s1	
+having_g1	having	possession	Relate a holder to something possessed as a circumstance.	Having a map helped us find the trail.	have_g1	
+having_g2	having	perfect	Relate an earlier event to a later reference point as a circumstance.	Having finished the job, she went home.	have_g2	
+having_g3	having	obligation	Present an action as required as a circumstance.	Having to wait made us late.	have_g3	
+having_g4	having	causative	Arrange for another person to act as a circumstance.	Having Lee read aloud improved the lesson.	have_g4	
+having_g5	having	experience	Undergo the named experience as a circumstance.	She was having a bad day.	have_g5	
+having_g6	having	feature or part	Bear the feature or part in question as a circumstance.	Having blue eyes runs in our family.	have_g6	
+having_g7	having	continuing perfect	View a state as extending to the reference time as a circumstance.	Having lived here since May, she knows the neighborhood.	have_g7	
+having_g8	having	relationship	Stand in the specified relationship as a circumstance.	Having a sister taught me to share.	have_g8	
+having_g9	having	consumption	Take food or drink as a circumstance.	We were having tea at noon.	have_g9	
+do_g1	do	support	Preserve the event description while the surrounding question or denial supplies its force.	Do they sing?	-	Identity on the event description. No new independent event.
+do_g2	do	substitute	Recover an action or property from the preceding claim.	You play better than I do.	that_g4 action_s1	The antecedent supplies the specific content.
+do_g3	do	emphasis	Insist on the truth of the positive claim.	I do remember.	emphasize_s2 true_s3	
+do_g4	do	perform	Carry out the specified task.	We do the washing.	perform_s1 action_s1	
+does_g1	does	support	Preserve the description in a present question or denial.	Does Lee sing?	do_g1 present_s1	
+does_g2	does	substitute	Recover the previously indicated action in the present frame.	Lee sings and Jo does too.	do_g2 present_s1	
+does_g3	does	emphasis	Insist on a present claim.	Lee does remember.	do_g3 present_s1	
+does_g4	does	perform	Carry out a task in the present frame.	Lee does the washing.	do_g4 present_s1	
+did_g1	did	support	Preserve the description in a past question or denial.	Did Lee sing?	do_g1 past_s1	
+did_g2	did	substitute	Recover the previously indicated action in a past frame.	I sang and Jo did too.	do_g2 past_s1	
+did_g3	did	emphasis	Insist on a past claim.	I did remember.	do_g3 past_s1	
+did_g4	did	perform	Carry out a task in a past frame.	Lee did the washing.	do_g4 past_s1	
+can_g1	can	ability	Have the capability needed for an action.	She can swim.	have_g1 capability_s1 | able_s1	
+can_g2	can	possibility	Allow the event as possible under the circumstances.	Ice can crack.	possible_s3 | may_g1	
+can_g3	can	permission	Have permission to perform the action.	You can leave now.	have_g1 permission_s1 | may_g2	
+can_g4	can	request	Ask whether someone can act as a way of requesting the action.	Can you help?	can_g1 request_s2	
+could_g1	could	ability in the past	Possess the relevant ability at a past time.	I could swim at six.	can_g1 past_s1	
+could_g2	could	tentative possibility	Present the event as one open possibility.	The key could be upstairs.	can_g2 uncertainty_s2 | might_g1	
+could_g3	could	permission	Allow the action in a past or hypothetical situation.	At school we could leave early on Fridays.	can_g3 past_s1	Hypothetical permission uses a supposition instead of past time.
+could_g4	could	polite request	Make a request with extra deference.	Could you help?	can_g4 polite_s1	
+could_g5	could	conditional ability	Have the ability if the stated condition holds.	I could lift it with help.	can_g1 if_g1	
+will_g1	will	future	Locate an expected event after the current time.	We will arrive tomorrow.	after_g1 now_s1 | future_s1	
+will_g2	will	willingness	Express readiness to undertake an action.	I will help if you ask.	willingness_s1 | intention_s3	
+will_g3	will	habit	Present the event as characteristic conduct.	He will sit there for hours.	habit_s1 | usually_s1 behavior_s1	
+will_g4	will	prediction	Infer a likely fact from present evidence.	That will be the postman.	probable_s2 evidence_s1	
+will_g5	will	request	Ask whether the addressee is willing to act.	Will you help?	will_g2 request_s2	
+will_g6	will	command	Present a future action as obligatory.	You will report at six.	will_g1 must_g1	
+would_g1	would	future in the past	Locate an event after a past reference point.	She said she would return.	after_g1 past_s1	
+would_g2	would	willingness	Report or suppose readiness to act.	No one would help.	will_g2 past_s1	
+would_g3	would	past habit	Describe conduct characteristic of an earlier period.	We would walk home each day.	will_g3 past_s1	
+would_g4	would	tentative inference	Offer a tentative conclusion from the evidence.	That would be the postman.	will_g4 uncertainty_s2	
+would_g5	would	conditional result	Predict the result under a hypothetical condition.	I would go if invited.	if_g1 predict_s1	The premise can remain implicit.
+would_g6	would	polite request	Request an action by asking about willingness indirectly.	Would you help?	will_g5 polite_s1	
+must_g1	must	obligation	Treat the action as required under the relevant rule.	Visitors must sign in.	obligation_s1 | have_g3 | not_g1 may_g2	In the permission analysis negate both the permission and the act. A repeated prerequisite is listed once.
+must_g2	must	inference	Treat a conclusion as compelled by available evidence.	The key must be inside.	inference_s1 evidence_s1 necessary_s2	
+must_g3	must	necessity	Exclude the possibility of the contrary under the given conditions.	All life must end.	necessary_s3 | not_g1 can_g2	Negation takes two scopes in the modal paraphrase.
+may_g1	may	possibility	Leave open the possibility that the claim holds.	It may rain.	possibility_s2 | can_g2	
+may_g2	may	permission	Allow someone to do the named act.	You may enter.	allow_s2 | can_g3	
+may_g3	may	concession	Grant a possibility while maintaining a contrasting claim.	It may be small, but it works.	may_g1 though_g1	
+may_g4	may	wish	Express a wish for the outcome.	May you prosper.	wish_s2	
+might_g1	might	possibility	Present the outcome as possible with limited commitment.	It might rain.	may_g1 uncertainty_s2	
+might_g2	might	permission request	Ask permission tentatively.	Might I enter?	may_g2 request_s2 polite_s1	
+might_g3	might	concession	Grant a tentative possibility despite a contrast.	It might be slow, but it works.	might_g1 though_g1	
+might_g4	might	wish	Express a desired outcome in a more remote frame.	If only I might see her again!	may_g4 wish_s1	
+might_g5	might	suggestion	Offer a possible action for consideration.	You might try again.	might_g1 suggestion_s2	Advisory force is pragmatic.
+should_g1	should	advice or duty	Present conduct as desirable or called for by a standard.	You should apologize.	desirable_s1 rule_s1 | ought_g1	
+should_g2	should	expectation	Present the outcome as probable under normal conditions.	The bus should arrive soon.	probable_s2 normal_s2 | ought_g2	
+should_g3	should	tentative condition	Allow a possible contingency without predicting it.	Should you need help, call.	if_g1 may_g1	
+ought_g1	ought	duty	Give an action the force of a recommendation or moral duty.	We ought to thank her.	should_g1 | obligation_s1	Strength depends on the applicable standard.
+ought_g2	ought	expectation	Treat the outcome as likely given normal circumstances.	It ought to fit.	should_g2 | probable_s2 normal_s2	
+of_g1	of	part and whole	Identify the whole that includes the named part.	The handle of the cup broke.	part_s1 whole_s1 | have_g6	Reverse the order of holder and part for “have”.
+of_g2	of	subset or member	Identify the set from which members are selected.	Two of the boats sank.	in_g3 | member_s2 group_s1	A selection can be plural.
+of_g3	of	measure or contents	Identify what fills the container or makes up the measured portion.	She drank a cup of tea.	quantity_s1 substance_s1 | contain_s2	Literal containers and conventional measures may diverge.
+of_g4	of	material	Specify the substance forming an object.	It was a ring of gold.	material_s1 | from_g5	
+of_g5	of	owner	Identify the holder to whom the item belongs.	That is the property of the city.	have_g1 | own_s1	Possessor and possession appear in reverse order in the paraphrase.
+of_g6	of	property bearer	Identify the thing that bears a quality.	The color of the door faded.	have_g6 | attribute_s2	
+of_g7	of	agent	Identify who performs the named action.	The singing of the choir delighted us.	by_g1 | agent_s6	
+of_g8	of	affected participant	Identify the participant undergoing the named action.	The repair of the roof took days.	patient_s2 action_s1 | be_g4	
+of_g9	of	topic or depicted subject	Identify what a description or image represents.	A portrait of Jo hung there.	subject_s2 | about_g1	Depiction can require a visual representation.
+of_g10	of	origin	Identify the place or community of origin.	The poets of Rome wrote in Latin.	from_g1 | origin_s1	
+of_g11	of	kind specified	Identify the class whose particular variety is under discussion.	This is a type of moss.	kind_s1 class_s1	
+of_g12	of	cause	Specify the condition that brings about a result.	Many died of hunger.	because_g1 | from_g4	
+of_g13	of	measure value	Assign a measured value to the relevant dimension.	It reached a height of ten meters.	measure_s2 value_s1 | at_g4	
+of_g14	of	identifying name	Give a second expression identifying the same referent.	The city of Rome welcomed us.	be_g2 name_s1	
+of_g15	of	personal relation	Identify the person linked by the stated family or social tie.	A friend of Jo called.	have_g8 | relation_s1 person_s1	The noun specifies which tie.
+of_g16	of	selected relation	Supply the second term of a relation already specified by the description.	The key is independent of the lock.	relation_s1 context_s2	Underspecified. The governing concept must determine the relation.
+of_g17	of	collection makeup	Specify the kind of entities forming the named collection.	A flock of geese passed.	group_s1 member_s2 | of_g2 group_s1	The collection and its members reverse the direction of a selection.
+of_g18	of	time association	Identify the period to which something belongs.	Songs of the 1960s filled the hall.	in_g4	
+of_g19	of	domain association	Restrict a description to what concerns the named domain.	Avian means of or relating to birds.	relevant_s1 relation_s1 | in_g6	Can mark the domain of application of a definition.
+of_g20	of	possessed quality	Indicate a quality borne by the first participant.	A matter of importance arose.	with_g2 | have_g6	Direction differs from “the color of the door”.
+of_g21	of	removal	Identify what someone loses or is separated from.	They relieved him of his duties.	from_g3 removal_s1	
+of_g22	of	fractional time	Give the amount of time remaining before the hour.	It is ten of six.	to_g10	Regional.
+in_g1	in	interior	Place the item within the enclosing boundary of a container.	The key is in the box.	inside_g1 | contain_s2	Reverse container and contained item for “contain”.
+in_g2	in	geographic location	Place the item within the specified area.	The village is in France.	in_g1 area_s1 | within_g1 area_s1	
+in_g3	in	membership	Count the item as a member of the given class or group.	She is in the choir.	member_s2 | of_g2	Interchange set and member in the partitive paraphrase.
+in_g4	in	time interval	Locate the event during the indicated period.	It snowed in March.	during_g1 | when_g4 period_s1	The event may occupy only part of the named period.
+in_g5	in	state	Attribute the indicated condition to the participant.	The boat is in danger.	be_g1 state_s2	
+in_g6	in	field or respect	Limit the description to a domain or dimension.	They differ in size.	respect_s1 | of_g19	The property supplies the dimension.
+in_g7	in	medium	Identify the medium or form used to express something.	She wrote in ink.	medium_s1 | with_g3	
+in_g8	in	activity	Identify the activity in which someone participates.	He was engaged in debate.	activity_s1 participant_s1	
+in_g9	in	completion time	Measure the time needed to reach completion.	She finished in an hour.	duration_s1 end_s2 | for_g3 end_s2	
+in_g10	in	delay	Locate an event after the given waiting period.	The train leaves in an hour.	after_g1 duration_s1 | delay_s1	
+in_g11	in	clothing	Specify what covers or dresses someone.	The child in red waved.	wear_s3 | with_g2 clothing_s1	
+in_g12	in	proportion	Give a count relative to the total group size.	One in five agreed.	of_g2 proportion_s1 | per_g1	
+in_g13	in	arrangement	Specify the pattern in which items are organized.	Stand in rows.	arrangement_s2	
+in_g14	in	entry	Describe movement to the interior.	Put the key in the box.	into_g1 | to_g1 in_g1	
+in_g15	in	circumstances	Identify the situation under which the claim holds.	In an emergency, call us.	under_g3 | if_g1 circumstance_s1	
+in_g16	in	manner	Specify the way an act is performed.	She spoke in haste.	with_g4 | manner_s1	
+in_g17	in	cause or occasion	Identify the action through which a result arises.	In helping us, she saved time.	by_g2 | while_g1 result_s1	Causal force can depend on context.
+to_g1	to	destination	Identify the intended or reached endpoint of movement.	We walked to the bridge.	destination_s1 | toward_g1 endpoint_s1	Reaching the endpoint depends on the event.
+to_g2	to	recipient	Identify the participant receiving a transferred item or message.	Give the book to Jo.	recipient_s1 | recipient_s2	
+to_g3	to	event complement	Present an action or state as the content of another attitude, capacity or event.	I hope to leave.	action_s1 content_s2 | state_s2 content_s2	No independent claim that the event happened.
+to_g4	to	purpose	Present the event as the goal of an action.	I stopped to rest.	for_g1 | purpose_s1	
+to_g5	to	range endpoint	Specify the final limit of a stated span.	The shop opens from nine to five.	limit_s2 | until_g1	Inclusion of the limit depends on the scale.
+to_g6	to	comparison or ratio	Give the standard or second quantity of a comparison.	The vote was two to one.	comparison_s2 | proportion_s1	
+to_g7	to	orientation	Give the reference point for a directional relation.	The river lies to the east of town.	direction_s2 | toward_g1	Directional reference need not imply motion.
+to_g8	to	target of a relation	Identify the participant toward which a relation or response is directed.	The dog reacted to the noise.	toward_g2 | relation_s1 semantic_role_s1	The response supplies the specific relation.
+to_g9	to	resulting state	Identify the condition reached through a change.	Water turned to ice.	into_g2 | change_s1 state_s2	
+to_g10	to	time before	Measure the remaining interval before the named time.	It is ten to six.	before_g1 interval_s1	
+to_g11	to	experiencer	Identify whose experience or judgment is reported.	It sounds good to me.	experience_s3 | judgment_s1	Either perception or judgment may dominate.
+to_g12	to	extent	Give the degree an effect reaches.	She was moved to tears.	degree_s1 result_s1	
+to_g13	to	attachment	Indicate the other endpoint of a physical connection.	Tie the boat to the post.	connect_s1	
+to_g14	to	prospective requirement	Present the action as scheduled or directed.	You are to wait here.	plan_s1 | must_g1	The construction can convey a plan or an order.
+to_g15	to	unexpected outcome	Report the eventual outcome of an earlier event.	She returned to find the door open.	after_g1 result_s1	Temporal sequence need not imply causation.
+to_g16	to	correspondence	Assign each item its corresponding count or unit.	There are twelve inches to a foot.	per_g1 unit_s1	
+for_g1	for	purpose or function	Identify what an action or object is intended to accomplish.	A blade for cutting glass lay nearby.	purpose_s2 | to_g4 | function_s2	
+for_g2	for	beneficiary	Identify who benefits from the action.	I carried the bag for Lee.	beneficiary_s2 | benefit_s2 recipient_s1	
+for_g3	for	duration	Measure the interval over which something continues.	It rained for hours.	duration_s1 | throughout_g1 period_s1	
+for_g4	for	exchange	Specify what is given in return.	She sold it for ten dollars.	exchange_s3 | price_s2	
+for_g5	for	reason	Give the reason for an action or judgment.	They praised her for honesty.	because_g2 | reason_s1	
+for_g6	for	intended recipient	Identify the intended receiver of an item or message.	There is a letter for you.	to_g2 intended_s1	
+for_g7	for	destination	Identify the intended end of a journey.	The train left for York.	to_g1 intended_s1	
+for_g8	for	support	Identify the cause or proposal someone favors.	I voted for the motion.	support_s2 | not_g1 against_g1	The second analysis assumes a forced two-way choice.
+for_g9	for	representation or substitution	Identify whose place someone takes or what another item stands for.	Lee spoke for the committee.	agent_s2 | instead_s1	Representation need not require absence.
+for_g10	for	comparison standard	Give the class or circumstances against which a judgment is made.	She is tall for her age.	than_g1 standard_s1 | respect_s1 standard_s1	
+for_g11	for	scheduled time	Identify the planned occasion of the event.	The hearing is set for Monday.	at_g2 plan_s1	
+for_g12	for	distance	Measure the length traversed or occupied.	The path runs for a mile.	distance_s3	
+for_g13	for	event participant	Identify the participant whose possible action is under consideration.	It is time for Jo to leave.	semantic_role_s1 to_g3	The infinitive determines the participant's role.
+for_g14	for	explanation	Introduce the grounds for the preceding assertion.	We turned back, for it was late.	because_g2	
+for_g15	for	suitability	Identify the intended user or appropriate use.	These boots are suitable for children.	suitable_s1	
+for_g16	for	object sought	Identify the goal of a search, desire or request.	We searched for the key.	goal_s1 | object_s2	
+for_g17	for	occasion	Identify the event for which something is chosen or prepared.	She wore red for the wedding.	for_g1 event_s1	
+for_g18	for	concession	Leave the main claim standing despite the stated consideration.	For all his faults, I trust him.	despite_g1	Joint meaning of “for all”.
+by_g1	by	agent	Identify the performer of the action viewed from another participant's role.	The gate was opened by Lee.	agent_s6 | action_s1 agent_s1	
+by_g2	by	means	Identify the method by which a result is obtained.	They cooled it by stirring.	means_s1 | through_g3	
+by_g3	by	proximity	Locate something next to the reference point.	Sit by the fire.	beside_g1 | near_g1	
+by_g4	by	deadline	Place completion at or before the specified time.	Submit the form by noon.	at_g2 or_g1 before_g1 | deadline_s1	
+by_g5	by	route	Identify a point or route traversed on the journey.	We went by the coast road.	via_g1	
+by_g6	by	amount of change	Measure the difference between the two values.	Prices rose by ten dollars.	difference_s5 change_s1	
+by_g7	by	standard or basis	Identify the criterion or rule used to judge or act.	Sort the cards by color.	standard_s1 | on_g6	
+by_g8	by	unit or grouping	Specify the unit by which an amount is counted or charged.	They charge by the hour.	per_g1 unit_s1	
+by_g9	by	time during	Locate an activity in the named period.	They travel by night.	during_g1 | in_g4	
+by_g10	by	dimensions or multiplication	Supply the second factor or dimension of a product.	The board is two feet by three.	multiplication_s3	Dimensions also specify a shape.
+by_g11	by	authorship	Identify the creator of the named work.	I read a poem by Li.	author_s1 | by_g1 authorship_s1	
+by_g12	by	cause	Identify a force or event that produces an effect.	The field was flooded by rain.	cause_s1 | because_g1	
+by_g13	by	characterizing feature	Identify a property that distinguishes or marks its bearer.	The bird is distinguished by a red crest.	attribute_s2 | with_g2	The description supplies the diagnostic force of the feature.
+by_g14	by	passing	Describe motion past a landmark.	The cyclists went by the house.	past_g1	
+by_g15	by	independent action	Exclude assistance or companions.	She did it by herself.	without_g2 | without_g3	Joint meaning with a reflexive. Companionship and help differ.
+with_g1	with	accompaniment	Identify who or what is present together with a participant.	Lee came with Jo.	together_s4 | and_g2 together_s3	Companionship may be looser than joint agency.
+with_g2	with	possession or feature	Attribute an item, part or quality to its holder.	A bird with red wings appeared.	have_g6 | have_g1	
+with_g3	with	instrument	Identify the tool used to carry out an act.	She cut it with scissors.	instrument_s2 | by_g2	A means narrowed to an instrument.
+with_g4	with	manner	Specify how an action is performed.	He replied with care.	manner_s1 | in_g16	
+with_g5	with	cause	Indicate the state that explains an effect.	He shook with fear.	because_g1 | from_g4	
+with_g6	with	material or contents	Identify what fills, covers or supplies something.	Fill it with water.	of_g3 | content_s1	
+with_g7	with	other participant	Identify the other party to an interaction.	She negotiated with the owner.	interaction_s1 partner_s2 | between_g4	
+with_g8	with	target or concern	Identify what an attitude or concern is directed toward.	I was angry with them.	toward_g2 | to_g8	
+with_g9	with	coincidence	Locate one change or event alongside another.	The birds rose with the sun.	when_g4 | simultaneous_s1	
+with_g10	with	circumstance	Supply the background condition accompanying a claim.	With the door shut, the room grew warm.	in_g15 | circumstance_s1	
+with_g11	with	agreement	Identify the position or standard something accords with.	The report agrees with the record.	consistent_s1	
+with_g12	with	parting	Identify what a participant relinquishes.	He parted with his watch.	from_g3	The separation comes from the action of parting.
+with_g13	with	comparison	Give the item used as the comparison standard.	Compare the copy with the original.	to_g6 | comparison_s2	
+with_g14	with	addition	Include a further component in a combination.	Mix flour with water.	and_g2 add_s2	
+on_g1	on	surface contact	Place something in contact with the indicated surface.	A stain appeared on the wall.	surface_s2 contact_s3	
+on_g2	on	support	Identify what carries the weight of an object.	The book lay on the shelf.	on_g1 support_s8 | support_s7	
+on_g3	on	topic	Identify what the discussion or text concerns.	She wrote a book on birds.	about_g1 | topic_s1	
+on_g4	on	calendar time	Locate the occurrence within the named day or date.	They arrived on Tuesday.	in_g4 | during_g1	
+on_g5	on	state or activity	Name the activity or status in force.	The guards are on duty.	in_g5 | in_g8	
+on_g6	on	basis	Identify what supplies the basis of a judgment or dependence.	The case rests on evidence.	basis_s1 | by_g7	
+on_g7	on	target	Identify the person or thing affected by an action.	The tax on fuel rose.	to_g8 | patient_s2	
+on_g8	on	channel	Specify the medium through which a message reaches others.	I heard it on the radio.	via_g2 | medium_s1	
+on_g9	on	membership	Identify the organized group to which someone belongs.	Lee serves on the board.	in_g3	
+on_g10	on	immediate succession	Locate the event immediately after the given event.	On arrival, call home.	after_g1 next_s1 | upon_g2	
+on_g11	on	border location	Locate something at the edge of a feature.	A town on the river grew rapidly.	by_g3 boundary_s2	
+on_g12	on	continuation	Extend an activity into the next interval.	They played on.	after_g1 activity_s1	The event persists across the boundary.
+on_g13	on	active state	Present the device or supply as operating.	The light is on.	not_g1 off_g2	Assumes a two-state device.
+on_g14	on	dependence	Identify a resource that sustains someone or something.	The stove runs on gas.	means_s2 | on_g6	
+on_g15	on	aboard	Locate a traveler or object aboard a vehicle.	They met on the train.	at_g1 travel_s1	Enclosure is unnecessary.
+at_g1	at	location	Treat the indicated location as the relevant point for locating something.	Meet me at the gate.	location_s1 point_s2 | be_g7	Precision varies with context.
+at_g2	at	time	Locate the event at the specified time point.	We met at noon.	point_in_time_s1 | when_g1	Context supplies precision.
+at_g3	at	target	Give the intended target of directed activity.	Throw the ball at the wall.	target_s1 | toward_g1	
+at_g4	at	rate or level	Locate a value on the scale indicated.	Water froze at zero degrees.	level_s1 value_s1	
+at_g5	at	activity	Present a person as engaged in the named activity.	She is at work.	in_g8	
+at_g6	at	cause	Name the stimulus for a response.	They laughed at the joke.	because_g1 | stimulus_s1	
+at_g7	at	respect	Identify the skill or area in which an assessment holds.	Jo is good at chess.	in_g6	
+at_g8	at	occasion	Locate a participant at a gathering or event.	We met at a concert.	event_s1 at_g1	
+from_g1	from	place of origin	Identify the place where movement or existence begins.	The river flows from a lake.	origin_s1 | source_s1	
+from_g2	from	starting time	Identify the earliest time of the stated span.	They worked from noon until dusk.	starting_point_s1 time_s5 | since_g1	No continuation to the present is implied.
+from_g3	from	separation	Identify what another thing leaves or is kept apart from.	They removed ice from the road.	separation_s2 | away_s4	
+from_g4	from	cause	Identify what gives rise to the outcome.	He shivered from cold.	because_g1 | of_g12	
+from_g5	from	material	Identify the substance transformed to produce something.	Paper is made from wood.	material_s1 change_s1 | of_g4	
+from_g6	from	distinction	Identify the second term of a difference.	Copper differs from gold.	difference_s1 comparison_s2 | than_g1 different_s1	
+from_g7	from	prevention	Identify the event kept from happening.	The fence kept them from falling.	prevention_s1	
+from_g8	from	informational source	Identify who or what supplies a message or evidence.	We heard from Jo.	source_s5 | source_s2	Sources can be people or documents.
+from_g9	from	range start	Supply the initial limit of an ordered range.	The scale runs from one to ten.	starting_point_s1 scale_s1	
+from_g10	from	viewpoint	Identify the position used to evaluate or observe something.	From my perspective it fits.	position_s3	
+from_g11	from	distance reference	Set the point relative to which distance is measured.	We stood a mile from town.	distance_s3 at_g1	
+into_g1	into	motion inside	Give an interior as the destination of movement.	The ball rolled into the box.	to_g1 in_g1 | in_g14	
+into_g2	into	change of state	Give the resulting state of a transformation.	Ice melted into water.	to_g9 | change_s1 state_s2	
+into_g3	into	division	Give the units resulting from a division.	Cut the loaf into slices.	into_g2 part_s1 | division_s2 change_s1	
+into_g4	into	collision	Identify what motion brings another object into contact with.	The cart ran into a fence.	collision_s2 | to_g1 contact_s2	
+into_g5	into	inquiry	Identify the subject being investigated.	An inquiry into costs began.	about_g1 inquiry_s1	
+into_g6	into	membership	Present entry as a change to membership in a group.	They admitted Jo into the club.	into_g2 in_g3	
+into_g7	into	extension in time	Extend an activity past the start of the following period.	They worked into the night.	after_g1 beginning_s2 during_g1	
+into_g8	into	interest	Present someone as strongly interested in a subject.	Lee is into jazz.	attention_s1 topic_s1	Informal, with interest supplied by the construction.
+onto_g1	onto	movement to a surface	Make a surface the endpoint of movement.	The cat jumped onto the ledge.	to_g1 on_g1	
+onto_g2	onto	transfer of responsibility	Shift a burden or duty to another participant.	She shifted the task onto me.	to_g2 responsibility_s1	
+onto_g3	onto	access or outlook	Give the space an opening leads to or faces.	The doors open onto the garden.	to_g1 toward_g1	
+without_g1	without	absence	Deny that the bearer has the indicated feature or item.	A house without windows stood there.	not_g1 with_g2 | no_g1 have_g6	
+without_g2	without	unaccompanied	Exclude the indicated companion.	Lee came without Jo.	not_g1 with_g1	
+without_g3	without	unused instrument	Exclude use of the specified tool or resource.	Cut it without a knife.	not_g1 with_g3	
+without_g4	without	absent circumstance	Exclude an otherwise possible accompanying condition or event.	She left without speaking.	not_g1 with_g10 | and_g1 not_g1	The excluded event shares the relevant situation.
+without_g5	without	outside	Locate something beyond the enclosure.	A sentry stood without the walls.	outside_g1	Archaic.
+before_g1	before	earlier time	Place the first event earlier than the reference time or event.	Leave before noon.	earlier_s2 | after_g1 | before_s1	Converse with the time arguments exchanged.
+before_g2	before	prior position	Place something earlier in an ordered series.	B comes before C.	before_g1 sequence_s1 | after_g2	Converse with arguments exchanged.
+before_g3	before	front	Locate something on the forward side of a reference object.	A field lay before us.	front_s1 location_s1 | behind_g1	Converse assumes a shared orientation.
+before_g4	before	priority	Give the first consideration greater importance.	Safety comes before speed.	priority_s1 | more_g2 important_s1	
+before_g5	before	presence	Place someone in the presence or hearing of a person or authority.	He appeared before the judge.	at_g1 person_s1	The setting can supply institutional authority.
+after_g1	after	later time	Place the first event later than the reference time or event.	We left after noon.	later_s3 | before_g1	Converse with arguments exchanged.
+after_g2	after	later position	Place something later in an ordered series.	C comes after B.	sequence_s1 later_s1 | before_g2	Converse with arguments exchanged.
+after_g3	after	following in space	Describe movement behind a preceding participant.	The dog ran after me.	behind_g1 movement_s2	
+after_g4	after	model or namesake	Identify the person or pattern used as a model.	The child was named after Jo.	example_s3 | like_g1	The naming action supplies what is copied.
+after_g5	after	pursuit	Identify the object sought.	What are you after?	for_g16	
+after_g6	after	despite	Maintain the claim contrary to an expectation raised by previous facts.	After all that, he stayed.	despite_g1	Often in “after all”.
+about_g1	about	topic	Identify what the message or thought concerns.	We talked about rain.	topic_s1 | on_g3	
+about_g2	about	approximation	Indicate a value close to the stated one.	About ten remained.	approximately_s1 | near_g3	
+about_g3	about	surrounding	Locate something around a central point.	A scarf lay about her shoulders.	around_g1	
+about_g4	about	imminence	Place an event just beyond the current time.	She was about to leave.	after_g1 near_g2	Joint prospective reading.
+about_g5	about	scattered locations	Spread activity across an area without a fixed destination.	The children ran about the yard.	around_g3	
+above_g1	above	greater height	Assign a greater vertical position than the reference object.	The lamp hung above the table.	height_s1 more_g1 | above_s4 | below_g1	Converse height comparison.
+above_g2	above	greater value	Exceed the specified scale value.	Scores above ten qualify.	more_g1 | over_g4	
+above_g3	above	earlier text	Point to material earlier in the text.	See the example above.	before_g2 | above_s2	
+above_g4	above	superior rank	Give the first person a higher rank or authority.	She ranks above me.	more_g2 level_s2 | over_g6	
+under_g1	under	lower position	Locate something vertically below a reference object, often under its footprint.	A cat slept under the chair.	below_g1 | beneath_g1	Horizontal overlap is typical.
+under_g2	under	authority	Identify the power, person or rule controlling the situation.	He served under Lee.	control_s1 | over_g6	Control relation reversed.
+under_g3	under	condition	Specify the circumstances under which a claim holds.	The tank is under pressure.	in_g5 | circumstance_s1	
+under_g4	under	lower value	Fall short of the stated quantity or threshold.	The fare was under ten dollars.	less_g1 | below_g2	
+under_g5	under	classification	Identify a category or name used to group an item.	File this under travel.	in_g3 class_s1	
+under_g6	under	period of rule	Place an event during someone's administration.	The town grew under the king.	during_g1 under_g2	
+under_g7	under	in progress	Identify an activity currently being applied to something.	The road is under repair.	be_g4 be_g5	
+below_g1	below	lower position	Assign a smaller vertical position than the reference point.	The valley lay below us.	height_s1 less_g1 | below_s1 | above_g1	Converse height comparison.
+below_g2	below	lower value	Take a value smaller than the stated standard.	The temperature is below zero.	less_g1 | under_g4	
+below_g3	below	later text	Point forward in the text.	See the table below.	after_g2 | below_s2	
+below_g4	below	lower rank	Give the first person a lower rank.	He ranks below me.	less_g2 level_s2 | above_g4	Converse with participants exchanged.
+over_g1	over	higher position	Place the first item above the reference object.	A bird hovered over the roof.	above_g1	
+over_g2	over	covering	Extend across the surface of something as a cover.	Spread a cloth over the table.	cover_s1 | on_g1 across_g2	
+over_g3	over	crossing	Trace a path across or above an obstacle.	The horse jumped over the fence.	across_g1 above_g1	
+over_g4	over	greater value	Exceed the given count, measure or degree.	Over fifty came.	more_g1 | above_g2	
+over_g5	over	time span	Locate an event or change across the indicated period.	Sales rose over the summer.	during_g1 | over_s5	May concern aggregate change.
+over_g6	over	control	Identify those subject to a person's authority.	She has power over the staff.	control_s1 | under_g2	Converse of being under authority.
+over_g7	over	topic or dispute	Supply the issue that a discussion or dispute concerns.	They argued over money.	about_g1	
+over_g8	over	repetition	Repeat the event from the start.	Read it over again.	another_g1 event_s1	
+over_g9	over	completion	Identify the event as finished.	The storm is over.	over_s2	
+over_g10	over	distribution	Extend across many parts of an area.	Snow lay all over town.	throughout_g2 | over_s4	
+through_g1	through	path through an interior	Enter, traverse and leave the specified medium or region.	They walked through the tunnel.	into_g1 out_g1 in_g1 | through_s4 inside_g1	A traversing path may be viewed in part.
+through_g2	through	duration	Continue across the stated time span.	They slept through the storm.	throughout_g1 | through_s3	
+through_g3	through	means or intermediary	Identify how or through whose agency a result is obtained.	They found work through a friend.	by_g2 | via_g2 | means_s1	
+through_g4	through	inclusive endpoint	Extend the span to include its final unit.	Open Monday through Friday.	to_g5 and_g1 in_g4	Both endpoints are included in this use.
+through_g5	through	completion	Reach the end of a task or process.	She read the book through.	through_s5 | to_g5 end_s1	
+through_g6	through	cause	Identify the circumstance producing a result.	The error arose through haste.	because_g1	
+among_g1	among	surrounded	Place something in the midst of several other things.	A path winds among the trees.	in_g1 group_s1 | between_g1 plural_s2	No fixed pair of boundaries.
+among_g2	among	membership	Include the item as one member of a group.	Jo was among the winners.	in_g3 | of_g2	
+among_g3	among	distribution	Divide something across members of a group.	Share it among the guests.	between_g6 plural_s2	
+among_g4	among	interaction	Identify the people within whose group an interaction occurs.	Agreement among the parties grew.	between_g4 group_s1	
+between_g1	between	spatial interval	Locate something in the intervening region determined by distinct reference points.	A bench stood between two doors.	location_s1 boundary_s2 two_s1	The frame determines which region intervenes.
+between_g2	between	time interval	Place an event after the earlier and before the later time.	Call between noon and two.	after_g1 and_g1 before_g1	Strict interior reading.
+between_g3	between	scalar range	Locate a value above the lower bound and below the upper one.	Choose a number between two and five.	above_g2 and_g1 below_g2	Endpoint inclusion varies by context.
+between_g4	between	interaction	Identify the separate participants in a mutual relation.	Trade between the two towns grew.	interaction_s1 group_s1	
+between_g5	between	comparison or choice	Identify the alternatives being distinguished or considered.	Choose between tea and coffee.	or_g2 choose_s1 | comparison_s2	Contrast requires alternatives, choice also requires selection.
+between_g6	between	distribution	Apportion a total across the distinct participants.	Divide the cost between us.	into_g3 each_g1 | among_g3	No equality of shares implied.
+of_g23	of	content specification	Identify the act, process or property by stating what it consists in.	The act of signing made it binding.	be_g2 content_s2 | of_g11 action_s1	The second analysis classifies the particular action as an act or process.
+of_g24	of	dimension measured	Identify the quantity or dimension a unit measures.	A meter is a unit of length.	unit_s1 quantity_s1	
+of_g25	of	spatial reference	Give the landmark from which a direction is reckoned.	The farm lies east of town.	from_g11 direction_s2 | to_g7	
+around_g1	around	surrounding	Extend on several or all sides of a central item.	A fence runs around the garden.	surround_s2 | about_g3	
+around_g2	around	approximation	Indicate a nearby value or time.	Around twenty people came.	about_g2 | approximately_s1	
+around_g3	around	scattered locations	Locate movement or objects at various points in an area.	Flowers grew around the yard.	about_g5 | in_g2 plural_s2 location_s1	
+around_g4	around	circular path	Follow a curved path about a center.	A runner went around the track.	circular_s3 | around_g1 movement_s2	
+around_g5	around	avoidance	Take an indirect route that avoids the obstacle.	Walk around the puddle.	route_s1 avoidance_s1	
+around_g6	around	nearby presence	Report that someone is in the vicinity.	Is Jo around?	near_g1 | proximity_s2	
+across_g1	across	crossing	Move from one side of a space to the other.	We swam across the river.	from_g1 to_g1 side_s3 other_g1	
+across_g2	across	distribution	Extend activity or presence over a range of places.	Prices rose across the country.	throughout_g2 | over_g10	
+across_g3	across	opposite side	Locate something on the far side relative to an observer.	The shop is across the street.	beyond_g1 | opposite_s2 side_s3	
+throughout_g1	throughout	full duration	Apply the claim over the entire interval.	It rained throughout the night.	during_g1 all_g2 | through_g2 | throughout_s1	Repetition may count as continuity at a suitable scale.
+throughout_g2	throughout	entire area	Apply the claim across all relevant parts of the area.	Music sounded throughout the house.	in_g1 every_g1 part_s1 | across_g2	
+during_g1	during	within a period	Locate the event inside the time occupied by a period or another event.	I woke during the storm.	in_g4 | period_s1 when_g4	
+during_g2	during	whole period	Extend the state over the full period under discussion.	The museum stayed closed during the entire winter.	throughout_g1 | all_g2 in_g4	Full coverage may be supplied by the event or “entire”.
+while_g1	while	time overlap	Locate events in partly or wholly overlapping time spans.	I read while she cooked.	during_g1 | when_g4	Complete simultaneity is unnecessary.
+while_g2	while	contrast	Set differing statements alongside each other.	One sang while the other danced.	whereas_g1 | but_g1	
+while_g3	while	concession	Grant the first claim despite its apparent conflict with the second.	While I agree, I cannot help.	though_g1 | although_g1	
+beyond_g1	beyond	far side	Locate something farther away than the reference landmark.	Hills rise beyond the lake.	beyond_s2 | past_g1	
+beyond_g2	beyond	later time	Continue later than the given time limit.	They worked beyond midnight.	after_g1 | past_g2	
+beyond_g3	beyond	excess	Exceed the stated degree, ability or boundary.	The cost is beyond our means.	more_g1 limit_s1 | past_g3	
+beyond_g4	beyond	addition	Add a case outside the range already considered.	Beyond rent, we pay for heat.	besides_g1 | beyond_s3	
+outside_g1	outside	exterior	Locate something in the region beyond an enclosing boundary.	Wait outside the gate.	exterior_s1 | not_g1 inside_g1	Negative complement ignores the boundary itself.
+outside_g2	outside	nonmembership	Exclude the item from membership or scope.	She works outside the organization.	not_g1 in_g3	
+outside_g3	outside	exception	Leave the named case out of consideration.	Outside of Jo, nobody knew.	except_g1	
+outside_g4	outside	time exclusion	Locate an event away from the specified time span.	Do not call outside office hours.	not_g1 during_g1	
+inside_g1	inside	interior	Locate the object on the inner side of a boundary.	Look inside the box.	interior_s1 | in_g1 | not_g1 outside_g1	Complement analysis assumes a boundary convention.
+inside_g2	inside	time limit	Complete the event before the stated interval has elapsed.	They finished inside an hour.	within_g2	
+inside_g3	inside	group membership	Locate a participant within an organization.	News spread inside the party.	in_g3	
+behind_g1	behind	rear side	Locate something toward the back of the reference object.	The shed stands behind the house.	rear_s2 location_s1 | before_g3	Converse in a shared reference frame.
+behind_g2	behind	lag	Place progress earlier than expected at the same time.	The train is behind schedule.	later_s3 plan_s1 | delay_s1	
+behind_g3	behind	responsibility	Identify the person or force producing an outcome.	Who was behind the change?	by_g1 | cause_s1	
+behind_g4	behind	support	Identify the person or cause supported.	We stand behind the plan.	for_g8 | support_s2	
+behind_g5	behind	earlier experience	Treat an event as already past for someone.	The worst is behind us.	past_s1 | before_g1 now_s1	
+beside_g1	beside	adjacent	Locate something close to one side of the reference object.	Sit beside me.	near_g1 side_s3 | by_g3	
+beside_g2	beside	comparison	Set something next to a standard for comparison.	Beside her work, mine looks plain.	with_g13 | comparison_s2	
+beside_g3	beside	irrelevance	Put a consideration outside the relevant issue.	The cost is beside the point.	not_g1 relevant_s1	Meaning of the whole phrase “beside the point”.
+besides_g1	besides	addition	Include the stated case along with the others.	Besides tea, we served coffee.	and_g1 additional_s1 | with_g14	
+besides_g2	besides	exception	Exclude a case from a general or negative claim.	Nobody besides Lee knew.	except_g1	
+since_g1	since	starting time	Extend from the specified earlier time to a reference time.	It has rained since dawn.	from_g2 until_g1 | from_g2 throughout_g1	A single event can also occur within the resulting interval.
+since_g2	since	reason	Give the accepted reason for the claim.	Since it is late, let us leave.	because_g2 | because_g1	
+since_g3	since	intervening period	Place an occurrence somewhere in the interval following a known event.	I have seen her once since.	during_g1 after_g1 that_g4	
+until_g1	until	ending time	Continue a state or activity up to the specified time.	They waited until dawn.	to_g5 duration_s1 | before_g1 throughout_g1	Whether the endpoint counts depends on context.
+until_g2	until	earliest occurrence	Exclude an occurrence before the stated time.	She did not arrive until noon.	not_g1 before_g1	The denial is counted once. Arrival at the endpoint is often inferred.
+underneath_g1	underneath	lower position	Place something below a nearby item or covering layer.	The mat lies underneath the cloth.	under_g1 | beneath_g1	
+underneath_g2	underneath	concealed aspect	Identify a feature hidden by an outward appearance.	Underneath the smile was anxiety.	behind_g1 cover_s3	Figurative location.
+within_g1	within	enclosure	Locate an item inside the stated boundaries.	They stayed within the walls.	inside_g1 | in_g1	
+within_g2	within	time limit	Require no later than the end of the specified interval.	Reply within a week.	by_g4 interval_s1 | inside_g2	
+within_g3	within	membership	Locate the referent in the stated group or domain.	The dispute arose within the team.	in_g3	
+within_g4	within	tolerance	Let the difference from the standard be at most the stated amount.	The estimate was within a dollar of the cost.	not_g1 more_g1 difference_s5	
+within_g5	within	spatial limit	Place something at a distance no greater than the specified one.	Stay within ten meters of me.	within_g4 distance_s3	
+toward_g1	toward	direction	Orient motion or attention in the direction of a goal without asserting arrival.	They walked toward the sea.	direction_s2 | towards_g1	
+toward_g2	toward	attitude target	Identify the person or thing at which a response or attitude is directed.	She was kind toward us.	to_g8 | towards_g2 | aim_s3 relation_s1	
+toward_g3	toward	approximate time	Place an event as a later time approaches.	It grew colder toward nightfall.	before_g1 near_g2 | towards_g3	
+toward_g4	toward	contribution	Apply part of the resources to an intended outcome.	This money goes toward repairs.	for_g1 part_s1 | towards_g4	
+towards_g1	towards	direction	Give the direction of movement or orientation.	He turned towards home.	toward_g1	
+towards_g2	towards	attitude target	Identify the recipient or object of an attitude.	She is generous towards strangers.	toward_g2	
+towards_g3	towards	approximate time	Indicate an approaching time.	Towards evening it rained.	toward_g3	
+towards_g4	towards	contribution	Direct resources to a goal.	Put this towards the fare.	toward_g4	
+along_g1	along	lengthwise course	Follow the length or course of the stated feature.	Walk along the path.	route_s1 direction_s1	
+along_g2	along	beside a route	Locate items beside or at positions on a line or path.	Trees grew along the road.	beside_g1 route_s1 | on_g1 route_s1	
+along_g3	along	accompaniment	Include someone as a companion.	Jo came along with us.	with_g1 | along_s2	
+along_g4	along	progress	Describe progress through a sequence or task.	How far along are you?	progress_s1 sequence_s1	
+upon_g1	upon	surface	Place something on the named surface.	The book lay upon the desk.	on_g1	
+upon_g2	upon	immediate succession	Locate one event directly after another.	Upon arrival, ring the bell.	on_g10 | after_g1 next_s1	
+upon_g3	upon	dependence	Name the basis or condition of a result.	Success depends upon care.	on_g6	
+upon_g4	upon	target	Give the affected or addressed participant.	They imposed a tax upon imports.	on_g7	
+upon_g5	upon	repeated addition	Present another instance after one of the same kind.	Wave upon wave reached the beach.	after_g2 another_g1	
+except_g1	except	exclusion	Remove the specified case before applying the general description.	All except Jo came.	exclude_s3 | but_g2	
+except_g2	except	conditional exception	Hold the claim unless the stated condition applies.	We walk except when it rains.	unless_g1	
+except_g3	except	qualification	Introduce a fact that limits an otherwise applicable claim.	It fits except that it is too long.	but_g1	
+against_g1	against	opposition	Identify the person, course or idea opposed.	We voted against the plan.	opposition_s1 | opposed_s1	
+against_g2	against	contact	Locate something pressed or resting in contact with a surface.	Lean the board against the wall.	contact_s3 on_g1	Pressure or support is usual.
+against_g3	against	protection	Identify the threat an action is meant to prevent.	A barrier against floods was built.	for_g1 protection_s1	
+against_g4	against	background	Give the contrasting background of a visible item.	The trees stood out against the sky.	contrast_s1 surface_s2	A background can be nonphysical.
+against_g5	against	comparison	Specify the standard used to check something.	Check the invoice against the order.	with_g13 | standard_s1 comparison_s2	
+against_g6	against	violation	Indicate a rule or expectation with which an act conflicts.	That goes against the rules.	not_g1 consistent_s1	
+against_g7	against	anticipation	Identify a possible event for which provision is made.	They saved food against the winter.	for_g1 possible_s3	
+against_g8	against	competitor	Name the opposing party in a contest.	Lee played against Jo.	versus_g1 | competition_s3 other_g1	
+than_g1	than	comparison standard	Identify the standard relative to which the stated difference is measured.	Jo is taller than Lee.	standard_s1 comparison_s2 | to_g6	
+than_g2	than	preference or exclusion	Introduce the alternative set aside in a contrast of choices.	We decided to walk rather than wait.	instead_s1 | rather_g1	The phrase supplies the preference or contrast.
+as_g1	as	role or class	Attribute the named role or function to the participant.	He worked as a guide.	role_s1 | be_g1 function_s2	
+as_g2	as	degree comparison	Use a standard degree and say the actual degree reaches it.	The table is as wide as the door.	not_g1 less_g2 | equality_s1 degree_s1	The equality analysis is for an exact match. A lower bound alone is weaker.
+as_g3	as	similar manner	Use the stated event or description as a model for how something happens.	Do as I did.	like_g1 manner_s1 | like_g3	
+as_g4	as	time	Present events as overlapping in time.	It rang as we left.	when_g4 | while_g1	
+as_g5	as	reason	Give a circumstance as grounds for the claim.	As it was late, we left.	since_g2 | because_g2	
+as_g6	as	example	Present a member as illustrating a wider class.	We grow herbs such as mint.	such_g2 | example_s1	Joint meaning of “such as”.
+as_g7	as	concession	Acknowledge a circumstance without giving up the main claim.	Tired as she was, she finished.	though_g1	
+as_g8	as	classification by judgment	Report the identity or class someone assigns in a judgment or description.	They regarded it as a mistake.	be_g1 judgment_s1 | refer_s3	
+as_g9	as	result	Link a stated degree to a resulting event.	He was so weak as to need help.	that_g6 | so_g3 result_s1	Joint meaning of “so … as to”.
+as_g10	as	proportional change	Link changes in two quantities over the same progression.	As pressure rises, volume falls.	as_g4 change_s1 relation_s1	
+as_g11	as	hypothetical comparison	Compare conduct with an imagined situation.	She spoke as if she knew.	if_g4 | as_g3 if_g1	Joint meaning of “as if”.
+like_g1	like	similarity	Attribute resemblance in the relevant respect.	The stone looks like glass.	similarity_s1 | as_g3 respect_s1	The manner paraphrase compares only the relevant respect.
+like_g2	like	example	Identify an example of a wider class.	Fruits like pears keep well.	such_g2 | example_s1	
+like_g3	like	manner	Match the manner of another event.	Do it like I showed you.	as_g3 | like_g1 manner_s1	
+like_g4	like	hypothetical appearance	Present an apparent situation as a possibility.	It looks like it might rain.	as_g11 | if_g4	
+out_g1	out	outward motion	Move from an interior to the exterior.	She stepped out of the tent.	from_g1 inside_g1 to_g1 outside_g1	
+out_g2	out	outside limits	Place something beyond an applicable boundary or range.	The target was out of range.	outside_g2 | beyond_g3	
+out_g3	out	unavailable	Indicate that no usable supply remains.	We are out of milk.	no_g1 available_s1	
+out_g4	out	extinguished	Indicate that the light or flame has ceased operating.	The fire went out.	stop_s1 operation_s1 | out_s6	
+out_g5	out	disclosed	Present information as publicly known.	The secret is out.	disclosure_s1 public_s3	
+out_g6	out	removal	Separate the named item from the rest.	Take the seeds out.	from_g3 | removal_s1	
+out_g7	out	material	Indicate the material used to make something.	They made a boat out of reeds.	from_g5 | of_g4	Joint reading of “out of”.
+out_g8	out	motive	Indicate what prompts the action.	He asked out of curiosity.	for_g5 motive_s1	Joint reading of “out of”.
+out_g9	out	proportion	Give a count selected from a larger total.	Three out of five agreed.	of_g2 | in_g12	Joint reading of “out of”.
+out_g10	out	absence from place	Indicate absence from the customary place.	Jo is out today.	absent_s2 | not_g1 at_g1	
+out_g11	out	excluded	Reject an alternative as unavailable or unacceptable.	That option is out.	not_g1 possible_s3 | out_s7	
+per_g1	per	unit rate	Assign a stated quantity to each unit of a standard measure.	Allow ten grams per serving.	each_g1 unit_s1 | a_g5	
+per_g2	per	according to	Identify the governing directions or standard.	Proceed per the instructions.	by_g8 | with_g11	
+via_g1	via	route	Identify an intermediate place on the route.	We flew via Paris.	by_g5 | through_g1	
+via_g2	via	means or channel	Identify a medium or intermediary used to achieve the aim.	The report arrived via email.	by_g2 | through_g3	
+beneath_g1	beneath	lower position	Locate something below a reference object.	Grass grew beneath the bench.	below_g1 | under_g1	
+beneath_g2	beneath	lower rank	Place someone lower in a hierarchy.	Two officers served beneath her.	below_g4 | under_g2	
+beneath_g3	beneath	unworthy	Judge an act below someone's standards or dignity.	Lying is beneath her.	below_g2 standard_s1 worthy_s2	Includes an evaluation of worth.
+up_g1	up	upward motion	Move toward a point of greater height.	They climbed up the hill.	toward_g1 above_g1 | up_s5	
+up_g2	up	increase	Move to a greater quantity or degree.	Prices went up.	increase_s2 | change_s1 more_g1	
+up_g3	up	completion	Carry an action to its full extent.	Use up the milk.	through_g5 | all_g3 finished_s2	
+up_g4	up	approach	Move close to a reference point.	She came up to me.	to_g1 near_g1	
+up_g5	up	along a route	Follow a route in a locally understood direction.	Walk up the street.	along_g1 direction_s2	No rise in height is required.
+up_g6	up	upper bound	Set a value as the greatest permitted extent.	Take up to three books.	not_g1 more_g1 | limit_s1	Joint reading of “up to”.
+up_g7	up	responsibility	Assign a choice or decision to a person.	It is up to you.	responsibility_s2 choose_s1	Joint reading of “up to”.
+up_g8	up	elapsed	Indicate that an allotted time has ended.	Time is up.	over_g9 period_s1	
+off_g1	off	detachment	Move away from contact with, or support by, a surface.	The cup fell off the table.	from_g3 on_g1 | away_s4	
+off_g2	off	deactivation	Indicate that a device or supply is inactive.	The light is off.	off_s2 | not_g1 on_g13	
+off_g3	off	nearby location	Locate something near but separate from a landmark.	An island lies off the coast.	near_g1 not_g1 on_g1	
+off_g4	off	reduction	Remove a stated amount from a total.	Take ten dollars off the price.	less_g3 | reduction_s1	
+off_g5	off	departure	Begin moving away from a place.	The runners are off.	departure_s1 | from_g1 movement_s2	
+off_g6	off	cancellation	Indicate that a scheduled event will no longer occur.	The match is off.	off_s4 | cancellation_s1	
+off_g7	off	free from duty	Indicate a break from work or duty.	I am off on Friday.	not_g1 on_g5 | off_s6	
+off_g8	off	deviation	Give a difference from an expected value.	The clock is off by ten minutes.	difference_s2 standard_s1	
+past_g1	past	passing	Move by a reference point and continue beyond it.	They walked past the house.	past_s6 | by_g14	
+past_g2	past	later time	Go beyond a named time or time limit.	They stayed past midnight.	after_g1 | beyond_g2	
+past_g3	past	excess	Exceed a threshold or capacity.	The cart was loaded past capacity.	beyond_g3 | over_g4	
+past_g4	past	minute offset	Measure time elapsed after the named hour.	It is ten past six.	after_g1 interval_s1	
+past_g5	past	earlier time	Locate something earlier than the present.	In past years it snowed.	before_g1 now_s1 | past_s4	
+near_g1	near	spatial proximity	Place at a small distance from a landmark.	They sat near the gate.	small_s3 distance_s3 | proximity_s1	
+near_g2	near	temporal proximity	Place at a short time interval from another event.	We left near noon.	small_s3 interval_s1 | near_s2	
+near_g3	near	approximate value	Give a small difference from a specified value.	The count is near fifty.	small_s3 difference_s5 | about_g2	
+near_g4	near	approaching state	Present a state as close to occurring.	She was near tears.	about_g4 | near_g2 state_s2	
+despite_g1	despite	concession	Affirm the outcome and acknowledge a consideration normally counting against it.	Despite the rain, we played.	although_g1 | and_g1 contrast_s1 normal_s2	
+versus_g1	versus	opponent	Identify the opposing party in a contest or dispute.	The final is Lee versus Jo.	against_g8 | opposition_s2	
+versus_g2	versus	contrast	Set the two quantities or alternatives against each other for comparison.	Compare wins versus losses.	against_g5 | comparison_s2	
+especially_g1	especially	greater extent	Give the named case a higher degree or prominence than comparable cases.	It is cold, especially at night.	more_g2 other_g1 | especially_s1	
+especially_g2	especially	focused example	Single out a particularly relevant member of a wider class.	We grow herbs, especially mint.	such_g2 emphasize_s1 | example_s1 relevant_s1	
+especially_g3	especially	special purpose	Restrict the intention to a particular use or beneficiary.	It was made especially for you.	for_g1 specific_s3 | especially_s2 intended_s1	
+such_g1	such	kind	Refer to an instance of the kind already identified or described.	Such birds are rare.	that_g4 kind_s1	
+such_g2	such	example	Introduce a representative member of a larger class.	Metals such as iron conduct heat.	as_g6 | example_s1 class_s1	Joint reading of “such as”.
+such_g3	such	degree	Attribute a marked degree of the indicated property.	It was such a cold day!	so_g3 | such_s1	
+such_g4	such	identity in a role	Refer back to the role under discussion, considered in its own right.	She is an expert and is treated as such.	as_g1 that_g4	Joint reading of “as such”.
+rather_g1	rather	alternative	Select one option in place of a contrasting one.	They chose to walk rather than wait.	instead_s1 | than_g2	Joint reading of “rather than”.
+rather_g2	rather	degree	Indicate a noticeable, context-dependent degree.	It is rather cold.	rather_s2 | some_g1 degree_s1	
+rather_g3	rather	preference	Express greater willingness to choose one option.	I would rather stay.	preference_s2 | rather_s3	
+rather_g4	rather	correction	Replace the first description with one judged more accurate.	It was red, or rather scarlet.	or_g3 more_g2 precise_s1	
