@@ -1,0 +1,108 @@
+record	start	word	entry	context	reading	tier
+904	0	in	for_the_most_part_s1	[in] large part	in_g12	tentative
+1307	10	which	identify_s1	establish [which] person or thing something is	which_g3	review
+1307	23	or	identify_s1	establish which person [or] thing something is	or_g1	review
+1307	42	is	identify_s1	establish which person or thing something [is]	is_g2	review
+1557	0	of	living_s5	[of] persons who are alive	of_g19	review
+1557	11	who	living_s5	of persons [who] are alive	who_g1	review
+2574	12	to	separate_s9	cause parts [to] be apart from each other	to_g3	review
+2574	15	be	separate_s9	cause parts to [be] apart from each other	be_g1	review
+2574	24	from	separate_s9	cause parts to be apart [from] each other	from_g3	review
+2574	29	each	separate_s9	cause parts to be apart from [each] other	each_g2	review
+2887	14	or	take_s9	cause someone [or] something to move with oneself to another place	or_g1	review
+2887	27	to	take_s9	cause someone or something [to] move with oneself to another place	to_g3	review
+2887	35	with	take_s9	cause someone or something to move [with] oneself to another place	with_g1	review
+2887	48	to	take_s9	cause someone or something to move with oneself [to] another place	to_g1	review
+3437	0	at	anyplace_s1	[at] or in or to any place	at_g1	review
+3437	3	or	anyplace_s1	at [or] in or to any place	or_g1	review
+3437	6	in	anyplace_s1	at or [in] or to any place	in_g1	review
+3437	9	or	anyplace_s1	at or in [or] to any place	or_g1	review
+3437	12	to	anyplace_s1	at or in or [to] any place	to_g1	review
+3437	15	any	anyplace_s1	at or in or to [any] place	any_g2	review
+3505	12	to	bear_on_s1	be relevant [to]	to_g8	review
+3594	6	that	cavity_s2	space [that] is surrounded by something	that_g1	review
+3594	11	is	cavity_s2	space that [is] surrounded by something	is_g4	review
+3594	25	by	cavity_s2	space that is surrounded [by] something	by_g1	tentative
+3594	28	something	cavity_s2	space that is surrounded by [something]	something_g1	review
+3635	0	with	cognitively_s1	[with] regard to cognition	with_g8	tentative
+3635	5	regard	cognitively_s1	with [regard] to cognition		outside
+3635	12	to	cognitively_s1	with regard [to] cognition	to_g8	tentative
+3636	3	the	coincide_s3	be [the] same	the_g1	review
+3642	5	into	come_in_s1	move [into] a place	into_g1	review
+3642	10	a	come_in_s1	move into [a] place	a_g1	review
+3660	3	on	concern_s7	be [on] the mind of	on_g5	tentative
+3660	6	the	concern_s7	be on [the] mind of	the_g1	review
+3660	15	of	concern_s7	be on the mind [of]	of_g5	review
+3772	3	in	direct_s4	be [in] charge of	in_g5	tentative
+3772	6	charge	direct_s4	be in [charge] of		outside
+3772	13	of	direct_s4	be in charge [of]	of_g16	tentative
+3785	5	out	dislocate_s1	move [out] of position	out_g2	tentative
+3785	9	of	dislocate_s1	move out [of] position	of_g16	tentative
+4022	14	or	give_s2	cause someone [or] something to have something	or_g1	review
+4022	27	to	give_s2	cause someone or something [to] have something	to_g3	review
+4042	3	across	go_across_s1	go [across] or through	across_g1	review
+4042	10	or	go_across_s1	go across [or] through	or_g1	review
+4042	13	through	go_across_s1	go across or [through]	through_g1	review
+4045	8	from	go_forth_s1	go away [from] a place	from_g1	review
+4045	13	a	go_forth_s1	go away from [a] place	a_g1	review
+4128	0	at	here_and_now_s1	[at] this time	at_g2	review
+4128	3	this	here_and_now_s1	at [this] time	this_g1	review
+4158	0	of	immediate_s1	[of] the present time and place	of_g19	review
+4158	3	the	immediate_s1	of [the] present time and place	the_g1	review
+4158	20	and	immediate_s1	of the present time [and] place	and_g1	review
+4259	3	without	lack_s2	be [without]	without_g1	review
+4419	0	in	mentally_s1	[in] your mind	in_g1	tentative
+4419	3	your	mentally_s1	in [your] mind	your_g2	review
+4464	0	as	namely_s1	[as] follows	as_g3	tentative
+4507	0	in	numerically_s1	[in] number; with regard to numbers	in_g6	review
+4507	11	with	numerically_s1	in number; [with] regard to numbers	with_g8	tentative
+4507	16	regard	numerically_s1	in number; with [regard] to numbers		outside
+4507	23	to	numerically_s1	in number; with regard [to] numbers	to_g8	tentative
+4787	1	of	hard-to-please_s1	([of] persons)	of_g19	review
+4993	7	four	rectangular_s1	having [four] right angles		outside
+5542	0	an	period_s1	[an] interval of time	an_g3	review
+5542	12	of	period_s1	an interval [of] time	of_g24	tentative
+5845	5	toward	come_s2	move [toward], travel toward something or somebody or approach something or somebody	toward_g1	review
+5845	20	toward	come_s2	move toward, travel [toward] something or somebody or approach something or somebody	toward_g1	review
+5845	27	something	come_s2	move toward, travel toward [something] or somebody or approach something or somebody	something_g1	review
+5845	37	or	come_s2	move toward, travel toward something [or] somebody or approach something or somebody	or_g1	review
+5845	49	or	come_s2	move toward, travel toward something or somebody [or] approach something or somebody	or_g3	review
+5845	61	something	come_s2	move toward, travel toward something or somebody or approach [something] or somebody	something_g1	review
+5845	71	or	come_s2	move toward, travel toward something or somebody or approach something [or] somebody	or_g1	review
+6196	0	the	space_s6	[the] interval between two times	the_g1	review
+6196	13	between	space_s6	the interval [between] two times	between_g2	review
+6196	21	two	space_s6	the interval between [two] times		outside
+6516	10	or	take_off_s2	take away [or] remove	or_g3	review
+6839	5	as	include_s1	have [as] a part	as_g1	review
+6839	8	a	include_s1	have as [a] part	a_g3	review
+6907	17	or	follow_s8	be after someone [or] something with no person or thing between the two	or_g1	review
+6907	30	with	follow_s8	be after someone or something [with] no person or thing between the two	with_g10	review
+6907	45	or	follow_s8	be after someone or something with no person [or] thing between the two	or_g1	review
+6907	54	between	follow_s8	be after someone or something with no person or thing [between] the two	between_g1	tentative
+6907	62	the	follow_s8	be after someone or something with no person or thing between [the] two	the_g3	review
+7024	0	a	consequence_s1	[a] phenomenon that follows and is caused by some previous phenomenon	a_g3	review
+7024	13	that	consequence_s1	a phenomenon [that] follows and is caused by some previous phenomenon	that_g1	review
+7024	26	and	consequence_s1	a phenomenon that follows [and] is caused by some previous phenomenon	and_g1	review
+7024	30	is	consequence_s1	a phenomenon that follows and [is] caused by some previous phenomenon	is_g4	review
+7024	40	by	consequence_s1	a phenomenon that follows and is caused [by] some previous phenomenon	by_g12	review
+7024	43	some	consequence_s1	a phenomenon that follows and is caused by [some] previous phenomenon	some_g2	review
+7473	5	from	transfer_s8	move [from] one place to another	from_g1	review
+7473	10	one	transfer_s8	move from [one] place to another		outside
+7473	20	to	transfer_s8	move from one place [to] another	to_g1	review
+7473	23	another	transfer_s8	move from one place to [another]	another_g2	review
+7547	12	or	obscure_s6	not precise [or] explicit	or_g1	review
+8174	0	to	live_s5	[to] be alive	to_g3	review
+8174	3	be	live_s5	to [be] alive	be_g1	review
+9355	5	as	involve_s5	have [as] a part	as_g1	review
+9355	8	a	involve_s5	have as [a] part	a_g3	review
+32211	5	with	force_s13	move [with] force,	with_g4	review
+49816	0	in	upright_s3	[in] a vertical position	in_g5	review
+49816	3	a	upright_s3	in [a] vertical position	a_g1	review
+50652	0	the	potential_difference_s1	[the] difference in potential energy per unit of electric charge between two points in an electric field, in volts	the_g1	review
+50652	15	in	potential_difference_s1	the difference [in] potential energy per unit of electric charge between two points in an electric field, in volts	in_g6	review
+50652	35	per	potential_difference_s1	the difference in potential energy [per] unit of electric charge between two points in an electric field, in volts	per_g1	review
+50652	44	of	potential_difference_s1	the difference in potential energy per unit [of] electric charge between two points in an electric field, in volts	of_g24	review
+50652	63	between	potential_difference_s1	the difference in potential energy per unit of electric charge [between] two points in an electric field, in volts	between_g1	review
+50652	82	in	potential_difference_s1	the difference in potential energy per unit of electric charge between two points [in] an electric field, in volts	in_g1	review
+50652	85	an	potential_difference_s1	the difference in potential energy per unit of electric charge between two points in [an] electric field, in volts	an_g1	review
+50652	104	in	potential_difference_s1	the difference in potential energy per unit of electric charge between two points in an electric field, [in] volts	in_g7	review
