@@ -1,0 +1,30 @@
+const fs=require('node:fs'),assert=require('node:assert/strict'),zlib=require('node:zlib');
+const doc=fs.readFileSync('dictionary/Acyclic-Dictionary-Shared.html','utf8');
+assert(!/Former starting sense|Ranks 251|view-categories|500 English starts|Review former starts/i.test(doc));
+const data=zlib.gunzipSync(Buffer.from(doc.split('id="dataset">')[1].split('</script>')[0],'base64'));
+const info=JSON.parse(data.subarray(4,4+data.readUInt32LE(0)));
+const audit=JSON.parse(zlib.gunzipSync(Buffer.from(doc.split('const encodedAudit=[')[1].split('].join')[0].replaceAll(/[^A-Za-z0-9=+/]/g,''),'base64')));
+assert(!Object.hasOwn(audit,'review'));const summary=JSON.parse(fs.readFileSync('results/category/summary.json'));assert.equal(audit.senses.length,summary.starts+summary.unlinked);assert.equal(audit.forms.length,summary.grammar_forms);
+const source=fs.readFileSync('dictionary/Acyclic-Dictionary-Shared-Coverage.html','utf8').split('<script>')[1].split('</script>')[0];
+const nodes=new Map(),noop=()=>{};function element(id){if(!nodes.has(id))nodes.set(id,{innerHTML:'',value:'',classList:{add:noop,remove:noop},setAttribute:noop,click:noop});return nodes.get(id)}
+const document={getElementById:element,querySelector:element,querySelectorAll:()=>[],createElement:()=>element('anchor')};
+let exported;const link={createObjectURL:b=>{exported=b;return 'fake'},revokeObjectURL:noop};
+const api=new Function('document','URL','setTimeout',source+';return {CV,cvSave,cvMove,cvSet,cvFind,cvRate}')(document,link,noop);
+assert.deepEqual(api.CV.all.current,info.coverage);
+(async()=>{
+for(const den of ['lexical','all']){
+ api.cvSet('den',den);
+ for(const m of ['known','derived','nonterminal']){
+  api.cvSet('measure',m);
+  for(let k=0;k<=api.CV.max;k++){
+   api.cvMove(k,true);assert.equal(element('cvRank').value,k);
+   const x=info.coverage[den][k],known=m==='known',n=info.coverage[den].at(-1);
+   assert.equal(api.cvRate(k),100*(known?x:x-k-api.CV.free)/(m==='nonterminal'?n-info.coverage.terms.length:n));
+  }
+ }
+ api.cvFind('sensation_s1');assert.match(element('cvNow').innerHTML,/sensation_s1/);
+ api.cvSave();const t=(await exported.text()).trimEnd().split('\n');assert.equal(t.length,api.CV.max+2);
+ assert.deepEqual(t.slice(1).map(l=>Number(l.split('\t')[7])),info.coverage[den])
+}
+console.log('Full and standalone coverage match. Both exported tables and all ranks at all three measures passed. Current audit only.')
+})()

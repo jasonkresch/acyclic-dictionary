@@ -14,3 +14,4 @@ node --max-old-space-size=5500 reader/pack.cjs work --audited
 python3 reader/category/evaluate.py work results/category
 python3 reader/category/render.py work dictionary
 node --max-old-space-size=5500 reader/test.cjs dictionary/Acyclic-Dictionary-Shared.html work
+node reader/check-coverage.cjs
