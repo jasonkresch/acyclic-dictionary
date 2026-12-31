@@ -1,4 +1,4 @@
-.cvScroll{container-type:inline-size}
+.cvViewport{container-type:inline-size}
 .cvScroll #cvToggle,.cvInputList button{background:none;border:0;padding:0;cursor:pointer;text-align:left;font:600 14px/1.35 "DMSans",system-ui,sans-serif;color:var(--teal);text-decoration:underline;text-decoration-color:#adc7ba;text-underline-offset:3px;white-space:normal}
 #cvToggle span{display:inline-block;font-size:10px}
 #cvToggle[aria-expanded=true] span{transform:rotate(90deg)}

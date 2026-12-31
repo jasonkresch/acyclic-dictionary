@@ -38,6 +38,11 @@ def coverage_display(html, contextual, names=None):
     # Both offline editions render the same expandable row from their own data.
     here = Path(__file__).parent
     inputs = 'const cvContextual=new Set(' + json.dumps(contextual) + ');\n' + (here/'inputs.js').read_text()
+    # The inner block measures the usable width after the vertical scrollbar.
+    # The table can still scroll horizontally on narrow screens.
+    html = html.replace('id="cvScroll"><table>', 'id="cvScroll"><div class="cvViewport"><table>')
+    html = html.replace('id="cvBody"></tbody></table></div>', 'id="cvBody"></tbody></table></div></div>')
+    assert html.count('class="cvViewport"') == 1
     html = html.replace('</style>', (here/'inputs.css').read_text() + '</style>', 1)
     html = html[:html.index('function cvFind(value){')] + html[html.index('function cvSave(){'):]
     html = html.replace('function cvPage(){', inputs + 'function cvPage(){')

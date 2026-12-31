@@ -85,7 +85,7 @@ swap("fmt(D.length)+' senses'","fmt(D.length)+' senses · "+str(len(data['extras
 swap('${fmt(c.n)} WordNet senses','${fmt(c.n)} senses')
 swap("P.direct.has(i)?'Formula inputs':'Other inputs'","P.direct.has(i)?'Formula inputs':missing.every(j=>CR.cats.has(j))?'Category':'Other inputs'")
 swap('All dictionary data, code and fonts', 'The geographic index uses <a href="https://github.com/mledoze/countries">mledoze/countries</a> under the <a href="https://opendatacommons.org/licenses/odbl/1-0/">Open Database License</a>. The <a href="https://github.com/jasonkresch/acyclic-dictionary/blob/mathematical-kernel/reader/category/countries.tsv">adapted country index</a> is available under the same license. The dictionary also includes additional entries for places, military service and the philosophical sense of person.</p><p>All dictionary data, code and fonts')
-swap('const get=(k,d)=>{try{', "const checking=location.search==='?checks=1';\nconst get=(k,d)=>{if(checking)return d;try{")
+swap('const get=(k,d)=>{try{', "const checking=new URLSearchParams(location.search).get('checks')==='1';\nconst get=(k,d)=>{if(checking)return d;try{")
 swap('put=(k,v)=>{try{', 'put=(k,v)=>{if(checking)return true;try{')
 swap('Research archive and code ↗','Method and code ↗')
 swap('tree/mathematical-kernel/reader">Method','tree/mathematical-kernel/reader/category">Method')
@@ -108,5 +108,10 @@ if checks.exists():
                                          if 100*v>=pct*len(names)) for pct in (50,90,95,99)])
     text, count = re.subn(r'^const release=.*?;$','const release='+js(expectations)+';',
                           checks.read_text(), flags=re.M)
+    assert count == 1
+    # Ensure the two test frames load the same edition as their expected counts.
+    revision = hashlib.sha256((dest/'Acyclic-Dictionary-Shared.html').read_bytes()).hexdigest()[:12]
+    text, count = re.subn(r'html\?checks=1(?:&v=[0-9a-f]+)?#organism_s1',
+                          f'html?checks=1&v={revision}#organism_s1', text)
     assert count == 1
     checks.write_text(text)

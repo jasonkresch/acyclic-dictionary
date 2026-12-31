@@ -34,4 +34,4 @@ The English starting senses belong to 104 WordNet synonym groups. Each sense cou
 
 A starting sense is an unresolved input under these definitions. Neither the graph nor its rankings establish a minimum vocabulary. WordNet contains ambiguous groupings, and some definitions are approximate. Dates, grammar, names and models carry information beyond the number of starting senses.
 
-The distribution SHA-256 is `e1a224fdf741e5017853d33c879baed4ebb3ec22a7be8586e208856da76c532c`.
+The distribution SHA-256 is `68ec1033fab8fac1d66803cddcaf74309a7e23a542a916c6d7e3410234644039`.

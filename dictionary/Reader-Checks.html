@@ -138,7 +138,7 @@ run.onclick=async()=>{
  for(const [col,width] of [1440,390].entries()){
   statusLine.textContent='Loading the '+width+' px reader…';
   frame=document.createElement('iframe');frame.width=width;frame.height=width===390?844:940;
-  frame.src='Acyclic-Dictionary-Shared.html?checks=1#organism_s1';
+  frame.src='Acyclic-Dictionary-Shared.html?checks=1&v=68ec1033fab8#organism_s1';
   stage.replaceChildren(frame);
   try{
    const until=Date.now()+90000;

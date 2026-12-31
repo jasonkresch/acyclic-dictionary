@@ -574,7 +574,7 @@ body:has(#tabs [data-page=coverage].active) #modes{display:none}
  .maMeasure b{display:block}
 }
 .maReview{margin:8px 0 2px;padding:7px 0 0;border-top:1px solid var(--line);color:#435b51;font-size:.89rem}.maReview b{display:block;margin-bottom:3px}
-.cvScroll{container-type:inline-size}
+.cvViewport{container-type:inline-size}
 .cvScroll #cvToggle,.cvInputList button{background:none;border:0;padding:0;cursor:pointer;text-align:left;font:600 14px/1.35 "DMSans",system-ui,sans-serif;color:var(--teal);text-decoration:underline;text-decoration-color:#adc7ba;text-underline-offset:3px;white-space:normal}
 #cvToggle span{display:inline-block;font-size:10px}
 #cvToggle[aria-expanded=true] span{transform:rotate(90deg)}
@@ -788,7 +788,7 @@ qa('[data-i]').forEach(s=>s.innerHTML=icon(s.dataset.i));
 const ib=(name,call,msg,cls='')=>'<button class="iconBtn '+cls+'" onclick="'+call+'" aria-label="'+esc(msg)+'" title="'+esc(msg)+'">'+icon(name)+'</button>';
 const byName=new Map, byLabel=new Map, synonyms=new Map, byCode=new Map, study=[], seeds=[], sources=[], suffix=['noun','verb','adjective','adverb','other'];
 let changes={},prior=new Set,witnesses={},D=[],C=[],G=[],cur=0,homeId=0,page='explore',mode=0,saved=[],trail=[],position=-1,historyList=[],pair=[],index=1,graph=null,toastTimer=0,ready=false,groupKeys=[],cache=new Map,anonymous=[],byForm=new Map,focusStep=1,cmpSet=null,learnMode=0;
-const checking=location.search==='?checks=1';
+const checking=new URLSearchParams(location.search).get('checks')==='1';
 const get=(k,d)=>{if(checking)return d;try{return JSON.parse(localStorage.getItem('acdPhysical3_'+k))??d}catch{return d}}, put=(k,v)=>{if(checking)return true;try{localStorage.setItem('acdPhysical3_'+k,JSON.stringify(v));return true}catch{return false}};
 function tell(t){$('toast').textContent=t;$('toast').classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('toast').classList.remove('show'),2400)}
 function onList(m,k,v){if(!m.has(k))m.set(k,[]);m.get(k).push(v)}
@@ -1868,7 +1868,7 @@ function cvPage(){
  <div class="cvFlex cvTools"><div class="cvFlex"><label>Go to rank <input id="cvRank" type="number" min="0" max="${c.max}" value="${c.k}" onchange="cvMove(+this.value,true)"></label>
  <label><input type="search" id="cvFind" placeholder="Find a starting sense…" aria-label="Find a starting sense" oninput="cvFind(this.value)"></label><span id="cvFound"></span></div>
  <button class="tool" onclick="cvSave()">↓ Save table</button></div>
- <div class="cvScroll" id="cvScroll"><table><thead><tr><th>Rank</th><th>Starting sense</th><th title="Distinct other senses that depend on this one, directly or indirectly">Downstream</th><th class="cvOpt">Direct</th><th title="Newly derivable at this rank, excluding supplied senses">New</th><th class="cvOpt">Derived</th><th class="${c.measure!=='known'?'cvTint':''}">${c.measure==='nonterminal'?'Of nonterminals':'Derived %'}</th><th class="${c.measure==='known'?'cvTint':''}">Covered %</th></tr></thead><tbody id="cvBody"></tbody></table></div>
+ <div class="cvScroll" id="cvScroll"><div class="cvViewport"><table><thead><tr><th>Rank</th><th>Starting sense</th><th title="Distinct other senses that depend on this one, directly or indirectly">Downstream</th><th class="cvOpt">Direct</th><th title="Newly derivable at this rank, excluding supplied senses">New</th><th class="cvOpt">Derived</th><th class="${c.measure!=='known'?'cvTint':''}">${c.measure==='nonterminal'?'Of nonterminals':'Derived %'}</th><th class="${c.measure==='known'?'cvTint':''}">Covered %</th></tr></thead><tbody id="cvBody"></tbody></table></div></div>
  <div class="cvFoot"><p><b>Read down the table.</b> Each row grants the named sense and every one above it. A definition becomes available when all its inputs are known, recursively. Each downstream sense counts once per start. Ties are sorted by sense ID. ${flag}</p>
  <p><b>Derived %</b> excludes supplied terminals from the numerator. <b>Covered %</b> includes them. Both divide by ${fmt(c.n)}. Choose <b>Of nonterminals</b> to divide derived senses by the ${fmt(c.n-rec.terms.length)} entries with inputs. A dash means the threshold cannot be reached. New counts only additional definitions. </p>
  <p>Select a word to open its definition${full?"":" in the full dictionary"}. Select the rest of the row to preview that meaning. Each curve measures reach in the recorded dependency graph. It gives all senses equal weight, regardless of usage frequency. Edited definitions are experimental.</p></div></article>`;
