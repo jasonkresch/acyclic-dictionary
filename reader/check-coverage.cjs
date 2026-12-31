@@ -12,11 +12,28 @@ const source=fs.readFileSync('dictionary/Acyclic-Dictionary-Shared-Coverage.html
 const nodes=new Map(),noop=()=>{};function element(id){if(!nodes.has(id))nodes.set(id,{innerHTML:'',value:'',classList:{add:noop,remove:noop},setAttribute:noop,click:noop});return nodes.get(id)}
 const document={getElementById:element,querySelector:element,querySelectorAll:()=>[],createElement:()=>element('anchor')};
 let exported;const link={createObjectURL:b=>{exported=b;return 'fake'},revokeObjectURL:noop};
-const api=new Function('document','URL','setTimeout',source+';return {CV,cvSave,cvMove,cvSet,cvFind,cvRate,cvLabel,cvName,cvWord,esc}')(document,link,noop);
+const api=new Function('document','URL','setTimeout',source+';return {CV,cvSave,cvMove,cvSet,cvFind,cvRate,cvLabel,cvName,cvWord,cvExpand,cvRowClick,esc}')(document,link,noop);
 assert.deepEqual(api.CV.all.current,info.coverage);
 (async()=>{
 for(const den of ['lexical','all']){
  api.cvSet('den',den);
+ const body0=element('cvBody').innerHTML;
+ if(den==='lexical'){
+  const supplied=info.coverage.terms.filter(r=>r[3]);
+  assert.equal(supplied.length,83);
+  assert(body0.includes('id="cvInputs" hidden')&&body0.includes('aria-expanded="false"'));
+  assert.equal((body0.match(/<li id="cvInput-/g)||[]).length,supplied.length);
+  for(const [i,reach] of supplied){
+   assert(body0.includes('<li id="cvInput-'+i+'">'+api.cvWord(i)));
+   assert(body0.includes('>'+reach.toLocaleString('en-US')+'</span></li>'));
+   api.cvFind(api.cvLabel(i));assert.equal(api.CV.k,0);assert.equal(element('cvInputs').hidden,false);
+  }
+  api.cvRowClick(0);assert.equal(element('cvInputs').hidden,true);
+  api.cvExpand(true);api.cvSet('measure','derived');assert(element('cvBody').innerHTML.includes('aria-expanded="true"'));
+  api.cvExpand(false)
+ }else{
+  assert(!body0.includes('id="cvToggle"')&&!body0.includes('id="cvInputs"'));assert.equal(api.CV.free,0)
+ }
  for(const m of ['known','derived','nonterminal']){
   api.cvSet('measure',m);
   for(let k=0;k<=api.CV.max;k++){

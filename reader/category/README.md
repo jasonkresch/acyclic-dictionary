@@ -20,7 +20,17 @@ Each JSONL submission records a label and a reason. A replacement links surface 
 
 The packer computes exact downstream counts and depth. The independent evaluator rebuilds the DAG, propagates terminal masks, checks every prefix of the English coverage curve, and runs all 38 grammar scenarios again. Its geographical checks include every alias in the reference list. The reader test reopens the packaged file and exercises the sense selector, grammar links, examples, tree, notation, audit pages and category views at desktop and mobile widths using a DOM fixture. It checks all stored text, link spans and active edges. These tests cover structure and navigation. Semantic review remains open.
 
+## Supplied senses in Coverage
+
+Both readers build the expandable row from the same terminal records as **Rank all terminals**. Within each group the order is downstream reach. The mathematical group uses formulas without contextual assumptions. The other model group uses the model record’s contextual flag, which covers physical assumptions, reference frames, measurements and conventions. A sense in the grammar-only group has no lexical links or formula and its entire definition is marked as grammar. These 31 senses are distinct from the inventory of grammatical forms. [All supplied inputs](../../results/category/inputs.tsv) includes the readings, exact labels and both counts. Expanding or collapsing the row does not change the curve or add ranks to the export.
+
 ## Specific meanings and their prerequisites
+
+[Nervous system, adoption and thrust](foundations.jsonl) gives the sense-by-sense changes. Both autonomic branches depend on the autonomic nervous system, which requires the nervous system and reaches organs through glands. The compatibility sense of *accord* concerns feelings and judgments. It has no anatomical prerequisite.
+
+The legal sense of *adoption* establishes parentage. The family sense of *relationship* can then name blood, marriage and adoption. A connection between topics, classification by natural relations and a position in a line of descent each have their own reading. None requires legal adoption. A loved one may be a family member. That example is optional.
+
+The figurative *thrust* describes forcing someone to accept something. Five adjectives that had shared a metaphor about thrusting a quality into attention now describe what makes someone focus on one thing before others. Each keeps its original label.
 
 [Definition revisions](specific.jsonl) distinguish a named product from the place it comes from. For example, the word *Chianti* inside the wine definition links to the region. The wine and the region have different sense IDs. The calendar definition states the leap-year rule, with historical adoption dates in a separate context note. A date can be described in any calendar.
 
@@ -56,6 +66,8 @@ Selected checks include the [UN M49 regions](https://unstats.un.org/unsd/methodo
 
 ### References for particular senses
 
+- Cleveland Clinic describes the [autonomic nervous system](https://my.clevelandclinic.org/health/body/23273-autonomic-nervous-system) and the roles of its [sympathetic](https://my.clevelandclinic.org/health/body/23262-sympathetic-nervous-system-sns-fight-or-flight) and [parasympathetic](https://my.clevelandclinic.org/health/body/23266-parasympathetic-nervous-system-psns) branches.
+- [California Courts](https://selfhelp.courts.ca.gov/adoptions) describes legal parentage and stepparent adoption. The entry leaves jurisdiction-specific procedures and inheritance rules out of the definition.
 - The [US Naval Observatory](https://aa.usno.navy.mil/faq/leap_years) gives the leap-year rule and [calendar transition dates](https://aa.usno.navy.mil/data/JulianDate). The [Library of Congress](https://blogs.loc.gov/music/2010/02/happy-birthday-to-the-father-of-our-country/) discusses British adoption.
 - The regional sources cover [Cognac distillation](https://www.cognac.fr/en/discover/expertise/production/), [Armagnac](https://www.armagnac.fr/infinitely-more-than-just-a-spirit), [Chianti](https://www.visittuscany.com/en/areas/chianti/), [Rioja](https://riojawine.com/en-gb/blog/geography-and-terroirs-of-rioja/) and the [Mosel](https://www.winesofgermany.com/our-regions/growing-area/72/mosel).
 - [NCpedia](https://www.ncpedia.org/pamlico-indians) describes the Pamlico people. The [Metropolitan Museum of Art](https://www.metmuseum.org/exhibitions/listings/2015/kongo/exhibition-galleries) describes the Kongo region. Other references cover [Tarahumara](https://www.inali.gob.mx/sitios/clin-inali/html/l_tarahumara.html), [Arctic names and usage](https://www.uaf.edu/anlc/research-and-resources/resources/archives/inuit_or_eskimo.php) and the [Biblical name Israel](https://bible.usccb.org/bible/genesis/32).

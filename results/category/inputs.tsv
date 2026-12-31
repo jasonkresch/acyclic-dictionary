@@ -1,0 +1,84 @@
+group	word	label	downstream	direct	reading
+Physical models and conventions	point in time	point_in_time_s1	205696	33	an instant of time
+Mathematics	point	point_s1	205493	125	a geometric element that has position but no extension
+Physical models and conventions	space	space_s1	205483	277	the unlimited expanse in which everything is located
+Mathematics	be	be_s2	205156	13867	have the quality of being; (copula, used with an adjective or a predicate noun)
+Mathematics	same	same_s3	204404	621	same in identity
+Physical models and conventions	second	second_s1	201009	124	1/60 of a minute; the basic unit of time adopted under the Systeme International d'Unites
+Physical models and conventions	electron	electron_s1	200968	143	an elementary particle with negative charge
+Physical models and conventions	gluon	gluon_s1	200960	7	a gauge boson that mediates strong interaction among quarks
+Physical models and conventions	down quark	down_quark_s1	200959	2	a stable quark with an electric charge of -1/3 and a mass 607 times that of an electron
+Physical models and conventions	up quark	up_quark_s1	200959	2	a stable quark with an electric charge of +2/3 and a mass 607 times that of an electron
+Mathematics	area	area_s6	200685	222	the extent of a 2-dimensional surface enclosed within a boundary
+Physical models and conventions	cell	cell_s2	200058	525	(biology) the basic structural and functional unit of all organisms; they may exist as independent units of life (as in monads) or may form colonies or tissues as in higher plants and animals
+Physical models and conventions	stimulus	stimulus_s1	199883	147	any stimulating information or event; acts to arouse action
+Grammar only	personally	personally_s1	194377	1	as yourself
+Mathematics	fixed	fixed_s1	193668	154	(of a number) having a fixed and unchanging value
+Physical models and conventions	unit	unit_s1	192397	930	any division of quantity accepted as a standard of measurement or exchange
+Physical models and conventions	artifact	artifact_s1	191350	67	a man-made object taken as a whole
+Mathematics	function	function_s1	190831	218	(mathematics) a mathematical relation such that each element of a given set (the domain of the function) is associated with an element of another set (the range of the function)
+Grammar only	alone	alone_s6	162055	4	without anybody else or anything else
+Physical models and conventions	entropy	entropy_s2	160016	7	(thermodynamics) a thermodynamic quantity representing the amount of energy in a system that is no longer available for doing mechanical work
+Mathematics	angle	angle_s1	155611	216	the space between two lines or planes that intersect; the inclination of one line to another; measured in degrees or radians
+Mathematics	division	division_s11	153325	10	an arithmetic operation that is the inverse of multiplication; the quotient of two numbers is computed
+Mathematics	parallel	parallel_s7	150524	187	being everywhere equidistant and not intersecting
+Physical models and conventions	orbit	orbit_s1	146875	68	the (usually elliptical) path described by one celestial body in its revolution about another
+Physical models and conventions	signal	signal_s3	143700	12	an electric quantity (voltage or current or field strength) whose modulation represents coded information about the source from which it comes
+Mathematics	right angle	right_angle_s1	141168	78	the 90 degree angle between two perpendicular lines
+Grammar only	first	first_s13	138061	86	before anything else
+Mathematics	difference	difference_s5	130589	25	the number that remains after subtraction; the number that when added to the subtrahend gives the minuend
+Mathematics	fourth	fourth_s1	115813	11	following the third position; number four in a countable series
+Mathematics	multiplication	multiplication_s3	16122	9	an arithmetic operation that is the inverse of division; the product of two numbers is computed
+Mathematics	toroidal	toroidal_s1	9193	7	of or relating to or shaped like a toroid; doughnut shaped
+Mathematics	wave	wave_s7	3082	69	an undulating curve
+Grammar only	thereof	thereof_s1	1660	12	of or concerning this or that
+Physical models and conventions	mole	mole_s1	701	21	the molecular weight of a substance expressed in grams; the basic unit of amount of substance adopted under the Systeme International d'Unites
+Mathematics	predicate	predicate_s1	183	12	(logic) what is predicated of the subject of a proposition; the second term in a proposition is predicated of the first term by means of the copula
+Physical models and conventions	quantum theory	quantum_theory_s1	166	19	(physics) a physical theory that certain properties occur only in discrete amounts (quanta)
+Mathematics	differentiation	differentiation_s2	111	8	the mathematical process of obtaining the derivative of a function
+Physical models and conventions	Morse code	morse_code_s1	100	14	a telegraph code in which letters and numbers are represented by strings of dots and dashes (short and long signals)
+Physical models and conventions	antiparticle	antiparticle_s1	99	12	a particle that has the same mass as another particle but has opposite values for its other properties; interaction of a particle and its antiparticle results in annihilation and the production of radiant energy
+Mathematics	real number	real_number_s1	63	17	any rational or irrational number
+Grammar only	hundred	hundred_s1	60	9	ten 10s
+Mathematics	rational number	rational_number_s1	42	3	an integer or a fraction
+Mathematics	reciprocal	reciprocal_s2	36	18	(mathematics) one of a pair of numbers whose product is 1: the reciprocal of 2/3 is 3/2; the multiplicative inverse of 7 is 1/7
+Mathematics	integral	integral_s1	29	6	the result of a mathematical integration; F(x) is the integral of f(x) if dF/dx = f(x)
+Mathematics	magnitude	magnitude_s2	24	3	a number assigned to the ratio of two quantities; two quantities are of the same order of magnitude if one is less than 10 times as large as the other; the number of magnitudes that the quantities differ is specified to within a power of 10
+Physical models and conventions	thread	thread_s4	7	5	the raised helical rib going around a screw
+Mathematics	floating-point representation system	floating-point_representation_system_s1	5	1	a radix numeration system in which the location of the decimal point is indicated by an exponent of the radix; in the floating-point representation system, 0.0012 is represented as 0.12-2 where -2 is the exponent
+Grammar only	accordingly	accordingly_s2	3	3	in accordance with
+Mathematics	multiplier	multiplier_s1	3	2	the number by which a multiplicand is multiplied
+Grammar only	unaccompanied	unaccompanied_s4	3	3	without anybody else or anything else
+Mathematics	contrary	contrary_s3	2	2	a logical relation such that two propositions are contraries if both cannot be true but both can be false
+Mathematics	frustum	frustum_s1	2	2	a truncated cone or pyramid; the part that is left when a cone or pyramid is cut by a plane parallel to the base and the apical part is removed
+Grammar only	gross	gross_s1	2	2	twelve dozen
+Mathematics	parity	parity_s2	2	2	(mathematics) a relation between a pair of integers: if both integers are odd or both are even they have the same parity; if one is odd and the other is even they have different parity
+Grammar only	solo	solo_s7	2	1	without anybody else or anything else
+Mathematics	subtrahend	subtrahend_s1	2	2	the number to be subtracted from the minuend
+Mathematics	augend	augend_s1	1	1	a number to which another number (the addend) is added
+Grammar only	C	c_s7	1	1	ten 10s
+Mathematics	mantissa	mantissa_s1	1	1	the positive fractional part of the representation of a logarithm; in the expression log 643 = 2.808 the mantissa is .808
+Grammar only	therewith	therewith_s1	1	1	with that or this or it
+Physical models and conventions	unsymmetrical	unsymmetrical_s2	1	1	having unsymmetrical parts or unequal dimensions or measurements
+Grammar only	100	100_s1	0	0	ten 10s
+Grammar only	144	144_s1	0	0	twelve dozen
+Grammar only	apart	apart_s7	0	0	one from the other
+Grammar only	century	century_s2	0	0	ten 10s
+Grammar only	first of all	first_of_all_s1	0	0	before anything else
+Grammar only	first off	first_off_s1	0	0	before anything else
+Grammar only	firstly	firstly_s1	0	0	before anything else
+Grammar only	foremost	foremost_s5	0	0	before anything else
+Grammar only	hereof	hereof_s1	0	0	of or concerning this
+Grammar only	in tandem	in_tandem_s1	0	0	one behind the other
+Grammar only	milliard	milliard_s1	0	0	a billion
+Mathematics	moment	moment_s6	0	0	the n-th moment of a distribution is the expected value of the n-th power of the deviations from a fixed value
+Grammar only	on it	on_it_s1	0	0	on that
+Grammar only	on that	on_that_s1	0	0	on that
+Grammar only	one C	one_c_s1	0	0	ten 10s
+Grammar only	only	only_s7	0	0	except that
+Mathematics	order of magnitude	order_of_magnitude_s2	0	0	a number assigned to the ratio of two quantities; two quantities are of the same order of magnitude if one is less than 10 times as large as the other; the number of magnitudes that the quantities differ is specified to within a power of 10
+Grammar only	tandem	tandem_s3	0	0	one behind the other
+Grammar only	thereon	thereon_s1	0	0	on that
+Grammar only	thereto	thereto_s1	0	0	to that
+Grammar only	to it	to_it_s1	0	0	to that
+Grammar only	to that	to_that_s1	0	0	to that

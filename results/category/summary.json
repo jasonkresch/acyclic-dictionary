@@ -1,30 +1,30 @@
 {
   "senses": 206954,
-  "edges": 1140910,
-  "starts": 109,
+  "edges": 1140883,
+  "starts": 105,
   "models": 52,
   "unlinked": 31,
-  "longest": 522,
-  "mean": 319.69398996878533,
+  "longest": 534,
+  "mean": 327.6388569440552,
   "thresholds": [
     [
       50,
-      109
+      105
     ],
     [
       90,
-      109
+      105
     ],
     [
       95,
-      109
+      105
     ],
     [
       99,
-      109
+      105
     ]
   ],
-  "at_100": 46334,
+  "at_100": 47263,
   "supplement_labels": [
     "serbia_s2",
     "south_sudan_s1",
@@ -41,11 +41,16 @@
     "person_s4"
   ],
   "grammar_forms": 2489,
-  "start_synonym_groups": 108,
-  "checked_revisions": 785,
+  "start_synonym_groups": 104,
+  "supplied_inputs": {
+    "Physical models and conventions": 20,
+    "Mathematics": 32,
+    "Grammar only": 31
+  },
+  "checked_revisions": 814,
   "selected": {
     "sage_s3": {
-      "depth": 398,
+      "depth": 410,
       "inputs": [
         "various_s4",
         "plant_s2",
@@ -55,7 +60,7 @@
       ]
     },
     "rosinweed_s2": {
-      "depth": 333,
+      "depth": 345,
       "inputs": [
         "various_s4",
         "western_s5",
@@ -74,7 +79,7 @@
       ]
     },
     "france_s1": {
-      "depth": 304,
+      "depth": 316,
       "inputs": [
         "country_s1",
         "western_s5",
@@ -113,7 +118,7 @@
       ]
     },
     "wine_s1": {
-      "depth": 379,
+      "depth": 391,
       "inputs": [
         "ferment_s6",
         "juice_s1",
@@ -122,7 +127,7 @@
       ]
     },
     "tuscany_s1": {
-      "depth": 304,
+      "depth": 316,
       "inputs": [
         "region_s1",
         "central_s3",
@@ -153,7 +158,7 @@
       ]
     },
     "cognac_s1": {
-      "depth": 466,
+      "depth": 478,
       "inputs": [
         "brandy_s1",
         "high_quality_s1",
@@ -168,7 +173,7 @@
       ]
     },
     "armagnac_s1": {
-      "depth": 381,
+      "depth": 393,
       "inputs": [
         "dry_s9",
         "brandy_s1",
@@ -181,7 +186,7 @@
       ]
     },
     "chianti_s1": {
-      "depth": 432,
+      "depth": 444,
       "inputs": [
         "dry_s9",
         "red_s5",
@@ -196,7 +201,7 @@
       ]
     },
     "brandy_s1": {
-      "depth": 380,
+      "depth": 392,
       "inputs": [
         "liquor_s1",
         "distil_s2",
@@ -207,7 +212,7 @@
       ]
     },
     "cognac_s2": {
-      "depth": 465,
+      "depth": 477,
       "inputs": [
         "district_s1",
         "western_s5",
@@ -217,7 +222,7 @@
       ]
     },
     "armagnac_s2": {
-      "depth": 306,
+      "depth": 318,
       "inputs": [
         "district_s1",
         "gascony_s1",
@@ -226,7 +231,7 @@
       ]
     },
     "chianti_s2": {
-      "depth": 431,
+      "depth": 443,
       "inputs": [
         "hilly_s1",
         "region_s1",
@@ -237,7 +242,7 @@
       ]
     },
     "gregorian_calendar_s1": {
-      "depth": 455,
+      "depth": 467,
       "inputs": [
         "solar_calendar_s1",
         "introduce_s2",
@@ -284,7 +289,7 @@
       ]
     },
     "color_spectrum_s1": {
-      "depth": 310,
+      "depth": 322,
       "inputs": [
         "array_s1",
         "color_s1",
@@ -296,7 +301,7 @@
       ]
     },
     "visible_spectrum_s1": {
-      "depth": 310,
+      "depth": 322,
       "inputs": [
         "array_s1",
         "color_s1",
@@ -379,7 +384,7 @@
       ]
     },
     "printer_s2": {
-      "depth": 310,
+      "depth": 322,
       "inputs": [
         "computer_s1",
         "science_s1",
@@ -390,7 +395,7 @@
       ]
     },
     "photography_s3": {
-      "depth": 317,
+      "depth": 329,
       "inputs": [
         "occupation_s1",
         "take_s3",
@@ -428,7 +433,7 @@
       ]
     },
     "attack_s1": {
-      "depth": 389,
+      "depth": 401,
       "inputs": [
         "attack_s5",
         "military_force_s1",
@@ -545,7 +550,7 @@
       ]
     },
     "batman_s1": {
-      "depth": 306,
+      "depth": 318,
       "inputs": [
         "orderly_s1",
         "assign_s1",
@@ -597,6 +602,200 @@
         "form_s17",
         "judgment_s1",
         "be_s2"
+      ]
+    },
+    "autonomic_nervous_system_s1": {
+      "depth": 36,
+      "inputs": [
+        "nervous_system_s1",
+        "vertebrate_s1",
+        "muscle_s2",
+        "gland_s1",
+        "heart_s2"
+      ]
+    },
+    "gland_s1": {
+      "depth": 35,
+      "inputs": [
+        "organ_s1",
+        "duct_s1",
+        "blood_s1"
+      ]
+    },
+    "sympathetic_nervous_system_s1": {
+      "depth": 109,
+      "inputs": [
+        "part_s1",
+        "autonomic_nervous_system_s1",
+        "prepare_s1",
+        "body_s1",
+        "action_s1",
+        "danger_s1"
+      ]
+    },
+    "parasympathetic_nervous_system_s1": {
+      "depth": 261,
+      "inputs": [
+        "part_s1",
+        "autonomic_nervous_system_s1",
+        "promote_s1",
+        "rest_s2",
+        "digestion_s2"
+      ]
+    },
+    "parasympathetic_s1": {
+      "depth": 261,
+      "inputs": [
+        "part_s1",
+        "autonomic_nervous_system_s1",
+        "promote_s1",
+        "rest_s2",
+        "digestion_s2"
+      ]
+    },
+    "accord_s4": {
+      "depth": 133,
+      "inputs": [
+        "compatibility_s2",
+        "feeling_s1",
+        "judgment_s1"
+      ]
+    },
+    "adoption_s2": {
+      "depth": 273,
+      "inputs": [
+        "legal_s1",
+        "process_s1",
+        "person_s1",
+        "become_s1",
+        "parent_s1"
+      ]
+    },
+    "relational_s1": {
+      "depth": 137,
+      "inputs": [
+        "have_s2",
+        "relation_s1",
+        "related_s1"
+      ]
+    },
+    "taxonomy_s3": {
+      "depth": 255,
+      "inputs": [
+        "practice_s1",
+        "classify_s1",
+        "plant_s2",
+        "animal_s1",
+        "presume_s1",
+        "natural_s4",
+        "relation_s1"
+      ]
+    },
+    "loved_one_s1": {
+      "depth": 201,
+      "inputs": [
+        "person_s1",
+        "love_s7"
+      ]
+    },
+    "generation_s2": {
+      "depth": 275,
+      "inputs": [
+        "group_s1",
+        "organism_s1",
+        "same_s3",
+        "stage_s2",
+        "line_of_descent_s1"
+      ]
+    },
+    "thrust_s9": {
+      "depth": 213,
+      "inputs": [
+        "force_s11",
+        "someone_s1",
+        "accept_s7",
+        "not_s1",
+        "want_s5"
+      ]
+    },
+    "kinship_s2": {
+      "depth": 276,
+      "inputs": [
+        "connection_s1",
+        "person_s1",
+        "blood_s4",
+        "marriage_s1",
+        "adoption_s2"
+      ]
+    },
+    "relationship_s4": {
+      "depth": 276,
+      "inputs": [
+        "connection_s1",
+        "person_s1",
+        "blood_s4",
+        "marriage_s1",
+        "adoption_s2"
+      ]
+    },
+    "family_relationship_s1": {
+      "depth": 276,
+      "inputs": [
+        "connection_s1",
+        "person_s1",
+        "blood_s4",
+        "marriage_s1",
+        "adoption_s2"
+      ]
+    },
+    "outstanding_s2": {
+      "depth": 19,
+      "inputs": [
+        "have_s2",
+        "quality_s1",
+        "make_s5",
+        "focus_s8",
+        "thing_s8"
+      ]
+    },
+    "prominent_s1": {
+      "depth": 19,
+      "inputs": [
+        "have_s2",
+        "quality_s1",
+        "make_s5",
+        "focus_s8",
+        "thing_s8"
+      ]
+    },
+    "salient_s2": {
+      "depth": 19,
+      "inputs": [
+        "have_s2",
+        "quality_s1",
+        "make_s5",
+        "focus_s8",
+        "thing_s8"
+      ]
+    },
+    "spectacular_s4": {
+      "depth": 19,
+      "inputs": [
+        "have_s2",
+        "quality_s1",
+        "make_s5",
+        "focus_s8",
+        "thing_s8"
+      ]
+    },
+    "striking_s4": {
+      "depth": 19,
+      "inputs": [
+        "have_s2",
+        "quality_s1",
+        "make_s5",
+        "focus_s8",
+        "thing_s8"
       ]
     }
   },

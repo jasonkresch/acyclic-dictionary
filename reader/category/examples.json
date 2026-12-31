@@ -657,5 +657,203 @@
       ]
     ],
     "Context"
+  ],
+  "2910": [
+    "During a sudden fright, it can increase heart rate and slow digestion. Its signals travel from the spinal cord to organs throughout the body.",
+    [
+      [
+        40,
+        50,
+        94891,
+        17
+      ],
+      [
+        60,
+        69,
+        43063,
+        17
+      ],
+      [
+        99,
+        110,
+        2766,
+        17
+      ]
+    ],
+    "Context"
+  ],
+  "129465": [
+    "It can slow the heart, stimulate digestion and narrow the pupils. Its signals leave the brainstem and the lower part of the spinal cord.",
+    [
+      [
+        16,
+        21,
+        94786,
+        17
+      ],
+      [
+        33,
+        42,
+        43063,
+        17
+      ],
+      [
+        58,
+        64,
+        90466,
+        17
+      ],
+      [
+        88,
+        97,
+        101605,
+        17
+      ],
+      [
+        124,
+        135,
+        2766,
+        17
+      ]
+    ],
+    "Context"
+  ],
+  "129466": [
+    "It can slow the heart, stimulate digestion and narrow the pupils. Its signals leave the brainstem and the lower part of the spinal cord.",
+    [
+      [
+        16,
+        21,
+        94786,
+        17
+      ],
+      [
+        33,
+        42,
+        43063,
+        17
+      ],
+      [
+        58,
+        64,
+        90466,
+        17
+      ],
+      [
+        88,
+        97,
+        101605,
+        17
+      ],
+      [
+        124,
+        135,
+        2766,
+        17
+      ]
+    ],
+    "Context"
+  ],
+  "39": [
+    "Through adoption, a stepparent can become a child’s legal parent.",
+    [
+      [
+        20,
+        30,
+        74011,
+        17
+      ],
+      [
+        44,
+        49,
+        26273,
+        17
+      ],
+      [
+        58,
+        64,
+        73501,
+        17
+      ]
+    ],
+    "Example"
+  ],
+  "3013": [
+    "The job was thrust upon her without warning.",
+    [
+      [
+        4,
+        7,
+        62384,
+        17
+      ]
+    ],
+    "Example"
+  ],
+  "1597": [
+    "A family member can be a loved one, as can a friend.",
+    [
+      [
+        2,
+        8,
+        54163,
+        17
+      ],
+      [
+        45,
+        51,
+        64698,
+        17
+      ]
+    ],
+    "Example"
+  ],
+  "141724": [
+    "Two mammals with similar hooves need not share a recent common ancestor.",
+    [
+      [
+        4,
+        11,
+        139229,
+        17
+      ],
+      [
+        25,
+        31,
+        1286,
+        17
+      ],
+      [
+        63,
+        71,
+        73583,
+        17
+      ]
+    ],
+    "Context"
+  ],
+  "139436": [
+    "Two mammals with similar hooves need not share a recent common ancestor.",
+    [
+      [
+        4,
+        11,
+        139229,
+        17
+      ],
+      [
+        25,
+        31,
+        1286,
+        17
+      ],
+      [
+        63,
+        71,
+        73583,
+        17
+      ]
+    ],
+    "Context"
   ]
 }

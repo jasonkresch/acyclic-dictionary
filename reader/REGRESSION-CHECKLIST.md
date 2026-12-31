@@ -35,11 +35,16 @@ Use the HTML intended for publication. Check the release at desktop width and ph
 - [ ] Search **person** and check all four senses. The everyday reading links to **human being**. Follow its **person** link to the philosophical sense with **entity**, **has** and **mind** as inputs. Read the first-person explanation. Confirm **human being** is visible among the biological noun’s dependents.
 - [ ] The noun **human** is an input with a clickable lookup for **genus Homo**. The adjective in `human_s4` leads to **human being**. Verify **part** in `piece_s1` opens the general part and **judgment** in `deem_s1` opens the opinion sense.
 
+- [ ] Follow both autonomic branches to **autonomic nervous system**, then **nervous system** and **gland** to **organ**. Neither branch requires the other. Check **accord** does not depend on anatomy.
+- [ ] Follow the family sense of **relationship** to **adoption** to **parent**. Verify **taxonomy**, **generation**, **DNA** and **loved one** do not require legal adoption.
+- [ ] Follow figurative **thrust** to **force**. Confirm **prominent**, **salient**, **striking**, **outstanding** and **spectacular** use the attention sense of **focus** and have no path to figurative **thrust**.
+
 ## Coverage and publication
 
 - [ ] Both tables and the selected definition show ordinary spellings, including spaces and capitalization. Check **have in mind**, both **form** links and **have**. Check the capitalization of **Chianti** and **Tuscany** in the reader. Hover for meanings. Search by spelling and by ID. Open the right sense from both tables and confirm exported IDs remain exact.
 - [ ] Entries, grammar forms, the symbols index and its filters use reader-facing descriptions. No internal audit labels or reviewer instructions appear. Check that formulas, limits and examples remain available. Old notation bookmarks must still resolve.
-- [ ] Rank zero explains the supplied model and grammar inputs. Check thresholds, slider, rank box, search, all-terminals toggle, the three percentage measures, exported table and final 100% row. The standalone coverage page agrees.
+- [ ] In each table at both widths, expand rank zero by click and keyboard. Verify 32 mathematical, 20 contextual and 31 grammar-only links. Compare all 83 IDs and counts with inputs.tsv. Search for **electron** and open the exact sense. The total is 83 supplied plus 1,358 derived. Collapse the row. **Rank all terminals** must start at zero with no duplicate input list.
+- [ ] Check thresholds, slider, rank box, search, all-terminals toggle, the three percentage measures, exported table and final 100% row. The standalone coverage page agrees.
 - [ ] Check every dependency points to a lower depth, all 38 grammar scenarios agree with independent recomputation, and all start counts match the current graph.
 - [ ] Confirm the reader, index, navigation and landing page contain only the current edition. There are no superseded rankings or former-start badges.
 - [ ] Verify credits, notices, offline startup, shareable deep links and the release digest. On GitHub Pages check the deployed revision and use a fresh load to rule out stale cached content.

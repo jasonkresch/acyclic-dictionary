@@ -26,6 +26,8 @@ base=[i for i,k in term.items() if k==0]
 grammar=[i for i,k in term.items() if k==2]
 n=len(base)
 assert n==c['starts'] and len(grammar)==31 and len(term)==n+83
+contextual=[]
+names={}
 glosses={}; index={}; labels=[]; users=[]; graph=[]; prior=[]; forms=set(); groups=[]
 for i,line in enumerate((w/'input.jsonl').open()):
     label,name,pos,group,text,ds,s,model,spans,example,h,reach=json.loads(line)
@@ -35,7 +37,10 @@ for i,line in enumerate((w/'input.jsonl').open()):
         text,ds,spans=plan[i]
         assert ds and not model
     assert (i in term)==(not ds)
-    if i in term:assert term[i]==(0 if s else 1 if model else 2)
+    if i in term:
+        assert term[i]==(0 if s else 1 if model else 2)
+        names[i]=name
+        if model and model['contextual']:contextual.append(i)
     if i in term or s or i in plan or i>=206941:glosses[i]=text
     for a,b,refs,k,m in spans:
         if k==3:forms.add(text[a:b].lower())
@@ -85,6 +90,14 @@ stats['at_100']=coverage['lexical'][min(100,n)]
 stats['supplement_labels']=labels[206941:]
 stats['grammar_forms']=len(forms)
 stats['start_synonym_groups']=len({groups[i] for i in base})
+def input_kind(i,kind):
+    if kind==2:return 'Grammar only'
+    return 'Physical models and conventions' if i in contextual else 'Mathematics'
+inputs=[[input_kind(i,k),names[i],labels[i],reach,direct,glosses[i]]
+        for i,reach,direct,k in coverage['terms'] if k]
+assert len(inputs)==len({row[2] for row in inputs})==83
+stats['supplied_inputs']=dict(Counter(row[0] for row in inputs))
+tsv('inputs.tsv',['group','word','label','downstream','direct','reading'],inputs)
 assert not any(not ds and h>0 for ds,h in zip(graph,prior))
 # Verify that a specific kind follows its defining category, as a real input.
 requirements = {
@@ -134,7 +147,24 @@ requirements = {
     'human_s4': ['characteristic_s5','human_being_s1'],
     'piece_s1': ['part_s1'],
     'deem_s1': ['form_s17','judgment_s1','be_s2'],
+    'autonomic_nervous_system_s1': ['nervous_system_s1','gland_s1','heart_s2'],
+    'gland_s1': ['organ_s1'],
+    'sympathetic_nervous_system_s1': ['autonomic_nervous_system_s1','prepare_s1','danger_s1'],
+    'parasympathetic_nervous_system_s1': ['autonomic_nervous_system_s1','digestion_s2'],
+    'parasympathetic_s1': ['autonomic_nervous_system_s1','digestion_s2'],
+    'accord_s4': ['compatibility_s2','feeling_s1'],
+    'adoption_s2': ['legal_s1','process_s1','parent_s1','person_s1'],
+    'relational_s1': ['related_s1'],
+    'taxonomy_s3': ['relation_s1'],
+    'loved_one_s1': ['love_s7'],
+    'generation_s2': ['line_of_descent_s1'],
+    'thrust_s9': ['force_s11','accept_s7'],
 }
+family='kinship_s2 relationship_s4 family_relationship_s1'
+for label in family.split():
+    requirements[label]=['blood_s4','marriage_s1','adoption_s2']
+salience='outstanding_s2 prominent_s1 salient_s2 spectacular_s4 striking_s4'
+for label in salience.split():requirements[label]=['quality_s1','focus_s8']
 for label, parents in requirements.items():
     for parent in parents:
         i, j = index[label], index[parent]
@@ -165,6 +195,11 @@ excludes('person_s4','person_s1 person_s2 person_s3 human_s1 human_being_s1 huma
 excludes('piece_s1','part_s2 human_s4')
 excludes('human_being_s1','person_s1 judgment_s1 deem_s1')
 excludes('deem_s1','distance_s1 move_s6 reach_s5')
+excludes('accord_s4 sympathetic_nervous_system_s1','parasympathetic_nervous_system_s1')
+excludes('accord_s4 parasympathetic_nervous_system_s1 parasympathetic_s1','sympathetic_nervous_system_s1')
+excludes('adoption_s2 parent_s1 marriage_s1',family)
+excludes('relational_s1 taxonomy_s3 generation_s2 dna_s1 loved_one_s1 ungulate_s1 hoofed_mammal_s1','adoption_s2')
+excludes(salience,'thrust_s9')
 for j in graph[index['deem_s1']]:
     excludes(labels[j],'hold_s14')
 assert index['human_s1'] in base and index['hold_s14'] in base
@@ -187,7 +222,8 @@ for entry in log['records']:
 def revisions(file):
     return {index[json.loads(line)['label']] for line in
             (Path(__file__).parent/file).read_text().splitlines() if line.strip()}
-revised = revisions('specific.jsonl') | revisions('meanings.jsonl') | revisions('usage.jsonl') | revisions('people.jsonl')
+revised = set().union(*(revisions(file+'.jsonl') for file in
+                        ('specific','meanings','usage','people','foundations')))
 revised.update(index[l] for l in ('god_s2','deity_s1'))
 group_bit = Counter()
 for k,i in enumerate(sorted(revised)):
@@ -220,6 +256,7 @@ for r in rows:
 print('Geography',geo,'missing',missing[:15])
 assert not missing and geo['country_s1']==521
 summary['places']=sorted(places,key=lambda a:a[1])
+summary['contextual']=contextual
 stats['direct_geography_links']=geo
 save(w/'eval.json',summary)
 save(dest/'summary.json',stats)

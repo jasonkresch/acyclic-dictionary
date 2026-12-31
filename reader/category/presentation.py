@@ -1,8 +1,9 @@
 """Reader-facing text and sense links for the two pinned offline templates."""
 import json
+from pathlib import Path
 
 
-def coverage_display(html, names=None):
+def coverage_display(html, contextual, names=None):
     """Names come from the dictionary payload, including spaces and capitalization."""
     standalone = names is not None
     if standalone:
@@ -29,20 +30,29 @@ def coverage_display(html, names=None):
     html = html.replace('<strong>${esc(cvLabel(entry[0]))}</strong>', '${cvWord(entry[0])}')
     html = html.replace('.cvGloss strong{font:13px var(--mono);color:#8d481e}', '.cvGloss .cvWord{color:#8d481e}')
     html = html.replace('.cvScroll button{color:var(--teal);', '.cvWord{font:600 14px/1.4 "DMSans",system-ui,sans-serif;color:var(--teal);')
-    html = html.replace(' if(idx<0)idx=c.rows.findIndex(r=>cvLabel', """ if(idx<0)idx=c.rows.findIndex(r=>cvName(r[0]).toLowerCase().replaceAll(' ','_')===query);
- if(idx<0)idx=c.rows.findIndex(r=>cvLabel""")
     html = html.replace('.cvScroll table,.cvScroll th{font-size:11px}', '.cvScroll table,.cvScroll th{font-size:11px}.cvScroll .cvWord{font-size:13px}')
     html = html.replace('Ties use the label.', 'Ties are sorted by sense ID.')
     begin = html.index("${full?'Choose a label")
     end = html.index(' Each curve', begin)
     html = html[:begin] + 'Select a word to open its definition${full?"":" in the full dictionary"}. Select the rest of the row to preview that meaning.' + html[end:]
+    # Both offline editions render the same expandable row from their own data.
+    here = Path(__file__).parent
+    inputs = 'const cvContextual=new Set(' + json.dumps(contextual) + ');\n' + (here/'inputs.js').read_text()
+    html = html.replace('</style>', (here/'inputs.css').read_text() + '</style>', 1)
+    html = html[:html.index('function cvFind(value){')] + html[html.index('function cvSave(){'):]
+    html = html.replace('function cvPage(){', inputs + 'function cvPage(){')
+    html = html.replace("c.free?fmt(c.free)+' model &amp; grammar inputs'", "c.free?cvInputToggle(c)")
+    html = html.replace('onclick="cvMove(${k},false)"', 'onclick="cvRowClick(${k})"')
+    html = html.replace('${cvStr(rate)}</td></tr>`', '${cvStr(rate)}</td></tr>${!k&&c.free?cvInputPanel(c):""}`')
+    html = html.replace("Rank zero includes model and grammar inputs.", "Expand rank zero to see the supplied model and grammar inputs.")
+    assert html.count('cvInputPanel(c)') == html.count('cvInputToggle(c)') == 2
     assert all(s in html for s in ('cvName=i=>', '${cvWord(r[0])}', '${cvWord(entry[0])}'))
     return html
 
 
-def reader_display(html, starts, forms):
+def reader_display(html, starts, forms, contextual):
     """Keep old bookmarks valid. Present explanations, examples and limits to readers."""
-    html = coverage_display(html)
+    html = coverage_display(html, contextual)
 
     def section(start, end, replacement):
         nonlocal html

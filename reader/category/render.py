@@ -92,12 +92,12 @@ swap('tree/mathematical-kernel/reader">Method','tree/mathematical-kernel/reader/
 swap('The tree and coverage use the original inputs for those entries.','Only required inputs count toward coverage.')
 swap("const note=reference?'Dotted underlines", "const note=d.s?'Starting senses have no prerequisites. Dotted underlines let you look up related meanings.':reference?'Dotted underlines")
 dest.mkdir(parents=True,exist_ok=True)
-(dest/'Acyclic-Dictionary-Shared.html').write_text(reader_display(html,n,len(forms)))
+(dest/'Acyclic-Dictionary-Shared.html').write_text(reader_display(html,n,len(forms),data['contextual']))
 with gzip.open(w/'data.gz','rb') as f:
     coverage=json.loads(f.read(struct.unpack('<I',f.read(4))[0]))['coverage']
     names=json.loads(f.read(struct.unpack('<I',f.read(4))[0]))
 table=table[:table.index('CV.all={current:')]+'CV.all={current:'+js(coverage)+'};CV.n='+str(coverage['all'][-1])+';\nconst labels='+js(terms)+';\n'+table[table.index('const cvLabel='):]
-table=coverage_display(table,names)
+table=coverage_display(table,data['contextual'],names)
 (dest/'Acyclic-Dictionary-Shared-Coverage.html').write_text(table.replace('${fmt(c.n)} WordNet senses','${fmt(c.n)} senses'))
 
 # The public test page runs without loading a second copy of the word graph.

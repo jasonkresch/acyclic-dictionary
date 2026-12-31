@@ -46,7 +46,7 @@ function tag(id,term){
  check(el('.pHeading h1')?.innerText.toLowerCase()===term,'Grammar link · '+term);
  hit('[aria-label="Previous entry"]');sense(id)
 }
-const release={"starts":109,"total":"206,954","at100":"46,334","thresholds":[109,109,109,109]};
+const release={"starts":105,"total":"206,954","at100":"47,263","thresholds":[105,105,105,105]};
 const tests=[
  ['Sense selector and linked definition',()=>{openWord('bank_s1');const p=el('#sensePicker');check(p?.options.length>1&&p.offsetWidth>0,'No sense choices');change(p,p.options[1].value);sense('bank_s2');follow('organism_s1','living','alive_s1');hit(word('.definition','having'));sense('have_s2')}],
  ['Two-way tree and expansion',()=>{openWord('organism_s1');check(el('#graph')?.offsetHeight>0&&el('.pNode.left')&&el('.pNode.right'),'Tree missing');check(el('.pNode.left').getBoundingClientRect().left<el('.pNode.right').getBoundingClientRect().left,'Reversed tree');check(doc.documentElement.scrollWidth<=win.innerWidth+1,'Horizontal overflow');hit('[data-key="l0"] .pFold');check(el('[data-key="l00"]'),'Branch did not open');hit('#levels button');hit('[data-key="l0"] .pName');sense('alive_s1')}],
@@ -58,7 +58,29 @@ const tests=[
  ['One, negation and pairing',()=>{follow('whole_s2','one','one_s8');openWord('one_s1');check(page().includes('S(0)'),'One formula');openWord('not_s1');check(page().includes('¬true = false'),'NOT formula');openWord('unpaired_s1');check(page().includes('∖')&&!el('.definition').innerText.includes('sock'),'Pair reading');hit(word('.definition','pair'));sense('pair_s1')}],
  ['Optional examples and active inputs',()=>{follow('beer_s1','hops','hops_s1');check(!el('.definition').innerText.includes('beer')&&!all('.pNode.left .pName strong').some(b=>b.textContent.trim()==='beer'),'Beer prerequisite');hit(word('.examples','beer'));sense('beer_s1');follow('sage_s3','genus Salvia','genus_salvia_s1');hit(word('.examples','sage'));sense('sage_s3');openWord('aquatic_mammal_s1');hit(word('.examples','whale'));sense('whale_s2')}],
  ['Kernel and physical readings',()=>{openWord('electron_s1');check(page().includes('Particle physics'),'Particle notation');openWord('water_s1');hit(word('.pHeading','hydrogen_s1'));sense('hydrogen_s1');openWord('water_s1');hit(all('.pNode.left .pName').find(n=>n.textContent.includes('Mathematical kernel')));check(el('h1').textContent==='Mathematical kernel','Kernel view')}],
- ['Coverage, thresholds and rank search',()=>{hit('[data-page="coverage"]');check(el('#cvRow0').innerText.includes('83 model & grammar inputs'),'Rank zero');check(Number(el('#cvSlider').max)===release.starts&&el('#cvRow'+release.starts).textContent.includes('100.00%'),'Coverage total');check(all('.cvPills b').map(x=>x.textContent).join()===release.thresholds.join(),'Thresholds');for(const m of ['derived','nonterminal','known']){change(el('.cvChart select'),m);check(el('.cvChart select').value===m&&!el('#cvNow').innerText.includes('NaN'),'Coverage metric')}change(el('#cvRank'),'100');check(el('#cvNow').innerText.includes(release.at100),'Rank 100');hit('.cvChart input[type=checkbox]');check(Number(el('#cvSlider').max)===release.starts+83,'Terminal count');hit('.cvChart input[type=checkbox]');const links=all('#cvBody a.cvWord');check(links.length===release.starts&&links.every(a=>!/_s[0-9]+$/.test(a.innerText)&&a.title&&a.hash),'Readable links');check(links.some(a=>a.textContent==='have in mind'&&a.hash==='#have_in_mind_s1'),'Multiword spelling');check(links.filter(a=>a.textContent==='form').map(a=>a.hash).sort().join()==='#form_s1,#form_s18','Two meanings');change(el('#cvFind'),'have','input');hit('.cvCurrent .cvWord');sense('have_s2');hit('[data-page="coverage"]');change(el('#cvFind'),'sensation_s1','input');hit('.cvCurrent .cvWord');sense('sensation_s1')}],
+ ['Coverage, thresholds and rank search',()=>{hit('[data-page="coverage"]');check(el('#cvRow0').innerText.includes('83 model & grammar inputs'),'Rank zero');check(Number(el('#cvSlider').max)===release.starts&&el('#cvRow'+release.starts).textContent.includes('100.00%'),'Coverage total');check(all('.cvPills b').map(x=>x.textContent).join()===release.thresholds.join(),'Thresholds');for(const m of ['derived','nonterminal','known']){change(el('.cvChart select'),m);check(el('.cvChart select').value===m&&!el('#cvNow').innerText.includes('NaN'),'Coverage metric')}change(el('#cvRank'),'100');check(el('#cvNow').innerText.includes(release.at100),'Rank 100');hit('.cvChart input[type=checkbox]');check(Number(el('#cvSlider').max)===release.starts+83,'Terminal count');hit('.cvChart input[type=checkbox]');const links=all('#cvBody tr[id^=cvRow] a.cvWord');check(links.length===release.starts&&links.every(a=>!/_s[0-9]+$/.test(a.innerText)&&a.title&&a.hash),'Readable links');check(links.some(a=>a.textContent==='have in mind'&&a.hash==='#have_in_mind_s1'),'Multiword spelling');check(links.filter(a=>a.textContent==='form').map(a=>a.hash).sort().join()==='#form_s1,#form_s18','Two meanings');change(el('#cvFind'),'have','input');hit('.cvCurrent .cvWord');sense('have_s2');hit('[data-page="coverage"]');change(el('#cvFind'),'sensation_s1','input');hit('.cvCurrent .cvWord');sense('sensation_s1')}],
+ ['Rank zero and all supplied senses',()=>{
+   hit('[data-page="coverage"]');
+   const toggle=()=>el('#cvToggle'),links=()=>all('#cvInputs a.cvWord');
+   check(el('#cvInputs').hidden&&toggle().getAttribute('aria-expanded')==='false','Initial disclosure');
+   hit(toggle());check(!el('#cvInputs').hidden&&toggle().getAttribute('aria-expanded')==='true','Show inputs');
+   check(all('#cvInputs section').map(s=>s.querySelectorAll('a').length).join()==='32,20,31','Input groups');
+   check(new Set(links().map(a=>a.hash)).size===83&&links().every(a=>a.title&&a.hash&&!/_s[0-9]+$/.test(a.textContent)),'83 distinct readable links');
+   check(el('#cvInputs').innerText.includes('83 supplied + 1,358 derived = 1,441 covered'),'Supplied versus derived');
+   check(el('.cvInputList').offsetWidth<=el('#cvScroll').clientWidth+1,'Input list width');
+   hit(toggle());check(el('#cvInputs').hidden,'Collapse inputs');
+   change(el('#cvFind'),'electron','input');check(el('#cvRank').value==='0'&&el('.cvMatch a').hash==='#electron_s1','Find physical input');
+   hit('.cvMatch a');sense('electron_s1');hit('[data-page="coverage"]');
+   hit('.cvChart input[type=checkbox]');check(!el('#cvToggle')&&!el('#cvInputs')&&el('#cvRow0').innerText.includes('No inputs'),'No duplicate inputs');
+   hit('.cvChart input[type=checkbox]');if(!el('#cvInputs').hidden)hit('#cvToggle')
+ }],
+ ['Nervous system, kinship and thrust',()=>{
+   follow('sympathetic_nervous_system_s1','autonomic nervous system','autonomic_nervous_system_s1');
+   hit(word('.definition','nervous system'));sense('nervous_system_s1');
+   follow('parasympathetic_s1','digestion','digestion_s2');
+   follow('adoption_s2','parent','parent_s1');follow('relationship_s4','adoption','adoption_s2');
+   follow('thrust_s9','force','force_s11');follow('prominent_s1','focus','focus_s8')
+ }],
  ['Everyday and philosophical senses of person',()=>{
    openWord('person','person_s1');
    const p=el('#sensePicker');check(p.options.length===4,'Missing sense of person');

@@ -1,0 +1,16 @@
+.cvScroll{container-type:inline-size}
+.cvScroll #cvToggle,.cvInputList button{background:none;border:0;padding:0;cursor:pointer;text-align:left;font:600 14px/1.35 "DMSans",system-ui,sans-serif;color:var(--teal);text-decoration:underline;text-decoration-color:#adc7ba;text-underline-offset:3px;white-space:normal}
+#cvToggle span{display:inline-block;font-size:10px}
+#cvToggle[aria-expanded=true] span{transform:rotate(90deg)}
+#cvInputs[hidden]{display:none}
+#cvInputs td{background:#f4f8f2;padding:0;cursor:default;text-align:left;white-space:normal;color:#264238}
+.cvInputList{box-sizing:border-box;position:sticky;left:0;width:100cqw;max-width:100%;padding:17px clamp(14px,2cqw,26px);font:14px/1.45 "DMSans",system-ui,sans-serif}
+.cvInputList p{margin:0 0 6px;color:#40594f;font:inherit}
+.cvInputList h3{display:flex;align-items:center;gap:8px;margin:18px 0 4px;font:600 16px/1.4 "DMSans",system-ui,sans-serif;color:var(--teal)}
+.cvInputList h3 span{padding:1px 7px;border-radius:8px;background:#dcebe2;font-size:12px}
+.cvInputList ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(245px,100%),1fr));gap:0 28px;padding:0;margin:8px 0 18px;list-style:none}
+.cvInputList li{display:flex;align-items:baseline;justify-content:space-between;gap:10px;border-bottom:1px solid #dce6dc;padding:6px 0;min-width:0}
+.cvInputList li span{font:12px/1.4 var(--mono);color:#435e55}
+.cvInputList li.cvMatch{background:#ffe9c4}
+.cvInputList a{overflow-wrap:anywhere;scroll-margin-top:55px}
+@media(max-width:620px){.cvScroll #cvToggle,.cvInputList{font-size:13px}.cvInputList li{padding:9px 0}.cvInputList h3{font-size:15px}}

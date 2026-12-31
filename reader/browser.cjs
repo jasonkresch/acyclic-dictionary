@@ -101,6 +101,13 @@ const release=JSON.parse(fs.readFileSync(require('node:path').join(__dirname,'..
    assert.equal(await page.locator('h1').textContent(),'Mathematical kernel');
    await page.locator('[data-page="coverage"]').click();
    assert.match(await page.locator('#cvRow0').innerText(),/83 model & grammar inputs/);
+   const toggle=page.locator('#cvToggle'),inputPanel=page.locator('#cvInputs');
+   assert(await inputPanel.isHidden());await press(toggle);assert(await inputPanel.isVisible());
+   assert.equal(await inputPanel.locator('a').count(),83);
+   assert.deepEqual(await inputPanel.locator('h3 span').allTextContents(),['32','20','31']);
+   await toggle.press('Space');assert(await inputPanel.isHidden());
+   await toggle.press('Enter');assert(await inputPanel.isVisible());
+   await press(inputPanel.getByRole('button',{name:'Collapse inputs'}));assert(await inputPanel.isHidden());
    assert.equal(await page.locator('#cvSlider').getAttribute('max'),String(release.starts));
    assert.deepEqual(await page.locator('.cvPills b').allTextContents(),release.thresholds.map(x=>String(x[1])));
    const download=page.waitForEvent('download');
