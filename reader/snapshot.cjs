@@ -3,8 +3,8 @@ const fs=require('node:fs'),assert=require('node:assert/strict'),path=require('n
 const [file,work]=process.argv.slice(2),html=fs.readFileSync(file,'utf8');
 const script=html.split('<script>\n').at(-1).split('\nboot();')[0];
 const check=null;
-const notation=process.argv[4]==='--notation',prior=notation||process.argv[4]==='--audited';
-assert.equal(require('node:crypto').createHash('sha256').update(html).digest('hex'),notation?
+const categoryMarker=process.argv[4]==='--category',notation=categoryMarker||process.argv[4]==='--notation',prior=notation||process.argv[4]==='--audited';
+assert.equal(require('node:crypto').createHash('sha256').update(html).digest('hex'),categoryMarker?'3e120d0e6cd55cb0ecd1da57df88d33bdd7e76e3a35198a8f76dfac68f0dd84c':notation?
   '98beccac39772d12209de80cc909ded1913c8be9237b5a974bbbb40b9e74f10f':prior?
   'e6bf33683785e27bd91241bd92807b607312eaa9d84203f31b569a792ad0c5c6':'e2b0afc4fe5af68fbff35a9c9228f79982e4f7c35ae47c5f07956522519bfbe3');
 fs.mkdirSync(work,{recursive:true});

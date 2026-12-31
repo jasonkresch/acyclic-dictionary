@@ -1,0 +1,17 @@
+{"label":"access_s2","optional":["services_s1"],"reason":"The parenthetical services example illustrates what one can gain access to. The right to obtain or use something gives the independent reading."}
+{"label":"formulate_s2","optional":["theory_s1"],"reason":"A theory is one of five parenthetical examples of what mental effort can produce."}
+{"label":"floor_s1","optional":["room_s1"],"reason":"A room is one of several examples in parentheses. The inside lower horizontal surface of a structure supplies the reading."}
+{"label":"russia_s1","optional":["ukraine_s1"],"reason":"The parenthetical list ending in 'and others' gives examples of the other Soviet republics. The country, period and location are already specified."}
+{"label":"family_compositae_s1","optional":["sunflower_s1","lettuce_s2"],"reason":"The family is characterized by heads of numerous small flowers. Sunflowers and lettuces are examples in the list introduced by 'including'."}
+{"label":"family_cruciferae_s1","optional":["mustard_s1"],"reason":"The flower description precedes a list of example plants introduced by 'including'. Mustards are one illustration."}
+{"label":"genus_rosa_s1","optional":["rose_s1"],"reason":"The growth form, prickles and woody habit are stated independently. Roses appear as an included example."}
+{"label":"family_cucurbitaceae_s1","optional":["cucumber_s1","melon_s2"],"reason":"Cucumber and melon are illustrations in the parenthetical 'such as' list of herbaceous vines."}
+{"label":"gourd_family_s1","optional":["cucumber_s1","melon_s2"],"reason":"Cucumber and melon are illustrations in the parenthetical 'such as' list of herbaceous vines."}
+{"label":"mint_family_s1","optional":["thyme_s1","sage_s3"],"reason":"The floral and fruit characteristics identify the family before the list of example herbs. Thyme and sage illustrate it."}
+{"label":"ascomycota_s1","optional":["discomycetes_s1"],"reason":"Discomycetes is one of four included groups listed to illustrate the sac fungi."}
+{"label":"fijis_s1","optional":["viti_levu_s1"],"reason":"Viti Levu is a parenthetical example of a larger volcanic island. The archipelago already has a location and physical description."}
+{"label":"genus_matricaria_s1","optional":["tripleurospermum_s1"],"reason":"The term follows an explicit e.g. marking alternatives for the placement of plants. The herb description stands independently."}
+{"label":"guam_s1","optional":["northern_marianas_s1"],"reason":"The Northern Marianas are included as a further example in the nested parenthesis describing the island chain."}
+{"label":"mariana_islands_s1","optional":["northern_marianas_s1"],"reason":"The parenthesis names included islands. The chain remains located by Micronesia, New Guinea and Japan and described by its geology."}
+{"label":"mallet_s1","optional":["polo_s2"],"reason":"Polo is a parenthetical example of a sport. The implement is independently described by its construction and use in hitting a ball."}
+{"label":"genus_tussilago_s1","optional":["homogyne_s1"],"reason":"Homogyne exemplifies an alternative generic placement introduced by 'especially'. The growth form, flowers and range independently describe the genus."}

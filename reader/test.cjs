@@ -205,11 +205,33 @@ async function run(){
  }
  if(typeof readerNotes!=='undefined'){
    const packed=s=>s.split('id="dataset">')[1].split('</script>')[0];
-   const prior=fs.readFileSync(path.join(work,'prior.html'),'utf8');
-   assert.equal(packed(prior)===$('dataset').frozen,true,'Packed graph, primary annotations and coverage must be identical');
+   const prior=fs.readFileSync(path.join(work,check.review.category?'source.html':'prior.html'),'utf8');
+   if(check.review.category){
+     assert.equal(D.length,206944);
+     assert.equal(CR.new.size,3);assert.equal(CR.moved.size,500-check.starts);
+     assert.equal(CR.geo.length,202);
+     for(const {i,j} of CR.geo)assert(D[i].d.includes(j),D[i].l);
+     for(const i of CR.moved)assert(!D[i].s&&D[i].d.length);
+     for(const width of [390,1440]){
+       $('canvas').clientWidth=width-56;
+       pRoute('#view-categories');assert.equal(P.id,'categories');
+       categorySelect('tail');categoryMove(20);assert($('categoryResults').innerHTML.includes('21–40'));
+       categorySelect('moved');CR.query='sage_s3';categoryRows();
+       assert($('categoryResults').innerHTML.includes('sage_s3'));
+       enter('sage_s3');assert(!D[cur].s);
+       click(pageHTML(),/onclick="(go[(][0-9]+[)])">genus Salvia</i);
+       assert.equal(cur,id('genus_salvia_s1'));assert(!D[cur].d.includes(id('sage_s3')));
+       assert(pageHTML().includes('Example only') && pageHTML().includes('>sage</button>'));
+       pOpen('categories');categorySelect('geo');CR.query='France';categoryRows();
+       assert($('categoryResults').innerHTML.includes('france_s1'));
+       enter('france_s1');assert(D[cur].d.includes(id('europe_s1')));
+       click(pageHTML(),/onclick="(go[(][0-9]+[)])">country</);assert.equal(cur,id('country_s1'));
+       for(const i of CR.new){enter(D[i].l);assert(pageHTML().includes('Editorial addition'))}
+     }
+   }else assert.equal(packed(prior)===$('dataset').frozen,true,'Packed graph, primary annotations and coverage must be identical');
    assert.equal(P.direct.size,1101);
    assert.equal(supplements.size,52);
-   assert.equal(readingLinks.size,254);
+   assert.equal(readingLinks.size,check.review.category?Object.keys(readerNotes.links).length:254);
    let recovered=0,fixed=0,choices=0;
    for(const i of P.direct)assert(formula(i).includes(esc(rRead(i).formula)),D[i].l);
    for(const [i,f] of supplements){
@@ -234,7 +256,12 @@ async function run(){
        }
      }
    }
-   assert.equal(fixed,201);assert.equal(choices,92);
+   if(check.review.category){
+     const old=JSON.parse(prior.split('const readerNotes=')[1].split(';\\nconst encodedAudit=')[0]);
+     assert.deepEqual(readerNotes.notes,old.notes);
+     for(const [key,spans] of Object.entries(old.links))if(!changed.has(key))assert.deepEqual(readerNotes.links[key],spans,key);
+     assert.equal(fixed+choices,Object.values(readerNotes.links).flat().length)
+   }else{assert.equal(fixed,201);assert.equal(choices,92)}
    for(const width of [1440,390]){
      $('canvas').clientWidth=width-56;
      for(const level of [0,1]){
@@ -268,8 +295,8 @@ async function run(){
    console.log({recovered,fixed,choices,formulas:P.direct.size+supplements.size})
  }
  if(typeof MA!=='undefined'){
-   assert.equal(MA.words.size,531);assert.equal(MA.forms.size,2495);
-   assert.equal(MA.rows.audit.length,500);
+   assert.equal(MA.words.size,check.starts+31);assert.equal(MA.forms.size,GR.rows.length);
+   assert.equal(MA.rows.audit.length,check.starts);
    assert.deepEqual(MA.rows.audit.filter(r=>r.status==='exact').map(r=>r.key).sort(),['number_s1','previous_s1']);
    assert.equal(MA.rows['audit-inputs'].filter(r=>r.status==='exact').length,12);
    assert.equal(MA.forms.get('007').status,'notation');
@@ -306,13 +333,23 @@ async function run(){
      pOpen(gId(GR.by.get('in')));assert(pageHTML().includes('12-context check'));
      pOpen('math');click(pageHTML(),/onclick="(pOpen[(]'audit-inputs'[)])"/);
      assert.equal(P.id,'audit-inputs');
+     if(check.review.category){
+       const expected=JSON.parse(fs.readFileSync(path.join(work,'eval.json')));
+       for(const [scenario,values] of Object.entries(expected.summary)){
+         MA.scenario=scenario;
+         for(const [k,rank] of expected.ranks.entries()){
+           MA.rank=rank;auditStress();assert($('maImpact').innerHTML.includes(fmt(values[k])+' of '+fmt(D.length)+' available'))
+         }
+       }
+     }else{
      MA.rank=300;MA.scenario='without_personally_s1';auditStress();
      assert($('maImpact').innerHTML.includes('13,505')&&$('maImpact').innerHTML.includes('6.53%'));
      MA.scenario='top_3_only';auditStress();assert($('maImpact').innerHTML.includes('201,679'));
      MA.scenario='published';auditStress();assert($('maImpact').innerHTML.includes('204,026'));
+     }
      for(const scenario of Object.keys(MA.summary)){MA.scenario=scenario;auditStress();assert(!$('maImpact').innerHTML.includes('NaN'))}
    }
-   console.log('Audit navigation, all 3,026 judgments and all coverage scenarios passed')
+   console.log('Audit navigation, all current judgments and all coverage scenarios passed')
  }
  let edges=0,inline=0,withLookups=0;const linkCounts={};
  for(const [i,d] of D.entries()){

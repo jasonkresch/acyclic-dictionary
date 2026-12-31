@@ -1,0 +1,141 @@
+{
+  "senses": 206944,
+  "edges": 1140164,
+  "starts": 208,
+  "models": 52,
+  "unlinked": 31,
+  "longest": 552,
+  "mean": 362.1985271377764,
+  "thresholds": [
+    [
+      50,
+      178
+    ],
+    [
+      90,
+      189
+    ],
+    [
+      95,
+      191
+    ],
+    [
+      99,
+      195
+    ]
+  ],
+  "old_senses": 206941,
+  "changed": 1262,
+  "first_half_removed": 53,
+  "last_half_removed": 239,
+  "last_half_two_way": 210,
+  "former_longest": 559,
+  "former_mean": 361.2272145200806,
+  "at_200": 206928,
+  "at_200_original_labels": 206925,
+  "old_at_200": 126016,
+  "retained_tail": [
+    "eskimo_s1",
+    "streptomycin_s1",
+    "streptomyces_erythreus_s1",
+    "cognac_s1",
+    "moselle_s1",
+    "pamlico_s1",
+    "armagnac_s1",
+    "chianti_s1",
+    "kongo_s1",
+    "rioja_s1",
+    "tatahumara_s1"
+  ],
+  "reinstated_without_rewording": 125,
+  "individually_rewritten_starts": 167,
+  "supplement_labels": [
+    "serbia_s2",
+    "south_sudan_s1",
+    "palestine_s3"
+  ],
+  "grammar_forms": 2489,
+  "same_or_shorter": 149366,
+  "longer": 57575,
+  "new_zero_input_senses": 0,
+  "selected": {
+    "sage_s3": [
+      0,
+      450,
+      [
+        "various_s4",
+        "plant_s2",
+        "genus_salvia_s1",
+        "cosmopolitan_s2",
+        "herb_s1"
+      ]
+    ],
+    "rosinweed_s2": [
+      435,
+      418,
+      [
+        "various_s4",
+        "western_s5",
+        "american_s5",
+        "plant_s2",
+        "genus_grindelia_s1",
+        "resinous_s1",
+        "leaf_s1",
+        "stem_s2",
+        "formerly_s1",
+        "use_s8",
+        "medicinally_s1",
+        "often_s3",
+        "poisonous_s1",
+        "livestock_s1"
+      ]
+    ],
+    "france_s1": [
+      356,
+      362,
+      [
+        "country_s1",
+        "western_s5",
+        "europe_s1",
+        "coast_s1",
+        "english_channel_s1",
+        "atlantic_ocean_s1",
+        "mediterranean_sea_s1"
+      ]
+    ],
+    "europe_s1": [
+      238,
+      238,
+      [
+        "second_s13",
+        "small_s3",
+        "continent_s1"
+      ]
+    ],
+    "country_s1": [
+      150,
+      150,
+      [
+        "politically_s2",
+        "organized_s1",
+        "body_s2",
+        "people_s1",
+        "single_s4",
+        "government_s3"
+      ]
+    ],
+    "continent_s1": [
+      237,
+      237,
+      [
+        "large_s2",
+        "landmass_s1",
+        "earth_s3"
+      ]
+    ]
+  },
+  "direct_geography_links": {
+    "country_s1": 521,
+    "continent_s1": 8
+  }
+}
