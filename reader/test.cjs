@@ -14,6 +14,7 @@ function element(id){
  return nodes.get(id)
 }
 element('dataset').textContent=html.split('id="dataset">')[1].split('</script>')[0];
+element('dataset').frozen=element('dataset').textContent;
 const doc={body:element('body'),getElementById:element,createElement:()=>element('download'),querySelector:element,addEventListener:noop,querySelectorAll:()=>[],fonts:{ready:Promise.resolve()}};
 const win={addEventListener:noop,scrollTo:noop};
 async function run(){
@@ -201,6 +202,70 @@ async function run(){
  for(const [key,val] of Object.entries(check.checks)){
    const i=id(key);assert.equal(pReach(i).length,val.downstream);assert.equal(D[i].reach,val.downstream);
    assert.deepEqual(rDeps(i).map(j=>D[j].l),val.inputs)
+ }
+ if(typeof readerNotes!=='undefined'){
+   const packed=s=>s.split('id="dataset">')[1].split('</script>')[0];
+   const prior=fs.readFileSync(path.join(work,'prior.html'),'utf8');
+   assert.equal(packed(prior)===$('dataset').frozen,true,'Packed graph, primary annotations and coverage must be identical');
+   assert.equal(P.direct.size,1101);
+   assert.equal(supplements.size,52);
+   assert.equal(readingLinks.size,254);
+   let recovered=0,fixed=0,choices=0;
+   for(const i of P.direct)assert(formula(i).includes(esc(rRead(i).formula)),D[i].l);
+   for(const [i,f] of supplements){
+     assert(!rRead(i)&&!P.direct.has(i));
+     assert(formula(i).includes(esc(f.formula))&&formula(i).includes(esc(f.note)));
+     if(f.source==='kernel-1')recovered++;
+     for(const m of f.modules)assert(notationList('part-'+m).includes(i));
+   }
+   assert.equal(recovered,18);
+   for(const [i,ts] of readingLinks){
+     const h=linked(i).html;
+     assert.equal(h.replace(/<[^>]*>/g,''),esc(def(i)[0]));
+     for(const [idx,[a,b,targets,k,m]] of ts.entries()){
+       if(m!==16)continue;
+       const literal=esc(def(i)[0].slice(a,b));
+       if(k===4){
+         choices++;assert(h.includes('lookupChoices('+i+','+idx+')">'+literal+'</button>'));
+         lookupChoices(i,idx);assert($('dbody').innerHTML.includes(literal.toLowerCase()+'_s1'));closeModal()
+       }else{
+         fixed++;assert(k===1&&targets.length===1&&!D[i].d.includes(targets[0]));
+         assert(h.includes('go('+targets[0]+')">'+literal+'</button>'));
+       }
+     }
+   }
+   assert.equal(fixed,201);assert.equal(choices,92);
+   for(const width of [1440,390]){
+     $('canvas').clientWidth=width-56;
+     for(const level of [0,1]){
+       setMode(level);enter('whole_s2');assert(pageHTML().includes('∃!w ViewedAs'));
+       assert(pageHTML().includes('Dotted underlines'));
+       assert(D[id('one_s8')].d.includes(id('separate_s16')));
+       assert(D[id('separate_s16')].d.includes(cur));
+       details(cur);assert($('dbody').innerHTML.includes('one_s8'));closeModal();
+       click(pageHTML(),/onclick="(go[(][0-9]+[)])">one</);
+       assert.equal(D[cur].l,'one_s8');
+       click(pageHTML(),/onclick="(go[(][0-9]+[)])">1 · the number/);
+       assert.equal(D[cur].l,'one_s1');assert(pageHTML().includes('1 ≔ S(0) = {0} = {∅}'));
+       enter('1_s1');assert(pageHTML().includes('1 ≔ S(0)'));
+       enter('one_s5');assert(!pageHTML().includes('1 ≔ S(0)'));
+       enter('two_s1');assert(pageHTML().includes('2 = S(1) = 1 + 1'));
+       click(pageHTML(),/onclick="(go[(][0-9]+[)])">one</);assert.equal(D[cur].l,'one_s1');
+       enter('number_s1');assert(pageHTML().includes('n = #(A)'));
+       enter('not_s1');assert(pageHTML().includes('¬p ≡ p ↑ p')&&pageHTML().includes('¬true = false'));
+       click(pageHTML(),/onclick="(pOpen[(]'not'[)])"/);assert.equal(P.id,'not');
+       walk(-1);assert.equal(D[cur].l,'not_s1');
+       setMode(2);assert(!pageHTML().includes('¬p')&&!pageHTML().includes('Supplementary notation'));
+       setMode(0)
+     }
+   }
+   $('canvas').clientWidth=1120;
+   pOpen('math');assert(pageHTML().includes('52 supplementary readings'));
+   showNotation('math');assert.equal(shown.length,52);closeModal();
+   pOpen('part-logic');assert(pageHTML().includes('supplementary readings'));
+   showNotation('part-logic');assert(shown.includes(id('not_s1')));closeModal();
+   pOpen(gId(GR.by.get('one')));assert(pageHTML().includes('one_s1'));
+   console.log({recovered,fixed,choices,formulas:P.direct.size+supplements.size})
  }
  let edges=0,inline=0,withLookups=0;const linkCounts={};
  for(const [i,d] of D.entries()){

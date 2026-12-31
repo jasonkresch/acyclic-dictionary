@@ -1,6 +1,6 @@
 // One graph serves the definition, autocomplete, sense chooser, map and coverage.
 let notices,usage,illustrations={},K={},R={order:[],found:new Set()},annotations;
-const rRead=i=>annotations[i],rDeps=i=>D[i].d,displayTokens=i=>def(i)[2];
+const rRead=i=>annotations[i],rDeps=i=>D[i].d,displayTokens=i=>mode===2?def(i)[2]:readingLinks.get(i)||def(i)[2];
 const CV={key:'current',den:'lexical',measure:'known',k:0};
 const cvMetrics={known:'Known + derived',derived:'Derived only',nonterminal:'Of nonterminals'};
 const cvLabel=i=>D[i].l,cvGloss=i=>def(i)[0],cvLink=i=>go(i),cvExisting=()=>true;
@@ -69,7 +69,7 @@ async function boot(){
    saved=restore('saved');historyList=restore('recent');
    homeId=cur=byLabel.get('organism_s1');
    $('scope').textContent='Princeton WordNet 3.0 · '+fmt(byName.size)+' headwords & expressions · '+fmt(D.length)+' senses';
-   pInit();ready=true;searchInit('mainFind',-1);pRoute(location.hash);
+   indexNotation();pInit();ready=true;searchInit('mainFind',-1);pRoute(location.hash);
  }catch(e){
    ready=false;console.error(e);
    $('page').innerHTML='<div class="loading"><h2>The dictionary couldn’t open</h2><p>Download the complete HTML file and open it in a recent browser with JavaScript and gzip decompression enabled.</p><p>'+esc(e.message)+'</p></div>'
@@ -129,16 +129,21 @@ function annotation(i,k){
  const [a,b,refs]=displayTokens(i)[k];
  modal(def(i)[0].slice(a,b),'<p>Choose a reading for this phrase.</p>'+refs.map(j=>'<div class="caption">'+(D[i].d.includes(j)?'Prerequisite':'Lookup only')+'</div>'+row(j)).join(''))
 }
-const linkSources={0:'Princeton manual tag',1:'Princeton automatic tag',2:'Inferred',6:'Mixed sources',9:'Project alignment',10:'Alternate wording',12:'Project review',14:'Reviewed · uncertain',15:'Context rule'};
+const linkSources={0:'Princeton manual tag',1:'Princeton automatic tag',2:'Inferred',6:'Mixed sources',9:'Project alignment',10:'Alternate wording',12:'Project review',14:'Reviewed · uncertain',15:'Context rule',16:'Supplementary lookup'};
 const sourceLabel=k=>linkSources[k]||'Other annotation';
 function linked(i){
- const [text,,spans]=def(i),ds=D[i].d;
+ const text=def(i)[0],spans=displayTokens(i),ds=D[i].d;
  if(mode===2)return {html:ds.map(j=>chip(j)).join(' ')||'◆',missing:[],reference:false};
  let at=0,html='',reference=false;
  const shown=new Set();
  spans.forEach(([a,b,refs,k,source],idx)=>{
    html+=esc(text.slice(at,a));at=b;const literal=esc(text.slice(a,b));
    if(k===3){html+=gInline(i,text.slice(a,b));return}
+   if(k===4){
+     reference=true;
+     html+='<button class="term lookup" title="Choose a reading · lookup only" onclick="lookupChoices('+i+','+idx+')">'+literal+'</button>';
+     return
+   }
    const active=refs.filter(j=>ds.includes(j)),target=refs[0];
    active.forEach(j=>shown.add(j));
    const ref=!active.length;reference||=ref;
@@ -152,8 +157,10 @@ function linked(i){
 function details(i){
  const d=D[i],{missing}=linked(i);
  if(mode===2)return showList(name(i),d.d);
- const [text,,spans]=def(i);
- const rows=spans.flatMap(([a,b,refs,k,method])=>refs.map(j=>{
+ const text=def(i)[0],spans=displayTokens(i);
+ const rows=spans.flatMap(([a,b,refs,k,method],idx)=>k===4?
+   ['<div class="linkOrigin"><button class="kText" onclick="lookupChoices('+i+','+idx+')">'+esc(text.slice(a,b))+' · choose a reading ↗</button></div>']:
+   refs.map(j=>{
    const role=d.d.includes(j)?'Prerequisite':'Lookup only';
    return `<div class="linkOrigin"><b>${esc(text.slice(a,b))}</b> · ${role} · ${sourceLabel(method)}</div>${row(j)}`
  }));
@@ -174,10 +181,68 @@ function selector(i){
  <select id="sensePicker" aria-label="Choose a sense of ${esc(d.n)}" title="Choose a sense" onchange="go(Number(this.value))">${choices}</select></label>
  <span>${num} of ${list.length}</span></div>`
 }
+// Optional annotations never enter rRead, def, P.direct, or the dependency graph.
+const supplements=new Map(),readingLinks=new Map();
+function indexNotation(){
+ if(typeof readerNotes==='undefined')return;
+ for(const [label,f] of Object.entries(readerNotes.notes)){
+   const i=byLabel.get(label);
+   if(i==null||rRead(i)||f.modules.some(m=>!K.modules.some(x=>x.id===m)))throw Error('Invalid notation for '+label);
+   supplements.set(i,f)
+ }
+ for(const [label,lookups] of Object.entries(readerNotes.links)){
+   const i=byLabel.get(label),[text,,raw]=def(i);
+   let spans=raw.slice();
+   for(const [a,b,word,to] of lookups){
+     const j=byLabel.get(to),choose=to==='?';
+     if(text.slice(a,b)!==word||(!choose&&(j==null||D[i].d.includes(j))))throw Error('Invalid lookup for '+label);
+     // A numeric occurrence may already have a grammar tag. Keep that tag in
+     // the grammar panel, while linking the printed word to its reviewed sense.
+     spans=spans.filter(t=>!(t[0]===a&&t[1]===b&&t[3]===3));
+     if(spans.some(t=>t[0]<b&&a<t[1]))throw Error('Overlapping lookup in '+label);
+     spans.push([a,b,choose?[]:[j],choose?4:1,16])
+   }
+   readingLinks.set(i,spans.sort((a,b)=>a[0]-b[0]))
+ }
+}
+function lookupChoices(i,k){
+ const [a,b]=displayTokens(i)[k],literal=def(i)[0].slice(a,b),key=norm(literal);
+ const tag=GR.by.get(key),words=byName.get(key)||[];
+ modal(literal,'<p class="meta">No single sense was selected for this use. These links are optional.</p>'+
+   (tag?pLink(gId(tag),'Grammar of “'+literal+'” ↗'):'')+words.map(j=>row(j)).join(''))
+}
+function grammarReadings(key){
+ const matches=(byName.get(norm(key))||[]).filter(i=>supplements.has(i));
+ if(!matches.length)return '';
+ return '<div class="pShortcuts"><small>Related notation</small>'+matches.map(i=>pLink(i,D[i].l)).join('')+'</div>'
+}
+function notationList(x){
+ return [...supplements.keys()].filter(i=>x==='math'||supplements.get(i).modules.includes(x.slice(5)))
+}
+function showNotation(x){
+ showList('Supplementary notation',notationList(x),'These formulas explain a reading of the English. They leave prerequisites and coverage unchanged.')
+}
+function notationIndex(x){
+ const count=notationList(x).length;
+ if(!count)return '';
+ return `<div class="extraMath"><button class="kText" onclick="showNotation('${x}')">${count} supplementary readings ↗</button> · excluded from graph counts</div>`
+}
 function formula(i){
- const f=rRead(i);if(!f||mode===2)return '';
- return `<div class="pFormula"><div class="kMath">${esc(f.formula)}</div>
- <details><summary>Notation and assumptions</summary><p>${esc(f.note)} ${esc(f.review||'')}</p>
+ if(mode===2)return '';
+ const extra=supplements.get(i),f=rRead(i)||extra;
+ if(!f)return '';
+ const links=[],l=D[i].l;
+ if(extra){
+   if(l==='not_s1')links.push(pLink('not','Try the NOT gate ↗'));
+   if(['whole_s2','one_s2','one_s3','one_s8'].includes(l))links.push(pLink(byLabel.get('one_s1'),'1 · the number ↗'));
+   if(l==='one_s1')links.push(pLink(byLabel.get('one_s3'),'Exactly one ↗'))
+ }
+ const explanation=esc(f.note)+(f.review?' '+esc(f.review):'');
+ return `<div class="pFormula${extra?' supplement':''}">
+ ${extra?'<div class="caption">Supplementary notation</div>':''}<div class="kMath">${esc(f.formula)}</div>
+ ${extra?'<p class="pNote">'+explanation+'</p>':''}
+ ${links.length?'<div class="pShortcuts">'+links.join('')+'</div>':''}
+ <details><summary>Notation and assumptions</summary><p>${extra?'This reading supplements the English. It adds no prerequisites and leaves coverage unchanged.':explanation}</p>
  ${f.anchors?.length?'<p>Further assumptions include '+f.anchors.map(esc).join(' · ')+'</p>':''}
  <div class="pShortcuts">${pLink('math','∑ Kernel')}${f.modules.map(m=>pLink('part-'+m)).join('')}</div></details></div>`
 }
@@ -211,7 +276,7 @@ function entry(){
  <button class="depthKey" onclick="drawer('depth')">${esc(mark)} ${d.d.length?'↗':''}</button></div>
  <div><div class="definition">${html}</div>
  ${missing.length?`<div class="pShortcuts"><small>${P.direct.has(i)?'Formula inputs':'Other inputs'}</small>${missing.map(j=>pLink(j,D[j].l)).join('')}</div>`:''}
- ${mode!==2&&displayTokens(i).some(t=>t[2].length)?`<div class="pNote checkLinks"><button class="kText" onclick="details(${i})">Inspect sense links ↗</button> ${note}</div>`:''}${formula(i)}${mode!==2&&usage[i]?`<p class="pNote">${esc(usage[i])}</p>`:''}
+ ${mode!==2&&displayTokens(i).some(t=>t[2].length||t[3]===4)?`<div class="pNote checkLinks"><button class="kText" onclick="details(${i})">Inspect sense links ↗</button> ${note}</div>`:''}${formula(i)}${mode!==2&&usage[i]?`<p class="pNote">${esc(usage[i])}</p>`:''}
  ${mode===1?`<div class="pShortcuts">${d.d.map(j=>pLink(j,D[j].l)).join('')}</div>`:''}
  ${examplePanel(i,ex)}</div></div>
  ${mapShell()}${pRoutes(i)}${fieldNote(i)}
@@ -222,6 +287,7 @@ function entry(){
 }
 function about(){
  modal('Acyclic Dictionary',`<p>Look up a word or its exact sense label. Use the menu beside the part of speech to switch meanings. Ordinary underlines lead to the senses used here. Dotted underlines are optional lookups. Brown dotted words open a grammar guide for that form.</p>
+ <p>Supplementary notation shows a mathematical reading alongside the English. The tree and coverage use the original inputs for those entries.</p>
  <p>Each word in the graph depends only on earlier senses. Examples illustrate a meaning or a use. Their links are optional and never enter the tree or the coverage calculation. A starting sense can have an English gloss without requiring the reader to derive it from that gloss.</p>
  <p>Only recorded links are counted. Choose Inspect sense links to see how each word was annotated. Inferred senses can be wrong even when the graph has no cycles. Glosses, sense choices and mathematical readings are experimental. Some words have no aligned span. Their inputs are available beside the definition and in the tree.</p>
  <p>Jason K. Resch · Based on Princeton WordNet 3.0 and the Princeton WordNet Gloss Corpus.</p>

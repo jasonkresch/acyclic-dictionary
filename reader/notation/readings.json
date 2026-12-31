@@ -1,0 +1,276 @@
+{
+  "not_s1": {
+    "formula": "¬p ≡ p ↑ p\n¬true = false     ¬false = true",
+    "note": "In two-valued logic, ¬ reverses the truth of a statement p. NAND (↑) is false only when both inputs are true. Giving it p twice produces ¬p. In a phrase, first identify what the speaker negates.",
+    "modules": [
+      "logic"
+    ]
+  },
+  "1_s1": {
+    "formula": "0 ≔ ∅     S(n) ≔ n ∪ {n}\n1 ≔ S(0) = {0} = {∅}",
+    "note": "In the von Neumann construction, zero is the empty set ∅. The successor S takes the union (∪) of n with the set containing only n. One thus contains only zero. It is the least positive whole number. The numeral I also represents it.",
+    "modules": [
+      "sets",
+      "arithmetic",
+      "order"
+    ]
+  },
+  "ace_s1": {
+    "formula": "0 ≔ ∅     S(n) ≔ n ∪ {n}\n1 ≔ S(0) = {0} = {∅}",
+    "note": "In the von Neumann construction, zero is the empty set ∅. The successor S takes the union (∪) of n with the set containing only n. One thus contains only zero. It is the least positive whole number. The numeral I also represents it.",
+    "modules": [
+      "sets",
+      "arithmetic",
+      "order"
+    ]
+  },
+  "i_s2": {
+    "formula": "0 ≔ ∅     S(n) ≔ n ∪ {n}\n1 ≔ S(0) = {0} = {∅}",
+    "note": "In the von Neumann construction, zero is the empty set ∅. The successor S takes the union (∪) of n with the set containing only n. One thus contains only zero. It is the least positive whole number. The numeral I also represents it.",
+    "modules": [
+      "sets",
+      "arithmetic",
+      "order"
+    ]
+  },
+  "one_s1": {
+    "formula": "0 ≔ ∅     S(n) ≔ n ∪ {n}\n1 ≔ S(0) = {0} = {∅}",
+    "note": "In the von Neumann construction, zero is the empty set ∅. The successor S takes the union (∪) of n with the set containing only n. One thus contains only zero. It is the least positive whole number. The numeral I also represents it.",
+    "modules": [
+      "sets",
+      "arithmetic",
+      "order"
+    ]
+  },
+  "single_s2": {
+    "formula": "0 ≔ ∅     S(n) ≔ n ∪ {n}\n1 ≔ S(0) = {0} = {∅}",
+    "note": "In the von Neumann construction, zero is the empty set ∅. The successor S takes the union (∪) of n with the set containing only n. One thus contains only zero. It is the least positive whole number. The numeral I also represents it.",
+    "modules": [
+      "sets",
+      "arithmetic",
+      "order"
+    ]
+  },
+  "unity_s2": {
+    "formula": "0 ≔ ∅     S(n) ≔ n ∪ {n}\n1 ≔ S(0) = {0} = {∅}",
+    "note": "In the von Neumann construction, zero is the empty set ∅. The successor S takes the union (∪) of n with the set containing only n. One thus contains only zero. It is the least positive whole number. The numeral I also represents it.",
+    "modules": [
+      "sets",
+      "arithmetic",
+      "order"
+    ]
+  },
+  "one_s2": {
+    "formula": "x ∈ A",
+    "note": "Here x stands for a single person or thing. In “one of the cards,” ∈ means that x belongs to the set A of cards. A may have many members.",
+    "modules": [
+      "sets"
+    ]
+  },
+  "1_s2": {
+    "formula": "∃!x P(x) ⇔ |{x ∣ P(x)}| = 1",
+    "note": "P(x) is the condition for counting x. The two sides say the same thing. Exactly one object meets that condition (∃!), so the set of matches has size 1. Ruling out two or more alone would also allow zero.",
+    "modules": [
+      "predicates",
+      "identity",
+      "sets",
+      "arithmetic"
+    ]
+  },
+  "i_s4": {
+    "formula": "∃!x P(x) ⇔ |{x ∣ P(x)}| = 1",
+    "note": "P(x) is the condition for counting x. The two sides say the same thing. Exactly one object meets that condition (∃!), so the set of matches has size 1. Ruling out two or more alone would also allow zero.",
+    "modules": [
+      "predicates",
+      "identity",
+      "sets",
+      "arithmetic"
+    ]
+  },
+  "one_s3": {
+    "formula": "∃!x P(x) ⇔ |{x ∣ P(x)}| = 1",
+    "note": "P(x) is the condition for counting x. The two sides say the same thing. Exactly one object meets that condition (∃!), so the set of matches has size 1. Ruling out two or more alone would also allow zero.",
+    "modules": [
+      "predicates",
+      "identity",
+      "sets",
+      "arithmetic"
+    ]
+  },
+  "one_s8": {
+    "formula": "∃!w Result(P, w)",
+    "note": "For a given combination of parts P, Result(P, w) says that w is a resulting entity. Exactly one such entity (∃!w) results. The individual parts can still be distinguished.",
+    "modules": [
+      "predicates",
+      "identity"
+    ]
+  },
+  "whole_s2": {
+    "formula": "∃!w ViewedAs(P, w)",
+    "note": "ViewedAs(P, w) means the parts P are taken together as w. In this view, ∃!w means they count as a single entity. The count applies to the whole, and the parts may be many.",
+    "modules": [
+      "predicates",
+      "identity"
+    ]
+  },
+  "0_s1": {
+    "formula": "x + 0 = 0 + x = x",
+    "note": "For every number x, adding zero on either side leaves x unchanged. This property defines the additive identity.",
+    "modules": [
+      "arithmetic",
+      "identity"
+    ]
+  },
+  "cipher_s2": {
+    "formula": "x + 0 = 0 + x = x",
+    "note": "For every number x, adding zero on either side leaves x unchanged. This property defines the additive identity.",
+    "modules": [
+      "arithmetic",
+      "identity"
+    ]
+  },
+  "nought_s1": {
+    "formula": "x + 0 = 0 + x = x",
+    "note": "For every number x, adding zero on either side leaves x unchanged. This property defines the additive identity.",
+    "modules": [
+      "arithmetic",
+      "identity"
+    ]
+  },
+  "zero_s2": {
+    "formula": "x + 0 = 0 + x = x",
+    "note": "For every number x, adding zero on either side leaves x unchanged. This property defines the additive identity.",
+    "modules": [
+      "arithmetic",
+      "identity"
+    ]
+  },
+  "0_s2": {
+    "formula": "|A| = 0 ⇔ A = ∅",
+    "note": "Let A contain the units under consideration. Its size |A| is zero exactly when A is empty (∅).",
+    "modules": [
+      "sets",
+      "arithmetic"
+    ]
+  },
+  "zero_s7": {
+    "formula": "|A| = 0 ⇔ A = ∅",
+    "note": "Let A contain the units under consideration. Its size |A| is zero exactly when A is empty (∅).",
+    "modules": [
+      "sets",
+      "arithmetic"
+    ]
+  },
+  "zero_s10": {
+    "formula": "∅ = { }     |∅| = 0",
+    "note": "The empty set ∅ has no members. The bars give its size. A set containing the empty set would have one member.",
+    "modules": [
+      "sets",
+      "arithmetic"
+    ]
+  },
+  "2_s1": {
+    "formula": "2 = S(1) = 1 + 1",
+    "note": "S gives the next natural number. The successor of one is two. Both 2 and II represent that number.",
+    "modules": [
+      "arithmetic"
+    ]
+  },
+  "deuce_s2": {
+    "formula": "2 = S(1) = 1 + 1",
+    "note": "S gives the next natural number. The successor of one is two. Both 2 and II represent that number.",
+    "modules": [
+      "arithmetic"
+    ]
+  },
+  "ii_s1": {
+    "formula": "2 = S(1) = 1 + 1",
+    "note": "S gives the next natural number. The successor of one is two. Both 2 and II represent that number.",
+    "modules": [
+      "arithmetic"
+    ]
+  },
+  "two_s1": {
+    "formula": "2 = S(1) = 1 + 1",
+    "note": "S gives the next natural number. The successor of one is two. Both 2 and II represent that number.",
+    "modules": [
+      "arithmetic"
+    ]
+  },
+  "2_s2": {
+    "formula": "|A| = 2 = 1 + 1",
+    "note": "The bars give the number of distinct members of a set A. Here the count is one more than one.",
+    "modules": [
+      "sets",
+      "arithmetic"
+    ]
+  },
+  "ii_s2": {
+    "formula": "|A| = 2 = 1 + 1",
+    "note": "The bars give the number of distinct members of a set A. Here the count is one more than one.",
+    "modules": [
+      "sets",
+      "arithmetic"
+    ]
+  },
+  "two_s3": {
+    "formula": "|A| = 2 = 1 + 1",
+    "note": "The bars give the number of distinct members of a set A. Here the count is one more than one.",
+    "modules": [
+      "sets",
+      "arithmetic"
+    ]
+  },
+  "3_s1": {
+    "formula": "3 = S(2) = 2 + 1 = 1 + 1 + 1",
+    "note": "S gives the next natural number. The successor of two is three. Both 3 and III represent that number.",
+    "modules": [
+      "arithmetic"
+    ]
+  },
+  "iii_s1": {
+    "formula": "3 = S(2) = 2 + 1 = 1 + 1 + 1",
+    "note": "S gives the next natural number. The successor of two is three. Both 3 and III represent that number.",
+    "modules": [
+      "arithmetic"
+    ]
+  },
+  "three_s1": {
+    "formula": "3 = S(2) = 2 + 1 = 1 + 1 + 1",
+    "note": "S gives the next natural number. The successor of two is three. Both 3 and III represent that number.",
+    "modules": [
+      "arithmetic"
+    ]
+  },
+  "trey_s1": {
+    "formula": "3 = S(2) = 2 + 1 = 1 + 1 + 1",
+    "note": "S gives the next natural number. The successor of two is three. Both 3 and III represent that number.",
+    "modules": [
+      "arithmetic"
+    ]
+  },
+  "3_s2": {
+    "formula": "|A| = 3 = 2 + 1",
+    "note": "The bars give the number of distinct members of a set A. Here the count is one more than two.",
+    "modules": [
+      "sets",
+      "arithmetic"
+    ]
+  },
+  "iii_s2": {
+    "formula": "|A| = 3 = 2 + 1",
+    "note": "The bars give the number of distinct members of a set A. Here the count is one more than two.",
+    "modules": [
+      "sets",
+      "arithmetic"
+    ]
+  },
+  "three_s3": {
+    "formula": "|A| = 3 = 2 + 1",
+    "note": "The bars give the number of distinct members of a set A. Here the count is one more than two.",
+    "modules": [
+      "sets",
+      "arithmetic"
+    ]
+  }
+}
