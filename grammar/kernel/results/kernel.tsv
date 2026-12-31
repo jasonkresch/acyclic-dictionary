@@ -1,0 +1,827 @@
+step	id	word	reading	level	status	prerequisites	definition	example	note	reaches	open_tags_on_path
+1	action_s1	action	noun	0	start		something done (usually as opposed to something said)			204753	0
+2	agree_s2	agree	verb	0	start		consent or assent to a condition, or agree to do something			196917	0
+6	arrange_s1	arrange	verb	0	start		put into a proper or systematic order			198564	0
+10	behavior_s1	behavior	noun	0	start		manner of acting or controlling yourself			204695	0
+11	capability_s1	capability	noun	0	start		the quality of being capable -- physically or intellectually or legally			204964	0
+13	character_s3	character	noun	0	start		the inherent complex of attributes that determines a persons moral and ethical actions and reactions			191111	0
+14	choose_s1	choose	verb	0	start		decide between alternatives			204944	0
+15	cognition_s1	cognition	noun	0	start		the psychological result of perception and learning and reasoning			197958	0
+16	come_into_s1	come into	verb	0	start		obtain, especially accidentally			204859	0
+17	consistent_s1	consistent	adjective	0	start		(sometimes followed by `with') in agreement or consistent or reliable			200998	0
+19	degree_s1	degree	noun	0	start		a position on a scale of intensity or amount or quality			204649	0
+20	develop_s10	develop	verb	0	start		grow, progress, unfold, or evolve through a process of evolution, natural growth, differentiation, or a conducive environment			200599	0
+24	enterprise_s1	enterprise	noun	0	start		a purposeful or industrious undertaking (especially one that requires effort or boldness)			204618	0
+25	entity_s1	entity	noun	0	start		that which is perceived or known or inferred to have its own distinct existence (living or nonliving)			205423	0
+26	establish_s3	establish	verb	0	start		show by evidence that something is valid			204617	0
+27	explicit_s1	explicit	adjective	0	start		precisely and clearly expressed or readily observable; leaving nothing to implication			204575	0
+28	favorable_s1	favorable	adjective	0	start		encouraging or approving or pleasing			198837	0
+29	feeling_s1	feeling	noun	0	start		the experiencing of affective and emotional states			202701	0
+32	foundation_s1	foundation	noun	0	start		the basis on which something is grounded			204920	0
+36	grasping_s2	grasping	noun	0	start		the act of gripping something firmly with the hands (or the tentacles)			152992	0
+37	have_s2	have	verb	0	start		have or possess, either in a concrete or an abstract sense			205512	0
+38	have_in_mind_s1	have in mind	verb	0	start		intend to refer to			204651	0
+39	human_s1	human	noun	0	start		a member of the genus Homo			205127	0
+41	judgment_s1	judgment	noun	0	start		an opinion formed by judging something			205139	0
+42	knowledge_s1	knowledge	noun	0	start		the psychological result of perception and learning and reasoning			204866	0
+43	large_s2	large	adjective	0	start		above average in size or number or quantity or magnitude or extent			204531	0
+44	life_s4	life	noun	0	start		the condition of living or the state of being alive			204517	0
+45	logical_s1	logical	adjective	0	start		capable of or reflecting the capability for correct and valid reasoning			194891	0
+48	mind_s1	mind	noun	0	start		that which is responsible for one's thoughts and feelings; the seat of the faculty of reason			205119	0
+50	money_s1	money	noun	0	start		the most common medium of exchange; functions as legal tender			190645	0
+54	normal_s2	normal	adjective	0	start		conforming with or constituting a norm or standard or level or type or social norm; not abnormal			204546	0
+55	not_s1	not	adverb	0	start		negation of a word or group of words			205886	0
+56	number_s1	number	noun	0	start		the property possessed by a sum or total or indefinite quantity of units or individuals			204885	0
+60	part_s1	part	noun	0	start		something determined in relation to something that includes it			205331	0
+61	phenomenon_s1	phenomenon	noun	0	start		any state or process known through the senses rather than by intuition or reasoning			204707	0
+64	precise_s1	precise	adjective	0	start		sharply exact or accurate or delimited			204585	0
+66	principle_s3	principle	noun	0	start		a basic truth or law or assumption			202778	0
+69	real_s4	real	adjective	0	start		being or occurring in fact or actuality; having verified existence; not illusory			205837	0
+72	relevant_s1	relevant	adjective	0	start		having a bearing on or connection with the subject at issue			205327	0
+73	right_s1	right	noun	0	start		an abstract idea of that which is due to a person or governmental body by law or tradition or nature			204911	0
+80	thing_s8	thing	noun	0	start		an entity that is not named specifically			204995	0
+81	time_s5	time	noun	0	start		the continuum of experience in which events pass from the future through the present to the past			205435	0
+86	worthy_s2	worthy	adjective	0	start		having worth or merit or value; being honorable or admirable			204281	0
+87	previous_s1	previous	adjective	0	start		just preceding something else in time or order			204717	0
+88	effort_s2	effort	noun	0	start		use of physical or mental energy; hard work			204522	0
+177	not_g1	not	negation	1	derived	not_s1	Reverse the truth value of the claim in scope.	The door is not open.	Binary truth values assumed here.	205654	0
+178	or_g3	or	reformulation	1	derived	same_s3	Treat the second expression as another description of the very same referent.	The patella, or kneecap, protects the joint.	The two descriptions are given by the coordinated phrases.	1	0
+179	so_g3	so	degree	1	derived	large_s2 degree_s1	Indicate a degree large for this comparison or large enough for the stated consequence.	It was so cold that the pond froze.	A following result clause can set the threshold.	204502	0
+180	many_g1	many	large count	1	derived	large_s2 number_s1	The number exceeds the contextual norm for a large count.	Many birds nested here.		201065	0
+181	much_g2	much	high degree	1	derived	large_s2 degree_s1	The property or difference has considerable extent.	This is much faster.		36	0
+182	less_g3	less	subtraction	1	derived	difference_s5	Remove the stated amount from a total.	Pay the price less the deposit.		1	0
+183	the_g2	the	familiar reference	1	derived	same_s3 have_in_mind_s1	Pick out what the participants already have in mind under the description.	A fox ran by. The fox was limping.	The intended referent must be recoverable in common. A prior mention or an evident association can supply it.	204609	0
+184	be_g1	be	predication	1	derived	be_s2	Assign the indicated quality or class to a referent.	The coat may be warm.		205650	0
+185	be_g2	be	identity	1	derived	same_s3	Identify two descriptions as picking out the same individual.	The caller could be Sam.		204966	0
+186	have_g1	have	possession	1	derived	have_s2	Relate a holder to something in their possession.	They have a car.		204930	0
+187	have_g6	have	feature or part	1	derived	have_s2 part_s1	Identify what the bearer has as a part or feature.	Birds have wings.	The complement distinguishes a constituent from a property. No ownership is required.	205060	0
+188	do_g1	do	support	1	derived	same_s3	Keep exactly the same predicate and participants when carrying the finite marking on a separate verb.	Do they sing?	A question or denial comes from the surrounding construction. This is a description of grammatical identity, with no additional action.	156941	0
+189	do_g2	do	substitute	1	derived	same_s3	Use the same predicate supplied by the preceding words with the subject now indicated.	You play better than I do.	The event tokens and participants can differ. Identity concerns the omitted description.	2	0
+190	do_g4	do	perform	1	derived	action_s1	Treat the subject as carrying out the action named by the complement.	We do the washing.	The complement names the task. This is the action sense, distinct from auxiliary support.	204555	0
+191	will_g2	will	willingness	1	derived	agree_s2 action_s1	Express readiness to carry out the action if asked.	I will help if you ask.	A willingness can be conditional and does not imply that an agreement has already been made.	4	0
+192	will_g3	will	habit	1	derived	normal_s2 behavior_s1	Describe the conduct as characteristic for the participant.	He will sit there for hours.	The event need not happen on every occasion.	1	0
+193	may_g2	may	permission	1	derived	agree_s2 action_s1	Treat the action as allowed by the person or authority whose agreement matters.	You may enter.	The permission can already be in force or can be given by speaking.	196149	0
+194	of_g14	of	identifying name	1	derived	same_s3	Give a name for the very same individual or place described by the preceding noun.	The city of Rome welcomed us.	The second expression is a name in this construction.	21859	0
+195	of_g16	of	selected relation	1	derived	predicate_s1	Supply the missing term of the description already given. In “independent of the lock”, the lock is what the independence is assessed against.	The key is independent of the lock.	The governing predicate supplies the relation and its direction. With possessives the noun or the shared situation must make the relation recoverable.	205003	0
+196	in_g6	in	field or respect	1	derived	relevant_s1	Name the field or aspect relevant to the stated judgment.	They differ in size.	Scope is restricted to that aspect. A difference in size need not be a difference in color.	204498	0
+197	in_g13	in	arrangement	1	derived	arrange_s1	Give the pattern according to which the items are arranged.	Stand in rows.	The complement specifies the configuration.	187727	0
+198	to_g3	to	event complement	1	derived	predicate_s1	Supply the action or state described by the following predicate as a complement of the governing expression.	I hope to leave.	In “hope to leave”, leaving is what is hoped for. The governor and syntax determine the understood subject. No separate assertion that the leaving occurred.	205287	0
+199	to_g6	to	comparison or ratio	1	derived	degree_s1	Specify the degree, count or amount against which the first is compared.	The vote was two to one.	The comparison expression supplies the scale or the two quantities. In a ratio the second quantity supplies the base.	204452	0
+200	to_g11	to	experiencer	1	derived	judgment_s1	Identify whose experience or judgment is reported.	It sounds good to me.	Either perception or judgment may dominate.	0	0
+201	by_g10	by	dimensions or multiplication	1	derived	multiplication_s3	Supply the second factor or dimension of a product.	The board is two feet by three.	Dimensions also specify a shape.	70	0
+202	with_g11	with	agreement	1	derived	consistent_s1	Identify the position or standard something accords with.	The report agrees with the record.		194723	0
+203	on_g6	on	basis	1	derived	foundation_s1	Give what the stated belief, decision or dependence rests on.	The case rests on evidence.	Foundation here has its abstract sense of a basis.	204903	0
+204	at_g2	at	time	1	derived	point_in_time_s1	Locate the event at the specified time point.	We met at noon.	Context supplies precision.	201243	0
+205	at_g6	at	cause	1	derived	stimulus_s1	Name the stimulus for a response.	They laughed at the joke.		0	0
+206	from_g10	from	viewpoint	1	derived	judgment_s1	Identify whose judgment supplies the viewpoint for the assessment.	From my perspective it fits.	The complement gives the evaluating perspective.	143064	0
+207	before_g2	before	prior position	1	derived	previous_s1	Place the first item earlier in the ordering, directly or through intermediate positions.	B comes before C.	Follow the preceding position repeatedly in a discrete order. This explanation assumes a finite gap between positions.	168725	0
+208	of_g24	of	dimension measured	1	derived	unit_s1	Specify what the stated unit measures.	A meter is a unit of length.	The concept of a unit already includes the dimension measured. The complement fills that position.	131134	0
+209	off_g8	off	deviation	1	derived	difference_s5 normal_s2	Measure the difference between an actual value and the expected one.	The clock is off by ten minutes.	Calibration or context supplies the norm. The error may be in either direction.	0	0
+279	some_g1	some	existential	2	derived	exist_s1	Require that qualifying instances or a qualifying amount exist in the given range.	Some coins are silver.	The noun fixes the range and the predicate supplies the test. Existence is evaluated inside the local scope, with no upper bound or implication of actuality outside it.	205753	0
+280	most_g3	most	intensifying	2	derived	so_g3	Attribute an unusually high degree.	That was most generous.		0	0
+281	other_g1	other	distinct	2	derived	not_g1 same_s3	Exclude identity with the referent already in view.	Try the other door.		204677	0
+282	a_g3	a	classification	2	derived	be_g1	Say of the subject that it is an instance of the class named by the predicate noun.	A robin is a bird.	This is class predication. In a definition the headword supplies the understood subject. The count noun supplies singular number.	205602	0
+283	it_g1	it	identified thing	2	derived	the_g2 entity_s1	Retrieve the salient thing, event or fact already in view.	I found a key. It was rusty.	The referent may also be an animal.	204604	0
+284	it_g2	it	impersonal	2	derived	be_g1	Apply the predicate to the situation at hand with no separate individual standing for this subject.	It rained.	The predicate supplies the conditions described. The written subject fills a required grammatical position and adds no entity.	0	0
+285	they_g2	they	one person	2	derived	the_g2 human_s1	Refer to the individual in view without specifying gender.	A caller left their number. They will call again.	For a bound pronoun the relevant individual varies with the antecedent. Singular interpretation comes from that antecedent.	197506	0
+286	be_g3	be	existence	2	derived	exist_s1	Affirm that a qualifying instance exists.	There may be a leak.	Other expressions can qualify the assertion.	8	0
+287	be_g4	be	passive	2	derived	be_g1 same_s3	Say of the subject what the corresponding active description says of its object or another selected participant. Keep that participant the same when recasting the clause.	The parcel will be delivered.	In “the parcel was delivered”, the parcel fills the object slot of “deliver”. The active subject may be implicit or supplied by a phrase beginning with “by”. The verb fixes the role, which need not undergo change.	204956	0
+288	be_g7	be	location	2	derived	location_s1	Assign a place to the referent.	The key may be here.		196539	0
+289	being_g1	being	predication	2	derived	be_g1	Treat bearing the indicated quality or belonging to the indicated class as the condition under discussion.	Being small was an advantage.	The nonfinite form lets that predication itself be evaluated. No independent tense.	200212	0
+290	being_g2	being	identity	2	derived	be_g2	Treat the identity under the two descriptions as the condition under discussion.	He denied being the caller.	The nonfinite form introduces no independent tense.	0	0
+291	being_g5	being	ongoing behavior	2	derived	be_g1 behavior_s1	Present a quality as conduct on this occasion.	He is being rude.	The surrounding progressive gives the temporary perspective.	0	0
+292	been_g1	been	predication	2	derived	be_g1	Attribute the property within a situation already related to a later time.	The gate has been open for hours.	The perfect supplies the time relation.	0	0
+293	been_g2	been	identity	2	derived	be_g2	Identify the same individual under two descriptions in the situation recalled.	It must have been Sam.		0	0
+294	having_g1	having	possession	2	derived	have_g1	Relate a holder to something possessed as a circumstance.	Having a map helped us find the trail.		204253	0
+295	having_g6	having	feature or part	2	derived	have_g6	Bear the feature or part in question as a circumstance.	Having blue eyes runs in our family.		0	0
+296	can_g1	can	ability	2	derived	have_g1 capability_s1	Have the capability needed for an action.	She can swim.		189366	0
+297	can_g3	can	permission	2	derived	may_g2	Have permission to perform the action.	You can leave now.		1	0
+298	must_g1	must	obligation	2	derived	not_g1 may_g2	Treat the action as required under the relevant rule.	Visitors must sign in.	In the permission analysis negate both the permission and the act. A repeated prerequisite is listed once.	196146	0
+299	of_g1	of	part and whole	2	derived	have_g6	Identify the whole that includes the named part.	The handle of the cup broke.	Reverse the order of holder and part for “have”.	205054	0
+300	of_g5	of	owner	2	derived	have_g1	Identify the holder to whom the item belongs.	That is the property of the city.	Possessor and possession appear in reverse order in the paraphrase.	204865	0
+301	of_g6	of	property bearer	2	derived	have_g6	Identify the thing that bears a quality.	The color of the door faded.		204693	0
+302	of_g7	of	agent	2	derived	do_g4	Identify who does the action named by the first expression.	The singing of the choir delighted us.	The performer fills the active subject position.	203510	0
+303	of_g15	of	personal relation	2	derived	of_g16 human_s1	Supply the person required by the stated family or social tie.	A friend of Jo called.	The first noun specifies the tie, as in a friend of Jo.	86866	0
+304	of_g19	of	domain association	2	derived	in_g6	Restrict a description to what concerns the named domain.	Avian means of or relating to birds.	Can mark the domain of application of a definition.	204489	0
+305	of_g20	of	possessed quality	2	derived	have_g6	Indicate a quality borne by the first participant.	A matter of importance arose.	Direction differs from “the color of the door”.	0	0
+306	in_g4	in	time interval	2	derived	interval_s1 at_g2	Place the occurrence at a time belonging to the stated interval.	It snowed in March.	The type of event determines whether its onset, some portion or its full extent is located there.	201154	0
+307	in_g5	in	state	2	derived	be_g1	Describe the subject by attributing the condition named in the complement.	The boat is in danger.	For example, “in danger” attributes the condition of being endangered. The noun supplies the condition.	204829	0
+308	in_g16	in	manner	2	derived	action_s1 be_g1	Attribute the indicated quality to the way the action unfolds.	She spoke in haste.	For “speaking in haste”, it is the speaking that is hasty. Syntax identifies the event being modified.	202890	0
+309	to_g8	to	target of a relation	2	derived	of_g16	Supply the target required by the stated relation or response.	The dog reacted to the noise.	The governing expression assigns the direction. In “react to a sound”, the sound is what elicits the reaction.	204542	0
+310	for_g10	for	comparison standard	2	derived	in_g6 normal_s2	Set the domain whose normal value provides the comparison standard.	She is tall for her age.	Age can fix the relevant height standard, for example.	0	0
+311	for_g13	for	event participant	2	derived	to_g3 same_s3	Identify the named participant with the understood subject of the following infinitive.	It is time for Jo to leave.	The infinitive specifies its subject's role. Action by that participant is not asserted independently.	190532	0
+312	by_g1	by	agent	2	derived	do_g4	Identify who does the action described from the other participant’s viewpoint.	The gate was opened by Lee.	In an active paraphrase this participant is the subject. This reading concerns performers.	204503	0
+313	by_g7	by	standard or basis	2	derived	on_g6	Identify the criterion or rule used to judge or act.	Sort the cards by color.		204900	0
+314	with_g2	with	possession or feature	2	derived	have_g1	Attribute an item, part or quality to its holder.	A bird with red wings appeared.		204513	0
+315	with_g13	with	comparison	2	derived	to_g6	Give the item used as the comparison standard.	Compare the copy with the original.		146416	0
+316	on_g14	on	dependence	2	derived	on_g6	Identify a resource that sustains someone or something.	The stove runs on gas.		35260	0
+317	at_g7	at	respect	2	derived	in_g6	Identify the skill or area in which an assessment holds.	Jo is good at chess.		77158	0
+318	after_g2	after	later position	2	derived	before_g2	Place something later in an ordered series.	C comes after B.	Converse with arguments exchanged.	2	0
+319	about_g1	about	topic	2	derived	pertain_s1	Name what the discussion, text or thought pertains to.	We talked about rain.	The message supplies the relation to its subject matter.	204857	1
+320	above_g3	above	earlier text	2	derived	before_g2	Point to material earlier in the text.	See the example above.		0	0
+321	of_g23	of	content specification	2	derived	be_g2	Give the content of the description by naming the very act, process or property in question.	The act of signing made it binding.	The first noun classifies the content. In “the act of signing”, the act is the signing itself.	202413	0
+322	beside_g3	beside	irrelevance	2	derived	not_g1 relevant_s1	Put a consideration outside the relevant issue.	The cost is beside the point.	Meaning of the whole phrase “beside the point”.	0	0
+323	upon_g3	upon	dependence	2	derived	on_g6	Name the basis or condition of a result.	Success depends upon care.		614	0
+324	against_g6	against	violation	2	derived	not_g1 consistent_s1	Indicate a rule or expectation with which an act conflicts.	That goes against the rules.		0	0
+325	than_g1	than	comparison standard	2	derived	to_g6	Identify the standard relative to which the stated difference is measured.	Jo is taller than Lee.		204447	0
+326	than_g2	than	preference or exclusion	2	derived	choose_s1 not_g1	Identify the option passed over when the first is chosen in preference to it.	We decided to walk rather than wait.	In “rather than”, the alternatives are contrasted. The rejected option can still be chosen on another occasion.	195770	0
+327	as_g1	as	role or class	2	derived	be_g1	Attribute the stated role or class to the participant for purposes of the described activity.	He worked as a guide.	The predicate noun gives the role. No claim of a permanent occupation.	202642	0
+328	as_g8	as	classification by judgment	2	derived	be_g1 judgment_s1	Report the identity or class someone assigns in a judgment or description.	They regarded it as a mistake.		205129	0
+329	off_g4	off	reduction	2	derived	less_g3	Remove a stated amount from a total.	Take ten dollars off the price.		0	0
+330	such_g3	such	degree	2	derived	so_g3	Attribute a marked degree of the indicated property.	It was such a cold day!		77294	0
+437	or_g1	or	inclusive alternatives	3	derived	some_g1	Require some claim in the coordination to hold. More than one can hold.	You qualify if you teach or study or both.	The alternatives come from the construction. No exclusive limit.	205454	0
+438	because_g1	because	cause	3	derived	cause_s6	Give what caused the reported event to happen.	Ice melted because the room warmed.	The clause after because supplies the cause.	204718	0
+439	any_g3	any	degree	3	derived	some_g1 degree_s1	Admit a difference of even the smallest positive extent.	Is it any warmer?		30	0
+440	no_g1	no	empty selection	3	derived	not_g1 some_g1	Deny that even one member of the specified class meets the description.	No bird landed.		205203	0
+441	others_g1	others	different individuals	3	derived	other_g1 some_g1	Refer to individuals distinct from those already considered, with the choice left open.	Others objected.	The plural inflection requires more than one. The individuals need not exhaust the remainder.	204509	0
+442	a_g1	a	instance	3	derived	some_g1	Introduce an instance meeting the description, without ruling out further instances.	A dog barked.	The count noun supplies a singular candidate. Singularity of that candidate places no upper bound on the total number of matches.	205339	0
+443	an_g3	an	classification	3	derived	a_g3	Place the item being described in the named class.	A whale is an animal.		205415	0
+444	they_g3	they	unspecified people	3	derived	some_g1 human_s1	Attribute the claim to some people whose identities are left open.	They say snow is coming.	The construction supplies plural reference.	0	0
+445	them_g2	them	one person	3	derived	they_g2	Identify the individual in view without specifying gender.	If someone calls, thank them.		194041	0
+446	itself_g1	itself	reflexive	3	derived	it_g1 same_s3	Give the same identified thing two roles in the event.	The door locked itself.		152018	0
+447	themselves_g3	themselves	singular reflexive	3	derived	they_g2 same_s3	Give the same individual two roles without specifying gender.	Each guest may serve themselves.		0	0
+448	their_g2	their	associated with one person	3	derived	they_g2 of_g16	Relate something to the single person in view without specifying gender.	Each guest left their name.		103317	0
+449	its_g1	its	associated with it	3	derived	it_g1 of_g16	Identify something by its relation to the salient thing.	The boat lost its mast.		204368	0
+450	something_g1	something	unspecified thing	3	derived	some_g1 entity_s1	Introduce an unspecified entity satisfying the claim.	Something moved.		205284	0
+451	something_g2	something	approximate extent	3	derived	some_g1 degree_s1	Indicate a limited or approximate degree.	It was something of a surprise.	Joint meaning of “something of”.	0	0
+452	when_g4	when	overlap	3	derived	time_s5 same_s3 some_g1	Locate the two occurrences so that they have some time in common.	She smiled when he arrived.	The relevant scale determines how precisely to match the times.	145097	0
+453	be_g6	be	prospect or requirement	3	derived	must_g1	Present the event as fixed by an arrangement or a requirement.	The work may be due tomorrow.	A prospective interpretation belongs to an arrangement as a whole.	1691	0
+454	being_g3	being	existence	3	derived	be_g3	Consider the presence of an instance.	There being no objections, we left.		0	0
+455	being_g4	being	passive	3	derived	be_g4	Consider the event from the affected participant's role.	She disliked being interrupted.		202805	0
+456	being_g7	being	location	3	derived	be_g7	Consider someone or something occupying the place indicated.	Being here helps.		0	0
+457	been_g3	been	existence	3	derived	be_g3	Consider an instance in a situation extending back in time.	There has been a delay.		0	0
+458	been_g4	been	passive	3	derived	be_g4	Present the earlier event from the affected participant's perspective.	The parcel has been delivered.		196758	0
+459	been_g7	been	location	3	derived	be_g7	Locate the referent in the place indicated during the period under review.	I have been here for hours.		0	0
+460	is_g1	is	predication	3	derived	be_g1 present_s17	Attribute the indicated quality or class in the present frame.	The boat is white.	The present frame includes habitual or general claims. Agreement is marked by the form.	199379	0
+461	is_g2	is	identity	3	derived	be_g2 present_s17	Identify the two descriptions as referring to the same thing in the present frame.	The winner is Lee.	The present frame includes habitual or general claims. Agreement is marked by the form.	0	0
+462	is_g3	is	existence	3	derived	be_g3 present_s17	Affirm the existence of a qualifying instance in the present frame.	There is a leak.	The present frame includes habitual or general claims. Agreement is marked by the form.	1	0
+463	is_g4	is	passive	3	derived	be_g4 present_s17	Describe the event from the selected participant’s role in the present frame.	The boat is inspected daily.	The present frame includes habitual or general claims. Agreement is marked by the form.	204715	0
+464	is_g7	is	location	3	derived	be_g7 present_s17	Locate the subject in the indicated place in the present frame.	The boat is in port.	The present frame includes habitual or general claims. Agreement is marked by the form.	0	0
+465	are_g1	are	predication	3	derived	be_g1 present_s17	Attribute the indicated quality or class in the present frame.	The boats are white.	The present frame includes habitual or general claims. Agreement is marked by the form.	169416	0
+466	are_g2	are	identity	3	derived	be_g2 present_s17	Identify the two descriptions as referring to the same thing in the present frame.	The winners are Lee and Jo.	The present frame includes habitual or general claims. Agreement is marked by the form.	0	0
+467	are_g3	are	existence	3	derived	be_g3 present_s17	Affirm the existence of a qualifying instance in the present frame.	There are leaks.	The present frame includes habitual or general claims. Agreement is marked by the form.	1	0
+468	are_g4	are	passive	3	derived	be_g4 present_s17	Describe the event from the selected participant’s role in the present frame.	The boats are inspected daily.	The present frame includes habitual or general claims. Agreement is marked by the form.	196733	0
+469	are_g7	are	location	3	derived	be_g7 present_s17	Locate the subject in the indicated place in the present frame.	The boats are in port.	The present frame includes habitual or general claims. Agreement is marked by the form.	0	0
+470	was_g1	was	predication	3	derived	be_g1 past_s4	Attribute the indicated quality or class in the past frame.	The boat was white.	The reference time precedes the current one. This does not imply that the situation has ceased.	21	0
+471	was_g2	was	identity	3	derived	be_g2 past_s4	Identify the two descriptions as referring to the same thing in the past frame.	The winner was Lee.	The reference time precedes the current one. This does not imply that the situation has ceased.	0	0
+472	was_g3	was	existence	3	derived	be_g3 past_s4	Affirm the existence of a qualifying instance in the past frame.	There was a leak.	The reference time precedes the current one. This does not imply that the situation has ceased.	0	0
+473	was_g4	was	passive	3	derived	be_g4 past_s4	Describe the event from the selected participant’s role in the past frame.	The boat was inspected daily.	The reference time precedes the current one. This does not imply that the situation has ceased.	189620	0
+474	was_g7	was	location	3	derived	be_g7 past_s4	Locate the subject in the indicated place in the past frame.	The boat was in port.	The reference time precedes the current one. This does not imply that the situation has ceased.	0	0
+475	were_g1	were	predication	3	derived	be_g1 past_s4	Attribute the indicated quality or class in the past frame.	The boats were white.	The reference time precedes the current one. This does not imply that the situation has ceased.	139727	0
+476	were_g2	were	identity	3	derived	be_g2 past_s4	Identify the two descriptions as referring to the same thing in the past frame.	The winners were Lee and Jo.	The reference time precedes the current one. This does not imply that the situation has ceased.	0	0
+477	were_g3	were	existence	3	derived	be_g3 past_s4	Affirm the existence of a qualifying instance in the past frame.	There were leaks.	The reference time precedes the current one. This does not imply that the situation has ceased.	0	0
+478	were_g4	were	passive	3	derived	be_g4 past_s4	Describe the event from the selected participant’s role in the past frame.	The boats were inspected daily.	The reference time precedes the current one. This does not imply that the situation has ceased.	193039	0
+479	were_g7	were	location	3	derived	be_g7 past_s4	Locate the subject in the indicated place in the past frame.	The boats were in port.	The reference time precedes the current one. This does not imply that the situation has ceased.	0	0
+480	have_g3	have	obligation	3	derived	must_g1	Treat an action as required by the circumstances or rules.	You have to stop.		3	0
+481	have_g4	have	causative	3	derived	cause_s6 do_g4	Bring it about that the indicated person performs the action.	We have Lee check the accounts.	The construction presents the subject as arranging the action.	3	0
+482	have_g8	have	relationship	3	derived	of_g15	Stand in the indicated social or family relation.	I have a sister.		3	0
+483	has_g1	has	possession	3	derived	have_g1 present_s17	Identify what the subject possesses in the present frame.	She has a map.	The present frame includes habitual or general claims. Agreement is marked by the form.	0	0
+484	has_g6	has	feature or part	3	derived	have_g6 present_s17	Ascribe the feature or part to its bearer in the present frame.	She has blue eyes.	The present frame includes habitual or general claims. Agreement is marked by the form.	0	0
+485	had_g1	had	possession	3	derived	have_g1 past_s4	Identify what the subject possesses in the past frame.	She had a map.	The reference time precedes the current one. This does not imply that the situation has ceased.	0	0
+486	had_g6	had	feature or part	3	derived	have_g6 past_s4	Ascribe the feature or part to its bearer in the past frame.	She had blue eyes.	The reference time precedes the current one. This does not imply that the situation has ceased.	0	0
+487	does_g1	does	support	3	derived	do_g1 present_s17	Keep the predicate intact in the question or denial in the present frame.	Does Lee sing?	The present frame includes habitual or general claims. Agreement is marked by the form.	156924	0
+488	does_g2	does	substitute	3	derived	do_g2 present_s17	Recover the predicate from the preceding description in the present frame.	Lee sings and Jo does too.	The present frame includes habitual or general claims. Agreement is marked by the form.	0	0
+489	does_g4	does	perform	3	derived	do_g4 present_s17	Describe performing the named task in the present frame.	Lee does the washing.	The present frame includes habitual or general claims. Agreement is marked by the form.	0	0
+490	did_g1	did	support	3	derived	do_g1 past_s4	Keep the predicate intact in the question or denial in the past frame.	Did Lee sing?	The reference time precedes the current one. This does not imply that the situation has ceased.	13	0
+491	did_g2	did	substitute	3	derived	do_g2 past_s4	Recover the predicate from the preceding description in the past frame.	I sang and Jo did too.	The reference time precedes the current one. This does not imply that the situation has ceased.	0	0
+492	did_g4	did	perform	3	derived	do_g4 past_s4	Describe performing the named task in the past frame.	Lee did the washing.	The reference time precedes the current one. This does not imply that the situation has ceased.	0	0
+493	could_g1	could	ability in the past	3	derived	can_g1 past_s4	Place the capability at an earlier time.	I could swim at six.	The capability may persist.	2	0
+494	could_g3	could	permission	3	derived	can_g3 past_s4	Locate permission at the earlier time under discussion.	At school we could leave early on Fridays.	This is the past reading. A supposition can instead supply the frame.	0	0
+495	would_g2	would	willingness	3	derived	will_g2 past_s4	Place readiness to act in the earlier situation.	No one would help.	The surrounding words can deny that anyone was willing.	0	0
+496	would_g3	would	past habit	3	derived	will_g3 past_s4	Describe the conduct as characteristic in an earlier period.	We would walk home each day.	The pattern need not extend to the present.	0	0
+497	of_g2	of	subset or member	3	derived	a_g3	Take the indicated individuals as instances drawn from the named class or restricted list.	Two of the boats sank.	Treat a list as the class of entries on it. A numeral or other selector supplies the size of the selection.	200081	0
+498	of_g8	of	affected participant	3	derived	be_g4	Identify the participant undergoing the named action.	The repair of the roof took days.		195875	0
+499	of_g9	of	topic or depicted subject	3	derived	about_g1	Identify what a description or image represents.	A portrait of Jo hung there.	Depiction can require a visual representation.	204851	1
+500	of_g18	of	time association	3	derived	in_g4	Identify the period to which something belongs.	Songs of the 1960s filled the hall.		4711	0
+501	of_g21	of	removal	3	derived	cause_s6 not_g1 have_g1	Specify what the person is caused to cease having.	They relieved him of his duties.	The verb of deprivation or relief supplies the change. The possession can be abstract.	4305	0
+502	in_g3	in	membership	3	derived	a_g3	Count the subject as an instance of the named class or as one on the specified roster.	She is in the choir.	A group name supplies its membership class, as “choir” does in “in the choir”.	196650	0
+503	to_g7	to	orientation	3	derived	direction_s2	Give the reference point for a directional relation.	The river lies to the east of town.	Directional reference need not imply motion.	59589	0
+504	to_g14	to	prospective requirement	3	derived	must_g1	Present the action as scheduled or directed.	You are to wait here.	The construction can convey a plan or an order.	196134	0
+505	for_g3	for	duration	3	derived	duration_s1	Measure the interval over which something continues.	It rained for hours.		180653	0
+506	for_g9	for	representation or substitution	3	derived	do_g4 other_g1	Specify the other participant in whose place the subject performs the indicated action.	Lee spoke for the committee.	The context supplies the assignment of the task to the other participant. This is substitution.	190726	0
+507	by_g9	by	time during	3	derived	in_g4	Locate an activity in the named period.	They travel by night.		0	0
+508	by_g13	by	characterizing feature	3	derived	with_g2	Identify a property that distinguishes or marks its bearer.	The bird is distinguished by a red crest.	The description supplies the diagnostic force of the feature.	204375	0
+509	with_g4	with	manner	3	derived	in_g16	Specify how an action is performed.	He replied with care.		197885	0
+510	with_g8	with	target or concern	3	derived	to_g8	Identify what an attitude or concern is directed toward.	I was angry with them.		197124	0
+511	on_g3	on	topic	3	derived	about_g1	Identify what the discussion or text concerns.	She wrote a book on birds.		195899	1
+512	on_g4	on	calendar time	3	derived	in_g4	Locate the occurrence within the named day or date.	They arrived on Tuesday.		2335	0
+513	on_g5	on	state or activity	3	derived	in_g5	Name the activity or status in force.	The guards are on duty.		198	0
+514	on_g7	on	target	3	derived	to_g8	Identify the person or thing affected by an action.	The tax on fuel rose.		3	0
+515	at_g1	at	location	3	derived	be_g7	Treat the indicated location as the relevant point for locating something.	Meet me at the gate.	Precision varies with context.	196532	0
+516	from_g1	from	place of origin	3	derived	beginning_s1 location_s1	Give the location at which the described movement or existence begins.	The river flows from a lake.	The starting location can remain a place of origin after movement ends.	202800	0
+517	from_g2	from	starting time	3	derived	beginning_s1 time_s5	Indicate the time at which the span starts.	They worked from noon until dusk.	No claim of continuation until now.	50736	0
+518	from_g6	from	distinction	3	derived	other_g1 in_g6	Identify the second term that differs from the first in the relevant respect.	Copper differs from gold.	Distinctness here concerns the compared features or values. The comparison expression supplies the dimension.	196618	0
+519	into_g5	into	inquiry	3	derived	about_g1	Identify what the inquiry is about.	An inquiry into costs began.	The governing noun or verb supplies the investigation.	158904	1
+520	without_g1	without	absence	3	derived	not_g1 with_g2	Deny that the bearer has the indicated feature or item.	A house without windows stood there.		198215	0
+521	after_g1	after	later time	3	derived	later_s3	Place the first event later than the reference time or event.	We left after noon.	Converse with arguments exchanged.	196949	0
+522	under_g3	under	condition	3	derived	in_g5	Specify the circumstances under which a claim holds.	The tank is under pressure.		204824	0
+523	below_g3	below	later text	3	derived	after_g2	Point forward in the text.	See the table below.		0	0
+524	over_g7	over	topic or dispute	3	derived	about_g1	Supply the issue that a discussion or dispute concerns.	They argued over money.		58	1
+525	around_g1	around	surrounding	3	derived	surround_s2	Extend on several or all sides of a central item.	A fence runs around the garden.		152014	0
+526	during_g1	during	within a period	3	derived	in_g4	Locate the event inside the time occupied by a period or another event.	I woke during the storm.		201045	0
+527	behind_g2	behind	lag	3	derived	later_s3 normal_s2	Place the required stage of progress later than expected by the normal schedule.	The train is behind schedule.	The indicated schedule supplies the expected time.	0	0
+528	behind_g3	behind	responsibility	3	derived	by_g1	Identify the person or force producing an outcome.	Who was behind the change?		0	0
+529	behind_g5	behind	earlier experience	3	derived	past_s4	Treat an experience as belonging to the person's past.	The worst is behind us.	The reference time is the time currently in view.	0	0
+530	beside_g2	beside	comparison	3	derived	with_g13	Set something next to a standard for comparison.	Beside her work, mine looks plain.		0	0
+531	toward_g1	toward	direction	3	derived	direction_s2	Orient motion or attention in the direction of a goal without asserting arrival.	They walked toward the sea.		204493	0
+532	toward_g2	toward	attitude target	3	derived	to_g8	Identify the person or thing at which a response or attitude is directed.	She was kind toward us.		421	0
+533	against_g5	against	comparison	3	derived	with_g13	Specify the standard used to check something.	Check the invoice against the order.		1	0
+534	like_g1	like	similarity	3	derived	some_g1 same_s3 relevant_s1	Say that the things compared have some features that count as the same for the present purpose.	The stone looks like glass.	Apply identity to the relevant feature descriptions at the contextual level of detail, never to the objects themselves.	193078	0
+535	out_g8	out	motive	3	derived	cause_s6 action_s1 feeling_s1	Specify the feeling that moves the person to act.	He asked out of curiosity.	This reading of “out of” concerns an internal motive, as in “out of fear”.	0	0
+536	per_g2	per	according to	3	derived	by_g7	Use the indicated instruction or rule as the governing standard.	Proceed per the instructions.	The complement supplies the standard for compliance.	0	0
+537	past_g5	past	earlier time	3	derived	past_s4	Locate something earlier than the present.	In past years it snowed.		0	0
+538	rather_g1	rather	alternative	3	derived	than_g2	Select one option in place of a contrasting one.	They chose to walk rather than wait.	Joint reading of “rather than”.	0	0
+539	rather_g2	rather	degree	3	derived	some_g1 degree_s1	Indicate a noticeable, context-dependent degree.	It is rather cold.		0	0
+703	thereof_s1	thereof	adverb	4	derived	of_g16 or_g1 about_g1 it_g1	of or about it		The head supplies a relation to an earlier referent. An explicit topic is also possible.	1660	1
+704	therewith_s1	therewith	adverb	4	derived	with_g8 it_g1	with it		The selected relation links an earlier referent to the present description, as in forces associated with the motion just discussed.	1	0
+1114	and_g1	and	conjunction	4	derived	not_g1 or_g1	Require both claims to hold. Exclude either one being false.	It is cold and dry.	De Morgan analysis applies to shared predication too.	205325	0
+1115	but_g3	but	restriction	4	derived	no_g1 other_g1	Exclude all alternatives beyond the stated limit.	There is but one road.		2	0
+1116	either_g1	either	choice	4	derived	or_g1 a_g1 other_g1	Offer one alternative and one other. At least one is acceptable.	Either route will do.	Exactly two alternatives are presented. Excluding joint acceptance can be contextual.	199943	0
+1117	if_g1	if	condition	4	derived	no_g1 not_g1	Admit no relevant case in which the premise holds but the conclusion fails.	If the switch is on, the lamp glows.	The premise restricts the case domain. Context supplies which situations count, including imagined ones. No claim that the premise holds.	193105	0
+1118	all_g1	all	universal distribution	4	derived	no_g1 not_g1	The claim holds for every member of the relevant group.	All guests signed in.	The guest list fixes the domain.	171118	0
+1119	each_g1	each	individual distribution	4	derived	no_g1 not_g1	Take the members one at a time. There must be no member for which the claim fails.	Each child got a ticket.	A test on a single candidate enforces distribution even when a group reading is available elsewhere.	205169	0
+1120	no_g3	no	degree	4	derived	not_g1 any_g3	Deny any positive difference on the indicated scale.	This is no better.		4	0
+1121	another_g2	another	different instance	4	derived	a_g1 other_g1	Select one distinct from the one under discussion.	Try another route.		202307	0
+1122	a_g2	a	generic	4	derived	a_g1 normal_s2	Use an instance under normal circumstances to characterize the kind.	A robin usually nests in spring.	The noun supplies the kind. A generic statement allows exceptions.	2	0
+1123	a_g4	a	unit	4	derived	a_g1 unit_s1	Count a single instance of the specified unit.	Wait a minute.	The singular measure expression supplies one unit as the quantity.	85802	0
+1124	an_g1	an	instance	4	derived	a_g1	Introduce a single example satisfying the description.	An owl called.		204670	0
+1125	anything_g1	anything	existential thing	4	derived	something_g1	Test for even one thing within the surrounding question or denial.	Did anything move?	Scope is supplied by context.	0	0
+1126	nothing_g1	nothing	absence	4	derived	no_g1 entity_s1	Deny that any relevant thing qualifies.	Nothing moved.		0	0
+1127	be_g5	be	progressive	4	derived	during_g1 action_s1	Present the reference time as internal to an unfolding action.	She may be reading.	Completion is left open.	201023	0
+1128	is_g6	is	planned or required event	4	derived	be_g6 present_s17	Treat the prospective event as arranged or required in the present frame.	The boat is to sail at dawn.	The present frame includes habitual or general claims. Agreement is marked by the form.	515	0
+1129	are_g6	are	planned or required event	4	derived	be_g6 present_s17	Treat the prospective event as arranged or required in the present frame.	The boats are to sail at dawn.	The present frame includes habitual or general claims. Agreement is marked by the form.	1172	0
+1130	was_g6	was	planned or required event	4	derived	be_g6 past_s4	Treat the prospective event as arranged or required in the past frame.	The boat was to sail at dawn.	The reference time precedes the current one. This does not imply that the situation has ceased.	0	0
+1131	were_g6	were	planned or required event	4	derived	be_g6 past_s4	Treat the prospective event as arranged or required in the past frame.	The boats were to sail at dawn.	The reference time precedes the current one. This does not imply that the situation has ceased.	0	0
+1132	has_g3	has	obligation	4	derived	have_g3 present_s17	Treat the action as obligatory in the present frame.	She has to wait.	The present frame includes habitual or general claims. Agreement is marked by the form.	0	0
+1133	has_g4	has	causative	4	derived	have_g4 present_s17	Arrange for the named person to act in the present frame.	She has Lee read aloud.	The present frame includes habitual or general claims. Agreement is marked by the form.	0	0
+1134	has_g8	has	relationship	4	derived	have_g8 present_s17	Identify the personal relationship in the present frame.	She has a sister.	The present frame includes habitual or general claims. Agreement is marked by the form.	0	0
+1135	had_g3	had	obligation	4	derived	have_g3 past_s4	Treat the action as obligatory in the past frame.	She had to wait.	The reference time precedes the current one. This does not imply that the situation has ceased.	0	0
+1136	had_g4	had	causative	4	derived	have_g4 past_s4	Arrange for the named person to act in the past frame.	She had Lee read aloud.	The reference time precedes the current one. This does not imply that the situation has ceased.	0	0
+1137	had_g8	had	relationship	4	derived	have_g8 past_s4	Identify the personal relationship in the past frame.	She had a sister.	The reference time precedes the current one. This does not imply that the situation has ceased.	0	0
+1138	having_g3	having	obligation	4	derived	have_g3	Present an action as required as a circumstance.	Having to wait made us late.		0	0
+1139	having_g4	having	causative	4	derived	have_g4	Arrange for another person to act as a circumstance.	Having Lee read aloud improved the lesson.		0	0
+1140	having_g8	having	relationship	4	derived	have_g8	Stand in the specified relationship as a circumstance.	Having a sister taught me to share.		0	0
+1141	will_g1	will	future	4	derived	after_g1 now_s5	Present the event as lying after now.	We will arrive tomorrow.	This locates the event in a prediction. It does not guarantee fulfillment.	90671	1
+1142	would_g1	would	future in the past	4	derived	after_g1 past_s4	Place the event later than an earlier reference time.	She said she would return.	The event can itself be past relative to the speaker.	0	0
+1143	of_g10	of	origin	4	derived	from_g1	Identify the place or community of origin.	The poets of Rome wrote in Latin.		196624	0
+1144	of_g12	of	cause	4	derived	because_g1	Specify the condition that brings about a result.	Many died of hunger.		186268	0
+1145	in_g1	in	interior	4	derived	enclose_s2	Locate the item in the space enclosed by the container.	The key is in the box.	The complement supplies the enclosure. An open box can bound a space without sealing it.	204708	0
+1146	in_g9	in	completion time	4	derived	duration_s1 end_s3	Give the duration from the start of a task to its completion.	She finished in an hour.	The event supplies the task and the completion point.	0	0
+1147	in_g10	in	delay	4	derived	after_g1 duration_s1	Locate an event after the given waiting period.	The train leaves in an hour.		0	0
+1148	in_g12	in	proportion	4	derived	of_g2 number_s1	Specify the total number from which the indicated count is taken.	One in five agreed.	The surrounding numbers distinguish this ratio from mere selection.	1	0
+1149	in_g15	in	circumstances	4	derived	under_g3	Identify the situation under which the claim holds.	In an emergency, call us.		204823	0
+1150	to_g1	to	destination	4	derived	location_s1 end_s3	Give the location at the end of the motion as described or intended.	We walked to the bridge.	Whether that end was reached depends on the motion predicate and its scope.	204767	0
+1151	by_g6	by	amount of change	4	derived	difference_s5 become_s1	Give the numerical difference between the earlier value and what it becomes.	Prices rose by ten dollars.	The predicate supplies the direction of change.	0	1
+1152	by_g12	by	cause	4	derived	because_g1	Identify a force or event that produces an effect.	The field was flooded by rain.		204706	0
+1153	with_g5	with	cause	4	derived	because_g1	Indicate the state that explains an effect.	He shook with fear.		0	0
+1154	with_g9	with	coincidence	4	derived	when_g4	Locate one change or event alongside another.	The birds rose with the sun.		0	0
+1155	on_g9	on	membership	4	derived	in_g3	Identify the organized group to which someone belongs.	Lee serves on the board.		0	0
+1156	on_g10	on	immediate succession	4	derived	after_g1 previous_s1	Place the event immediately after the one named, taking the latter as its immediate predecessor.	On arrival, call home.	Immediacy is assessed on the relevant time scale.	85	0
+1157	at_g3	at	target	4	derived	toward_g1	Give the intended target of directed activity.	Throw the ball at the wall.		139856	0
+1158	from_g4	from	cause	4	derived	because_g1	Identify what gives rise to the outcome.	He shivered from cold.		183029	0
+1159	from_g11	from	distance reference	4	derived	distance_s1 at_g1	Give the location used as a reference when specifying distance.	We stood a mile from town.	The measure expression supplies the distance.	168741	0
+1160	into_g2	into	change of state	4	derived	become_s1	Name what the changing item becomes.	Ice melted into water.	The governing event supplies the transformation.	202742	1
+1161	into_g7	into	extension in time	4	derived	after_g1 beginning_s1 during_g1	Continue past the start of the named period so that part of the activity occurs during it.	They worked into the night.	The earlier activity is understood to persist across the boundary.	0	0
+1162	before_g1	before	earlier time	4	derived	after_g1	Place the first event earlier than the reference time or event.	Leave before noon.	Converse with the time arguments exchanged.	195095	0
+1163	after_g4	after	model or namesake	4	derived	like_g1	Identify the person or pattern used as a model.	The child was named after Jo.	The naming action supplies what is copied.	255	0
+1164	about_g3	about	surrounding	4	derived	around_g1	Locate something around a central point.	A scarf lay about her shoulders.		0	0
+1165	under_g5	under	classification	4	derived	in_g3	Specify the class or heading under which the item is filed.	File this under travel.	The filing expression supplies the classification task.	79199	0
+1166	over_g5	over	time span	4	derived	during_g1	Locate an event or change across the indicated period.	Sales rose over the summer.	May concern aggregate change.	101909	0
+1167	over_g9	over	completion	4	derived	end_s3 past_s4	Treat the concluding part of the event as already past.	The storm is over.	The surrounding clause fixes the time of assessment.	1	0
+1168	through_g6	through	cause	4	derived	because_g1	Identify the circumstance producing a result.	The error arose through haste.		0	0
+1169	among_g2	among	membership	4	derived	in_g3	Include the item as one member of a group.	Jo was among the winners.		8	0
+1170	around_g4	around	circular path	4	derived	around_g1 move_s6	Follow a course curving about the central item or region.	A runner went around the track.	The motion can cover only part of the course.	1022	0
+1171	while_g1	while	time overlap	4	derived	when_g4	Locate events in partly or wholly overlapping time spans.	I read while she cooked.	Complete simultaneity is unnecessary.	145092	0
+1172	beyond_g1	beyond	far side	4	derived	farther_s4 location_s1	Locate the item on the farther side of the landmark along the relevant line of sight.	Hills rise beyond the lake.	The observer or reference frame fixes which direction counts as farther.	3	0
+1173	beyond_g2	beyond	later time	4	derived	after_g1	Continue later than the given time limit.	They worked beyond midnight.		0	0
+1174	outside_g2	outside	nonmembership	4	derived	not_g1 in_g3	Exclude the item from membership or scope.	She works outside the organization.		1	0
+1175	outside_g4	outside	time exclusion	4	derived	not_g1 during_g1	Locate an event away from the specified time span.	Do not call outside office hours.		0	0
+1176	inside_g3	inside	group membership	4	derived	in_g3	Locate a participant within an organization.	News spread inside the party.		0	0
+1177	since_g2	since	reason	4	derived	because_g1	Give the accepted reason for the claim.	Since it is late, let us leave.		6703	0
+1178	within_g3	within	membership	4	derived	in_g3	Locate the referent in the stated group or domain.	The dispute arose within the team.		0	0
+1179	towards_g1	towards	direction	4	derived	toward_g1	Give the direction of movement or orientation.	He turned towards home.		204487	0
+1180	towards_g2	towards	attitude target	4	derived	toward_g2	Identify the recipient or object of an attitude.	She is generous towards strangers.		41	0
+1181	upon_g4	upon	target	4	derived	on_g7	Give the affected or addressed participant.	They imposed a tax upon imports.		2	0
+1182	as_g3	as	similar manner	4	derived	like_g1 in_g16	Match the relevant features of the way the model action was performed.	Do as I did.	The clause provides the model. Similarity concerns manner.	193076	0
+1183	as_g4	as	time	4	derived	when_g4	Present events as overlapping in time.	It rang as we left.		3	0
+1184	out_g9	out	proportion	4	derived	of_g2	Give a count selected from a larger total.	Three out of five agreed.	Joint reading of “out of”.	0	0
+1185	out_g10	out	absence from place	4	derived	not_g1 at_g1	Indicate absence from the customary place.	Jo is out today.		0	0
+1186	off_g5	off	departure	4	derived	beginning_s1 move_s6 from_g1	Mark the beginning of movement away from the starting location.	The runners are off.	The motion is understood as departure.	0	0
+1187	off_g7	off	free from duty	4	derived	not_g1 on_g5	Indicate a break from work or duty.	I am off on Friday.		0	0
+1188	past_g2	past	later time	4	derived	after_g1	Go beyond a named time or time limit.	They stayed past midnight.		0	0
+1189	past_g4	past	minute offset	4	derived	after_g1 interval_s1	Measure time elapsed after the named hour.	It is ten past six.		0	0
+1190	versus_g2	versus	contrast	4	derived	against_g5	Set the two quantities or alternatives against each other for comparison.	Compare wins versus losses.		0	0
+1191	such_g2	such	example	4	derived	in_g3	Give a member to illustrate the class just mentioned.	Metals such as iron conduct heat.	This is the joint reading of “such as”. The member is presented as an example, without a claim that the list is complete.	156014	0
+1408	and_g3	and	sequence	5	derived	and_g1 after_g1	Assert both events and place the second later.	She sat down and opened the book.	Order can be a contextual inference.	137978	0
+1409	or_g2	or	exclusive choice	5	derived	or_g1 not_g1 and_g1	Accept one alternative and exclude their holding together.	Choose tea or coffee, just one.	Exclusion may be pragmatic.	191762	0
+1410	or_g5	or	otherwise	5	derived	if_g1 not_g1	State what follows if the first demand goes unmet.	Hurry or we will miss the train.	Directive force belongs to the first demand.	0	0
+1411	but_g1	but	contrast	5	derived	and_g1 not_g1 normal_s2	Affirm both descriptions while marking that the first would normally lead one to expect otherwise about the second.	It is old but reliable.	The contrast can concern a local expectation or an argument. Neither description is denied.	204506	0
+1412	but_g4	but	correction	5	derived	and_g1 not_g1	Deny the first description and affirm the second in its place.	It was not blue but green.	The corrective construction marks the alternatives. Count an overt negation only once.	143367	0
+1413	neither_g1	neither	zero of two	5	derived	not_g1 either_g1	Exclude each of the two possibilities.	Neither key fits.		135108	0
+1414	if_g4	if	imagined comparison	5	derived	as_g3 if_g1	Use a hypothetical situation as the standard of resemblance.	She acted as if she knew the answer.	Joint meaning of “as if”.	193074	0
+1415	unless_g1	unless	exception to condition	5	derived	if_g1 not_g1	Apply the consequence if the exception fails.	We walk unless it rains.	Leaves the exceptional case open.	69	0
+1416	because_g2	because	justification	5	derived	since_g2	Supply grounds for a belief or decision.	He must be home because the lights are on.		6701	0
+1417	so_g5	so	agreement	5	derived	and_g1 same_s3 other_g1	Apply the same predicate to a further participant as well.	Jo swims and so do I.	The preceding predicate is understood with the new subject.	0	0
+1418	all_g2	all	totality	5	derived	whole_s1	Take the entire amount or group as a whole.	All the water spilled.		205155	1
+1419	every_g1	every	universal	5	derived	each_g1	No member of the specified class fails the test.	Every cup is clean.	Restrict the domain before testing.	205083	0
+1420	every_g2	every	regular recurrence	5	derived	each_g1 period_s1	Repeat at each specified interval.	The bell rings every hour.		80799	1
+1421	each_g2	each	reciprocity	5	derived	each_g1 other_g1	Within the group, give each participant a different member as counterpart and apply the relation back in the reverse direction.	They helped each other.	The two roles come from the governing predicate. Larger groups may allow chains or weaker mutuality. Interpret the phrase “each other” once.	196153	0
+1422	any_g2	any	free choice	5	derived	each_g1 choose_s1	Each choice from the relevant set is allowed without distinction.	Take any card.	Permission or possibility is supplied by context.	204938	0
+1423	both_g1	both	pairwise distribution	5	derived	each_g1 a_g1 other_g1	Take one candidate and one other as the entire pair and apply the test to each.	Both keys fit.	The noun supplies individual candidates. Exactly two positions are in view.	133218	0
+1424	an_g2	an	generic	5	derived	a_g2	Use a typical instance to characterize the kind.	An owl hunts by night.		0	0
+1425	an_g4	an	unit	5	derived	a_g4	Count one unit of the stated measure.	Wait an hour.		9	0
+1426	that_g1	that	restriction	5	derived	and_g1 same_s3	Apply a further description to that same candidate and keep cases satisfying both descriptions.	Take the cup that has a chip.		205280	0
+1427	nothing_g2	nothing	zero degree	5	derived	no_g3	Deny any appreciable extent of resemblance or effect.	It looks nothing like silk.		0	0
+1428	who_g2	who	additional information	5	derived	and_g1 same_s3 human_s1	Add a further claim about the same human already identified.	Sam, who lives here, came home.	The additional claim does not restrict the initial choice.	213	0
+1429	whose_g3	whose	additional association	5	derived	and_g1 same_s3 of_g16	Add a fact about something related to an identified person or thing.	Pat, whose car broke down, walked.		165	0
+1430	which_g1	which	restriction	5	derived	and_g1 same_s3	Require the same item to satisfy the added description.	Take a path which leads uphill.		204636	0
+1431	which_g2	which	additional information	5	derived	and_g1 same_s3	Add a claim about the same identified item or fact.	The roof leaked, which surprised me.	The antecedent supplies the item. The extra clause does not narrow its reference.	2690	0
+1432	where_g3	where	case or condition	5	derived	if_g1	Limit a claim to cases satisfying a given description.	Where space is scarce, use shelves.		0	0
+1433	been_g5	been	progressive	5	derived	be_g5	Present an activity in progress during the interval under review.	She has been reading.		0	0
+1434	is_g5	is	progressive	5	derived	be_g5 present_s17	Present the activity as in progress in the present frame.	The boat is sinking.	The present frame includes habitual or general claims. Agreement is marked by the form.	201014	0
+1435	are_g5	are	progressive	5	derived	be_g5 present_s17	Present the activity as in progress in the present frame.	The boats are sinking.	The present frame includes habitual or general claims. Agreement is marked by the form.	505	0
+1436	was_g5	was	progressive	5	derived	be_g5 past_s4	Present the activity as in progress in the past frame.	The boat was sinking.	The reference time precedes the current one. This does not imply that the situation has ceased.	99	0
+1437	were_g5	were	progressive	5	derived	be_g5 past_s4	Present the activity as in progress in the past frame.	The boats were sinking.	The reference time precedes the current one. This does not imply that the situation has ceased.	52	0
+1438	were_g8	were	unreal supposition	5	derived	be_g1 if_g1	Take the stated condition as a supposition about the subject.	If I were taller, I could reach it.	The special form marks remoteness in this construction. It need not place the condition in past time.	0	0
+1439	can_g2	can	possibility	5	derived	capability_s1 happen_s1	Allow that the event is capable of happening under the circumstances in view.	Ice can crack.	Capability is assessed for the situation. It need not be a skill of the subject.	204837	1
+1440	could_g5	could	conditional ability	5	derived	can_g1 if_g1	Have the ability if the stated condition holds.	I could lift it with help.		0	0
+1441	will_g6	will	command	5	derived	will_g1 must_g1	Present a future action as obligatory.	You will report at six.		0	1
+1442	would_g5	would	conditional result	5	derived	if_g1	Give the consequence in the situations selected by the hypothetical premise.	I would go if invited.	The modal form marks the hypothetical frame. Which alternatives count and whether the premise is contrary to fact depend on context.	142540	0
+1443	in_g14	in	entry	5	derived	to_g1 in_g1	Describe movement to the interior.	Put the key in the box.		204672	0
+1444	to_g9	to	resulting state	5	derived	into_g2	Identify the condition reached through a change.	Water turned to ice.		129239	1
+1445	to_g10	to	time before	5	derived	before_g1 interval_s1	Measure the remaining interval before the named time.	It is ten to six.		1	0
+1446	to_g15	to	unexpected outcome	5	derived	after_g1 happen_s1	Report what happened next as the outcome, often an unexpected one.	She returned to find the door open.	The sequence is presented retrospectively. Surprise may come from the circumstances. Causation is not required.	0	1
+1447	for_g12	for	distance	5	derived	length_s1	Give the linear extent of the path traversed or occupied.	The path runs for a mile.	The path fixes how the distance is measured.	0	0
+1448	by_g4	by	deadline	5	derived	at_g2 or_g1 before_g1	Place completion at or before the specified time.	Submit the form by noon.		84315	0
+1449	with_g10	with	circumstance	5	derived	in_g15	Supply the background condition accompanying a claim.	With the door shut, the room grew warm.		204822	0
+1450	on_g1	on	surface contact	5	derived	touch_s13 surface_s2	Place the item so that it touches the specified surface.	A stain appeared on the wall.	No assumption that the surface carries weight.	155886	0
+1451	from_g7	from	prevention	5	derived	cause_s6 not_g1 happen_s1	Name the event that the intervention causes not to happen.	The fence kept them from falling.	The preventive predicate introduces the intervention. A mere failure to happen is insufficient.	169465	1
+1452	into_g3	into	division	5	derived	into_g2 part_s1	Give the units resulting from a division.	Cut the loaf into slices.		202108	1
+1453	into_g4	into	collision	5	derived	to_g1 touch_s13	Give the item reached and struck by the moving object.	The cart ran into a fence.	The motion supplies the impact. The point of contact is the attained endpoint.	4	0
+1454	into_g6	into	membership	5	derived	into_g2 in_g3	Present entry as a change to membership in a group.	They admitted Jo into the club.		0	1
+1455	onto_g3	onto	access or outlook	5	derived	to_g1 toward_g1	Give the space an opening leads to or faces.	The doors open onto the garden.		8	0
+1456	after_g3	after	following in space	5	derived	follow_s1 move_s6	Follow the other participant in motion behind them.	The dog ran after me.	The verb specifies the movement.	0	0
+1457	under_g7	under	in progress	5	derived	be_g4 be_g5	Identify an activity currently being applied to something.	The road is under repair.		16	0
+1458	between_g1	between	spatial interval	5	derived	from_g1 to_g1 location_s1 in_g1	Locate the item within the intervening space along the direct span from one landmark to the other.	A bench stood between two doors.	The landmarks are distinct. The context supplies the axis, width and boundary convention of the span.	186484	0
+1459	between_g2	between	time interval	5	derived	after_g1 and_g1 before_g1	Place an event after the earlier and before the later time.	Call between noon and two.	Strict interior reading.	185984	0
+1460	of_g25	of	spatial reference	5	derived	from_g11 direction_s2	Give the landmark from which a direction is reckoned.	The farm lies east of town.		113451	0
+1461	across_g1	across	crossing	5	derived	from_g1 to_g1 location_s1 other_g1	Traverse the stated space from a boundary location to its counterpart on the other side.	We swam across the river.	The shape and direction of traversal determine the opposed limits. The path cuts through the region between them.	202695	0
+1462	across_g3	across	opposite side	5	derived	beyond_g1	Locate something on the far side relative to an observer.	The shop is across the street.		0	0
+1463	inside_g1	inside	interior	5	derived	in_g1	Locate the object on the inner side of a boundary.	Look inside the box.	Complement analysis assumes a boundary convention.	196925	0
+1464	until_g2	until	earliest occurrence	5	derived	not_g1 before_g1	Exclude an occurrence before the stated time.	She did not arrive until noon.	The denial is counted once. Arrival at the endpoint is often inferred.	3	0
+1465	within_g1	within	enclosure	5	derived	in_g1	Locate an item inside the stated boundaries.	They stayed within the walls.		101965	0
+1466	along_g1	along	lengthwise course	5	derived	length_s1 direction_s2	Follow the course of the stated feature in its lengthwise direction.	Walk along the path.	This can include following turns in a road.	253	0
+1467	upon_g2	upon	immediate succession	5	derived	on_g10	Locate one event directly after another.	Upon arrival, ring the bell.		84	0
+1468	except_g1	except	exclusion	5	derived	exclude_s3	Remove the specified case before applying the general description.	All except Jo came.		154832	1
+1469	as_g5	as	reason	5	derived	since_g2	Give a circumstance as grounds for the claim.	As it was late, we left.		0	0
+1470	as_g6	as	example	5	derived	such_g2	Present a member as illustrating a wider class.	We grow herbs such as mint.	Joint meaning of “such as”.	156012	0
+1471	as_g10	as	proportional change	5	derived	as_g4 degree_s1 become_s1	Match what one degree becomes as the other changes over the same progression.	As pressure rises, volume falls.	The clauses fix the direction of each change. A fixed numerical ratio is unnecessary.	2	1
+1472	like_g2	like	example	5	derived	such_g2	Identify an example of a wider class.	Fruits like pears keep well.		0	0
+1473	like_g3	like	manner	5	derived	as_g3	Match the manner of another event.	Do it like I showed you.		0	0
+1474	out_g2	out	outside limits	5	derived	outside_g2	Place something beyond an applicable boundary or range.	The target was out of range.		0	0
+1475	per_g1	per	unit rate	5	derived	each_g1 unit_s1	Assign a stated quantity to each unit of a standard measure.	Allow ten grams per serving.		131606	0
+1476	up_g8	up	elapsed	5	derived	over_g9 period_s1	Indicate that an allotted time has ended.	Time is up.		0	1
+1611	but_g2	but	exception	6	derived	except_g1	Remove the named case from the range of a claim.	Everyone but Ali left.		154674	1
+1612	nor_g1	nor	joint denial	6	derived	neither_g1	Exclude the first possibility and the next one too.	Neither rain nor wind stopped us.	In a pair the negative is counted once.	135105	0
+1613	either_g2	either	each of two	6	derived	both_g1	Apply the same description to each side of a pair.	Trees line either bank.		133216	0
+1614	if_g5	if	counterfactual	6	derived	if_g1 not_g1 real_s4 would_g5	Consider a departure from the facts and its imagined consequence.	If the glass had fallen, it would have broken.	Which hypothetical cases count as close is contextual.	0	0
+1615	though_g1	though	concession	6	derived	but_g1 normal_s2	Grant a fact that would ordinarily count against the main claim.	Though tired, Jo finished.		106022	0
+1616	though_g2	though	afterthought	6	derived	but_g1	Add a contrasting observation to the preceding claim.	It is expensive. It lasts, though.		0	0
+1617	all_g3	all	complete degree	6	derived	all_g2 degree_s1	Reach the full extent of the property.	The bread is all gone.		0	1
+1618	any_g1	any	unrestricted existential	6	derived	some_g1 all_g2	Test for some qualifying instance over the full relevant range, with no favored subclass.	Did any bird land?	A question, denial or condition takes scope over this test.	192165	1
+1619	other_g2	other	remainder	6	derived	all_g2 except_g1	Take what remains after the specified member or members are removed.	The other five stayed.		110245	1
+1620	other_g3	other	reciprocal counterpart	6	derived	other_g1 each_g2	Select a different participant in the mutual relation.	The two trust each other.	Interpreted with “each”.	191065	0
+1621	a_g5	a	rate	6	derived	per_g1	Assign the quantity to each standard unit.	They meet twice a week.		28	0
+1622	the_g1	the	unique reference	6	derived	some_g1 every_g1 same_s3 relevant_s1	Presuppose a relevant match for the description and require every relevant match to be that same individual.	Close the only gate.	The description is evaluated in the local context. Existence and uniqueness are background requirements.	205072	0
+1623	the_g3	the	maximal collection	6	derived	all_g2 relevant_s1	Take all the relevant members or the entire salient quantity.	The students gathered outside.		205133	1
+1624	the_g5	the	covariation	6	derived	as_g10 degree_s1	Link changes in the two degrees so that change on the first scale tracks change on the second.	The faster we ran, the warmer we got.	The paired comparatives fix direction. No constant ratio is required.	1	1
+1625	you_g2	you	generic person	6	derived	any_g2 human_s1	Apply the description to an arbitrary human in the indicated situation, viewed as the addressee.	You need a key to get in.	The second-person perspective comes from the form. No particular listener is required to meet the description.	204052	0
+1626	anything_g2	anything	free choice	6	derived	any_g2 entity_s1	Leave the choice of thing unrestricted.	Choose anything.		190299	0
+1627	whatever_g2	whatever	concession	6	derived	every_g1 if_g1 can_g2	Keep the conclusion fixed for every outcome that could occur under the conditions in view.	Whatever happens, we stay.	The outcome clause supplies the alternatives.	1	1
+1628	who_g1	who	person restriction	6	derived	human_s1 that_g1	Limit the human candidates to those meeting the further description.	A driver who wins gets a prize.	The clause supplies the test on the person in the indicated role.	205113	0
+1629	whom_g2	whom	additional information	6	derived	who_g2	Add information about a person already identified.	Alex, whom I trust, agreed.		4	0
+1630	whose_g1	whose	associated referent	6	derived	that_g1 of_g16	Keep the same referent while describing something related to it.	Choose a tree whose leaves are red.	Ownership, part or another relation is supplied in context.	163236	0
+1631	when_g1	when	time specified	6	derived	at_g2 which_g1	Identify the time at which the stated event occurs.	I recall the day when we met.		104455	0
+1632	where_g1	where	place specified	6	derived	at_g1 which_g1	Identify the place in which the event or state holds.	This is the town where I grew up.		196520	0
+1633	whether_g2	whether	irrespective of choice	6	derived	both_g1 if_g1 not_g1	Keep a conclusion fixed across both possibilities.	We go whether it rains or not.		0	0
+1634	wherein_g1	wherein	interior or setting	6	derived	in_g1 which_g1	Identify what contains or hosts the described occurrence.	She opened the box wherein the key lay.	Physical or abstract container, according to the setting.	0	0
+1635	whenever_g1	whenever	every occasion	6	derived	every_g1 at_g2	Apply the claim at every time at which the stated condition holds.	Feed the lamb whenever it cries.	The clause restricts the times considered.	195792	0
+1636	must_g3	must	necessity	6	derived	not_g1 can_g2	Exclude the possibility of the contrary under the given conditions.	All life must end.	Negation takes two scopes in the modal paraphrase.	1	1
+1637	may_g1	may	possibility	6	derived	can_g2	Leave open the possibility that the claim holds.	It may rain.		148320	1
+1638	of_g11	of	kind specified	6	derived	a_g3 every_g1	Identify the broader class to which every instance of the specified kind belongs.	This is a type of moss.	The first noun marks a kind or variety. The second supplies its classification, without requiring that every member of the broader class be of this kind.	192774	0
+1639	of_g22	of	fractional time	6	derived	to_g10	Give the amount of time remaining before the hour.	It is ten of six.	Regional.	0	0
+1640	to_g16	to	correspondence	6	derived	per_g1 unit_s1	Assign each item its corresponding count or unit.	There are twelve inches to a foot.		0	0
+1641	for_g5	for	reason	6	derived	because_g2	Give the reason for an action or judgment.	They praised her for honesty.		6699	0
+1642	for_g14	for	explanation	6	derived	because_g2	Introduce the grounds for the preceding assertion.	We turned back, for it was late.		0	0
+1643	by_g8	by	unit or grouping	6	derived	per_g1 unit_s1	Specify the unit by which an amount is counted or charged.	They charge by the hour.		0	0
+1644	by_g11	by	authorship	6	derived	by_g1 form_s17	Name the participant who created the work.	I read a poem by Li.	The noun supplies the work. A poem, for example, need not have been written for pay.	74	1
+1645	into_g1	into	motion inside	6	derived	in_g14	Give an interior as the destination of movement.	The ball rolled into the box.		204671	0
+1646	onto_g1	onto	movement to a surface	6	derived	to_g1 on_g1	Make a surface the endpoint of movement.	The cat jumped onto the ledge.		2	0
+1647	without_g4	without	absent circumstance	6	derived	not_g1 with_g10	Exclude an otherwise possible accompanying condition or event.	She left without speaking.	The excluded event shares the relevant situation.	204821	0
+1648	between_g4	between	interaction	6	derived	each_g2	Identify the distinct participants linked to one another by the named interaction.	Trade between the two towns grew.	The governing noun specifies the relationship. Its participants may have different roles.	196110	0
+1649	between_g5	between	comparison or choice	6	derived	or_g2 choose_s1	Identify the alternatives being distinguished or considered.	Choose between tea and coffee.	Contrast requires alternatives, choice also requires selection.	191761	0
+1650	between_g6	between	distribution	6	derived	into_g3 each_g1	Apportion a total across the distinct participants.	Divide the cost between us.	No equality of shares implied.	85	1
+1651	throughout_g1	throughout	full duration	6	derived	during_g1 all_g2	Apply the claim over the entire interval.	It rained throughout the night.	Repetition may count as continuity at a suitable scale.	79570	1
+1652	throughout_g2	throughout	entire area	6	derived	in_g1 every_g1 part_s1	Apply the claim across all relevant parts of the area.	Music sounded throughout the house.		155976	0
+1653	during_g2	during	whole period	6	derived	all_g2 in_g4	Extend the state over the full period under discussion.	The museum stayed closed during the entire winter.	Full coverage may be supplied by the event or “entire”.	6	1
+1654	while_g2	while	contrast	6	derived	but_g1	Set differing statements alongside each other.	One sang while the other danced.		8	0
+1655	outside_g1	outside	exterior	6	derived	not_g1 inside_g1	Locate something in the region beyond an enclosing boundary.	Wait outside the gate.	Negative complement ignores the boundary itself.	196924	0
+1656	outside_g3	outside	exception	6	derived	except_g1	Leave the named case out of consideration.	Outside of Jo, nobody knew.		0	1
+1657	besides_g2	besides	exception	6	derived	except_g1	Exclude a case from a general or negative claim.	Nobody besides Lee knew.		0	1
+1658	within_g2	within	time limit	6	derived	by_g4 interval_s1	Require no later than the end of the specified interval.	Reply within a week.		84306	0
+1659	upon_g1	upon	surface	6	derived	on_g1	Place something on the named surface.	The book lay upon the desk.		0	0
+1660	except_g2	except	conditional exception	6	derived	unless_g1	Hold the claim unless the stated condition applies.	We walk except when it rains.		10	0
+1661	except_g3	except	qualification	6	derived	but_g1	Introduce a fact that limits an otherwise applicable claim.	It fits except that it is too long.		21	0
+1662	as_g11	as	hypothetical comparison	6	derived	if_g4	Compare conduct with an imagined situation.	She spoke as if she knew.	Joint meaning of “as if”.	193072	0
+1663	like_g4	like	hypothetical appearance	6	derived	if_g4	Present an apparent situation as a possibility.	It looks like it might rain.		0	0
+1664	out_g11	out	excluded	6	derived	not_g1 can_g2	Exclude the option from the possibilities currently open.	That option is out.	Context can restrict the possibilities to acceptable choices.	0	1
+1665	up_g5	up	along a route	6	derived	along_g1 direction_s2	Follow a route in a locally understood direction.	Walk up the street.	No rise in height is required.	0	0
+1667	extent_s1	extent	noun	7	derived	the_g1 distance_s1 duration_s1 or_g1 degree_s1 reach_s5	the distance, duration or degree reached		Reach includes an abstract endpoint. The alternatives cover spatial, temporal and scalar extension.	204615	0
+1684	first_s13	first	adverb	7	derived	before_g1 before_g2 all_g1 the_g3 others_g1	before all the others		Priority is relative to all other items, in time or an ordering. This is the initial-position adverb.	168716	1
+1685	first_of_all_s1	first of all	adverb	7	derived	before_g1 before_g2 all_g1 the_g3 others_g1	before all the others		Priority is relative to all other items, in time or an ordering. This is the initial-position adverb.	0	1
+1686	first_off_s1	first off	adverb	7	derived	before_g1 before_g2 all_g1 the_g3 others_g1	before all the others		Priority is relative to all other items, in time or an ordering. This is the initial-position adverb.	0	1
+1687	firstly_s1	firstly	adverb	7	derived	before_g1 before_g2 all_g1 the_g3 others_g1	before all the others		Priority is relative to all other items, in time or an ordering. This is the initial-position adverb.	0	1
+1688	foremost_s5	foremost	adverb	7	derived	before_g1 before_g2 all_g1 the_g3 others_g1	before all the others		Priority is relative to all other items, in time or an ordering. This is the initial-position adverb.	0	1
+1791	and_g4	and	consequence	7	derived	and_g1 result_s1	Assert both events and present the second as a result of the first.	The dam broke and the valley flooded.	Causality relies on context.	21665	1
+1792	if_g3	if	concessive qualification	7	derived	though_g1	Grant a qualification without withdrawing the main claim.	The room is pleasant, if small.		25	0
+1793	although_g1	although	concession	7	derived	though_g1	Present two facts together despite an expectation that one would rule the other out.	Although it rained, we played.		106011	0
+1794	whereas_g1	whereas	contrast	7	derived	while_g2	Set two different facts side by side for comparison.	Al sings whereas Pat plays guitar.		2	0
+1795	others_g2	others	remainder	7	derived	other_g2 the_g3	Take all the remaining individuals in view.	The others stayed.	Plural marking requires more than one.	29	1
+1796	an_g5	an	rate	7	derived	a_g5	Relate a quantity to each unit.	They drove sixty miles an hour.		0	0
+1797	the_g4	the	kind	7	derived	the_g1 a_g2	Identify the kind itself by its generic description.	The dodo is extinct.	The predicate concerns the kind as a whole, even if it cannot apply to an individual.	0	0
+1798	those_g2	those	identified set	7	derived	the_g3 that_g1	Take the relevant individuals satisfying the added description.	Those who applied received a reply.	A restrictive phrase can supply the test. The form is plural.	142039	1
+1799	whoever_g1	whoever	person satisfying a condition	7	derived	the_g1 who_g1	Select the person or any persons meeting the description.	Pay whoever holds the ticket.	Uniqueness depends on context.	0	0
+1800	what_g1	what	thing satisfying a description	7	derived	the_g3 that_g1	Select the thing or things that meet the supplied description.	Take what you need.		204951	1
+1801	who_g4	who	person selected	7	derived	the_g1 who_g1	Select the person satisfying the description.	I invited who I wanted.	Informal usage.	1	0
+1802	whom_g1	whom	person restriction	7	derived	who_g1	Limit the people considered to those filling the stated role.	The guest whom we met waved.		80626	0
+1803	when_g3	when	general condition	7	derived	whenever_g1	Apply the consequence on each occasion meeting the condition.	When water freezes, it expands.		195791	0
+1804	why_g2	why	reason specified	7	derived	for_g5 which_g1	Identify the grounds for a stated outcome.	Give a reason why the permit should stand.		0	0
+1805	how_g3	how	manner specified	7	derived	the_g1 in_g16	Identify the way the stated action takes place.	Show me how it works.	The clause supplies the description of the action.	190636	0
+1806	whenever_g2	whenever	free time choice	7	derived	any_g2 when_g1	Let any suitable time count as acceptable.	Visit whenever you like.		0	0
+1807	may_g3	may	concession	7	derived	may_g1 though_g1	Grant a possibility while maintaining a contrasting claim.	It may be small, but it works.		0	1
+1808	should_g3	should	tentative condition	7	derived	if_g1 may_g1	Allow a possible contingency without predicting it.	Should you need help, call.		0	1
+1809	to_g12	to	extent	7	derived	degree_s1 result_s1	Give the degree an effect reaches.	She was moved to tears.		197882	1
+1810	by_g2	by	means	7	derived	cause_s6 result_s1	Specify how the stated result is brought about, by giving the procedure or means that produces it.	They cooled it by stirring.	The complement supplies a method or instrument. Accidental causes have their own reading.	204487	1
+1811	with_g7	with	other participant	7	derived	between_g4	Identify the other party to an interaction.	She negotiated with the owner.		107114	0
+1812	without_g5	without	outside	7	derived	outside_g1	Locate something beyond the enclosure.	A sentry stood without the walls.	Archaic.	0	0
+1813	over_g10	over	distribution	7	derived	throughout_g2	Extend across many parts of an area.	Snow lay all over town.		18	0
+1814	through_g2	through	duration	7	derived	throughout_g1	Continue across the stated time span.	They slept through the storm.		39	1
+1815	across_g2	across	distribution	7	derived	throughout_g2	Extend activity or presence over a range of places.	Prices rose across the country.		155756	0
+1816	while_g3	while	concession	7	derived	though_g1	Grant the first claim despite its apparent conflict with the second.	While I agree, I cannot help.		0	0
+1817	inside_g2	inside	time limit	7	derived	within_g2	Complete the event before the stated interval has elapsed.	They finished inside an hour.		0	0
+1818	since_g1	since	starting time	7	derived	from_g2 throughout_g1	Extend from the specified earlier time to a reference time.	It has rained since dawn.	A single event can also occur within the resulting interval.	49805	1
+1819	until_g1	until	ending time	7	derived	before_g1 throughout_g1	Continue a state or activity up to the specified time.	They waited until dawn.	Whether the endpoint counts depends on context.	79317	1
+1820	as_g7	as	concession	7	derived	though_g1	Acknowledge a circumstance without giving up the main claim.	Tired as she was, she finished.		0	0
+1821	as_g9	as	result	7	derived	so_g3 result_s1	Link a stated degree to a resulting event.	He was so weak as to need help.	Joint meaning of “so … as to”.	204497	1
+1822	out_g1	out	outward motion	7	derived	from_g1 inside_g1 to_g1 outside_g1	Move from an interior to the exterior.	She stepped out of the tent.		196852	0
+1823	area_s1	area	noun	8	derived	a_g3 part_s1 of_g1 the_g1 surface_s2 earth_s1 with_g2 no_g1 precise_s1 extent_s1	a part of the surface of the Earth with no precise extent		The description leaves the limits open. Common reasons for distinguishing a region are illustrative.	204507	0
+1835	power_s1	power	noun	8	derived	the_g1 capability_s1 to_g3 direct_s4 what_g1 happen_s1	the capability to direct what happens		The capability concerns control over outcomes, including control that is never exercised.	204949	1
+1938	so_g1	so	consequence	8	derived	and_g4	Present the next event as a result of the first.	It rained, so the path flooded.		0	1
+1939	much_g1	much	large amount	8	derived	large_s2 extent_s1	The extent measured by the noun counts as large in context.	Much work remains.	The expression supplies the dimension, including a mass or duration.	187770	0
+1940	whatever_g1	whatever	free selection	8	derived	any_g2 what_g1	Take any thing satisfying the given description.	Choose whatever fits.		0	1
+1941	whom_g4	whom	person selected	8	derived	who_g4	Select the person filling the specified role.	Invite whom you please.		0	0
+1942	where_g4	where	contrast	8	derived	whereas_g1	Compare different outcomes in corresponding situations.	Where I saw a problem, Jo saw a chance.		0	0
+1943	whereby_g1	whereby	means	8	derived	by_g2 which_g1	Identify the means by which the result comes about.	A system whereby members vote was adopted.		198432	1
+1944	have_g7	have	continuing perfect	8	derived	since_g1 be_g1	Present the condition as holding from the earlier point through the reference time.	They have lived here since May.	The underlying predicate is stative here. Continuity depends on the type of state.	3	1
+1945	in_g17	in	cause or occasion	8	derived	by_g2	Identify the action through which a result arises.	In helping us, she saved time.	Causal force can depend on context.	0	1
+1946	to_g5	to	range endpoint	8	derived	until_g1	Specify the final limit of a stated span.	The shop opens from nine to five.	Inclusion of the limit depends on the scale.	79267	1
+1947	with_g3	with	instrument	8	derived	by_g2	Identify the tool used to carry out an act.	She cut it with scissors.	A means narrowed to an instrument.	201963	1
+1948	on_g2	on	support	8	derived	on_g1 weight_s1	Specify the surface that bears the object's weight where the two touch.	The book lay on the shelf.	This is the physical support reading. Orientation is supplied by the situation.	1	0
+1949	from_g9	from	range start	8	derived	first_s13	Give the first limit of the ordered range.	The scale runs from one to ten.	Scale and direction are given by the surrounding description. The limit need not itself be included.	168699	1
+1950	over_g2	over	covering	8	derived	on_g1 across_g2	Extend across the surface of something as a cover.	Spread a cloth over the table.		155755	0
+1951	through_g1	through	path through an interior	8	derived	into_g1 out_g1 in_g1	Enter, traverse and leave the specified medium or region.	They walked through the tunnel.	A traversing path may be viewed in part.	195327	0
+1952	through_g3	through	means or intermediary	8	derived	by_g2	Identify how or through whose agency a result is obtained.	They found work through a friend.		204456	1
+1953	against_g2	against	contact	8	derived	on_g1 weight_s1	Describe contact in which the object rests or bears some of its weight against the indicated surface.	Lean the board against the wall.	The governing verb supplies the posture. This is the resting use.	147	0
+1954	via_g2	via	means or channel	8	derived	by_g2	Identify a medium or intermediary used to achieve the aim.	The report arrived via email.		4415	1
+1955	despite_g1	despite	concession	8	derived	although_g1	Affirm the outcome and acknowledge a consideration normally counting against it.	Despite the rain, we played.		105987	0
+1956	add_s2	add	verb	9	derived	cause_s6 something_g1 to_g3 become_s1 part_s1 of_g1 an_g1 existing_s1 whole_s2	cause something to become part of an existing whole		The resulting whole includes the previous contents and the contribution. The latter may be abstract, as in adding depth.	204616	1
+1964	form_s18	form	verb	9	derived	be_g2 all_g2 the_g3 part_s1 of_g1 a_g1 whole_s2	be all the parts of a whole		The subject, potentially plural, exhausts the whole. This is the constitutive reading of represent.	204958	1
+2072	and_g2	and	group formation	9	derived	whole_s2	Take the named participants as parts of one whole to which the predicate applies.	Sam and Eli carried the piano together.	No separate assertion about each part.	204512	1
+2073	some_g4	some	considerable	9	derived	much_g1	Indicate an appreciable amount.	It took some effort.	Emphasis affects interpretation.	0	0
+2074	oneself_g1	oneself	generic reflexive	9	derived	any_g2 person_s1 same_s3	Identify the person affected with the same arbitrary person already under discussion.	It helps to know oneself.		200324	0
+2075	ones_g1	one's	generic association	9	derived	any_g2 person_s1 of_g16	Relate something to the same arbitrary individual under discussion.	One should keep one's promises.		204901	0
+2076	whoever_g2	whoever	concession	9	derived	whatever_g2 person_s1	Leave the outcome unchanged for any possible choice of person.	Whoever wins, we will celebrate.		0	1
+2077	has_g7	has	continuing perfect	9	derived	have_g7 present_s17	Present a state as continuing up to a reference point in the present frame.	She has lived here since May.	The present frame includes habitual or general claims. Agreement is marked by the form.	0	1
+2078	had_g7	had	continuing perfect	9	derived	have_g7 past_s4	Present a state as continuing up to a reference point in the past frame.	She had lived here since May.	The reference time precedes the current one. This does not imply that the situation has ceased.	0	1
+2079	having_g7	having	continuing perfect	9	derived	have_g7	View a state as extending to the reference time as a circumstance.	Having lived here since May, she knows the neighborhood.		0	1
+2080	of_g4	of	material	9	derived	material_s1	Specify the substance forming an object.	It was a ring of gold.		195676	0
+2081	in_g2	in	geographic location	9	derived	in_g1 area_s1	Place the item within the specified area.	The village is in France.		197170	0
+2082	in_g7	in	medium	9	derived	with_g3	Identify the medium or form used to express something.	She wrote in ink.		201958	1
+2083	for_g18	for	concession	9	derived	despite_g1	Leave the main claim standing despite the stated consideration.	For all his faults, I trust him.	Joint meaning of “for all”.	0	0
+2084	on_g8	on	channel	9	derived	via_g2	Specify the medium through which a message reaches others.	I heard it on the radio.		4387	1
+2085	on_g15	on	aboard	9	derived	in_g1 or_g1 on_g2	Place the participant inside the vehicle or supported on it as a passenger or load.	They met on the train.	The travel context supplies the vehicle and distinguishes riding it from simply touching it.	0	0
+2086	without_g3	without	unused instrument	9	derived	not_g1 with_g3	Exclude use of the specified tool or resource.	Cut it without a knife.		48488	1
+2087	before_g5	before	presence	9	derived	at_g1 person_s1	Place someone in the presence or hearing of a person or authority.	He appeared before the judge.	The setting can supply institutional authority.	140	0
+2088	after_g6	after	despite	9	derived	despite_g1	Maintain the claim contrary to an expectation raised by previous facts.	After all that, he stayed.	Often in “after all”.	0	0
+2089	through_g4	through	inclusive endpoint	9	derived	to_g5 and_g1 in_g4	Extend the span to include its final unit.	Open Monday through Friday.	Both endpoints are included in this use.	12	1
+2090	through_g5	through	completion	9	derived	to_g5 end_s3	Take the task or process to its concluding part and finish it.	She read the book through.	The endpoint is measured in progress through the task.	1	1
+2091	via_g1	via	route	9	derived	through_g1	Identify an intermediate place on the route.	We flew via Paris.		29	0
+2092	up_g7	up	responsibility	9	derived	choose_s1 power_s1	Identify the person with power to make the indicated choice.	It is up to you.	The phrase “up to” specifies who decides.	0	1
+2130	personally_s1	personally	adverb	10	derived	as_g1 oneself_g1	as oneself		The role is that of the participant in their own identity, with generic reference. This does not require solitary action.	0	0
+2193	and_g5	and	addition	10	derived	add_s2 number_s1	Add the named numbers together.	Two and three make five.	Applies to the sum reading.	79025	1
+2194	some_g2	some	unspecified particular	10	derived	a_g1 not_g1 identify_s1	Introduce a particular instance without identifying it for the hearer.	Some caller left this.	The speaker may know the identity.	200378	1
+2195	both_g2	both	pair together	10	derived	and_g2 a_g1 other_g1	Take one participant and one other together as the pair.	Both of us lifted it together.	A single claim is made about the pair.	0	1
+2196	more_g1	more	greater quantity	10	derived	add_s2 some_g1 extent_s1	The first amount covers the comparison amount with some additional extent left over.	We need more flour than that.	On an additive scale the first equals the standard plus a nonzero increment. For counts use whole units.	204510	1
+2197	more_g3	more	additional	10	derived	add_s2	Add the stated increment to what is already counted or measured.	Two more arrived.	The base can be understood from context.	0	1
+2198	another_g1	another	additional instance	10	derived	a_g1 add_s2	Add an instance to those already in view.	Take another biscuit.	The head noun fixes the kind.	2	1
+2199	it_g4	it	identification	10	derived	the_g1 identify_s1	Direct attention to the item whose identity is being supplied.	It was Jo who rang.	Focus depends on context.	0	1
+2200	yourself_g3	yourself	generic reflexive	10	derived	oneself_g1	Identify an arbitrary person with that same person in another role.	You can hurt yourself that way.		0	0
+2201	your_g2	your	generic association	10	derived	ones_g1	Relate something to the arbitrary person in the situation.	Wear a hat to protect your head.		20443	0
+2202	what_g2	what	question about identity	10	derived	identify_s1 entity_s1	Leave the identity or nature of the thing open for an answer to supply.	What fell?	Question syntax makes the open position a request for identification in a direct question. Embedding need not request a reply.	201026	1
+2203	of_g3	of	measure or contents	10	derived	form_s18	Identify what makes up the contents or measured portion named first.	She drank a cup of tea.	The first noun supplies the container or measure. In “a cup of tea”, the tea makes up the measured portion.	204875	1
+2204	of_g17	of	collection makeup	10	derived	form_s18	Identify the members that together make up the named collection.	A flock of geese passed.	The first noun specifies a collection, the second its membership or kind of member. This reverses a partitive selection.	204506	1
+2205	to_g2	to	recipient	10	derived	give_s2	Supply the participant who comes to have what is given or communicated.	Give the book to Jo.	The transfer predicate determines the thing given and whether the transfer succeeds.	195815	1
+2206	by_g5	by	route	10	derived	via_g1	Identify a point or route traversed on the journey.	We went by the coast road.		0	0
+2207	by_g15	by	independent action	10	derived	without_g3	Exclude assistance or companions.	She did it by herself.	Joint meaning with a reflexive. Companionship and help differ.	48487	1
+2208	with_g14	with	addition	10	derived	and_g2 add_s2	Include a further component in a combination.	Mix flour with water.		2	1
+2209	from_g5	from	material	10	derived	of_g4	Identify the substance transformed to produce something.	Paper is made from wood.		141918	0
+2210	under_g2	under	authority	10	derived	control_s1	Identify the power, person or rule controlling the situation.	He served under Lee.	Control relation reversed.	204945	1
+2211	around_g3	around	scattered locations	10	derived	in_g2 location_s1 other_g1	Distribute the activity or items over different locations in the indicated area.	Flowers grew around the yard.	No common center or particular route is required.	1	0
+2212	out_g7	out	material	10	derived	of_g4	Indicate the material used to make something.	They made a boat out of reeds.	Joint reading of “out of”.	0	0
+2213	up_g3	up	completion	10	derived	through_g5	Carry an action to its full extent.	Use up the milk.		0	1
+2217	independent_s3	independent	adjective	11	derived	not_g1 under_g2 the_g1 control_s1 of_g7 others_g1	not under the control of others		External direction includes constraints imposed by other parties. Independence need not mean absence of all limits.	203509	1
+2220	own_s1	own	verb	11	derived	have_g1 something_g1 under_g2 ones_g1 control_s1 by_g7 right_s1	have something under one’s control by right		Control by right concerns authority over disposition. Bare physical custody does not suffice.	204898	1
+2304	if_g2	if	indirect question	11	derived	what_g2 or_g1 not_g1	Present a claim and its denial as the alternatives to be settled.	Ask if the gate is locked.	The embedded question asks which alternative holds. The two alternatives supply possible answers without asserting either.	42	1
+2305	more_g2	more	greater degree	11	derived	degree_s1 more_g1	The property reaches a degree higher on its scale than the comparison degree.	The second climb is more difficult.	Compare the ranks of the two degrees. The intervals between ranks need not be equal.	204454	1
+2306	most_g1	most	majority	11	derived	more_g1 not_g1	The qualifying members outnumber those remaining.	Most boats returned.	Finite counts or comparable amounts.	193542	1
+2307	most_g4	most	greatest amount	11	derived	no_g1 other_g1 more_g1	No competitor exceeds this quantity.	Lee sold the most tickets.		0	1
+2308	less_g1	less	smaller amount	11	derived	more_g1	The standard exceeds the amount in question.	We used less fuel.	Exchange the arguments of the greater comparison.	202838	1
+2309	who_g3	who	question	11	derived	what_g2 person_s1	Seek the identity of a person.	Who rang?		1	1
+2310	whose_g2	whose	question of association	11	derived	what_g2 of_g16	Ask for the identity of the person or thing linked in the indicated way.	Whose coat is this?	The governing noun supplies the relevant relation, often possession.	0	1
+2311	which_g3	which	selection question	11	derived	what_g2 in_g3	Ask which member of the given range satisfies the description.	Which path is shorter?	The alternatives are contextually restricted. A factual answer need not express a preference.	12	1
+2312	when_g2	when	time question	11	derived	what_g2 time_s5	Ask for the time of the event.	When did it start?		0	1
+2313	where_g2	where	place question	11	derived	what_g2 location_s1	Ask for the location of the event or object.	Where is the key?		153336	1
+2314	why_g1	why	reason question	11	derived	what_g2 because_g1	Ask for the cause or justification of the event or belief.	Why did it fail?		0	1
+2315	how_g1	how	manner question	11	derived	what_g2 by_g2	Ask by what method or in what way an event occurs.	How did you open it?		0	1
+2316	how_g2	how	degree question	11	derived	what_g2 degree_s1	Seek the extent of a specified property.	How deep is it?		201009	1
+2317	wherein_g2	wherein	respect	11	derived	in_g6 what_g2	Specify the respect in which a difference or problem occurs.	Explain wherein the error lies.		0	1
+2318	have_g5	have	experience	11	derived	experience_s8	Undergo the experience indicated by the complement.	They have nightmares.	The complement supplies the state, sensation or event.	3	1
+2319	for_g2	for	beneficiary	11	derived	benefit_s2 to_g2	Identify the intended recipient of the benefit of the action.	I carried the bag for Lee.	Whether the participant actually benefits is left open.	195791	1
+2320	with_g6	with	material or contents	11	derived	of_g3	Identify what fills, covers or supplies something.	Fill it with water.		164735	1
+2321	onto_g2	onto	transfer of responsibility	11	derived	to_g2 must_g1	Identify the participant who takes on the duty as a result of the transfer.	She shifted the task onto me.	The transfer verb supplies the change in the person responsible.	0	1
+2322	about_g5	about	scattered locations	11	derived	around_g3	Spread activity across an area without a fixed destination.	The children ran about the yard.		0	0
+2323	above_g1	above	greater height	11	derived	height_s1 more_g1	Assign a greater vertical position than the reference object.	The lamp hung above the table.	Converse height comparison.	82726	1
+2324	above_g2	above	greater value	11	derived	more_g1	Exceed the specified scale value.	Scores above ten qualify.		33	1
+2325	under_g6	under	period of rule	11	derived	during_g1 under_g2	Place an event during someone's administration.	The town grew under the king.		0	1
+2326	over_g4	over	greater value	11	derived	more_g1	Exceed the given count, measure or degree.	Over fifty came.		301	1
+2327	over_g6	over	control	11	derived	under_g2	Identify those subject to a person's authority.	She has power over the staff.	Converse of being under authority.	202207	1
+2328	besides_g1	besides	addition	11	derived	with_g14	Include the stated case along with the others.	Besides tea, we served coffee.		1	1
+2329	within_g4	within	tolerance	11	derived	not_g1 more_g1 difference_s5	Let the difference from the standard be at most the stated amount.	The estimate was within a dollar of the cost.		193851	1
+2330	upon_g5	upon	repeated addition	11	derived	after_g2 another_g1	Present another instance after one of the same kind.	Wave upon wave reached the beach.		0	1
+2331	beneath_g2	beneath	lower rank	11	derived	under_g2	Place someone lower in a hierarchy.	Two officers served beneath her.		0	1
+2332	up_g2	up	increase	11	derived	become_s1 more_g1	Indicate that the amount becomes greater than it was.	Prices went up.	The scale is supplied by the subject.	0	1
+2333	up_g6	up	upper bound	11	derived	not_g1 more_g1	Set a value as the greatest permitted extent.	Take up to three books.	Joint reading of “up to”.	0	1
+2342	live_s1	live	verb	12	derived	inhabit_s1 a_g1 place_s1	inhabit a place		Locative residence. The separate biological sense of living underlies the reading of inhabit.	204502	1
+2395	most_g2	most	highest degree	12	derived	no_g1 other_g1 more_g2	No alternative in the comparison class has a higher degree.	The most difficult climb came last.		1	1
+2396	few_g1	few	low count	12	derived	less_g1 number_s1 normal_s2	The count falls short of the number taken as normal or sufficient here.	Few listeners stayed.	The benchmark is contextual. A zero count is compatible with the claim.	158750	1
+2397	less_g2	less	lower degree	12	derived	more_g2	The standard exceeds the degree in question.	The slope is less steep.	Exchange the arguments.	193068	1
+2398	little_g1	little	low amount	12	derived	less_g1 normal_s2 extent_s1	The measured extent falls short of what counts as normal or sufficient here.	Little fuel remained.	The noun supplies the scale. No positive amount is guaranteed.	52480	1
+2399	they_g1	they	identified group	12	derived	the_g3 group_s1	Retrieve the group of participants already identified in context.	The doors opened. They creaked.	Plurality is carried by agreement with the intended group. A predicate can distribute over its members.	204383	1
+2400	whom_g3	whom	question	12	derived	who_g3	Ask for the identity of the person concerned.	Whom did you call?		0	1
+2401	whether_g1	whether	open alternatives	12	derived	if_g2	Raise a question of which alternative holds, including a claim and its denial.	Ask whether it is safe.		41	1
+2402	has_g5	has	experience	12	derived	have_g5 present_s17	Attribute the stated experience to the subject in the present frame.	She has a good day.	The present frame includes habitual or general claims. Agreement is marked by the form.	0	1
+2403	had_g5	had	experience	12	derived	have_g5 past_s4	Attribute the stated experience to the subject in the past frame.	She had a good day.	The reference time precedes the current one. This does not imply that the situation has ceased.	0	1
+2404	having_g5	having	experience	12	derived	have_g5	Undergo the named experience as a circumstance.	She was having a bad day.		0	1
+2405	above_g4	above	superior rank	12	derived	over_g6	Give the first person a higher rank or authority.	She ranks above me.		1	1
+2406	under_g4	under	lower value	12	derived	less_g1	Fall short of the stated quantity or threshold.	The fare was under ten dollars.		202807	1
+2407	below_g1	below	lower position	12	derived	above_g1	Assign a smaller vertical position than the reference point.	The valley lay below us.	Converse height comparison.	80478	1
+2408	below_g2	below	lower value	12	derived	less_g1	Take a value smaller than the stated standard.	The temperature is below zero.		109561	1
+2409	over_g1	over	higher position	12	derived	above_g1	Place the first item above the reference object.	A bird hovered over the roof.		0	1
+2410	over_g3	over	crossing	12	derived	across_g1 above_g1	Trace a path across or above an obstacle.	The horse jumped over the fence.		0	1
+2411	among_g1	among	surrounded	12	derived	in_g1 group_s1	Place something in the midst of several other things.	A path winds among the trees.	No fixed pair of boundaries.	0	1
+2412	among_g3	among	distribution	12	derived	between_g6 group_s1	Distribute shares to the members of the named group.	Share it among the guests.	The construction permits several recipients without specifying equal shares.	49	1
+2413	among_g4	among	interaction	12	derived	between_g4 group_s1	Identify the people within whose group an interaction occurs.	Agreement among the parties grew.		0	1
+2414	beyond_g4	beyond	addition	12	derived	besides_g1	Add a case outside the range already considered.	Beyond rent, we pay for heat.		0	1
+2415	within_g5	within	spatial limit	12	derived	within_g4 distance_s1	Constrain spatial distance to be no greater than the stated amount.	Stay within ten meters of me.	The distance is measured from the specified reference point.	0	1
+2416	up_g1	up	upward motion	12	derived	toward_g1 above_g1	Move toward a point of greater height.	They climbed up the hill.		60	1
+2417	past_g3	past	excess	12	derived	over_g4	Exceed a threshold or capacity.	The cart was loaded past capacity.		13	1
+2418	especially_g1	especially	greater extent	12	derived	more_g2 other_g1	Give the named case a higher degree or prominence than comparable cases.	It is cold, especially at night.		2	1
+2419	rather_g3	rather	preference	12	derived	will_g2 more_g2	Express greater willingness to take one course than the alternative.	I would rather stay.	The preference can remain hypothetical.	0	1
+2420	rather_g4	rather	correction	12	derived	or_g3 more_g2 precise_s1	Replace the first description with one judged more accurate.	It was red, or rather scarlet.		0	1
+2506	few_g2	few	small positive count	13	derived	some_g1 few_g1	Some members qualify, in a small number.	A few listeners stayed.	Joint meaning of “a few”.	158655	1
+2507	little_g2	little	small positive amount	13	derived	some_g1 little_g1	Some quantity remains, though small.	A little milk was left.	Joint meaning of “a little”.	0	1
+2508	little_g3	little	low degree	13	derived	less_g2 normal_s2	The degree falls below the contextual standard for an appreciable effect.	That helped little.	The comparison class determines the low threshold.	0	1
+2509	i_g1	i	speaker	13	derived	communication_s2 human_s1	Pick out the person producing this communication.	I heard the bell.	In writing use the author. In direct quotation use the quoted voice. The communicative situation supplies the source.	105844	1
+2510	you_g1	you	addressee	13	derived	communication_s2 human_s1	Pick out the person or people to whom this communication is directed.	You have a visitor.	The communicative situation supplies the intended audience. A bystander need not be included.	187343	1
+2511	them_g1	them	identified group	13	derived	they_g1	Refer to the same plural participants already in view.	I packed the books and sent them.		172184	1
+2512	themselves_g1	themselves	reflexive group	13	derived	they_g1 same_s3	The identified participants fill both roles, collectively or individually.	They introduced themselves.		14139	1
+2513	their_g1	their	associated with a group	13	derived	they_g1 of_g16	Identify something through its relation to the group in view.	The players collected their bags.	The relation depends on what is described.	158882	1
+2514	under_g1	under	lower position	13	derived	below_g1	Locate something vertically below a reference object, often under its footprint.	A cat slept under the chair.	Horizontal overlap is typical.	62898	1
+2515	below_g4	below	lower rank	13	derived	above_g4	Give the first person a lower rank.	He ranks below me.	Converse with participants exchanged.	0	1
+2516	between_g3	between	scalar range	13	derived	above_g2 and_g1 below_g2	Locate a value above the lower bound and below the upper one.	Choose a number between two and five.	Endpoint inclusion varies by context.	10	1
+2517	beyond_g3	beyond	excess	13	derived	past_g3	Exceed the stated degree, ability or boundary.	The cost is beyond our means.		12	1
+2518	as_g2	as	degree comparison	13	derived	not_g1 less_g2	Use a standard degree and say the actual degree reaches it.	The table is as wide as the door.	The equality analysis is for an exact match. A lower bound alone is weaker.	193065	1
+2519	beneath_g1	beneath	lower position	13	derived	below_g1	Locate something below a reference object.	Grass grew beneath the bench.		1092	1
+2520	near_g1	near	spatial proximity	13	derived	little_g1 distance_s1	Locate the item at a distance small on the scale relevant to the landmark.	They sat near the gate.	The scale varies with the setting.	49103	1
+2521	near_g2	near	temporal proximity	13	derived	little_g1 interval_s1	Locate the event within a short interval on either side of the stated time.	We left near noon.	The length treated as short depends on the event.	7	1
+2522	near_g3	near	approximate value	13	derived	little_g1 difference_s5	Require only a small absolute difference from the specified value.	The count is near fifty.	Use the magnitude of the difference. Either direction of deviation is allowed.	8732	1
+2528	connect_s1	connect	verb	14	derived	cause_s6 piece_s1 to_g3 remain_s1 together_s2 as_g1 part_s1 of_g1 a_g1 whole_s2	cause pieces to remain together as parts of a whole		The pieces are kept together as a unit. Mere proximity would not capture the attachment.	196720	1
+2645	we_g1	we	speaker group	14	derived	i_g1 in_g3 group_s1	Identify a group including the current speaker.	We live here.	The addressee may or may not belong.	9	1
+2646	we_g2	we	inclusive group	14	derived	i_g1 and_g2 you_g1	Join the speaker and the addressee in one group.	Shall we both go?		1	1
+2647	yourself_g1	yourself	reflexive	14	derived	you_g1 same_s3	The addressee is the same individual in two roles.	Give yourself a break.		187338	1
+2648	your_g1	your	associated with the addressee	14	derived	you_g1 of_g16	Identify something through its relation to the addressee.	Your ticket is ready.		0	1
+2649	my_g1	my	associated with the speaker	14	derived	i_g1 of_g16	Identify something through its relation to the current speaker.	My sister called.		3	1
+2650	this_g1	this	proximal reference	14	derived	the_g1 near_g1 i_g1	Identify a single item near the speaker or at the current focus of attention.	This cup here is mine.	Nearness can concern attention.	2	1
+2651	that_g3	that	distal reference	14	derived	the_g1 i_g1 farther_s4	Point out a particular item as farther from the speaker than the immediate region of attention.	That house across the lake is ours.	The speaker establishes the reference point. Distance may be construed in terms of attention.	105826	1
+2652	about_g2	about	approximation	14	derived	near_g3	Indicate a value close to the stated one.	About ten remained.		8731	1
+2653	about_g4	about	imminence	14	derived	after_g1 near_g2	Place an event just beyond the current time.	She was about to leave.	Joint prospective reading.	4	1
+2654	around_g6	around	nearby presence	14	derived	near_g1	Report that someone is in the vicinity.	Is Jo around?		0	1
+2655	beside_g1	beside	adjacent	14	derived	near_g1 abut_s1	Place the item next to the reference item in the adjacent space.	Sit beside me.	The spaces are adjacent. The items need not touch.	47883	1
+2656	underneath_g1	underneath	lower position	14	derived	beneath_g1	Place something below a nearby item or covering layer.	The mat lies underneath the cloth.		2	1
+2657	toward_g3	toward	approximate time	14	derived	before_g1 near_g2	Place an event as a later time approaches.	It grew colder toward nightfall.		1	1
+2658	up_g4	up	approach	14	derived	to_g1 near_g1	Move close to a reference point.	She came up to me.		0	1
+2659	off_g3	off	nearby location	14	derived	near_g1 not_g1 on_g1	Locate something near but separate from a landmark.	An island lies off the coast.		48691	1
+2669	perceive_s2	perceive	verb	15	derived	obtain_s1 awareness_s1 of_g9 something_g1	obtain awareness of something		Obtain marks the onset of awareness without requiring a deliberate search or a particular sensory channel.	204836	1
+2716	or_g4	or	approximation	15	derived	or_g1 about_g2	Use nearby alternatives to suggest an approximate value.	It took ten or eleven minutes.		0	1
+2717	some_g3	some	approximate	15	derived	about_g2	Give a quantity close to the stated value.	Some twenty guests arrived.		233	1
+2718	us_g1	us	speaker group	15	derived	we_g1	Refer to the same group that includes the speaker.	Show us the way.		0	1
+2719	us_g2	us	inclusive group	15	derived	we_g2	Include the speaker together with the addressee.	Let us both stay.		0	1
+2720	our_g1	our	associated with us	15	derived	we_g1 of_g16	Identify something through a relation to a group including the speaker.	Our train arrived.		7	1
+2721	this_g3	this	degree	15	derived	this_g1 degree_s1	Specify a degree by indicating a nearby sample or demonstrated extent.	I have never seen snow this deep.		0	1
+2722	these_g1	these	proximal plurality	15	derived	this_g1 group_s1	Indicate the nearby group or items in immediate focus.	These shoes here are mine.	The plural form extends the pointing relation over multiple items.	0	1
+2723	those_g1	those	distal plurality	15	derived	that_g3 group_s1	Indicate the more distant items as a group.	Those hills look snowy.	Distance may be physical or in attention. The form is plural.	0	1
+2724	to_g13	to	attachment	15	derived	connect_s1	Indicate the other endpoint of a physical connection.	Tie the boat to the post.		166056	1
+2725	by_g3	by	proximity	15	derived	beside_g1	Locate something next to the reference point.	Sit by the fire.		47608	1
+2726	around_g2	around	approximation	15	derived	about_g2	Indicate a nearby value or time.	Around twenty people came.		190	1
+2727	towards_g3	towards	approximate time	15	derived	toward_g3	Indicate an approaching time.	Towards evening it rained.		0	1
+2728	out_g4	out	extinguished	15	derived	past_s4 not_g1 burn_s8	Say of a fire or flame that it was burning and is no longer burning.	The fire went out.	The flame reading presupposes prior activity.	0	1
+2729	near_g4	near	approaching state	15	derived	about_g4	Present a state as close to occurring.	She was near tears.		0	1
+2773	on_g11	on	border location	16	derived	by_g3 surface_s2	Locate the item next to the outer boundary of the indicated physical feature.	A town on the river grew rapidly.	The relevant part of a river's boundary is its bank. The scale of the place determines proximity.	47604	1
+2774	underneath_g2	underneath	concealed aspect	16	derived	not_g1 perceive_s2	Specify what lies concealed by the apparent feature and cannot be perceived from that feature alone.	Underneath the smile was anxiety.	The outward appearance is given by the complement. The spatial image describes concealment.	0	1
+2775	along_g2	along	beside a route	16	derived	length_s1 by_g3	Locate the items next to the feature at positions distributed over its length.	Trees grew along the road.	The roadside reading permits gaps.	0	1
+2776	against_g4	against	background	16	derived	other_g1 perceive_s2	Give the visible background from which the item is perceived as distinct.	The trees stood out against the sky.	The complement supplies the background. The contrast may concern brightness, color or shape.	0	1
+2777	past_g1	past	passing	16	derived	move_s6 by_g3 beyond_g1	Move near the reference point and continue to the far side of it.	They walked past the house.	The path fixes the direction in which the landmark is passed.	1	1
+2809	by_g14	by	passing	17	derived	past_g1	Describe motion past a landmark.	The cyclists went by the house.		0	1
+2814	sensation_s1	sensation	noun	18	derived	elementary_s3 awareness_s1 of_g9 a_g1 stimulus_s1	elementary awareness of a stimulus		Elementary indicates the awareness prior to a developed interpretation.	202726	1
+2817	specific_s3	specific	adjective	18	derived	characteristic_s5 of_g6 a_g1 person_s1 thing_s8 or_g1 group_s1 alone_s5	characteristic of a person, thing or group alone		Restriction to the indicated bearer supplies the distinguishing force. A group can include a whole kind.	204692	1
+2860	attention_s1	attention	noun	20	derived	mental_s2 activity_s1 that_g1 cause_s6 more_g2 awareness_s1 of_g9 some_g1 thing_s8 than_g1 others_g1	mental activity that causes more awareness of some things than of others		Differential awareness captures selective focus. Unattended background items need not be excluded altogether.	204445	1
+2891	have_g2	have	perfect	20	derived	before_g1 event_s1 relevant_s1	Relate an earlier event to a time at which its occurrence matters.	They have finished.	Completed event here. Continuing states appear separately.	194943	1
+2892	in_g8	in	activity	20	derived	activity_s1 part_s1	Identify the activity in which the subject has a part to play.	He was engaged in debate.	The governing expression supplies the manner of participation.	204098	1
+2893	with_g1	with	accompaniment	20	derived	and_g2 event_s1	Group the indicated companion with the participant for the stated occurrence.	Lee came with Jo.	Shared presence suffices. The companion need not perform the action.	204505	1
+2894	on_g12	on	continuation	20	derived	after_g1 activity_s1	Extend an activity into the next interval.	They played on.	The event persists across the boundary.	0	1
+2895	at_g8	at	occasion	20	derived	event_s1 at_g1	Locate a participant at a gathering or event.	We met at a concert.		0	1
+2896	from_g3	from	separation	20	derived	away_s4	Identify what another thing leaves or is kept apart from.	They removed ice from the road.		194712	1
+2897	over_g8	over	repetition	20	derived	another_g1 event_s1	Repeat the event from the start.	Read it over again.		0	1
+2955	oneself_g2	oneself	generic emphasis	21	derived	you_g2 attention_s1	Draw attention to the direct involvement of the person in the general case.	It is best to check the figures oneself.	The emphatic construction singles out the participant, without excluding help.	0	1
+2956	yourself_g2	yourself	emphatic	21	derived	you_g1 attention_s1	Focus attention on the direct involvement of the person addressed.	You saw it yourself.	The form emphasizes involvement without excluding assistance.	2	1
+2957	itself_g2	itself	emphatic	21	derived	it_g1 attention_s1	Direct attention to the identified item in its own right.	The house itself was intact.	The emphatic construction contrasts it with what is merely associated with it.	106005	1
+2958	themselves_g2	themselves	emphatic group	21	derived	they_g1 attention_s1	Direct attention to the identified participants’ own involvement.	They built it themselves.	Direct participation does not imply that nobody else helped.	5867	1
+2959	this_g2	this	discourse reference	21	derived	attention_s1 same_s3	Pick up the same item or thought now at the center of attention.	The gate broke. This delayed us.	Its identity is recoverable from the discourse.	194576	1
+2960	that_g4	that	discourse reference	21	derived	same_s3 attention_s1	Pick up the same item, event or claim to which attention has just been drawn.	The gate broke. That surprised us.	The preceding discourse or a gesture supplies the target.	197179	1
+2961	whatever_g3	whatever	emphatic absence of restriction	21	derived	any_g1 attention_s1	Draw attention to the full range covered by the claim, with no exception set aside.	There was no evidence whatever.	This use strengthens the surrounding denial or unrestricted choice.	0	1
+2962	what_g3	what	exclamation	21	derived	so_g3 attention_s1 feeling_s1	Call attention to a remarkable degree of the quality with a display of feeling.	What a storm!	The exclamation supplies the speaker’s reaction, typically surprise.	1	1
+2963	has_g2	has	perfect	21	derived	have_g2 present_s17	Relate a previous occurrence to a point of reference in the present frame.	She has finished the job.	The present frame includes habitual or general claims. Agreement is marked by the form.	189747	1
+2964	had_g2	had	perfect	21	derived	have_g2 past_s4	Relate a previous occurrence to a point of reference in the past frame.	She had finished the job.	The reference time precedes the current one. This does not imply that the situation has ceased.	30	1
+2965	having_g2	having	perfect	21	derived	have_g2	Relate an earlier event to a later reference point as a circumstance.	Having finished the job, she went home.		194503	1
+2966	with_g12	with	parting	21	derived	from_g3	Identify what a participant relinquishes.	He parted with his watch.	The separation comes from the action of parting.	190040	1
+2967	at_g5	at	activity	21	derived	in_g8	Present a person as engaged in the named activity.	She is at work.		0	1
+2968	into_g8	into	interest	21	derived	about_g1 attention_s1 favorable_s1	Present the subject as taking a keen and favorable interest in the stated topic.	Lee is into jazz.	In this informal construction, attention is motivated by interest.	0	1
+2969	without_g2	without	unaccompanied	21	derived	not_g1 with_g1	Exclude the indicated companion.	Lee came without Jo.		204502	1
+2970	along_g3	along	accompaniment	21	derived	with_g1	Include someone as a companion.	Jo came along with us.		64	1
+2971	out_g6	out	removal	21	derived	from_g3	Separate the named item from the rest.	Take the seeds out.		0	1
+2972	off_g1	off	detachment	21	derived	from_g3 on_g1	Move away from contact with, or support by, a surface.	The cup fell off the table.		5	1
+2974	alone_s6	alone	adverb	22	derived	without_g2 any_g1 other_g1 person_s1 or_g1 thing_s8	without any other person or thing		The absence concerns accompanying participants, including inanimate ones.	87	1
+2978	hereof_s1	hereof	adverb	22	derived	of_g16 or_g1 about_g1 this_g2	of or about this		This refers to the current text or matter. The relation can be supplied by the head or can concern its topic.	0	1
+2995	solo_s7	solo	adverb	22	derived	without_g2 any_g1 other_g1 person_s1 or_g1 thing_s8	without any other person or thing		The absence concerns accompanying participants, including inanimate ones.	2	1
+3000	unaccompanied_s4	unaccompanied	adverb	22	derived	without_g2 any_g1 other_g1 person_s1 or_g1 thing_s8	without any other person or thing		The absence concerns accompanying participants, including inanimate ones.	3	1
+3009	either_g3	either	negative addition	22	derived	and_g1 not_g1 that_g4	Take the preceding denial as given and deny the current case as well.	I did not go either.	The denial within the current clause is counted once.	0	1
+3010	so_g4	so	substitute	22	derived	that_g4	Recover a previously expressed proposition or property.	I hope so.	Context supplies the missing content.	2	1
+3011	no_g2	no	reply	22	derived	not_g1 that_g4	Reject the proposal or deny the claim just presented.	No, I disagree.		0	1
+3012	that_g5	that	degree	22	derived	that_g4 degree_s1	Use a given or previously indicated degree as the standard.	I did not know it was that steep.		0	1
+3013	these_g2	these	discourse plurality	22	derived	this_g2 group_s1	Pick up the group of items currently in focus.	Three plans emerged. These all failed.	The plural form requires multiple items.	74	1
+3014	how_g4	how	exclamation	22	derived	what_g3	Emphasize a remarkable degree.	How cold it is!		0	1
+3015	to_g4	to	purpose	22	derived	purpose_s1	Present the event as the goal of an action.	I stopped to rest.		204516	1
+3016	since_g3	since	intervening period	22	derived	during_g1 after_g1 that_g4	Place an occurrence somewhere in the interval following a known event.	I have seen her once since.		0	1
+3017	such_g1	such	kind	22	derived	that_g4 a_g3	Use the description already in view to classify the present instances.	Such birds are rare.	The repeated description identifies their kind. They need not be the individuals previously mentioned.	91846	1
+3018	such_g4	such	identity in a role	22	derived	as_g1 that_g4	Refer back to the role under discussion, considered in its own right.	She is an expert and is treated as such.	Joint reading of “as such”.	10	1
+3019	desirable_s1	desirable	adjective	23	derived	worthy_s2 of_g16 effort_s2 to_g4 obtain_s1 or_g1 achieve_s1	worthy of effort to obtain or achieve		The prospect merits pursuit whether or not anyone actually seeks it.	200889	1
+3020	goal_s1	goal	noun	23	derived	the_g1 result_s1 that_g1 someone_s1 intend_s1 to_g3 achieve_s1 through_g3 an_g1 activity_s1	the result that someone intends to achieve through an activity		The intended result supplies the endpoint of the corresponding activity. It need never occur.	204455	1
+3053	so_g2	so	purpose	23	derived	to_g4	Give the outcome intended by an action.	We whispered so the baby could sleep.		204498	1
+3054	for_g1	for	purpose or function	23	derived	to_g4	Identify what an action or object is intended to accomplish.	A blade for cutting glass lay nearby.		202130	1
+3055	for_g6	for	intended recipient	23	derived	to_g2 intend_s1	Name the person intended to receive the item or message.	There is a letter for you.	Actual receipt is left open.	184892	1
+3056	for_g7	for	destination	23	derived	to_g1 intend_s1	Name the intended destination.	The train left for York.	The journey need not be completed.	0	1
+3101	that_g7	that	intended outcome	24	derived	so_g2	Supply a goal without asserting its realization.	She whispered that no one might hear.		96172	1
+3102	for_g16	for	object sought	24	derived	goal_s1	Identify the goal of a search, desire or request.	We searched for the key.		161691	1
+3103	for_g17	for	occasion	24	derived	for_g1 event_s1	Identify the event for which something is chosen or prepared.	She wore red for the wedding.		193344	1
+3104	around_g5	around	avoidance	24	derived	move_s6 not_g1 through_g1 goal_s1	Take an indirect path with the goal of keeping clear of the obstacle, leaving its interior untraversed.	Walk around the puddle.	The obstacle supplies the region to be skirted. The path departs from the direct course.	0	1
+3105	toward_g4	toward	contribution	24	derived	for_g1 part_s1	Apply part of the resources to an intended outcome.	This money goes toward repairs.		1	1
+3106	against_g3	against	protection	24	derived	for_g1 from_g7	Indicate the threatened occurrence that the action or object is meant to prevent.	A barrier against floods was built.	The purpose can be protective even if it fails.	14396	1
+3107	against_g7	against	anticipation	24	derived	for_g1 can_g2	Specify a possible event for which preparations are made.	They saved food against the winter.	The governing expression gives the preparation.	0	1
+3108	especially_g3	especially	special purpose	24	derived	for_g1 specific_s3	Restrict the intention to a particular use or beneficiary.	It was made especially for you.		0	1
+3131	after_g5	after	pursuit	25	derived	for_g16	Identify the object sought.	What are you after?		0	1
+3132	towards_g4	towards	contribution	25	derived	toward_g4	Direct resources to a goal.	Put this towards the fare.		0	1
+3154	assign_s1	assign	verb	27	derived	give_s2 someone_s1 a_g1 task_s1 or_g1 continuing_s1 work_s1 to_g3 do_s4	give someone a task or continuing work to do		Continuing work covers a posting by the duties it carries. A task may be temporary.	198523	1
+3177	associate_s6	associate	verb	29	derived	perceive_s2 a_g1 logical_s1 relation_s1 or_g1 regard_s8 something_g1 as_g8 cause_s6 an_g1 effect_s1	perceive a logical relation or regard something as causing an effect		The causal association is made in judgment. Actual causation is not asserted.	194560	1
+3288	important_s1	important	adjective	34	derived	having_g1 a_g1 great_s2 effect_s1 or_g1 worthy_s2 of_g16 attention_s1	having a great effect or worthy of great attention		Consequences and merit for attention give the two grounds for significance.	204252	1
+3323	in_g11	in	clothing	34	derived	wear_s5	Identify what the person wears, sometimes by a color or material.	The child in red waved.	When a color stands for a garment the context supplies the garment.	0	1
+3399	before_g4	before	priority	35	derived	more_g2 important_s1	Give the first consideration greater importance.	Safety comes before speed.		0	1
+3400	especially_g2	especially	focused example	35	derived	in_g3 important_s1 attention_s1	Draw attention to a member of the wider class as particularly important here.	We grow herbs, especially mint.	The importance concerns the current point. It does not require that the member itself be exceptional.	196586	1
+3402	harmony_s3	harmony	noun	36	derived	the_g1 state_s2 of_g23 part_s1 being_g1 consistent_s1 with_g11 each_g2 other_g3 and_g1 whole_s2	the state of parts being consistent with each other and with the whole		Consistency means mutual agreement here. The second requirement is agreement with the whole, including a composition of sounds or colors.	191064	1
+3556	rule_s1	rule	noun	38	derived	a_g3 principle_s3 that_g1 usually_s1 exercise_s6 control_s1 over_g6 behavior_s1	a principle that usually exercises control over behavior		The principle can take the form of a condition on behavior. Usual force allows exceptions.	202184	1
+3678	should_g1	should	advice or duty	39	derived	desirable_s1 rule_s1	Present conduct as desirable or called for by a standard.	You should apologize.		8	1
+3714	ought_g1	ought	duty	40	derived	should_g1	Give an action the force of a recommendation or moral duty.	We ought to thank her.	Strength depends on the applicable standard.	0	1
+3745	physically_s1	physically	adverb	42	derived	in_g16 a_g1 manner_s1 consistent_s1 with_g11 the_g3 principle_s3 of_g19 matter_s3 and_g1 energy_s1	in a manner consistent with the principles of matter and energy		The principles are natural laws concerning matter and energy. The bodily reading is distinct.	194636	1
+3747	well_s10	well	adverb	42	derived	in_g16 a_g1 good_s5 manner_s1	in a good manner		Quality of performance, including how adequately a standard is met. The combining form and dialect comments concern usage.	195895	1
+3748	accordingly_s2	accordingly	adverb	42	derived	in_g16 a_g1 manner_s1 consistent_s1 with_g11 that_g4	in a manner consistent with that		The earlier circumstances supply a standard for conduct. This is the manner reading.	3	1
+3826	off_g2	off	deactivation	42	derived	off_s2	Indicate that a device or supply is inactive.	The light is off.		1	1
+4084	on_g13	on	active state	43	derived	not_g1 off_g2	Present the device or supply as operating.	The light is on.	Assumes a two-state device.	0	1
+4281	he_g1	he	masculine referent	44	derived	the_g2 human_s1 male_s4	Retrieve the person in view using the conventionally masculine form of reference.	Lee arrived. He sat down.	The lexical sense gives the customary association with male referents. Use the person's designation. This convention makes no claim about the individual’s biological characteristics. It can extend to animals.	172380	1
+4282	she_g1	she	feminine referent	44	derived	the_g2 human_s1 female_s3	Retrieve the person in view using the conventionally feminine form of reference.	Ana arrived. She sat down.	The lexical sense gives the customary association with female referents. Use the person's designation. This convention makes no claim about the individual’s biological characteristics. It can extend to animals and personifications.	172362	1
+4475	him_g1	him	masculine referent	45	derived	he_g1	Refer to the previously identified person designated with masculine reference.	I met him yesterday.		83225	1
+4476	her_g1	her	feminine referent	45	derived	she_g1	Refer to the previously identified person designated with feminine reference.	I met her yesterday.		197	1
+4477	her_g2	her	associated with her	45	derived	she_g1 of_g16	Identify something by its relation to the person designated as she.	Her train was late.	The relevant relation can be ownership, kinship, use or another association.	172358	1
+4478	himself_g1	himself	reflexive	45	derived	he_g1 same_s3	Identify the affected participant with the same man or boy already in view.	He cut himself.		214	1
+4479	himself_g2	himself	emphatic	45	derived	he_g1 attention_s1	Draw attention to the identified person’s own involvement.	He wrote it himself.	The focus is on the person designated by “he”. No implication that help was absent.	1	1
+4480	herself_g1	herself	reflexive	45	derived	she_g1 same_s3	Identify the affected participant with the same woman or girl already in view.	She taught herself.		5	1
+4481	herself_g2	herself	emphatic	45	derived	she_g1 attention_s1	Draw attention to the identified person’s own involvement.	She wrote it herself.	The focus is on the person designated by “she”. No implication that help was absent.	0	1
+4482	his_g1	his	associated with him	45	derived	he_g1 of_g16	Identify something through its relation to the person designated as he.	His brother called.		172359	1
+4483	out_g3	out	unavailable	45	derived	no_g1 available_s1	Indicate that no usable supply remains.	We are out of milk.		0	1
+4619	hold_s14	hold	verb	48	derived	regard_s8 as_g8 true_s3 or_g1 express_s4 a_g3 judgment_s1	regard as true or express as a judgment		This includes a privately maintained view and its presentation as a conviction.	200648	1
+4621	understand_s1	understand	verb	48	derived	have_g1 knowledge_s1 of_g9 the_g1 nature_s1 or_g1 meaning_s1 of_g6 of_g16 something_g1	have knowledge of the nature or meaning of something		Knowledge concerns essential qualities or meaning. Knowledge of mere existence would be insufficient.	202120	1
+4666	opinion_s2	opinion	noun	49	derived	a_g3 message_s2 express_s4 a_g1 judgment_s1 hold_s14 as_g8 true_s3 without_g1 establish_s3 knowledge_s1	a message expressing a judgment held as true without established knowledge		An expressed view is distinguished from the private judgment. Its presenter may be confident without conclusive grounds.	198202	1
+4728	be_born_s1	be born	verb	50	derived	come_out_s3 of_g10 a_g1 body_s1 after_g1 develop_s10 inside_g1 it_g1 as_g1 a_g3 fetus_s1	come out of a body after developing inside it as a fetus		The live birth reading concerns delivery. Hatching from an egg is a distinct event.	196614	1
+4729	certainty_s1	certainty	noun	50	derived	the_g1 state_s2 of_g23 hold_s14 a_g1 belief_s1 with_g10 no_g1 possibility_s2 its_g1 being_g1 false_s1 in_g6 ones_g1 judgment_s1	the state of holding a belief with no possibility of its being false in one’s judgment		Subjective conviction need not entail truth. The exclusion of error applies within the holder’s judgment.	197966	1
+4830	absolutely_s2	absolutely	adverb	51	derived	to_g12 the_g1 utmost_s1 and_g1 with_g4 certainty_s1	to the utmost and with certainty		Combines completeness of degree with absence of doubt.	197881	1
+4834	determine_s1	determine	verb	51	derived	establish_s3 through_g3 study_s2 or_g1 measurement_s1	establish through study or measurement		Study includes the mental work of investigating evidence or working out a calculation. Measurement provides a second route to a finding.	197158	1
+4943	could_g2	could	tentative possibility	51	derived	can_g2 not_g1 certainty_s1	Offer the possibility without committing to certainty.	The key could be upstairs.	The modal marks the speaker's limited commitment.	150668	1
+4944	might_g1	might	possibility	51	derived	may_g1 not_g1 certainty_s1	Present the possibility without a claim to certainty.	It might rain.	The remoteness of the form can signal caution.	145478	1
+4946	problem_s2	problem	noun	52	derived	a_g3 subject_s4 about_g1 which_g1 someone_s1 try_s2 to_g3 determine_s1 what_g2 is_g1 true_s3 or_g1 do_s4	a subject about which someone tries to determine what is true or what to do		The open issue can concern a finding or a course of action. It need not be voiced in a question sentence.	196816	1
+5117	might_g3	might	concession	52	derived	might_g1 though_g1	Grant a tentative possibility despite a contrast.	It might be slow, but it works.		0	1
+5121	reference_s1	reference	noun	53	derived	a_g3 message_s2 in_g7 word_s1 direct_s2 attention_s1 to_g8 someone_s1 or_g1 something_g1	a message in words directing attention to someone or something		Verbal mention can be oral or written. Attention has a target that may be a person.	197632	1
+5122	require_s1	require	verb	53	derived	consider_s1 necessary_s2 for_g1 a_g1 purpose_s1 or_g1 by_g7 rule_s1	consider necessary for a purpose or by a rule		The practical or normative standard supplies the reason for requiring something. This use need not involve an explicit request.	197780	1
+5123	statement_s1	statement	noun	53	derived	a_g3 message_s2 express_s4 fact_s1 or_g1 judgment_s1 in_g7 word_s1	a message expressing facts or judgments in words		Both factual particulars and a speaker’s assertions can be expressed orally or in writing.	193845	1
+5245	difficulty_s3	difficulty	noun	54	derived	a_g3 condition_s1 require_s1 great_s2 effort_s2 to_g4 deal_s12 with_g8	a condition requiring great effort to deal with		The scale of effort is relative to the person facing the condition. Deal with covers enduring and resolving it.	196981	1
+5406	provided_g1	provided	proviso	54	derived	if_g1 require_s1	Make the stated condition a requirement for the offer.	You can go provided you call.	Lexical “supplied” is a separate use.	29	1
+5407	that_g2	that	proposition	54	derived	statement_s1	Take what the following clause would state as the content supplied to the governing expression.	I believe that the gate is open.	Embedding the statement does not commit the current speaker to its truth.	164672	1
+5408	do_g3	do	emphasis	54	derived	attention_s1 statement_s1 not_g1	Call attention to the positive statement as a rejection of its denial.	I do remember.	The denial can be merely anticipated. Stress on the auxiliary supplies the emphasis.	2	1
+5409	must_g2	must	inference	54	derived	evidence_s1 judgment_s1 must_g3	Present a judgment as the only conclusion possible given the evidence.	The key must be inside.	Necessity applies relative to the available evidence. The judgment can turn out to be mistaken.	0	1
+5410	from_g8	from	informational source	54	derived	statement_s1 by_g1	Identify the source responsible for the statement being reported.	We heard from Jo.	The source can be the maker of the statement or a quoted source. This reading concerns a message.	25	1
+5411	before_g3	before	front	54	derived	front_s1 location_s1	Locate something on the forward side of a reference object.	A field lay before us.	Converse assumes a shared orientation.	7430	1
+5414	offspring_s1	offspring	noun	55	derived	a_g3 person_s1 who_g1 develop_s10 from_g5 a_g1 reproductive_cell_s1 of_g10 the_g2 specified_s1	a person who developed from a reproductive cell of the specified person		Biological descent through a reproductive cell identifies one generation. Adoptive kinship is outside this reading.	141906	1
+5592	it_g3	it	anticipated content	55	derived	that_g2	Hold a place for the event or claim being evaluated.	It is clear that the door is locked.	The content may also be an event. No second referent.	32357	1
+5593	that_g6	that	result marker	55	derived	that_g2 result_s1	Supply the outcome for the degree already indicated.	It was so cold that the lake froze.	The realized outcome differs from an intended outcome.	77603	1
+5594	does_g3	does	emphasis	55	derived	do_g3 present_s17	Insist that the claim holds in the present frame.	Lee does remember.	The present frame includes habitual or general claims. Agreement is marked by the form.	0	1
+5595	did_g3	did	emphasis	55	derived	do_g3 past_s4	Insist that the claim holds in the past frame.	I did remember.	The reference time precedes the current one. This does not imply that the situation has ceased.	0	1
+5596	behind_g1	behind	rear side	55	derived	before_g3	Locate something toward the back of the reference object.	The shed stands behind the house.	Converse in a shared reference frame.	7429	1
+5851	value_s1	value	noun	57	derived	a_g3 number_s2 assign_s5 to_g8 a_g1 quantity_s1	a number assigned to a quantity		Assignment associates a number with a quantity, including selection by measurement or computation.	198113	1
+6145	way_s6	way	noun	58	derived	a_g3 long_s3 narrow_s6 artifact_s1 with_g2 a_g1 surface_s2 for_g1 travel_s4 from_g1 one_s3 place_s1 to_g1 another_g2	a long, narrow artifact with a surface for traveling from one place to another		The surface itself affords travel between locations. Length and width are relative to each other.	171085	1
+6448	at_g4	at	rate or level	58	derived	degree_s1 value_s1	Specify the value occupied on the scale in question.	Water froze at zero degrees.	The dimension and any unit come from the surrounding description.	89752	1
+6450	force_s11	force	verb	59	derived	cause_s6 someone_s1 to_g3 act_s6 by_g2 give_s2 them_g2 no_g1 other_g1 choice_s3	cause someone to act by giving them no other choice		The absence of choice is practical in context, including the effects of physical or moral pressure.	194016	1
+6766	of_g13	of	measure value	59	derived	at_g4	Assign a measured value to the relevant dimension.	It reached a height of ten meters.		67	1
+7341	satisfy_s3	satisfy	verb	62	derived	give_s2 someone_s1 what_g1 they_g2 require_s1 or_g1 seek_s2 but_g1 lack_s2	give someone what they require or seek but lack		The supply matches the unmet requirement or desire. The initial lack is common to both alternatives.	197207	1
+7513	less_g4	less	still less	62	derived	nor_g1 less_g2 probable_s2	Extend a negative claim to a less plausible alternative.	He cannot walk, much less run.	Joint meaning of “much less”.	0	1
+7514	will_g4	will	prediction	62	derived	probable_s2 evidence_s1	Infer a likely fact from present evidence.	That will be the postman.		1	1
+7515	ought_g2	ought	expectation	62	derived	probable_s2 normal_s2	Treat the outcome as likely given normal circumstances.	It ought to fit.		1	1
+7790	should_g2	should	expectation	63	derived	ought_g2	Present the outcome as probable under normal conditions.	The bus should arrive soon.		0	1
+7791	for_g4	for	exchange	63	derived	exchange_s4	Give what is offered or received in exchange for the other item.	She sold it for ten dollars.	The governing expression determines the direction of the exchange.	189835	1
+7792	for_g15	for	suitability	63	derived	satisfy_s3 require_s1	Specify whose needs or which requirements the item is suited to meet.	These boots are suitable for children.	The governing expression supplies the assessment of suitability. The complement supplies the use or intended user.	197168	1
+7793	building_s1	building	noun	64	derived	an_g3 artifact_s1 usually_s1 fixed_s2 in_g2 place_s1 with_g2 upright_s3 surface_s2 surround_s2 a_g1 space_s2 for_g15 people_s1 or_g1 property_s1 and_g1 top_s1 span_s7 that_g4	an artifact, usually fixed in place, with upright surfaces surrounding a space for people or property and a top spanning that space		The surrounding surfaces are walls and the spanning top is the roof. Fixed location distinguishes the usual building from portable shelter.	197167	1
+8119	modifier_s1	modifier	noun	65	derived	a_g3 content_word_s1 that_g1 limit_s7 or_g1 add_s2 to_g8 the_g1 meaning_s1 of_g16 a_g1 noun_s1 verb_s2	a content word that limits or adds to the meaning of a noun or verb		Both restrictive and descriptive qualification are included. The head categories follow the requested reading.	195771	1
+8436	formal_s3	formal	adjective	66	derived	consistent_s1 with_g11 the_g3 rule_s1 and_g1 practice_s1 require_s1 for_g17 an_g1 occasion_s1	consistent with the rules and practices required for an occasion		The standard is compliance with expected conventions, for instance in dress.	193343	1
+8440	skill_s1	skill	noun	66	derived	a_g3 capability_s1 develop_s10 through_g3 instruction_s1 or_g1 repeated_s1 activity_s1	a capability developed through instruction or repeated activity		Acquisition by instruction or practice distinguishes skill from an untrained capacity.	195589	1
+8689	may_g4	may	wish	66	derived	desire_s6	Express a desire for the stated outcome.	May you prosper.	The event is wished for, without a prediction that it will occur.	1	1
+8984	might_g4	might	wish	67	derived	may_g4 wish_s1	Express a desired outcome in a more remote frame.	If only I might see her again!		0	1
+9680	sense_s1	sense	noun	70	derived	a_g3 general_s9 awareness_s1	a general awareness		Awareness supplies the conscious element. General here allows an indistinct impression.	193317	1
+10008	been_g6	been	visit	70	derived	visit_s1	Report a completed trip to the place in question.	I have been to Rome twice.	Return to the starting place is typical.	0	1
+11200	go_through_s1	go through	verb	82	derived	experience_s5 what_g1 happen_s1 during_g1 an_g1 event_s1 or_g1 period_s1	experience what happens during an event or period		The selected verb already requires firsthand experience. A further dependency on the adverb personally repeats this qualification.	194154	1
+11214	mutual_s2	mutual	adjective	83	derived	shared_s1 especially_g2 when_g3 each_g1 give_s2 or_g1 do_s4 something_g1 for_g2 the_g1 other_g1	shared, especially when each gives or does something for the other		In return describes reciprocation here. Both directions are supplied by each and the other. Tax reporting plays no role.	195790	1
+11627	might_g5	might	suggestion	91	derived	might_g1 consider_s2	Put forward a possible action for the listener to consider taking.	You might try again.	The advisory force comes from offering the possibility in this context.	0	1
+11961	can_g4	can	request	93	derived	can_g1 request_s2	Ask whether someone can act as a way of requesting the action.	Can you help?		1	1
+11962	will_g5	will	request	93	derived	will_g2 request_s2	Ask whether the addressee is willing to act.	Will you help?		1	1
+11963	might_g2	might	permission request	93	derived	may_g2 if_g1 request_s2	Ask whether permission would be given under the circumstances contemplated.	Might I enter?	The hypothetical framing conventionally softens the request.	0	1
+11967	principle_s1	principle	noun	94	derived	a_g3 basic_s3 general_s5 statement_s1 accept_s1 as_g8 true_s3 that_g1 can_g2 be_g4 use_s8 as_g1 a_g1 foundation_s1 for_g1 thinking_s1 or_g1 behavior_s1	a basic general statement accepted as true that can be used as a foundation for thinking or behavior		General applicability and the potential to guide reasoning or conduct distinguish this from an isolated assertion.	193291	1
+12148	could_g4	could	polite request	94	derived	can_g4 if_g1 choose_s1	Make the request indirectly by considering whether the person could act if willing to do so.	Could you help?	The hypothetical framing leaves the choice to the addressee. Courtesy is a conventional use in this setting.	0	1
+12149	would_g6	would	polite request	94	derived	will_g5 if_g1	Seek the action by asking about willingness under an understood supposition.	Would you help?	The hypothetical framing can soften the request. Courtesy comes from that use of the construction.	0	1
+12150	along_g4	along	progress	94	derived	progress_s1 degree_s1	Specify the degree of progress reached in the task or course.	How far along are you?	The activity supplies the scale of completion.	0	1
+12449	for_g11	for	scheduled time	96	derived	at_g2 plan_s1	Identify the planned occasion of the event.	The hearing is set for Monday.		0	1
+12450	off_g6	off	cancellation	96	derived	past_s4 plan_s1 not_g1	Indicate that a previously planned event no longer figures in the plan.	The match is off.	Cancellation concerns the scheduled occurrence. A later replacement is possible.	0	1
+12454	tax_s1	tax	noun	97	derived	money_s1 that_g1 the_g1 law_s1 require_s1 people_s1 to_g3 pay_s2 for_g1 public_s3 purpose_s1	money that the law requires people to pay for public purposes		A compulsory contribution to public expenses. The taxable basis can be a person, property or activity.	184899	1
+12684	tax_collector_s1	tax collector	noun	98	derived	someone_s1 who_g1 receive_s1 tax_s1 for_g2 the_g1 public_s1	someone who receives taxes for the public		Receipt on behalf of the public is the collection role here.	184892	1
+12865	return_s1	return	noun	99	derived	a_g3 written_s1 statement_s1 for_g6 the_g1 tax_collector_s1 about_g1 tax_s1 that_g1 a_g1 person_s1 must_g1 pay_s2	a written statement for the tax collector about the tax that a person must pay		The statement reports a liability. Its analysis depends on correcting the unrelated phrase ‘in return’ in the definition of ‘mutual’ and on restating tax and tax collector.	184891	1
+13708	out_g5	out	disclosed	102	derived	disclosure_s1 public_s3	Present information as publicly known.	The secret is out.		0	1
+15477	against_g1	against	opposition	117	derived	opposition_s1	Identify the person, course or idea opposed.	We voted against the plan.		48311	1
+15506	opposed_s1	opposed	adjective	118	derived	oppose_s1 someone_s1 or_g1 something_g1 being_g4 by_g1	opposing someone or something, or being opposed by someone		Active and passive participant roles cover taking a position and facing an opponent. Opposed is the participle of the distinct verb.	181750	1
+15604	for_g8	for	support	118	derived	not_g1 against_g1	Identify the cause or proposal someone favors.	I voted for the motion.	The second analysis assumes a forced two-way choice.	1	1
+15795	behind_g4	behind	support	119	derived	for_g8	Identify the person or cause supported.	We stand behind the plan.		0	1
+16007	versus_g1	versus	opponent	120	derived	opposition_s2	Identify the opposing party in a contest or dispute.	The final is Lee versus Jo.		1	1
+16274	would_g4	would	tentative inference	121	derived	will_g4 uncertainty_s2	Offer a tentative conclusion from the evidence.	That would be the postman.		0	1
+16275	against_g8	against	competitor	121	derived	versus_g1	Name the opposing party in a contest.	Lee played against Jo.		0	1
+17079	beneath_g3	beneath	unworthy	124	derived	below_g2 standard_s1 worthy_s2	Judge an act below someone's standards or dignity.	Lying is beneath her.	Includes an evaluation of worth.	0	1
+21830	on_it_s1	on it	adverb	160	derived	on_g1 the_g2 indicate_s2 thing_s8	on the indicated thing		Surface contact with the earlier referent is the locative reading. The archive gives no example to disambiguate figurative uses.	0	1
+21831	on_that_s1	on that	adverb	160	derived	on_g1 the_g2 indicate_s2 thing_s8	on the indicated thing		Surface contact with the earlier referent is the locative reading. The archive gives no example to disambiguate figurative uses.	0	1
+21833	thereon_s1	thereon	adverb	160	derived	on_g1 the_g2 indicate_s2 thing_s8	on the indicated thing		Surface contact with the earlier referent is the locative reading. The archive gives no example to disambiguate figurative uses.	0	1
+21834	thereto_s1	thereto	adverb	160	derived	to_g8 the_g2 indicate_s2 thing_s8	to the indicated thing		The referent is the previously indicated target. Exact orientation or destination depends on context.	0	1
+21837	to_it_s1	to it	adverb	160	derived	to_g8 the_g2 indicate_s2 thing_s8	to the indicated thing		The referent is the previously indicated target. Exact orientation or destination depends on context.	0	1
+21838	to_that_s1	to that	adverb	160	derived	to_g8 the_g2 indicate_s2 thing_s8	to the indicated thing		The referent is the previously indicated target. Exact orientation or destination depends on context.	0	1
+32212	144_s1	144	noun	209	derived	twelve_s1 multiply_s1 by_g10	twelve multiplied by twelve		A dozen has twelve items. Multiplication supplies the count of twelve such groups.	0	1
+32213	gross_s1	gross	noun	209	derived	twelve_s1 multiply_s1 by_g10	twelve multiplied by twelve		A dozen has twelve items. Multiplication supplies the count of twelve such groups.	2	1
+38099	take_s6	take	verb	216	derived	get_s2 something_g1 into_g1 ones_g1 hand_s1	get something into one’s hands		Literal acquisition in the hands distinguishes this sense from receiving information or ownership.	149756	1
+92888	have_g9	have	consumption	324	derived	have_s7	Take food or drink.	We have tea at noon.		3	1
+94499	has_g9	has	consumption	325	derived	have_g9 present_s17	Describe taking the specified food or drink in the present frame.	She has tea at noon.	The present frame includes habitual or general claims. Agreement is marked by the form.	0	1
+94500	had_g9	had	consumption	325	derived	have_g9 past_s4	Describe taking the specified food or drink in the past frame.	She had tea at noon.	The reference time precedes the current one. This does not imply that the situation has ceased.	0	1
+94501	having_g9	having	consumption	325	derived	have_g9	Take food or drink as a circumstance.	We were having tea at noon.		0	1
+106728	100_s1	100	noun	346	derived	ten_s1 multiply_s1 by_g10	ten multiplied by ten		Both factors are the cardinal ten. The second occurrence is required in the expression even though the prerequisite is listed once.	0	1
+106732	c_s7	C	noun	346	derived	ten_s1 multiply_s1 by_g10	ten multiplied by ten		Both factors are the cardinal ten. The second occurrence is required in the expression even though the prerequisite is listed once.	1	1
+106733	century_s2	century	noun	346	derived	ten_s1 multiply_s1 by_g10	ten multiplied by ten		Both factors are the cardinal ten. The second occurrence is required in the expression even though the prerequisite is listed once.	0	1
+106735	hundred_s1	hundred	noun	346	derived	ten_s1 multiply_s1 by_g10	ten multiplied by ten		Both factors are the cardinal ten. The second occurrence is required in the expression even though the prerequisite is listed once.	60	1
+106736	one_c_s1	one C	noun	346	derived	ten_s1 multiply_s1 by_g10	ten multiplied by ten		Both factors are the cardinal ten. The second occurrence is required in the expression even though the prerequisite is listed once.	0	1

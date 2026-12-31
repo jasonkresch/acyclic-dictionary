@@ -6,7 +6,13 @@
 
 A research project proposed by Jason K. Resch. The dictionary links words to the meanings used in each definition. Required links form an acyclic graph.
 
-## Explore grammar by meaning
+## Explore the English kernel
+
+[Read the joint experiment](grammar/kernel/README.md) · [Browse the starting meanings](grammar/kernel/results/Guide.md#english-starts) · [Look up a grammar word](grammar/kernel/results/Guide.md#grammar-index) · [Download Kernel.html](https://github.com/jasonkresch/acyclic-dictionary/raw/refs/heads/grammar-senses/grammar/kernel/results/Kernel.html)
+
+This experiment lets ordinary meanings and grammar readings explain one another. Follow the links to see how each lesson depends on earlier ones. The report separates the proposed starting set from the assumptions needed to interpret unresolved uses.
+
+## Grammar with the original ordinary starts
 
 [Open the experiment](grammar/README.md) · [Starting senses](grammar/results/Guide.md#starting-meanings) · [Look up a grammar word](grammar/results/Guide.md#index) · [Download the offline reader](https://github.com/jasonkresch/acyclic-dictionary/raw/refs/heads/grammar-senses/grammar/results/Grammar.html)
 

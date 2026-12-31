@@ -1,0 +1,4855 @@
+{
+  "disjoint": [
+    [
+      "absolutely_s2"
+    ],
+    [
+      "action_s1"
+    ],
+    [
+      "add_s2"
+    ],
+    [
+      "agree_s2"
+    ],
+    [
+      "along_g4"
+    ],
+    [
+      "among_g1"
+    ],
+    [
+      "among_g3"
+    ],
+    [
+      "among_g4"
+    ],
+    [
+      "and_g2"
+    ],
+    [
+      "arrange_s1"
+    ],
+    [
+      "as_g10"
+    ],
+    [
+      "assign_s1"
+    ],
+    [
+      "associate_s6"
+    ],
+    [
+      "at_g8"
+    ],
+    [
+      "attention_s1"
+    ],
+    [
+      "be_born_s1"
+    ],
+    [
+      "been_g6"
+    ],
+    [
+      "behavior_s1"
+    ],
+    [
+      "beneath_g3"
+    ],
+    [
+      "building_s1"
+    ],
+    [
+      "by_g11"
+    ],
+    [
+      "by_g6"
+    ],
+    [
+      "can_g4"
+    ],
+    [
+      "capability_s1"
+    ],
+    [
+      "certainty_s1"
+    ],
+    [
+      "character_s3"
+    ],
+    [
+      "choose_s1"
+    ],
+    [
+      "cognition_s1"
+    ],
+    [
+      "come_into_s1"
+    ],
+    [
+      "connect_s1"
+    ],
+    [
+      "consistent_s1"
+    ],
+    [
+      "degree_s1"
+    ],
+    [
+      "desirable_s1"
+    ],
+    [
+      "determine_s1"
+    ],
+    [
+      "develop_s10"
+    ],
+    [
+      "difficulty_s3"
+    ],
+    [
+      "effort_s2"
+    ],
+    [
+      "enterprise_s1"
+    ],
+    [
+      "entity_s1"
+    ],
+    [
+      "establish_s3"
+    ],
+    [
+      "every_g2"
+    ],
+    [
+      "explicit_s1"
+    ],
+    [
+      "favorable_s1"
+    ],
+    [
+      "feeling_s1"
+    ],
+    [
+      "for_g11"
+    ],
+    [
+      "for_g17"
+    ],
+    [
+      "for_g2"
+    ],
+    [
+      "for_g4"
+    ],
+    [
+      "for_g6"
+    ],
+    [
+      "for_g7"
+    ],
+    [
+      "force_s11"
+    ],
+    [
+      "form_s18"
+    ],
+    [
+      "formal_s3"
+    ],
+    [
+      "foundation_s1"
+    ],
+    [
+      "from_g3"
+    ],
+    [
+      "from_g7"
+    ],
+    [
+      "goal_s1"
+    ],
+    [
+      "grasping_s2"
+    ],
+    [
+      "harmony_s3"
+    ],
+    [
+      "have_g2"
+    ],
+    [
+      "have_g5"
+    ],
+    [
+      "have_g9"
+    ],
+    [
+      "have_in_mind_s1"
+    ],
+    [
+      "have_s2"
+    ],
+    [
+      "he_g1"
+    ],
+    [
+      "hold_s14"
+    ],
+    [
+      "human_s1"
+    ],
+    [
+      "i_g1"
+    ],
+    [
+      "important_s1"
+    ],
+    [
+      "in_g11"
+    ],
+    [
+      "independent_s3"
+    ],
+    [
+      "it_g4"
+    ],
+    [
+      "judgment_s1"
+    ],
+    [
+      "knowledge_s1"
+    ],
+    [
+      "large_s2"
+    ],
+    [
+      "less_g4"
+    ],
+    [
+      "life_s4"
+    ],
+    [
+      "live_s1"
+    ],
+    [
+      "logical_s1"
+    ],
+    [
+      "may_g4"
+    ],
+    [
+      "might_g2"
+    ],
+    [
+      "might_g4"
+    ],
+    [
+      "might_g5"
+    ],
+    [
+      "mind_s1"
+    ],
+    [
+      "modifier_s1"
+    ],
+    [
+      "money_s1"
+    ],
+    [
+      "must_g2"
+    ],
+    [
+      "normal_s2"
+    ],
+    [
+      "not_s1"
+    ],
+    [
+      "number_s1"
+    ],
+    [
+      "off_g6"
+    ],
+    [
+      "offspring_s1"
+    ],
+    [
+      "opinion_s2"
+    ],
+    [
+      "opposed_s1"
+    ],
+    [
+      "out_g3"
+    ],
+    [
+      "out_g4"
+    ],
+    [
+      "out_g5"
+    ],
+    [
+      "over_g8"
+    ],
+    [
+      "own_s1"
+    ],
+    [
+      "part_s1"
+    ],
+    [
+      "perceive_s2"
+    ],
+    [
+      "phenomenon_s1"
+    ],
+    [
+      "physically_s1"
+    ],
+    [
+      "power_s1"
+    ],
+    [
+      "precise_s1"
+    ],
+    [
+      "previous_s1"
+    ],
+    [
+      "principle_s1"
+    ],
+    [
+      "principle_s3"
+    ],
+    [
+      "problem_s2"
+    ],
+    [
+      "real_s4"
+    ],
+    [
+      "reference_s1"
+    ],
+    [
+      "relevant_s1"
+    ],
+    [
+      "require_s1"
+    ],
+    [
+      "return_s1"
+    ],
+    [
+      "right_s1"
+    ],
+    [
+      "rule_s1"
+    ],
+    [
+      "satisfy_s3"
+    ],
+    [
+      "sensation_s1"
+    ],
+    [
+      "sense_s1"
+    ],
+    [
+      "she_g1"
+    ],
+    [
+      "skill_s1"
+    ],
+    [
+      "some_g2"
+    ],
+    [
+      "specific_s3"
+    ],
+    [
+      "statement_s1"
+    ],
+    [
+      "take_s6"
+    ],
+    [
+      "that_g6"
+    ],
+    [
+      "these_g1"
+    ],
+    [
+      "these_g2"
+    ],
+    [
+      "those_g1"
+    ],
+    [
+      "time_s5"
+    ],
+    [
+      "to_g12"
+    ],
+    [
+      "to_g15"
+    ],
+    [
+      "to_g2"
+    ],
+    [
+      "understand_s1"
+    ],
+    [
+      "up_g2"
+    ],
+    [
+      "up_g8"
+    ],
+    [
+      "value_s1"
+    ],
+    [
+      "way_s6"
+    ],
+    [
+      "we_g1"
+    ],
+    [
+      "well_s10"
+    ],
+    [
+      "what_g2"
+    ],
+    [
+      "will_g1"
+    ],
+    [
+      "will_g4"
+    ],
+    [
+      "will_g5"
+    ],
+    [
+      "with_g1"
+    ],
+    [
+      "worthy_s2"
+    ],
+    [
+      "would_g4"
+    ],
+    [
+      "you_g1"
+    ],
+    [
+      "before_g3",
+      "behind_g1"
+    ],
+    [
+      "but_g2",
+      "except_g1"
+    ],
+    [
+      "can_g2",
+      "may_g1"
+    ],
+    [
+      "off_g2",
+      "on_g13"
+    ],
+    [
+      "about_g1",
+      "on_g3"
+    ],
+    [
+      "and_g4",
+      "so_g1"
+    ],
+    [
+      "into_g2",
+      "to_g9"
+    ],
+    [
+      "over_g6",
+      "under_g2"
+    ],
+    [
+      "by_g2",
+      "through_g3",
+      "via_g2"
+    ]
+  ],
+  "grammar": [
+    "along_g4",
+    "among_g1",
+    "among_g3",
+    "among_g4",
+    "and_g2",
+    "as_g10",
+    "at_g8",
+    "been_g6",
+    "behind_g1",
+    "beneath_g3",
+    "by_g11",
+    "by_g6",
+    "can_g4",
+    "every_g2",
+    "except_g1",
+    "for_g11",
+    "for_g17",
+    "for_g2",
+    "for_g4",
+    "for_g6",
+    "for_g7",
+    "from_g3",
+    "from_g7",
+    "have_g2",
+    "have_g5",
+    "have_g9",
+    "he_g1",
+    "i_g1",
+    "in_g11",
+    "it_g4",
+    "less_g4",
+    "may_g1",
+    "may_g4",
+    "might_g2",
+    "might_g4",
+    "might_g5",
+    "must_g2",
+    "off_g6",
+    "on_g13",
+    "on_g3",
+    "out_g3",
+    "out_g4",
+    "out_g5",
+    "over_g8",
+    "she_g1",
+    "so_g1",
+    "some_g2",
+    "that_g6",
+    "these_g1",
+    "these_g2",
+    "those_g1",
+    "to_g12",
+    "to_g15",
+    "to_g2",
+    "to_g9",
+    "under_g2",
+    "up_g2",
+    "up_g8",
+    "via_g2",
+    "we_g1",
+    "what_g2",
+    "will_g1",
+    "will_g4",
+    "will_g5",
+    "with_g1",
+    "would_g4",
+    "you_g1"
+  ],
+  "lower": 157,
+  "model_inputs": [
+    "angle_s1",
+    "antiparticle_s1",
+    "area_s6",
+    "artifact_s1",
+    "augend_s1",
+    "be_s2",
+    "cell_s2",
+    "contrary_s3",
+    "difference_s5",
+    "differentiation_s2",
+    "division_s11",
+    "down_quark_s1",
+    "electron_s1",
+    "entropy_s2",
+    "fixed_s1",
+    "floating-point_representation_system_s1",
+    "fourth_s1",
+    "frustum_s1",
+    "function_s1",
+    "gluon_s1",
+    "integral_s1",
+    "magnitude_s2",
+    "mantissa_s1",
+    "mole_s1",
+    "moment_s6",
+    "morse_code_s1",
+    "multiplication_s3",
+    "multiplier_s1",
+    "orbit_s1",
+    "order_of_magnitude_s2",
+    "parallel_s7",
+    "parity_s2",
+    "point_in_time_s1",
+    "point_s1",
+    "predicate_s1",
+    "quantum_theory_s1",
+    "rational_number_s1",
+    "real_number_s1",
+    "reciprocal_s2",
+    "right_angle_s1",
+    "same_s3",
+    "second_s1",
+    "signal_s3",
+    "space_s1",
+    "stimulus_s1",
+    "subtrahend_s1",
+    "thread_s4",
+    "toroidal_s1",
+    "unit_s1",
+    "unsymmetrical_s2",
+    "up_quark_s1",
+    "wave_s7"
+  ],
+  "ordinary": [
+    "absolutely_s2",
+    "action_s1",
+    "add_s2",
+    "agree_s2",
+    "arrange_s1",
+    "assign_s1",
+    "associate_s6",
+    "attention_s1",
+    "be_born_s1",
+    "behavior_s1",
+    "building_s1",
+    "capability_s1",
+    "certainty_s1",
+    "character_s3",
+    "choose_s1",
+    "cognition_s1",
+    "come_into_s1",
+    "connect_s1",
+    "consistent_s1",
+    "degree_s1",
+    "desirable_s1",
+    "determine_s1",
+    "develop_s10",
+    "difficulty_s3",
+    "effort_s2",
+    "enterprise_s1",
+    "entity_s1",
+    "establish_s3",
+    "explicit_s1",
+    "favorable_s1",
+    "feeling_s1",
+    "force_s11",
+    "form_s18",
+    "formal_s3",
+    "foundation_s1",
+    "goal_s1",
+    "grasping_s2",
+    "harmony_s3",
+    "have_in_mind_s1",
+    "have_s2",
+    "hold_s14",
+    "human_s1",
+    "important_s1",
+    "independent_s3",
+    "judgment_s1",
+    "knowledge_s1",
+    "large_s2",
+    "life_s4",
+    "live_s1",
+    "logical_s1",
+    "mind_s1",
+    "modifier_s1",
+    "money_s1",
+    "normal_s2",
+    "not_s1",
+    "number_s1",
+    "offspring_s1",
+    "opinion_s2",
+    "opposed_s1",
+    "own_s1",
+    "part_s1",
+    "perceive_s2",
+    "phenomenon_s1",
+    "physically_s1",
+    "power_s1",
+    "precise_s1",
+    "previous_s1",
+    "principle_s1",
+    "principle_s3",
+    "problem_s2",
+    "real_s4",
+    "reference_s1",
+    "relevant_s1",
+    "require_s1",
+    "return_s1",
+    "right_s1",
+    "rule_s1",
+    "satisfy_s3",
+    "sensation_s1",
+    "sense_s1",
+    "skill_s1",
+    "specific_s3",
+    "statement_s1",
+    "take_s6",
+    "time_s5",
+    "understand_s1",
+    "value_s1",
+    "way_s6",
+    "well_s10",
+    "worthy_s2"
+  ],
+  "rules": {
+    "a_g1": [
+      [
+        "an_g1"
+      ],
+      [
+        "some_g1"
+      ]
+    ],
+    "a_g2": [
+      [
+        "a_g1",
+        "normal_s2"
+      ],
+      [
+        "an_g2"
+      ]
+    ],
+    "a_g3": [
+      [
+        "an_g3"
+      ],
+      [
+        "be_g1"
+      ],
+      [
+        "in_g3"
+      ]
+    ],
+    "a_g4": [
+      [
+        "a_g1"
+      ],
+      [
+        "an_g4"
+      ]
+    ],
+    "a_g5": [
+      [
+        "an_g5"
+      ],
+      [
+        "per_g1"
+      ]
+    ],
+    "about_g1": [
+      [
+        "on_g3"
+      ]
+    ],
+    "about_g2": [
+      [
+        "near_g3"
+      ]
+    ],
+    "about_g3": [
+      [
+        "around_g1"
+      ]
+    ],
+    "about_g4": [
+      [
+        "after_g1",
+        "near_g2"
+      ]
+    ],
+    "about_g5": [
+      [
+        "around_g3"
+      ]
+    ],
+    "above_g1": [
+      [
+        "below_g1"
+      ],
+      [
+        "more_g1"
+      ]
+    ],
+    "above_g2": [
+      [
+        "more_g1"
+      ],
+      [
+        "over_g4"
+      ]
+    ],
+    "above_g3": [
+      [
+        "before_g2"
+      ]
+    ],
+    "above_g4": [
+      [
+        "over_g6"
+      ]
+    ],
+    "absolutely_s2": [],
+    "across_g1": [
+      [
+        "from_g1",
+        "other_g1",
+        "to_g1"
+      ]
+    ],
+    "across_g2": [
+      [
+        "over_g10"
+      ],
+      [
+        "throughout_g2"
+      ]
+    ],
+    "across_g3": [
+      [
+        "beyond_g1"
+      ]
+    ],
+    "action_s1": [],
+    "add_s2": [],
+    "after_g1": [
+      []
+    ],
+    "after_g2": [
+      [
+        "before_g2"
+      ]
+    ],
+    "after_g3": [
+      []
+    ],
+    "after_g4": [
+      [
+        "like_g1"
+      ]
+    ],
+    "after_g5": [
+      [
+        "for_g16"
+      ]
+    ],
+    "after_g6": [
+      [
+        "despite_g1"
+      ]
+    ],
+    "against_g1": [
+      [
+        "opposed_s1"
+      ]
+    ],
+    "against_g2": [
+      [
+        "on_g1"
+      ]
+    ],
+    "against_g3": [
+      [
+        "for_g1",
+        "from_g7"
+      ]
+    ],
+    "against_g4": [
+      [
+        "other_g1",
+        "perceive_s2"
+      ]
+    ],
+    "against_g5": [
+      [
+        "with_g13"
+      ]
+    ],
+    "against_g6": [
+      [
+        "consistent_s1",
+        "not_g1"
+      ]
+    ],
+    "against_g7": [
+      [
+        "can_g2",
+        "for_g1"
+      ]
+    ],
+    "against_g8": [
+      [
+        "opposed_s1",
+        "other_g1"
+      ],
+      [
+        "versus_g1"
+      ]
+    ],
+    "agree_s2": [],
+    "all_g1": [
+      [
+        "every_g1"
+      ],
+      [
+        "no_g1",
+        "not_g1"
+      ]
+    ],
+    "all_g2": [
+      [
+        "every_g1",
+        "part_s1"
+      ],
+      [
+        "no_g1",
+        "not_g1",
+        "part_s1"
+      ]
+    ],
+    "all_g3": [
+      [
+        "all_g2",
+        "degree_s1"
+      ]
+    ],
+    "along_g1": [
+      []
+    ],
+    "along_g2": [
+      [
+        "by_g3"
+      ]
+    ],
+    "along_g3": [
+      [
+        "with_g1"
+      ]
+    ],
+    "along_g4": [],
+    "although_g1": [
+      [
+        "and_g1",
+        "despite_g1"
+      ],
+      [
+        "though_g1"
+      ]
+    ],
+    "among_g1": [],
+    "among_g2": [
+      [
+        "in_g3"
+      ],
+      [
+        "of_g2"
+      ]
+    ],
+    "among_g3": [],
+    "among_g4": [],
+    "an_g1": [
+      [
+        "a_g1"
+      ]
+    ],
+    "an_g2": [
+      [
+        "a_g2"
+      ]
+    ],
+    "an_g3": [
+      [
+        "a_g3"
+      ]
+    ],
+    "an_g4": [
+      [
+        "a_g4"
+      ]
+    ],
+    "an_g5": [
+      [
+        "a_g5"
+      ],
+      [
+        "per_g1"
+      ]
+    ],
+    "and_g1": [
+      [
+        "every_g1"
+      ],
+      [
+        "not_g1",
+        "or_g1"
+      ]
+    ],
+    "and_g2": [],
+    "and_g3": [
+      [
+        "after_g1",
+        "and_g1"
+      ]
+    ],
+    "and_g4": [
+      [
+        "so_g1"
+      ]
+    ],
+    "and_g5": [
+      [
+        "add_s2",
+        "number_s1"
+      ]
+    ],
+    "another_g1": [
+      [
+        "a_g1",
+        "add_s2"
+      ]
+    ],
+    "another_g2": [
+      [
+        "a_g1",
+        "other_g1"
+      ]
+    ],
+    "any_g1": [
+      [
+        "all_g2",
+        "some_g1"
+      ]
+    ],
+    "any_g2": [
+      [
+        "choose_s1",
+        "each_g1"
+      ],
+      [
+        "choose_s1",
+        "every_g1"
+      ]
+    ],
+    "any_g3": [
+      [
+        "degree_s1",
+        "some_g1"
+      ]
+    ],
+    "anything_g1": [
+      [
+        "any_g1",
+        "entity_s1"
+      ],
+      [
+        "something_g1"
+      ]
+    ],
+    "anything_g2": [
+      [
+        "any_g2",
+        "entity_s1"
+      ]
+    ],
+    "are_g1": [
+      [
+        "be_g1"
+      ]
+    ],
+    "are_g2": [
+      [
+        "be_g2"
+      ]
+    ],
+    "are_g3": [
+      [
+        "be_g3"
+      ]
+    ],
+    "are_g4": [
+      [
+        "be_g4"
+      ]
+    ],
+    "are_g5": [
+      [
+        "be_g5"
+      ]
+    ],
+    "are_g6": [
+      [
+        "be_g6"
+      ]
+    ],
+    "are_g7": [
+      [
+        "be_g7"
+      ]
+    ],
+    "area_s1": [
+      [
+        "a_g3",
+        "extent_s1",
+        "no_g1",
+        "of_g1",
+        "part_s1",
+        "precise_s1",
+        "the_g1",
+        "with_g2"
+      ]
+    ],
+    "around_g1": [
+      []
+    ],
+    "around_g2": [
+      [
+        "about_g2"
+      ]
+    ],
+    "around_g3": [
+      [
+        "about_g5"
+      ],
+      [
+        "in_g2",
+        "other_g1"
+      ]
+    ],
+    "around_g4": [
+      [
+        "around_g1"
+      ]
+    ],
+    "around_g5": [
+      [
+        "goal_s1",
+        "not_g1",
+        "through_g1"
+      ]
+    ],
+    "around_g6": [
+      [
+        "near_g1"
+      ]
+    ],
+    "arrange_s1": [],
+    "as_g1": [
+      [
+        "be_g1"
+      ]
+    ],
+    "as_g10": [],
+    "as_g11": [
+      [
+        "as_g3",
+        "if_g1"
+      ],
+      [
+        "if_g4"
+      ]
+    ],
+    "as_g2": [
+      [
+        "less_g2",
+        "not_g1"
+      ]
+    ],
+    "as_g3": [
+      [
+        "in_g16",
+        "like_g1"
+      ],
+      [
+        "like_g3"
+      ]
+    ],
+    "as_g4": [
+      [
+        "when_g4"
+      ],
+      [
+        "while_g1"
+      ]
+    ],
+    "as_g5": [
+      [
+        "because_g2"
+      ],
+      [
+        "since_g2"
+      ]
+    ],
+    "as_g6": [
+      [
+        "such_g2"
+      ]
+    ],
+    "as_g7": [
+      [
+        "though_g1"
+      ]
+    ],
+    "as_g8": [
+      [
+        "be_g1",
+        "judgment_s1"
+      ]
+    ],
+    "as_g9": [
+      [
+        "that_g6"
+      ]
+    ],
+    "assign_s1": [],
+    "associate_s6": [],
+    "at_g1": [
+      [
+        "be_g7"
+      ]
+    ],
+    "at_g2": [
+      []
+    ],
+    "at_g3": [
+      [
+        "toward_g1"
+      ]
+    ],
+    "at_g4": [
+      [
+        "degree_s1",
+        "value_s1"
+      ]
+    ],
+    "at_g5": [
+      [
+        "in_g8"
+      ]
+    ],
+    "at_g6": [
+      []
+    ],
+    "at_g7": [
+      [
+        "in_g6"
+      ]
+    ],
+    "at_g8": [],
+    "attention_s1": [],
+    "be_born_s1": [],
+    "be_g1": [
+      []
+    ],
+    "be_g2": [
+      []
+    ],
+    "be_g3": [
+      [
+        "entity_s1",
+        "some_g1"
+      ],
+      [
+        "real_s4"
+      ]
+    ],
+    "be_g4": [
+      [
+        "be_g1"
+      ]
+    ],
+    "be_g5": [
+      [
+        "action_s1",
+        "during_g1"
+      ]
+    ],
+    "be_g6": [
+      [
+        "must_g1"
+      ],
+      [
+        "to_g14"
+      ]
+    ],
+    "be_g7": [
+      []
+    ],
+    "because_g1": [
+      []
+    ],
+    "because_g2": [
+      [
+        "since_g2"
+      ]
+    ],
+    "been_g1": [
+      [
+        "be_g1"
+      ]
+    ],
+    "been_g2": [
+      [
+        "be_g2"
+      ]
+    ],
+    "been_g3": [
+      [
+        "be_g3"
+      ]
+    ],
+    "been_g4": [
+      [
+        "be_g4"
+      ]
+    ],
+    "been_g5": [
+      [
+        "be_g5"
+      ]
+    ],
+    "been_g6": [],
+    "been_g7": [
+      [
+        "be_g7"
+      ]
+    ],
+    "before_g1": [
+      [
+        "after_g1"
+      ]
+    ],
+    "before_g2": [
+      [
+        "after_g2"
+      ],
+      [
+        "previous_s1"
+      ]
+    ],
+    "before_g3": [
+      [
+        "behind_g1"
+      ]
+    ],
+    "before_g4": [
+      [
+        "important_s1",
+        "more_g2"
+      ]
+    ],
+    "before_g5": [
+      [
+        "a_g1",
+        "a_g3",
+        "an_g3",
+        "at_g1",
+        "entity_s1",
+        "have_s2",
+        "human_s1",
+        "mind_s1",
+        "that_g1",
+        "who_g1"
+      ]
+    ],
+    "behavior_s1": [],
+    "behind_g1": [
+      [
+        "before_g3"
+      ]
+    ],
+    "behind_g2": [
+      [
+        "normal_s2"
+      ]
+    ],
+    "behind_g3": [
+      [
+        "by_g1"
+      ]
+    ],
+    "behind_g4": [
+      [
+        "for_g8"
+      ]
+    ],
+    "behind_g5": [
+      []
+    ],
+    "being_g1": [
+      [
+        "be_g1"
+      ]
+    ],
+    "being_g2": [
+      [
+        "be_g2"
+      ]
+    ],
+    "being_g3": [
+      [
+        "be_g3"
+      ]
+    ],
+    "being_g4": [
+      [
+        "be_g4"
+      ]
+    ],
+    "being_g5": [
+      [
+        "be_g1",
+        "behavior_s1"
+      ]
+    ],
+    "being_g7": [
+      [
+        "be_g7"
+      ]
+    ],
+    "below_g1": [
+      [
+        "above_g1"
+      ],
+      [
+        "less_g1"
+      ]
+    ],
+    "below_g2": [
+      [
+        "less_g1"
+      ],
+      [
+        "under_g4"
+      ]
+    ],
+    "below_g3": [
+      [
+        "after_g2"
+      ]
+    ],
+    "below_g4": [
+      [
+        "above_g4"
+      ]
+    ],
+    "beneath_g1": [
+      [
+        "below_g1"
+      ],
+      [
+        "under_g1"
+      ]
+    ],
+    "beneath_g2": [
+      [
+        "below_g4"
+      ],
+      [
+        "under_g2"
+      ]
+    ],
+    "beneath_g3": [],
+    "beside_g1": [
+      [
+        "by_g3"
+      ],
+      [
+        "near_g1"
+      ]
+    ],
+    "beside_g2": [
+      [
+        "with_g13"
+      ]
+    ],
+    "beside_g3": [
+      [
+        "not_g1",
+        "relevant_s1"
+      ]
+    ],
+    "besides_g1": [
+      [
+        "with_g14"
+      ]
+    ],
+    "besides_g2": [
+      [
+        "except_g1"
+      ]
+    ],
+    "between_g1": [
+      [
+        "from_g1",
+        "in_g1",
+        "to_g1"
+      ]
+    ],
+    "between_g2": [
+      [
+        "after_g1",
+        "and_g1",
+        "before_g1"
+      ]
+    ],
+    "between_g3": [
+      [
+        "above_g2",
+        "and_g1",
+        "below_g2"
+      ]
+    ],
+    "between_g4": [
+      [
+        "each_g2"
+      ]
+    ],
+    "between_g5": [
+      [
+        "choose_s1",
+        "or_g2"
+      ]
+    ],
+    "between_g6": [
+      [
+        "among_g3"
+      ],
+      [
+        "each_g1",
+        "into_g3"
+      ]
+    ],
+    "beyond_g1": [
+      []
+    ],
+    "beyond_g2": [
+      [
+        "after_g1"
+      ],
+      [
+        "past_g2"
+      ]
+    ],
+    "beyond_g3": [
+      [
+        "past_g3"
+      ]
+    ],
+    "beyond_g4": [
+      [
+        "besides_g1"
+      ]
+    ],
+    "both_g1": [
+      [
+        "a_g1",
+        "each_g1",
+        "other_g1"
+      ]
+    ],
+    "both_g2": [
+      [
+        "a_g1",
+        "and_g2",
+        "other_g1"
+      ]
+    ],
+    "building_s1": [],
+    "but_g1": [
+      [
+        "although_g1"
+      ],
+      [
+        "and_g1",
+        "normal_s2",
+        "not_g1"
+      ]
+    ],
+    "but_g2": [
+      [
+        "except_g1"
+      ]
+    ],
+    "but_g3": [
+      [
+        "no_g1",
+        "other_g1"
+      ]
+    ],
+    "but_g4": [
+      [
+        "and_g1",
+        "not_g1"
+      ]
+    ],
+    "by_g1": [
+      [
+        "do_g4"
+      ]
+    ],
+    "by_g10": [
+      []
+    ],
+    "by_g11": [],
+    "by_g12": [
+      [
+        "because_g1"
+      ]
+    ],
+    "by_g13": [
+      [
+        "with_g2"
+      ]
+    ],
+    "by_g14": [
+      [
+        "past_g1"
+      ]
+    ],
+    "by_g15": [
+      [
+        "without_g2"
+      ],
+      [
+        "without_g3"
+      ]
+    ],
+    "by_g2": [
+      [
+        "through_g3"
+      ]
+    ],
+    "by_g3": [
+      [
+        "beside_g1"
+      ],
+      [
+        "near_g1"
+      ]
+    ],
+    "by_g4": [
+      [
+        "at_g2",
+        "before_g1",
+        "or_g1"
+      ]
+    ],
+    "by_g5": [
+      [
+        "via_g1"
+      ]
+    ],
+    "by_g6": [],
+    "by_g7": [
+      [
+        "on_g6"
+      ],
+      [
+        "rule_s1"
+      ]
+    ],
+    "by_g8": [
+      [
+        "per_g1"
+      ]
+    ],
+    "by_g9": [
+      [
+        "during_g1"
+      ],
+      [
+        "in_g4"
+      ]
+    ],
+    "can_g1": [
+      [
+        "capability_s1",
+        "have_g1"
+      ]
+    ],
+    "can_g2": [
+      [
+        "may_g1"
+      ]
+    ],
+    "can_g3": [
+      [
+        "may_g2"
+      ]
+    ],
+    "can_g4": [],
+    "capability_s1": [],
+    "certainty_s1": [],
+    "character_s3": [],
+    "choose_s1": [],
+    "cognition_s1": [],
+    "come_into_s1": [],
+    "connect_s1": [],
+    "consistent_s1": [],
+    "could_g1": [
+      [
+        "can_g1"
+      ]
+    ],
+    "could_g2": [
+      [
+        "can_g2",
+        "certainty_s1",
+        "not_g1"
+      ],
+      [
+        "might_g1"
+      ]
+    ],
+    "could_g3": [
+      [
+        "can_g3"
+      ]
+    ],
+    "could_g4": [
+      [
+        "can_g4",
+        "choose_s1",
+        "if_g1"
+      ]
+    ],
+    "could_g5": [
+      [
+        "can_g1",
+        "if_g1"
+      ]
+    ],
+    "degree_s1": [],
+    "desirable_s1": [],
+    "despite_g1": [
+      [
+        "although_g1"
+      ]
+    ],
+    "determine_s1": [],
+    "develop_s10": [],
+    "did_g1": [
+      [
+        "do_g1"
+      ]
+    ],
+    "did_g2": [
+      [
+        "do_g2"
+      ]
+    ],
+    "did_g3": [
+      [
+        "do_g3"
+      ]
+    ],
+    "did_g4": [
+      [
+        "do_g4"
+      ]
+    ],
+    "difficulty_s3": [],
+    "do_g1": [
+      []
+    ],
+    "do_g2": [
+      []
+    ],
+    "do_g3": [
+      [
+        "attention_s1",
+        "not_g1",
+        "statement_s1"
+      ]
+    ],
+    "do_g4": [
+      [
+        "action_s1"
+      ]
+    ],
+    "does_g1": [
+      [
+        "do_g1"
+      ]
+    ],
+    "does_g2": [
+      [
+        "do_g2"
+      ]
+    ],
+    "does_g3": [
+      [
+        "do_g3"
+      ]
+    ],
+    "does_g4": [
+      [
+        "do_g4"
+      ]
+    ],
+    "during_g1": [
+      [
+        "in_g4"
+      ]
+    ],
+    "during_g2": [
+      [
+        "all_g2",
+        "in_g4"
+      ],
+      [
+        "throughout_g1"
+      ]
+    ],
+    "each_g1": [
+      [
+        "no_g1",
+        "not_g1"
+      ]
+    ],
+    "each_g2": [
+      [
+        "each_g1",
+        "other_g1"
+      ]
+    ],
+    "effort_s2": [],
+    "either_g1": [
+      [
+        "a_g1",
+        "or_g1",
+        "other_g1"
+      ]
+    ],
+    "either_g2": [
+      [
+        "both_g1"
+      ]
+    ],
+    "either_g3": [
+      [
+        "and_g1",
+        "not_g1",
+        "that_g4"
+      ]
+    ],
+    "enterprise_s1": [],
+    "entity_s1": [],
+    "especially_g1": [
+      [
+        "more_g2",
+        "other_g1"
+      ]
+    ],
+    "especially_g2": [
+      [
+        "attention_s1",
+        "important_s1",
+        "in_g3"
+      ]
+    ],
+    "especially_g3": [
+      [
+        "for_g1",
+        "specific_s3"
+      ]
+    ],
+    "establish_s3": [],
+    "every_g1": [
+      [
+        "each_g1"
+      ],
+      [
+        "no_g1",
+        "not_g1"
+      ]
+    ],
+    "every_g2": [],
+    "except_g1": [
+      [
+        "but_g2"
+      ]
+    ],
+    "except_g2": [
+      [
+        "unless_g1"
+      ]
+    ],
+    "except_g3": [
+      [
+        "but_g1"
+      ]
+    ],
+    "explicit_s1": [],
+    "extent_s1": [
+      [
+        "degree_s1",
+        "or_g1",
+        "the_g1"
+      ]
+    ],
+    "favorable_s1": [],
+    "feeling_s1": [],
+    "few_g1": [
+      [
+        "less_g1",
+        "normal_s2",
+        "number_s1"
+      ]
+    ],
+    "few_g2": [
+      [
+        "few_g1",
+        "some_g1"
+      ]
+    ],
+    "for_g1": [
+      [
+        "goal_s1"
+      ],
+      [
+        "to_g4"
+      ]
+    ],
+    "for_g10": [
+      [
+        "in_g6",
+        "normal_s2"
+      ]
+    ],
+    "for_g11": [],
+    "for_g12": [
+      []
+    ],
+    "for_g13": [
+      [
+        "to_g3"
+      ]
+    ],
+    "for_g14": [
+      [
+        "because_g2"
+      ]
+    ],
+    "for_g15": [
+      [
+        "require_s1",
+        "satisfy_s3"
+      ]
+    ],
+    "for_g16": [
+      [
+        "goal_s1"
+      ]
+    ],
+    "for_g17": [],
+    "for_g18": [
+      [
+        "despite_g1"
+      ]
+    ],
+    "for_g2": [],
+    "for_g3": [
+      []
+    ],
+    "for_g4": [],
+    "for_g5": [
+      [
+        "because_g2"
+      ]
+    ],
+    "for_g6": [],
+    "for_g7": [],
+    "for_g8": [
+      [
+        "against_g1",
+        "not_g1"
+      ]
+    ],
+    "for_g9": [
+      [
+        "do_g4",
+        "other_g1"
+      ],
+      [
+        "form_s18"
+      ]
+    ],
+    "force_s11": [],
+    "form_s18": [],
+    "formal_s3": [],
+    "foundation_s1": [],
+    "from_g1": [
+      []
+    ],
+    "from_g10": [
+      [
+        "judgment_s1"
+      ]
+    ],
+    "from_g11": [
+      [
+        "at_g1"
+      ]
+    ],
+    "from_g2": [
+      [
+        "since_g1"
+      ],
+      [
+        "time_s5"
+      ]
+    ],
+    "from_g3": [],
+    "from_g4": [
+      [
+        "because_g1"
+      ],
+      [
+        "of_g12"
+      ]
+    ],
+    "from_g5": [
+      [
+        "of_g4"
+      ]
+    ],
+    "from_g6": [
+      [
+        "in_g6",
+        "other_g1"
+      ]
+    ],
+    "from_g7": [],
+    "from_g8": [
+      [
+        "by_g1",
+        "statement_s1"
+      ]
+    ],
+    "from_g9": [
+      [
+        "all_g1",
+        "before_g1",
+        "before_g2",
+        "others_g1",
+        "the_g3"
+      ]
+    ],
+    "goal_s1": [],
+    "grasping_s2": [],
+    "had_g1": [
+      [
+        "have_g1"
+      ]
+    ],
+    "had_g2": [
+      [
+        "have_g2"
+      ]
+    ],
+    "had_g3": [
+      [
+        "have_g3"
+      ]
+    ],
+    "had_g4": [
+      [
+        "have_g4"
+      ]
+    ],
+    "had_g5": [
+      [
+        "have_g5"
+      ]
+    ],
+    "had_g6": [
+      [
+        "have_g6"
+      ]
+    ],
+    "had_g7": [
+      [
+        "have_g7"
+      ]
+    ],
+    "had_g8": [
+      [
+        "have_g8"
+      ]
+    ],
+    "had_g9": [
+      [
+        "have_g9"
+      ]
+    ],
+    "harmony_s3": [],
+    "has_g1": [
+      [
+        "have_g1"
+      ]
+    ],
+    "has_g2": [
+      [
+        "have_g2"
+      ]
+    ],
+    "has_g3": [
+      [
+        "have_g3"
+      ]
+    ],
+    "has_g4": [
+      [
+        "have_g4"
+      ]
+    ],
+    "has_g5": [
+      [
+        "have_g5"
+      ]
+    ],
+    "has_g6": [
+      [
+        "have_g6"
+      ]
+    ],
+    "has_g7": [
+      [
+        "have_g7"
+      ]
+    ],
+    "has_g8": [
+      [
+        "have_g8"
+      ]
+    ],
+    "has_g9": [
+      [
+        "have_g9"
+      ]
+    ],
+    "have_g1": [
+      [
+        "have_s2"
+      ],
+      [
+        "of_g5"
+      ]
+    ],
+    "have_g2": [],
+    "have_g3": [
+      [
+        "must_g1"
+      ],
+      [
+        "require_s1"
+      ]
+    ],
+    "have_g4": [
+      [
+        "do_g4"
+      ]
+    ],
+    "have_g5": [],
+    "have_g6": [
+      [
+        "have_s2",
+        "part_s1"
+      ],
+      [
+        "with_g2"
+      ]
+    ],
+    "have_g7": [
+      [
+        "be_g1",
+        "since_g1"
+      ]
+    ],
+    "have_g8": [
+      [
+        "of_g15"
+      ]
+    ],
+    "have_g9": [],
+    "have_in_mind_s1": [],
+    "have_s2": [],
+    "having_g1": [
+      [
+        "have_g1"
+      ]
+    ],
+    "having_g2": [
+      [
+        "have_g2"
+      ]
+    ],
+    "having_g3": [
+      [
+        "have_g3"
+      ]
+    ],
+    "having_g4": [
+      [
+        "have_g4"
+      ]
+    ],
+    "having_g5": [
+      [
+        "have_g5"
+      ]
+    ],
+    "having_g6": [
+      [
+        "have_g6"
+      ]
+    ],
+    "having_g7": [
+      [
+        "have_g7"
+      ]
+    ],
+    "having_g8": [
+      [
+        "have_g8"
+      ]
+    ],
+    "having_g9": [
+      [
+        "have_g9"
+      ]
+    ],
+    "he_g1": [],
+    "her_g1": [
+      [
+        "she_g1"
+      ]
+    ],
+    "her_g2": [
+      [
+        "of_g16",
+        "she_g1"
+      ]
+    ],
+    "herself_g1": [
+      [
+        "she_g1"
+      ]
+    ],
+    "herself_g2": [
+      [
+        "attention_s1",
+        "she_g1"
+      ]
+    ],
+    "him_g1": [
+      [
+        "he_g1"
+      ]
+    ],
+    "himself_g1": [
+      [
+        "he_g1"
+      ]
+    ],
+    "himself_g2": [
+      [
+        "attention_s1",
+        "he_g1"
+      ]
+    ],
+    "his_g1": [
+      [
+        "he_g1",
+        "of_g16"
+      ]
+    ],
+    "hold_s14": [],
+    "how_g1": [
+      [
+        "by_g2",
+        "what_g2"
+      ]
+    ],
+    "how_g2": [
+      [
+        "degree_s1",
+        "what_g2"
+      ]
+    ],
+    "how_g3": [
+      [
+        "in_g16",
+        "the_g1"
+      ]
+    ],
+    "how_g4": [
+      [
+        "what_g3"
+      ]
+    ],
+    "human_s1": [],
+    "i_g1": [],
+    "if_g1": [
+      [
+        "every_g1",
+        "where_g3"
+      ],
+      [
+        "no_g1",
+        "not_g1"
+      ]
+    ],
+    "if_g2": [
+      [
+        "not_g1",
+        "or_g1",
+        "what_g2"
+      ],
+      [
+        "whether_g1"
+      ]
+    ],
+    "if_g3": [
+      [
+        "though_g1"
+      ]
+    ],
+    "if_g4": [
+      [
+        "as_g3",
+        "if_g1"
+      ],
+      [
+        "if_g1",
+        "like_g1"
+      ]
+    ],
+    "if_g5": [
+      [
+        "if_g1",
+        "not_g1",
+        "real_s4",
+        "would_g5"
+      ]
+    ],
+    "important_s1": [],
+    "in_g1": [
+      []
+    ],
+    "in_g10": [
+      [
+        "after_g1"
+      ]
+    ],
+    "in_g11": [],
+    "in_g12": [
+      [
+        "number_s1",
+        "of_g2"
+      ],
+      [
+        "per_g1"
+      ]
+    ],
+    "in_g13": [
+      [
+        "arrange_s1"
+      ]
+    ],
+    "in_g14": [
+      [
+        "in_g1",
+        "to_g1"
+      ],
+      [
+        "into_g1"
+      ]
+    ],
+    "in_g15": [
+      [
+        "if_g1"
+      ],
+      [
+        "under_g3"
+      ]
+    ],
+    "in_g16": [
+      [
+        "action_s1",
+        "be_g1"
+      ],
+      [
+        "with_g4"
+      ]
+    ],
+    "in_g17": [
+      [
+        "by_g2"
+      ]
+    ],
+    "in_g2": [
+      [
+        "area_s1",
+        "in_g1"
+      ],
+      [
+        "area_s1",
+        "within_g1"
+      ]
+    ],
+    "in_g3": [
+      [
+        "a_g3"
+      ],
+      [
+        "of_g2"
+      ]
+    ],
+    "in_g4": [
+      [
+        "at_g2"
+      ],
+      [
+        "during_g1"
+      ]
+    ],
+    "in_g5": [
+      [
+        "be_g1"
+      ]
+    ],
+    "in_g6": [
+      [
+        "of_g19"
+      ],
+      [
+        "relevant_s1"
+      ]
+    ],
+    "in_g7": [
+      [
+        "with_g3"
+      ]
+    ],
+    "in_g8": [
+      [
+        "any_g2",
+        "behavior_s1",
+        "part_s1",
+        "specific_s3"
+      ]
+    ],
+    "in_g9": [
+      []
+    ],
+    "independent_s3": [],
+    "inside_g1": [
+      [
+        "in_g1"
+      ],
+      [
+        "not_g1",
+        "outside_g1"
+      ]
+    ],
+    "inside_g2": [
+      [
+        "within_g2"
+      ]
+    ],
+    "inside_g3": [
+      [
+        "in_g3"
+      ]
+    ],
+    "into_g1": [
+      [
+        "in_g1",
+        "to_g1"
+      ],
+      [
+        "in_g14"
+      ]
+    ],
+    "into_g2": [
+      [
+        "to_g9"
+      ]
+    ],
+    "into_g3": [
+      [
+        "into_g2",
+        "part_s1"
+      ]
+    ],
+    "into_g4": [
+      [
+        "to_g1"
+      ]
+    ],
+    "into_g5": [
+      [
+        "about_g1"
+      ]
+    ],
+    "into_g6": [
+      [
+        "in_g3",
+        "into_g2"
+      ]
+    ],
+    "into_g7": [
+      [
+        "after_g1",
+        "during_g1"
+      ]
+    ],
+    "into_g8": [
+      [
+        "about_g1",
+        "attention_s1",
+        "favorable_s1"
+      ]
+    ],
+    "is_g1": [
+      [
+        "be_g1"
+      ]
+    ],
+    "is_g2": [
+      [
+        "be_g2"
+      ]
+    ],
+    "is_g3": [
+      [
+        "be_g3"
+      ]
+    ],
+    "is_g4": [
+      [
+        "be_g4"
+      ]
+    ],
+    "is_g5": [
+      [
+        "be_g5"
+      ]
+    ],
+    "is_g6": [
+      [
+        "be_g6"
+      ]
+    ],
+    "is_g7": [
+      [
+        "be_g7"
+      ]
+    ],
+    "it_g1": [
+      [
+        "attention_s1",
+        "entity_s1"
+      ],
+      [
+        "entity_s1",
+        "the_g2"
+      ],
+      [
+        "that_g4"
+      ]
+    ],
+    "it_g2": [
+      [
+        "be_g1"
+      ]
+    ],
+    "it_g3": [
+      [
+        "that_g2"
+      ]
+    ],
+    "it_g4": [],
+    "its_g1": [
+      [
+        "it_g1",
+        "of_g16"
+      ]
+    ],
+    "itself_g1": [
+      [
+        "it_g1"
+      ]
+    ],
+    "itself_g2": [
+      [
+        "attention_s1",
+        "it_g1"
+      ]
+    ],
+    "judgment_s1": [],
+    "knowledge_s1": [],
+    "large_s2": [],
+    "less_g1": [
+      [
+        "more_g1"
+      ]
+    ],
+    "less_g2": [
+      [
+        "more_g2"
+      ]
+    ],
+    "less_g3": [
+      []
+    ],
+    "less_g4": [],
+    "life_s4": [],
+    "like_g1": [
+      [
+        "relevant_s1",
+        "some_g1"
+      ]
+    ],
+    "like_g2": [
+      [
+        "such_g2"
+      ]
+    ],
+    "like_g3": [
+      [
+        "as_g3"
+      ]
+    ],
+    "like_g4": [
+      [
+        "as_g11"
+      ],
+      [
+        "if_g4"
+      ]
+    ],
+    "little_g1": [
+      [
+        "extent_s1",
+        "less_g1",
+        "normal_s2"
+      ]
+    ],
+    "little_g2": [
+      [
+        "little_g1",
+        "some_g1"
+      ]
+    ],
+    "little_g3": [
+      [
+        "less_g2",
+        "normal_s2"
+      ]
+    ],
+    "live_s1": [],
+    "logical_s1": [],
+    "many_g1": [
+      [
+        "large_s2",
+        "number_s1"
+      ]
+    ],
+    "may_g1": [
+      [
+        "can_g2"
+      ]
+    ],
+    "may_g2": [
+      [
+        "action_s1",
+        "agree_s2"
+      ],
+      [
+        "can_g3"
+      ]
+    ],
+    "may_g3": [
+      [
+        "may_g1",
+        "though_g1"
+      ]
+    ],
+    "may_g4": [],
+    "might_g1": [
+      [
+        "certainty_s1",
+        "may_g1",
+        "not_g1"
+      ]
+    ],
+    "might_g2": [],
+    "might_g3": [
+      [
+        "might_g1",
+        "though_g1"
+      ]
+    ],
+    "might_g4": [],
+    "might_g5": [],
+    "mind_s1": [],
+    "modifier_s1": [],
+    "money_s1": [],
+    "more_g1": [
+      [
+        "add_s2",
+        "extent_s1",
+        "some_g1"
+      ]
+    ],
+    "more_g2": [
+      [
+        "degree_s1",
+        "more_g1"
+      ]
+    ],
+    "more_g3": [
+      [
+        "add_s2"
+      ]
+    ],
+    "most_g1": [
+      [
+        "more_g1",
+        "not_g1"
+      ]
+    ],
+    "most_g2": [
+      [
+        "more_g2",
+        "no_g1",
+        "other_g1"
+      ]
+    ],
+    "most_g3": [
+      [
+        "so_g3"
+      ]
+    ],
+    "most_g4": [
+      [
+        "more_g1",
+        "no_g1",
+        "other_g1"
+      ]
+    ],
+    "much_g1": [
+      [
+        "extent_s1",
+        "large_s2"
+      ]
+    ],
+    "much_g2": [
+      [
+        "degree_s1",
+        "large_s2"
+      ]
+    ],
+    "must_g1": [
+      [
+        "have_g3"
+      ],
+      [
+        "may_g2",
+        "not_g1"
+      ],
+      [
+        "require_s1",
+        "rule_s1"
+      ]
+    ],
+    "must_g2": [],
+    "must_g3": [
+      [
+        "can_g2",
+        "not_g1"
+      ]
+    ],
+    "my_g1": [
+      [
+        "i_g1",
+        "of_g16"
+      ]
+    ],
+    "near_g1": [
+      [
+        "little_g1"
+      ]
+    ],
+    "near_g2": [
+      [
+        "little_g1"
+      ]
+    ],
+    "near_g3": [
+      [
+        "about_g2"
+      ],
+      [
+        "little_g1"
+      ]
+    ],
+    "near_g4": [
+      [
+        "about_g4"
+      ]
+    ],
+    "neither_g1": [
+      [
+        "either_g1",
+        "not_g1"
+      ],
+      [
+        "nor_g1"
+      ]
+    ],
+    "no_g1": [
+      [
+        "not_g1",
+        "some_g1"
+      ]
+    ],
+    "no_g2": [
+      [
+        "not_g1",
+        "that_g4"
+      ]
+    ],
+    "no_g3": [
+      [
+        "any_g3",
+        "not_g1"
+      ]
+    ],
+    "nor_g1": [
+      [
+        "and_g1",
+        "not_g1"
+      ],
+      [
+        "neither_g1"
+      ],
+      [
+        "not_g1",
+        "or_g1"
+      ]
+    ],
+    "normal_s2": [],
+    "not_g1": [
+      [
+        "not_s1"
+      ]
+    ],
+    "not_s1": [],
+    "nothing_g1": [
+      [
+        "entity_s1",
+        "no_g1"
+      ],
+      [
+        "not_g1",
+        "something_g1"
+      ]
+    ],
+    "nothing_g2": [
+      [
+        "no_g3"
+      ]
+    ],
+    "number_s1": [],
+    "of_g1": [
+      [
+        "have_g6"
+      ],
+      [
+        "part_s1"
+      ]
+    ],
+    "of_g10": [
+      [
+        "from_g1"
+      ]
+    ],
+    "of_g11": [
+      [
+        "a_g3",
+        "every_g1"
+      ]
+    ],
+    "of_g12": [
+      [
+        "because_g1"
+      ],
+      [
+        "from_g4"
+      ]
+    ],
+    "of_g13": [
+      [
+        "at_g4"
+      ],
+      [
+        "value_s1"
+      ]
+    ],
+    "of_g14": [
+      []
+    ],
+    "of_g15": [
+      [
+        "have_g8"
+      ],
+      [
+        "human_s1",
+        "of_g16"
+      ]
+    ],
+    "of_g16": [
+      []
+    ],
+    "of_g17": [
+      [
+        "form_s18"
+      ]
+    ],
+    "of_g18": [
+      [
+        "in_g4"
+      ]
+    ],
+    "of_g19": [
+      [
+        "in_g6"
+      ]
+    ],
+    "of_g2": [
+      [
+        "a_g3"
+      ],
+      [
+        "in_g3"
+      ]
+    ],
+    "of_g20": [
+      [
+        "have_g6"
+      ],
+      [
+        "with_g2"
+      ]
+    ],
+    "of_g21": [
+      [
+        "have_g1",
+        "not_g1"
+      ]
+    ],
+    "of_g22": [
+      [
+        "to_g10"
+      ]
+    ],
+    "of_g23": [
+      [
+        "action_s1",
+        "of_g11"
+      ],
+      [
+        "be_g2"
+      ]
+    ],
+    "of_g24": [
+      []
+    ],
+    "of_g25": [
+      [
+        "from_g11"
+      ],
+      [
+        "to_g7"
+      ]
+    ],
+    "of_g3": [
+      [
+        "form_s18"
+      ]
+    ],
+    "of_g4": [
+      []
+    ],
+    "of_g5": [
+      [
+        "have_g1"
+      ],
+      [
+        "own_s1"
+      ]
+    ],
+    "of_g6": [
+      [
+        "have_g6"
+      ],
+      [
+        "have_s2"
+      ]
+    ],
+    "of_g7": [
+      [
+        "by_g1"
+      ],
+      [
+        "do_g4"
+      ]
+    ],
+    "of_g8": [
+      [
+        "be_g4"
+      ],
+      [
+        "do_g4"
+      ]
+    ],
+    "of_g9": [
+      [
+        "about_g1"
+      ]
+    ],
+    "off_g1": [
+      [
+        "from_g3",
+        "on_g1"
+      ]
+    ],
+    "off_g2": [
+      [
+        "not_g1",
+        "on_g13"
+      ]
+    ],
+    "off_g3": [
+      [
+        "near_g1",
+        "not_g1",
+        "on_g1"
+      ]
+    ],
+    "off_g4": [
+      [
+        "less_g3"
+      ]
+    ],
+    "off_g5": [
+      [
+        "from_g1"
+      ]
+    ],
+    "off_g6": [],
+    "off_g7": [
+      [
+        "not_g1",
+        "on_g5"
+      ]
+    ],
+    "off_g8": [
+      [
+        "normal_s2"
+      ]
+    ],
+    "offspring_s1": [],
+    "on_g1": [
+      []
+    ],
+    "on_g10": [
+      [
+        "after_g1",
+        "previous_s1"
+      ],
+      [
+        "upon_g2"
+      ]
+    ],
+    "on_g11": [
+      [
+        "by_g3"
+      ]
+    ],
+    "on_g12": [
+      [
+        "after_g1",
+        "any_g2",
+        "behavior_s1",
+        "specific_s3"
+      ]
+    ],
+    "on_g13": [
+      [
+        "not_g1",
+        "off_g2"
+      ]
+    ],
+    "on_g14": [
+      [
+        "on_g6"
+      ]
+    ],
+    "on_g15": [
+      [
+        "in_g1",
+        "on_g2",
+        "or_g1"
+      ]
+    ],
+    "on_g2": [
+      [
+        "on_g1"
+      ]
+    ],
+    "on_g3": [
+      [
+        "about_g1"
+      ]
+    ],
+    "on_g4": [
+      [
+        "during_g1"
+      ],
+      [
+        "in_g4"
+      ]
+    ],
+    "on_g5": [
+      [
+        "in_g5"
+      ],
+      [
+        "in_g8"
+      ]
+    ],
+    "on_g6": [
+      [
+        "by_g7"
+      ],
+      [
+        "foundation_s1"
+      ]
+    ],
+    "on_g7": [
+      [
+        "to_g8"
+      ]
+    ],
+    "on_g8": [
+      [
+        "via_g2"
+      ]
+    ],
+    "on_g9": [
+      [
+        "in_g3"
+      ]
+    ],
+    "ones_g1": [
+      [
+        "a_g1",
+        "a_g3",
+        "an_g3",
+        "any_g2",
+        "entity_s1",
+        "have_s2",
+        "human_s1",
+        "mind_s1",
+        "of_g16",
+        "that_g1",
+        "who_g1"
+      ],
+      [
+        "your_g2"
+      ]
+    ],
+    "oneself_g1": [
+      [
+        "a_g1",
+        "a_g3",
+        "an_g3",
+        "any_g2",
+        "entity_s1",
+        "have_s2",
+        "human_s1",
+        "mind_s1",
+        "that_g1",
+        "who_g1"
+      ],
+      [
+        "you_g2"
+      ]
+    ],
+    "oneself_g2": [
+      [
+        "attention_s1",
+        "you_g2"
+      ]
+    ],
+    "onto_g1": [
+      [
+        "on_g1",
+        "to_g1"
+      ]
+    ],
+    "onto_g2": [
+      [
+        "must_g1",
+        "to_g2"
+      ]
+    ],
+    "onto_g3": [
+      [
+        "to_g1",
+        "toward_g1"
+      ]
+    ],
+    "opinion_s2": [],
+    "opposed_s1": [],
+    "or_g1": [
+      [
+        "and_g1",
+        "not_g1"
+      ],
+      [
+        "some_g1"
+      ]
+    ],
+    "or_g2": [
+      [
+        "and_g1",
+        "not_g1",
+        "or_g1"
+      ],
+      [
+        "both_g1",
+        "either_g1",
+        "not_g1"
+      ]
+    ],
+    "or_g3": [
+      []
+    ],
+    "or_g4": [
+      [
+        "about_g2",
+        "or_g1"
+      ]
+    ],
+    "or_g5": [
+      [
+        "if_g1",
+        "not_g1"
+      ],
+      [
+        "unless_g1"
+      ]
+    ],
+    "other_g1": [
+      [
+        "not_g1"
+      ]
+    ],
+    "other_g2": [
+      [
+        "all_g2",
+        "except_g1"
+      ]
+    ],
+    "other_g3": [
+      [
+        "each_g2",
+        "other_g1"
+      ]
+    ],
+    "others_g1": [
+      [
+        "other_g1",
+        "some_g1"
+      ]
+    ],
+    "others_g2": [
+      [
+        "other_g2",
+        "the_g3"
+      ]
+    ],
+    "ought_g1": [
+      [
+        "should_g1"
+      ]
+    ],
+    "ought_g2": [
+      [
+        "should_g2"
+      ]
+    ],
+    "our_g1": [
+      [
+        "of_g16",
+        "we_g1"
+      ]
+    ],
+    "out_g1": [
+      [
+        "from_g1",
+        "inside_g1",
+        "outside_g1",
+        "to_g1"
+      ]
+    ],
+    "out_g10": [
+      [
+        "at_g1",
+        "not_g1"
+      ]
+    ],
+    "out_g11": [
+      [
+        "can_g2",
+        "not_g1"
+      ]
+    ],
+    "out_g2": [
+      [
+        "beyond_g3"
+      ],
+      [
+        "outside_g2"
+      ]
+    ],
+    "out_g3": [],
+    "out_g4": [],
+    "out_g5": [],
+    "out_g6": [
+      [
+        "from_g3"
+      ]
+    ],
+    "out_g7": [
+      [
+        "from_g5"
+      ],
+      [
+        "of_g4"
+      ]
+    ],
+    "out_g8": [
+      [
+        "action_s1",
+        "feeling_s1"
+      ]
+    ],
+    "out_g9": [
+      [
+        "in_g12"
+      ],
+      [
+        "of_g2"
+      ]
+    ],
+    "outside_g1": [
+      [
+        "inside_g1",
+        "not_g1"
+      ]
+    ],
+    "outside_g2": [
+      [
+        "in_g3",
+        "not_g1"
+      ]
+    ],
+    "outside_g3": [
+      [
+        "except_g1"
+      ]
+    ],
+    "outside_g4": [
+      [
+        "during_g1",
+        "not_g1"
+      ]
+    ],
+    "over_g1": [
+      [
+        "above_g1"
+      ]
+    ],
+    "over_g10": [
+      [
+        "throughout_g2"
+      ]
+    ],
+    "over_g2": [
+      [
+        "across_g2",
+        "on_g1"
+      ]
+    ],
+    "over_g3": [
+      [
+        "above_g1",
+        "across_g1"
+      ]
+    ],
+    "over_g4": [
+      [
+        "above_g2"
+      ],
+      [
+        "more_g1"
+      ]
+    ],
+    "over_g5": [
+      [
+        "during_g1"
+      ]
+    ],
+    "over_g6": [
+      [
+        "under_g2"
+      ]
+    ],
+    "over_g7": [
+      [
+        "about_g1"
+      ]
+    ],
+    "over_g8": [],
+    "over_g9": [
+      []
+    ],
+    "own_s1": [],
+    "part_s1": [],
+    "past_g1": [
+      [
+        "beyond_g1",
+        "by_g3"
+      ],
+      [
+        "by_g14"
+      ]
+    ],
+    "past_g2": [
+      [
+        "after_g1"
+      ],
+      [
+        "beyond_g2"
+      ]
+    ],
+    "past_g3": [
+      [
+        "beyond_g3"
+      ],
+      [
+        "over_g4"
+      ]
+    ],
+    "past_g4": [
+      [
+        "after_g1"
+      ]
+    ],
+    "past_g5": [
+      []
+    ],
+    "per_g1": [
+      [
+        "a_g5"
+      ],
+      [
+        "each_g1"
+      ]
+    ],
+    "per_g2": [
+      [
+        "by_g7"
+      ],
+      [
+        "with_g11"
+      ]
+    ],
+    "perceive_s2": [],
+    "phenomenon_s1": [],
+    "physically_s1": [],
+    "power_s1": [],
+    "precise_s1": [],
+    "previous_s1": [],
+    "principle_s1": [],
+    "principle_s3": [],
+    "problem_s2": [],
+    "provided_g1": [
+      [
+        "if_g1",
+        "require_s1"
+      ]
+    ],
+    "rather_g1": [
+      [
+        "than_g2"
+      ]
+    ],
+    "rather_g2": [
+      [
+        "degree_s1",
+        "some_g1"
+      ]
+    ],
+    "rather_g3": [
+      [
+        "more_g2",
+        "will_g2"
+      ]
+    ],
+    "rather_g4": [
+      [
+        "more_g2",
+        "or_g3",
+        "precise_s1"
+      ]
+    ],
+    "real_s4": [],
+    "reference_s1": [],
+    "relevant_s1": [],
+    "require_s1": [],
+    "return_s1": [],
+    "right_s1": [],
+    "rule_s1": [],
+    "satisfy_s3": [],
+    "sensation_s1": [],
+    "sense_s1": [],
+    "she_g1": [],
+    "should_g1": [
+      [
+        "desirable_s1",
+        "rule_s1"
+      ],
+      [
+        "ought_g1"
+      ]
+    ],
+    "should_g2": [
+      [
+        "certainty_s1",
+        "judgment_s1",
+        "normal_s2",
+        "not_g1"
+      ],
+      [
+        "ought_g2"
+      ]
+    ],
+    "should_g3": [
+      [
+        "if_g1",
+        "may_g1"
+      ]
+    ],
+    "since_g1": [
+      [
+        "from_g2",
+        "throughout_g1"
+      ],
+      [
+        "from_g2",
+        "until_g1"
+      ]
+    ],
+    "since_g2": [
+      [
+        "because_g1"
+      ],
+      [
+        "because_g2"
+      ]
+    ],
+    "since_g3": [
+      [
+        "after_g1",
+        "during_g1",
+        "that_g4"
+      ]
+    ],
+    "skill_s1": [],
+    "so_g1": [
+      [
+        "and_g4"
+      ]
+    ],
+    "so_g2": [
+      [
+        "to_g4"
+      ]
+    ],
+    "so_g3": [
+      [
+        "degree_s1",
+        "large_s2"
+      ]
+    ],
+    "so_g4": [
+      [
+        "that_g4"
+      ]
+    ],
+    "so_g5": [
+      [
+        "and_g1",
+        "other_g1"
+      ]
+    ],
+    "some_g1": [
+      [
+        "no_g1",
+        "not_g1"
+      ],
+      [
+        "real_s4"
+      ]
+    ],
+    "some_g2": [],
+    "some_g3": [
+      [
+        "about_g2"
+      ]
+    ],
+    "some_g4": [
+      [
+        "much_g1"
+      ]
+    ],
+    "something_g1": [
+      [
+        "entity_s1",
+        "some_g1"
+      ]
+    ],
+    "something_g2": [
+      [
+        "degree_s1",
+        "some_g1"
+      ]
+    ],
+    "specific_s3": [],
+    "statement_s1": [],
+    "such_g1": [
+      [
+        "a_g3",
+        "that_g4"
+      ]
+    ],
+    "such_g2": [
+      [
+        "as_g6"
+      ],
+      [
+        "in_g3"
+      ]
+    ],
+    "such_g3": [
+      [
+        "so_g3"
+      ]
+    ],
+    "such_g4": [
+      [
+        "as_g1",
+        "that_g4"
+      ]
+    ],
+    "take_s6": [],
+    "than_g1": [
+      [
+        "to_g6"
+      ]
+    ],
+    "than_g2": [
+      [
+        "choose_s1",
+        "not_g1"
+      ],
+      [
+        "rather_g1"
+      ]
+    ],
+    "that_g1": [
+      [
+        "and_g1"
+      ],
+      [
+        "which_g1"
+      ]
+    ],
+    "that_g2": [
+      [
+        "statement_s1"
+      ]
+    ],
+    "that_g3": [
+      [
+        "i_g1",
+        "the_g1"
+      ]
+    ],
+    "that_g4": [
+      [
+        "attention_s1"
+      ],
+      [
+        "this_g2"
+      ]
+    ],
+    "that_g5": [
+      [
+        "degree_s1",
+        "that_g4"
+      ]
+    ],
+    "that_g6": [],
+    "that_g7": [
+      [
+        "so_g2"
+      ],
+      [
+        "to_g4"
+      ]
+    ],
+    "the_g1": [
+      [
+        "every_g1",
+        "relevant_s1",
+        "some_g1"
+      ]
+    ],
+    "the_g2": [
+      [
+        "have_in_mind_s1"
+      ]
+    ],
+    "the_g3": [
+      [
+        "all_g2",
+        "relevant_s1"
+      ]
+    ],
+    "the_g4": [
+      [
+        "a_g2",
+        "the_g1"
+      ]
+    ],
+    "the_g5": [
+      [
+        "as_g10",
+        "degree_s1"
+      ]
+    ],
+    "their_g1": [
+      [
+        "of_g16",
+        "they_g1"
+      ]
+    ],
+    "their_g2": [
+      [
+        "of_g16",
+        "they_g2"
+      ]
+    ],
+    "them_g1": [
+      [
+        "they_g1"
+      ]
+    ],
+    "them_g2": [
+      [
+        "they_g2"
+      ]
+    ],
+    "themselves_g1": [
+      [
+        "they_g1"
+      ]
+    ],
+    "themselves_g2": [
+      [
+        "attention_s1",
+        "they_g1"
+      ]
+    ],
+    "themselves_g3": [
+      [
+        "they_g2"
+      ]
+    ],
+    "these_g1": [],
+    "these_g2": [],
+    "they_g1": [
+      [
+        "those_g2"
+      ]
+    ],
+    "they_g2": [
+      [
+        "human_s1",
+        "the_g2"
+      ]
+    ],
+    "they_g3": [
+      [
+        "human_s1",
+        "some_g1"
+      ]
+    ],
+    "thing_s8": [
+      [
+        "entity_s1",
+        "some_g2"
+      ]
+    ],
+    "this_g1": [
+      [
+        "i_g1",
+        "near_g1",
+        "the_g1"
+      ]
+    ],
+    "this_g2": [
+      [
+        "attention_s1"
+      ]
+    ],
+    "this_g3": [
+      [
+        "degree_s1",
+        "this_g1"
+      ]
+    ],
+    "those_g1": [],
+    "those_g2": [
+      [
+        "that_g1",
+        "the_g3"
+      ]
+    ],
+    "though_g1": [
+      [
+        "although_g1"
+      ],
+      [
+        "and_g1",
+        "normal_s2",
+        "not_g1"
+      ],
+      [
+        "but_g1",
+        "normal_s2"
+      ]
+    ],
+    "though_g2": [
+      [
+        "but_g1"
+      ]
+    ],
+    "through_g1": [
+      [
+        "in_g1",
+        "into_g1",
+        "out_g1"
+      ]
+    ],
+    "through_g2": [
+      [
+        "throughout_g1"
+      ]
+    ],
+    "through_g3": [
+      [
+        "by_g2"
+      ],
+      [
+        "via_g2"
+      ]
+    ],
+    "through_g4": [
+      [
+        "and_g1",
+        "in_g4",
+        "to_g5"
+      ]
+    ],
+    "through_g5": [
+      [
+        "to_g5"
+      ]
+    ],
+    "through_g6": [
+      [
+        "because_g1"
+      ]
+    ],
+    "throughout_g1": [
+      [
+        "all_g2",
+        "during_g1"
+      ],
+      [
+        "through_g2"
+      ]
+    ],
+    "throughout_g2": [
+      [
+        "across_g2"
+      ],
+      [
+        "every_g1",
+        "in_g1",
+        "part_s1"
+      ]
+    ],
+    "time_s5": [],
+    "to_g1": [
+      []
+    ],
+    "to_g10": [
+      [
+        "before_g1"
+      ]
+    ],
+    "to_g11": [
+      [
+        "judgment_s1"
+      ]
+    ],
+    "to_g12": [],
+    "to_g13": [
+      [
+        "connect_s1"
+      ]
+    ],
+    "to_g14": [
+      [
+        "must_g1"
+      ]
+    ],
+    "to_g15": [],
+    "to_g16": [
+      [
+        "per_g1"
+      ]
+    ],
+    "to_g2": [],
+    "to_g3": [
+      []
+    ],
+    "to_g4": [
+      [
+        "for_g1"
+      ],
+      [
+        "goal_s1"
+      ]
+    ],
+    "to_g5": [
+      [
+        "extent_s1"
+      ],
+      [
+        "until_g1"
+      ]
+    ],
+    "to_g6": [
+      [
+        "degree_s1"
+      ]
+    ],
+    "to_g7": [
+      []
+    ],
+    "to_g8": [
+      [
+        "of_g16"
+      ],
+      [
+        "toward_g2"
+      ]
+    ],
+    "to_g9": [
+      [
+        "into_g2"
+      ]
+    ],
+    "toward_g1": [
+      []
+    ],
+    "toward_g2": [
+      [
+        "to_g8"
+      ],
+      [
+        "towards_g2"
+      ]
+    ],
+    "toward_g3": [
+      [
+        "before_g1",
+        "near_g2"
+      ],
+      [
+        "towards_g3"
+      ]
+    ],
+    "toward_g4": [
+      [
+        "for_g1",
+        "part_s1"
+      ],
+      [
+        "towards_g4"
+      ]
+    ],
+    "towards_g1": [
+      [
+        "toward_g1"
+      ]
+    ],
+    "towards_g2": [
+      [
+        "toward_g2"
+      ]
+    ],
+    "towards_g3": [
+      [
+        "toward_g3"
+      ]
+    ],
+    "towards_g4": [
+      [
+        "toward_g4"
+      ]
+    ],
+    "under_g1": [
+      [
+        "below_g1"
+      ],
+      [
+        "beneath_g1"
+      ]
+    ],
+    "under_g2": [
+      [
+        "over_g6"
+      ]
+    ],
+    "under_g3": [
+      [
+        "in_g5"
+      ]
+    ],
+    "under_g4": [
+      [
+        "below_g2"
+      ],
+      [
+        "less_g1"
+      ]
+    ],
+    "under_g5": [
+      [
+        "in_g3"
+      ]
+    ],
+    "under_g6": [
+      [
+        "during_g1",
+        "under_g2"
+      ]
+    ],
+    "under_g7": [
+      [
+        "be_g4",
+        "be_g5"
+      ]
+    ],
+    "underneath_g1": [
+      [
+        "beneath_g1"
+      ],
+      [
+        "under_g1"
+      ]
+    ],
+    "underneath_g2": [
+      [
+        "not_g1",
+        "perceive_s2"
+      ]
+    ],
+    "understand_s1": [],
+    "unless_g1": [
+      [
+        "if_g1",
+        "not_g1"
+      ]
+    ],
+    "until_g1": [
+      [
+        "before_g1",
+        "throughout_g1"
+      ],
+      [
+        "to_g5"
+      ]
+    ],
+    "until_g2": [
+      [
+        "before_g1",
+        "not_g1"
+      ]
+    ],
+    "up_g1": [
+      [
+        "above_g1",
+        "toward_g1"
+      ]
+    ],
+    "up_g2": [],
+    "up_g3": [
+      [
+        "through_g5"
+      ]
+    ],
+    "up_g4": [
+      [
+        "near_g1",
+        "to_g1"
+      ]
+    ],
+    "up_g5": [
+      [
+        "along_g1"
+      ]
+    ],
+    "up_g6": [
+      [
+        "more_g1",
+        "not_g1"
+      ]
+    ],
+    "up_g7": [
+      [
+        "choose_s1",
+        "power_s1"
+      ]
+    ],
+    "up_g8": [],
+    "upon_g1": [
+      [
+        "on_g1"
+      ]
+    ],
+    "upon_g2": [
+      [
+        "on_g10"
+      ]
+    ],
+    "upon_g3": [
+      [
+        "on_g6"
+      ]
+    ],
+    "upon_g4": [
+      [
+        "on_g7"
+      ]
+    ],
+    "upon_g5": [
+      [
+        "after_g2",
+        "another_g1"
+      ]
+    ],
+    "us_g1": [
+      [
+        "we_g1"
+      ]
+    ],
+    "us_g2": [
+      [
+        "we_g2"
+      ]
+    ],
+    "value_s1": [],
+    "versus_g1": [
+      [
+        "against_g8"
+      ]
+    ],
+    "versus_g2": [
+      [
+        "against_g5"
+      ]
+    ],
+    "via_g1": [
+      [
+        "by_g5"
+      ],
+      [
+        "through_g1"
+      ]
+    ],
+    "via_g2": [
+      [
+        "by_g2"
+      ],
+      [
+        "through_g3"
+      ]
+    ],
+    "was_g1": [
+      [
+        "be_g1"
+      ]
+    ],
+    "was_g2": [
+      [
+        "be_g2"
+      ]
+    ],
+    "was_g3": [
+      [
+        "be_g3"
+      ]
+    ],
+    "was_g4": [
+      [
+        "be_g4"
+      ]
+    ],
+    "was_g5": [
+      [
+        "be_g5"
+      ]
+    ],
+    "was_g6": [
+      [
+        "be_g6"
+      ]
+    ],
+    "was_g7": [
+      [
+        "be_g7"
+      ]
+    ],
+    "way_s6": [],
+    "we_g1": [],
+    "we_g2": [
+      [
+        "and_g2",
+        "i_g1",
+        "you_g1"
+      ]
+    ],
+    "well_s10": [],
+    "were_g1": [
+      [
+        "be_g1"
+      ]
+    ],
+    "were_g2": [
+      [
+        "be_g2"
+      ]
+    ],
+    "were_g3": [
+      [
+        "be_g3"
+      ]
+    ],
+    "were_g4": [
+      [
+        "be_g4"
+      ]
+    ],
+    "were_g5": [
+      [
+        "be_g5"
+      ]
+    ],
+    "were_g6": [
+      [
+        "be_g6"
+      ]
+    ],
+    "were_g7": [
+      [
+        "be_g7"
+      ]
+    ],
+    "were_g8": [
+      [
+        "be_g1",
+        "if_g1"
+      ]
+    ],
+    "what_g1": [
+      [
+        "entity_s1",
+        "that_g1",
+        "the_g1"
+      ],
+      [
+        "that_g1",
+        "the_g3"
+      ]
+    ],
+    "what_g2": [],
+    "what_g3": [
+      [
+        "attention_s1",
+        "feeling_s1",
+        "so_g3"
+      ]
+    ],
+    "whatever_g1": [
+      [
+        "any_g2",
+        "what_g1"
+      ]
+    ],
+    "whatever_g2": [
+      [
+        "can_g2",
+        "every_g1",
+        "if_g1"
+      ]
+    ],
+    "whatever_g3": [
+      [
+        "any_g1",
+        "attention_s1"
+      ]
+    ],
+    "when_g1": [
+      [
+        "at_g2",
+        "which_g1"
+      ]
+    ],
+    "when_g2": [
+      [
+        "time_s5",
+        "what_g2"
+      ]
+    ],
+    "when_g3": [
+      [
+        "whenever_g1"
+      ]
+    ],
+    "when_g4": [
+      [
+        "some_g1",
+        "time_s5"
+      ],
+      [
+        "while_g1"
+      ]
+    ],
+    "whenever_g1": [
+      [
+        "at_g2",
+        "every_g1"
+      ],
+      [
+        "every_g1",
+        "when_g1"
+      ],
+      [
+        "when_g3"
+      ]
+    ],
+    "whenever_g2": [
+      [
+        "any_g2",
+        "when_g1"
+      ]
+    ],
+    "where_g1": [
+      [
+        "at_g1",
+        "which_g1"
+      ],
+      [
+        "in_g2",
+        "which_g1"
+      ]
+    ],
+    "where_g2": [
+      [
+        "what_g2"
+      ]
+    ],
+    "where_g3": [
+      [
+        "if_g1"
+      ],
+      [
+        "in_g15",
+        "which_g1"
+      ]
+    ],
+    "where_g4": [
+      [
+        "whereas_g1"
+      ]
+    ],
+    "whereas_g1": [
+      [
+        "while_g2"
+      ]
+    ],
+    "whereby_g1": [
+      [
+        "by_g2",
+        "which_g1"
+      ]
+    ],
+    "wherein_g1": [
+      [
+        "in_g1",
+        "which_g1"
+      ],
+      [
+        "in_g15",
+        "which_g1"
+      ]
+    ],
+    "wherein_g2": [
+      [
+        "in_g6",
+        "what_g2"
+      ]
+    ],
+    "whether_g1": [
+      [
+        "if_g2"
+      ]
+    ],
+    "whether_g2": [
+      [
+        "both_g1",
+        "if_g1",
+        "not_g1"
+      ]
+    ],
+    "which_g1": [
+      [
+        "and_g1"
+      ],
+      [
+        "that_g1"
+      ]
+    ],
+    "which_g2": [
+      [
+        "and_g1"
+      ]
+    ],
+    "which_g3": [
+      [
+        "in_g3",
+        "what_g2"
+      ]
+    ],
+    "while_g1": [
+      [
+        "during_g1"
+      ],
+      [
+        "when_g4"
+      ]
+    ],
+    "while_g2": [
+      [
+        "but_g1"
+      ],
+      [
+        "whereas_g1"
+      ]
+    ],
+    "while_g3": [
+      [
+        "although_g1"
+      ],
+      [
+        "though_g1"
+      ]
+    ],
+    "who_g1": [
+      [
+        "human_s1",
+        "that_g1"
+      ]
+    ],
+    "who_g2": [
+      [
+        "and_g1",
+        "human_s1"
+      ]
+    ],
+    "who_g3": [
+      [
+        "a_g1",
+        "a_g3",
+        "an_g3",
+        "entity_s1",
+        "have_s2",
+        "human_s1",
+        "mind_s1",
+        "that_g1",
+        "what_g2",
+        "who_g1"
+      ]
+    ],
+    "who_g4": [
+      [
+        "the_g1",
+        "who_g1"
+      ]
+    ],
+    "whoever_g1": [
+      [
+        "any_g2",
+        "who_g1"
+      ],
+      [
+        "the_g1",
+        "who_g1"
+      ]
+    ],
+    "whoever_g2": [
+      [
+        "a_g1",
+        "a_g3",
+        "an_g3",
+        "entity_s1",
+        "have_s2",
+        "human_s1",
+        "mind_s1",
+        "that_g1",
+        "whatever_g2",
+        "who_g1"
+      ]
+    ],
+    "whom_g1": [
+      [
+        "who_g1"
+      ]
+    ],
+    "whom_g2": [
+      [
+        "who_g2"
+      ]
+    ],
+    "whom_g3": [
+      [
+        "who_g3"
+      ]
+    ],
+    "whom_g4": [
+      [
+        "who_g4"
+      ]
+    ],
+    "whose_g1": [
+      [
+        "of_g16",
+        "that_g1"
+      ]
+    ],
+    "whose_g2": [
+      [
+        "of_g16",
+        "what_g2"
+      ]
+    ],
+    "whose_g3": [
+      [
+        "and_g1",
+        "of_g16"
+      ]
+    ],
+    "why_g1": [
+      [
+        "because_g1",
+        "what_g2"
+      ]
+    ],
+    "why_g2": [
+      [
+        "for_g5",
+        "which_g1"
+      ]
+    ],
+    "will_g1": [],
+    "will_g2": [
+      [
+        "action_s1",
+        "agree_s2"
+      ]
+    ],
+    "will_g3": [
+      [
+        "behavior_s1",
+        "normal_s2"
+      ]
+    ],
+    "will_g4": [],
+    "will_g5": [],
+    "will_g6": [
+      [
+        "must_g1",
+        "will_g1"
+      ]
+    ],
+    "with_g1": [],
+    "with_g10": [
+      [
+        "in_g15"
+      ]
+    ],
+    "with_g11": [
+      [
+        "consistent_s1"
+      ]
+    ],
+    "with_g12": [
+      [
+        "from_g3"
+      ]
+    ],
+    "with_g13": [
+      [
+        "to_g6"
+      ]
+    ],
+    "with_g14": [
+      [
+        "add_s2",
+        "and_g2"
+      ]
+    ],
+    "with_g2": [
+      [
+        "have_g1"
+      ],
+      [
+        "have_g6"
+      ],
+      [
+        "have_s2"
+      ]
+    ],
+    "with_g3": [
+      [
+        "by_g2"
+      ]
+    ],
+    "with_g4": [
+      [
+        "in_g16"
+      ]
+    ],
+    "with_g5": [
+      [
+        "because_g1"
+      ],
+      [
+        "from_g4"
+      ]
+    ],
+    "with_g6": [
+      [
+        "of_g3"
+      ]
+    ],
+    "with_g7": [
+      [
+        "between_g4"
+      ]
+    ],
+    "with_g8": [
+      [
+        "to_g8"
+      ],
+      [
+        "toward_g2"
+      ]
+    ],
+    "with_g9": [
+      [
+        "when_g4"
+      ]
+    ],
+    "within_g1": [
+      [
+        "in_g1"
+      ],
+      [
+        "inside_g1"
+      ]
+    ],
+    "within_g2": [
+      [
+        "by_g4"
+      ],
+      [
+        "inside_g2"
+      ]
+    ],
+    "within_g3": [
+      [
+        "in_g3"
+      ]
+    ],
+    "within_g4": [
+      [
+        "more_g1",
+        "not_g1"
+      ]
+    ],
+    "within_g5": [
+      [
+        "within_g4"
+      ]
+    ],
+    "without_g1": [
+      [
+        "have_g6",
+        "no_g1"
+      ],
+      [
+        "not_g1",
+        "with_g2"
+      ]
+    ],
+    "without_g2": [
+      [
+        "not_g1",
+        "with_g1"
+      ]
+    ],
+    "without_g3": [
+      [
+        "not_g1",
+        "with_g3"
+      ]
+    ],
+    "without_g4": [
+      [
+        "and_g1",
+        "not_g1"
+      ],
+      [
+        "not_g1",
+        "with_g10"
+      ]
+    ],
+    "without_g5": [
+      [
+        "outside_g1"
+      ]
+    ],
+    "worthy_s2": [],
+    "would_g1": [
+      [
+        "after_g1"
+      ]
+    ],
+    "would_g2": [
+      [
+        "will_g2"
+      ]
+    ],
+    "would_g3": [
+      [
+        "will_g3"
+      ]
+    ],
+    "would_g4": [],
+    "would_g5": [
+      [
+        "if_g1"
+      ]
+    ],
+    "would_g6": [
+      [
+        "if_g1",
+        "will_g5"
+      ]
+    ],
+    "you_g1": [],
+    "you_g2": [
+      [
+        "any_g2",
+        "human_s1"
+      ]
+    ],
+    "your_g1": [
+      [
+        "of_g16",
+        "you_g1"
+      ]
+    ],
+    "your_g2": [
+      [
+        "of_g16",
+        "you_g2"
+      ],
+      [
+        "ones_g1"
+      ]
+    ],
+    "yourself_g1": [
+      [
+        "you_g1"
+      ]
+    ],
+    "yourself_g2": [
+      [
+        "attention_s1",
+        "you_g1"
+      ]
+    ],
+    "yourself_g3": [
+      [
+        "oneself_g1"
+      ],
+      [
+        "you_g2"
+      ]
+    ]
+  },
+  "targets": 796,
+  "upper": 157
+}
