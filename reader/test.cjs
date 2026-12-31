@@ -231,7 +231,24 @@ async function run(){
          assert(links.some(row=>row[2]===id(l)));assert(!D[i].d.includes(id(l)))
        }
      }
+     for(const [label,optional] of Object.entries({
+       head_s1:['face_s1','brain_s1','skull_s1','neck_s1'],
+       face_s1:['forehead_s1','chin_s1','ear_s3'],
+       hire_s3:['job_s2'],pay_s2:['good_s4','service_s1']
+     })){
+       const i=id(label),links=illustrations[i][1];
+       for(const key of optional){
+         assert(links.some(row=>row[2]===id(key))&&!D[i].d.includes(id(key)),label+' context '+key)
+       }
+     }
+     assert(!D[id('use_s8')].d.includes(id('put_to_work_s1')));
      for (const [label,inputs] of Object.entries({
+       body_s1:['organism_s1'],head_s1:['body_s1','sense_organ_s1'],face_s1:['head_s1'],
+       body_s5:['body_s1','head_s1','neck_s1','limb_s1'],forehead_s1:['face_s1'],
+       hire_s3:['work_s1','agree_s2','pay_s2'],pay_s2:['exchange_s4'],
+       employee_s1:['hire_s3','job_s1'],chartered_s1:['hire_s4'],
+       chemical_compound_s1:['chemical_bond_s1','chemical_element_s1'],
+       bound_s10:['union_s4'],union_s1:['employee_s1'],
        person_s1:['human_being_s1'],person_s4:['entity_s1','have_s2','mind_s1'],
        human_being_s1:['human_s1','person_s4'],human_s4:['human_being_s1'],
        piece_s1:['part_s1'],deem_s1:['form_s17','judgment_s1'],

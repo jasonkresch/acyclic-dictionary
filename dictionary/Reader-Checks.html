@@ -46,7 +46,7 @@ function tag(id,term){
  check(el('.pHeading h1')?.innerText.toLowerCase()===term,'Grammar link · '+term);
  hit('[aria-label="Previous entry"]');sense(id)
 }
-const release={"starts":105,"total":"206,954","at100":"47,263","thresholds":[105,105,105,105]};
+const release={"starts":102,"total":"206,954","at100":"55,119","thresholds":[102,102,102,102]};
 const tests=[
  ['Sense selector and linked definition',()=>{openWord('bank_s1');const p=el('#sensePicker');check(p?.options.length>1&&p.offsetWidth>0,'No sense choices');change(p,p.options[1].value);sense('bank_s2');follow('organism_s1','living','alive_s1');hit(word('.definition','having'));sense('have_s2')}],
  ['Two-way tree and expansion',()=>{openWord('organism_s1');check(el('#graph')?.offsetHeight>0&&el('.pNode.left')&&el('.pNode.right'),'Tree missing');check(el('.pNode.left').getBoundingClientRect().left<el('.pNode.right').getBoundingClientRect().left,'Reversed tree');check(doc.documentElement.scrollWidth<=win.innerWidth+1,'Horizontal overflow');hit('[data-key="l0"] .pFold');check(el('[data-key="l00"]'),'Branch did not open');hit('#levels button');hit('[data-key="l0"] .pName');sense('alive_s1')}],
@@ -73,6 +73,20 @@ const tests=[
    hit('.cvMatch a');sense('electron_s1');hit('[data-page="coverage"]');
    hit('.cvChart input[type=checkbox]');check(!el('#cvToggle')&&!el('#cvInputs')&&el('#cvRow0').innerText.includes('No inputs'),'No duplicate inputs');
    hit('.cvChart input[type=checkbox]');if(!el('#cvInputs').hidden)hit('#cvToggle')
+ }],
+ ['Whole body, head, face and torso',()=>{
+   follow('face_s1','head','head_s1');hit(word('.definition','body'));sense('body_s1');
+   follow('body_s5','body','body_s1');follow('body_s5','head','head_s1');
+   hit(word('.illustration','face'));sense('face_s1');hit(word('.illustration','forehead'));sense('forehead_s1');
+   hit(word('.definition','face'));sense('face_s1')
+ }],
+ ['Work, hiring and different kinds of union',()=>{
+   follow('hire_s3','work','work_s1');follow('hire_s3','pay','pay_s2');
+   hit(word('.definition','exchange'));sense('exchange_s4');
+   openWord('hire_s3');hit(word('.illustration','job'));sense('job_s2');
+   follow('chartered_s1','hired','hire_s4');follow('employee_s1','hired','hire_s3');
+   follow('chemical_compound_s1','chemical bonds','chemical_bond_s1');
+   follow('bound_s10','union','union_s4');follow('union_s1','employees','employee_s1')
  }],
  ['Nervous system, kinship and thrust',()=>{
    follow('sympathetic_nervous_system_s1','autonomic nervous system','autonomic_nervous_system_s1');
@@ -138,7 +152,7 @@ run.onclick=async()=>{
  for(const [col,width] of [1440,390].entries()){
   statusLine.textContent='Loading the '+width+' px reader…';
   frame=document.createElement('iframe');frame.width=width;frame.height=width===390?844:940;
-  frame.src='Acyclic-Dictionary-Shared.html?checks=1&v=68ec1033fab8#organism_s1';
+  frame.src='Acyclic-Dictionary-Shared.html?checks=1&v=f8f061c9593e#organism_s1';
   stage.replaceChildren(frame);
   try{
    const until=Date.now()+90000;

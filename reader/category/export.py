@@ -25,9 +25,19 @@ with (w/'source.jsonl').open('w') as out, (w/'readings.jsonl').open('w') as sour
             t,p=parse(readings[l],index)
             for span in p:
                 if span[2]:span[3]=1
+        if l=='use_s8':
+            # The split phrase has an edge but no token span in the frozen
+            # reader. Attach it to its words before substituting the new gloss.
+            # Otherwise compose() preserves it as an independent requirement.
+            phrase='put something to work'
+            target=index['put_to_work_s1']
+            assert t.startswith(phrase+' ') and target in d
+            assert all(a>=len(phrase) or (b<=len(phrase) and not refs)
+                       for a,b,refs,_,_ in p)
+            p=[[0,len(phrase),[target],0,17]]+[span for span in p if span[0]>=len(phrase)]
         key=l if l in refined else g
         group=groups.setdefault(key,len(groups))
-        if l in readings or g!=group or l in examples:
+        if l in readings or l=='use_s8' or g!=group or l in examples:
             ex=examples.get(l,ex)
             g=group
             line=json.dumps([l,name,pos,g,t,d,s,f,p,ex,h,r],ensure_ascii=False)+'\n'

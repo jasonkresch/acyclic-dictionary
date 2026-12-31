@@ -2,7 +2,7 @@
 
 [Open the reader](https://jasonkresch.github.io/acyclic-dictionary/dictionary/Acyclic-Dictionary-Shared.html) · [Interactive coverage](https://jasonkresch.github.io/acyclic-dictionary/dictionary/Acyclic-Dictionary-Shared.html#coverage) · [Countries and continents](https://jasonkresch.github.io/acyclic-dictionary/dictionary/Acyclic-Dictionary-Shared.html#view-countries)
 
-The dictionary has 206,954 senses and 1,140,883 prerequisite links. The graph is acyclic. Its 188 terminal senses consist of 105 English starting senses and 83 inputs supplied at rank zero.
+The dictionary has 206,954 senses and 1,140,892 prerequisite links. The graph is acyclic. Its 185 terminal senses consist of 102 English starting senses and 83 inputs supplied at rank zero.
 
 ## What rank zero includes
 
@@ -15,13 +15,13 @@ The 83 supplied inputs unlock 1,358 additional definitions for a total of 1,441 
 | English starts | Senses covered | Fraction covered |
 |---:|---:|---:|
 | 0 | 1,441 | 0.70% |
-| 100 | 47,263 | 22.84% |
-| 104 | 72,582 | 35.07% |
-| 105 | 206,954 | 100% |
+| 100 | 55,119 | 26.63% |
+| 101 | 64,916 | 31.37% |
+| 102 | 206,954 | 100% |
 
-The 50%, 90%, 95% and 99% thresholds all occur at rank 105. The last sense, [hire](https://jasonkresch.github.io/acyclic-dictionary/dictionary/Acyclic-Dictionary-Shared.html#hire_s3), has 134,371 downstream senses. Every prerequisite must be available recursively. Examples and optional lookups do not count. The mean longest path is 327.64 edges and the maximum is 534.
+The 50%, 90%, 95% and 99% thresholds all occur at rank 102. The last sense, [offspring](https://jasonkresch.github.io/acyclic-dictionary/dictionary/Acyclic-Dictionary-Shared.html#offspring_s1), has 142,037 downstream senses. Every prerequisite must be available recursively. Examples and optional lookups do not count. The mean longest path is 325.68 edges and the maximum is 532.
 
-The English starting senses belong to 104 WordNet synonym groups. Each sense counts separately, including *knowledge* and *cognition*. The ranking measures the structure of these definitions. It does not prescribe an order for learning English.
+The English starting senses belong to 101 WordNet synonym groups. Each sense counts separately, including *knowledge* and *cognition*. The ranking measures the structure of these definitions. It does not prescribe an order for learning English.
 
 ## Explore the data
 
@@ -34,4 +34,4 @@ The English starting senses belong to 104 WordNet synonym groups. Each sense cou
 
 A starting sense is an unresolved input under these definitions. Neither the graph nor its rankings establish a minimum vocabulary. WordNet contains ambiguous groupings, and some definitions are approximate. Dates, grammar, names and models carry information beyond the number of starting senses.
 
-The distribution SHA-256 is `68ec1033fab8fac1d66803cddcaf74309a7e23a542a916c6d7e3410234644039`.
+The distribution SHA-256 is `f8f061c9593e26540299cbcc0475d41285b7d0dd13f3058fea1715a8021fcbb6`.

@@ -1,33 +1,33 @@
 group	word	label	downstream	direct	reading
-Physical models and conventions	point in time	point_in_time_s1	205696	33	an instant of time
-Mathematics	point	point_s1	205493	125	a geometric element that has position but no extension
-Physical models and conventions	space	space_s1	205483	277	the unlimited expanse in which everything is located
-Mathematics	be	be_s2	205156	13867	have the quality of being; (copula, used with an adjective or a predicate noun)
-Mathematics	same	same_s3	204404	621	same in identity
-Physical models and conventions	second	second_s1	201009	124	1/60 of a minute; the basic unit of time adopted under the Systeme International d'Unites
-Physical models and conventions	electron	electron_s1	200968	143	an elementary particle with negative charge
-Physical models and conventions	gluon	gluon_s1	200960	7	a gauge boson that mediates strong interaction among quarks
-Physical models and conventions	down quark	down_quark_s1	200959	2	a stable quark with an electric charge of -1/3 and a mass 607 times that of an electron
-Physical models and conventions	up quark	up_quark_s1	200959	2	a stable quark with an electric charge of +2/3 and a mass 607 times that of an electron
-Mathematics	area	area_s6	200685	222	the extent of a 2-dimensional surface enclosed within a boundary
-Physical models and conventions	cell	cell_s2	200058	525	(biology) the basic structural and functional unit of all organisms; they may exist as independent units of life (as in monads) or may form colonies or tissues as in higher plants and animals
-Physical models and conventions	stimulus	stimulus_s1	199883	147	any stimulating information or event; acts to arouse action
-Grammar only	personally	personally_s1	194377	1	as yourself
-Mathematics	fixed	fixed_s1	193668	154	(of a number) having a fixed and unchanging value
-Physical models and conventions	unit	unit_s1	192397	930	any division of quantity accepted as a standard of measurement or exchange
-Physical models and conventions	artifact	artifact_s1	191350	67	a man-made object taken as a whole
-Mathematics	function	function_s1	190831	218	(mathematics) a mathematical relation such that each element of a given set (the domain of the function) is associated with an element of another set (the range of the function)
-Grammar only	alone	alone_s6	162055	4	without anybody else or anything else
-Physical models and conventions	entropy	entropy_s2	160016	7	(thermodynamics) a thermodynamic quantity representing the amount of energy in a system that is no longer available for doing mechanical work
-Mathematics	angle	angle_s1	155611	216	the space between two lines or planes that intersect; the inclination of one line to another; measured in degrees or radians
-Mathematics	division	division_s11	153325	10	an arithmetic operation that is the inverse of multiplication; the quotient of two numbers is computed
-Mathematics	parallel	parallel_s7	150524	187	being everywhere equidistant and not intersecting
-Physical models and conventions	orbit	orbit_s1	146875	68	the (usually elliptical) path described by one celestial body in its revolution about another
-Physical models and conventions	signal	signal_s3	143700	12	an electric quantity (voltage or current or field strength) whose modulation represents coded information about the source from which it comes
-Mathematics	right angle	right_angle_s1	141168	78	the 90 degree angle between two perpendicular lines
-Grammar only	first	first_s13	138061	86	before anything else
-Mathematics	difference	difference_s5	130589	25	the number that remains after subtraction; the number that when added to the subtrahend gives the minuend
-Mathematics	fourth	fourth_s1	115813	11	following the third position; number four in a countable series
+Physical models and conventions	point in time	point_in_time_s1	205706	33	an instant of time
+Mathematics	point	point_s1	205503	125	a geometric element that has position but no extension
+Physical models and conventions	space	space_s1	205493	277	the unlimited expanse in which everything is located
+Mathematics	be	be_s2	205166	13867	have the quality of being; (copula, used with an adjective or a predicate noun)
+Mathematics	same	same_s3	204416	621	same in identity
+Physical models and conventions	second	second_s1	201042	124	1/60 of a minute; the basic unit of time adopted under the Systeme International d'Unites
+Physical models and conventions	electron	electron_s1	200996	143	an elementary particle with negative charge
+Physical models and conventions	gluon	gluon_s1	200988	7	a gauge boson that mediates strong interaction among quarks
+Physical models and conventions	down quark	down_quark_s1	200987	2	a stable quark with an electric charge of -1/3 and a mass 607 times that of an electron
+Physical models and conventions	up quark	up_quark_s1	200987	2	a stable quark with an electric charge of +2/3 and a mass 607 times that of an electron
+Mathematics	area	area_s6	200718	222	the extent of a 2-dimensional surface enclosed within a boundary
+Physical models and conventions	cell	cell_s2	200085	525	(biology) the basic structural and functional unit of all organisms; they may exist as independent units of life (as in monads) or may form colonies or tissues as in higher plants and animals
+Physical models and conventions	stimulus	stimulus_s1	199910	147	any stimulating information or event; acts to arouse action
+Grammar only	personally	personally_s1	194106	1	as yourself
+Mathematics	fixed	fixed_s1	193398	154	(of a number) having a fixed and unchanging value
+Physical models and conventions	unit	unit_s1	192087	930	any division of quantity accepted as a standard of measurement or exchange
+Physical models and conventions	artifact	artifact_s1	191037	67	a man-made object taken as a whole
+Mathematics	function	function_s1	190492	218	(mathematics) a mathematical relation such that each element of a given set (the domain of the function) is associated with an element of another set (the range of the function)
+Grammar only	alone	alone_s6	162019	4	without anybody else or anything else
+Physical models and conventions	entropy	entropy_s2	159984	7	(thermodynamics) a thermodynamic quantity representing the amount of energy in a system that is no longer available for doing mechanical work
+Mathematics	angle	angle_s1	155507	216	the space between two lines or planes that intersect; the inclination of one line to another; measured in degrees or radians
+Mathematics	division	division_s11	153317	10	an arithmetic operation that is the inverse of multiplication; the quotient of two numbers is computed
+Mathematics	parallel	parallel_s7	150456	187	being everywhere equidistant and not intersecting
+Physical models and conventions	orbit	orbit_s1	146803	68	the (usually elliptical) path described by one celestial body in its revolution about another
+Physical models and conventions	signal	signal_s3	143628	12	an electric quantity (voltage or current or field strength) whose modulation represents coded information about the source from which it comes
+Mathematics	right angle	right_angle_s1	141138	78	the 90 degree angle between two perpendicular lines
+Grammar only	first	first_s13	137976	86	before anything else
+Mathematics	difference	difference_s5	130532	25	the number that remains after subtraction; the number that when added to the subtrahend gives the minuend
+Mathematics	fourth	fourth_s1	115783	11	following the third position; number four in a countable series
 Mathematics	multiplication	multiplication_s3	16122	9	an arithmetic operation that is the inverse of division; the product of two numbers is computed
 Mathematics	toroidal	toroidal_s1	9193	7	of or relating to or shaped like a toroid; doughnut shaped
 Mathematics	wave	wave_s7	3082	69	an undulating curve

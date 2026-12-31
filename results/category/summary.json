@@ -1,30 +1,30 @@
 {
   "senses": 206954,
-  "edges": 1140883,
-  "starts": 105,
+  "edges": 1140892,
+  "starts": 102,
   "models": 52,
   "unlinked": 31,
-  "longest": 534,
-  "mean": 327.6388569440552,
+  "longest": 532,
+  "mean": 325.67673975859367,
   "thresholds": [
     [
       50,
-      105
+      102
     ],
     [
       90,
-      105
+      102
     ],
     [
       95,
-      105
+      102
     ],
     [
       99,
-      105
+      102
     ]
   ],
-  "at_100": 47263,
+  "at_100": 55119,
   "supplement_labels": [
     "serbia_s2",
     "south_sudan_s1",
@@ -41,16 +41,16 @@
     "person_s4"
   ],
   "grammar_forms": 2489,
-  "start_synonym_groups": 104,
+  "start_synonym_groups": 101,
   "supplied_inputs": {
     "Physical models and conventions": 20,
     "Mathematics": 32,
     "Grammar only": 31
   },
-  "checked_revisions": 814,
+  "checked_revisions": 918,
   "selected": {
     "sage_s3": {
-      "depth": 410,
+      "depth": 408,
       "inputs": [
         "various_s4",
         "plant_s2",
@@ -60,7 +60,7 @@
       ]
     },
     "rosinweed_s2": {
-      "depth": 345,
+      "depth": 344,
       "inputs": [
         "various_s4",
         "western_s5",
@@ -79,7 +79,7 @@
       ]
     },
     "france_s1": {
-      "depth": 316,
+      "depth": 315,
       "inputs": [
         "country_s1",
         "western_s5",
@@ -91,7 +91,7 @@
       ]
     },
     "europe_s1": {
-      "depth": 208,
+      "depth": 207,
       "inputs": [
         "second_s13",
         "small_s3",
@@ -110,7 +110,7 @@
       ]
     },
     "continent_s1": {
-      "depth": 207,
+      "depth": 206,
       "inputs": [
         "large_s2",
         "landmass_s1",
@@ -118,7 +118,7 @@
       ]
     },
     "wine_s1": {
-      "depth": 391,
+      "depth": 389,
       "inputs": [
         "ferment_s6",
         "juice_s1",
@@ -127,7 +127,7 @@
       ]
     },
     "tuscany_s1": {
-      "depth": 316,
+      "depth": 315,
       "inputs": [
         "region_s1",
         "central_s3",
@@ -147,7 +147,7 @@
       ]
     },
     "date_s6": {
-      "depth": 200,
+      "depth": 199,
       "inputs": [
         "day_s1",
         "month_s1",
@@ -158,7 +158,7 @@
       ]
     },
     "cognac_s1": {
-      "depth": 478,
+      "depth": 476,
       "inputs": [
         "brandy_s1",
         "high_quality_s1",
@@ -173,7 +173,7 @@
       ]
     },
     "armagnac_s1": {
-      "depth": 393,
+      "depth": 391,
       "inputs": [
         "dry_s9",
         "brandy_s1",
@@ -186,7 +186,7 @@
       ]
     },
     "chianti_s1": {
-      "depth": 444,
+      "depth": 442,
       "inputs": [
         "dry_s9",
         "red_s5",
@@ -201,7 +201,7 @@
       ]
     },
     "brandy_s1": {
-      "depth": 392,
+      "depth": 390,
       "inputs": [
         "liquor_s1",
         "distil_s2",
@@ -212,7 +212,7 @@
       ]
     },
     "cognac_s2": {
-      "depth": 477,
+      "depth": 475,
       "inputs": [
         "district_s1",
         "western_s5",
@@ -222,7 +222,7 @@
       ]
     },
     "armagnac_s2": {
-      "depth": 318,
+      "depth": 317,
       "inputs": [
         "district_s1",
         "gascony_s1",
@@ -231,7 +231,7 @@
       ]
     },
     "chianti_s2": {
-      "depth": 443,
+      "depth": 441,
       "inputs": [
         "hilly_s1",
         "region_s1",
@@ -242,7 +242,7 @@
       ]
     },
     "gregorian_calendar_s1": {
-      "depth": 467,
+      "depth": 465,
       "inputs": [
         "solar_calendar_s1",
         "introduce_s2",
@@ -289,7 +289,7 @@
       ]
     },
     "color_spectrum_s1": {
-      "depth": 322,
+      "depth": 321,
       "inputs": [
         "array_s1",
         "color_s1",
@@ -301,7 +301,7 @@
       ]
     },
     "visible_spectrum_s1": {
-      "depth": 322,
+      "depth": 321,
       "inputs": [
         "array_s1",
         "color_s1",
@@ -338,7 +338,7 @@
       ]
     },
     "printing_s3": {
-      "depth": 214,
+      "depth": 213,
       "inputs": [
         "reproduction_s4",
         "written_symbol_s1",
@@ -351,14 +351,14 @@
       ]
     },
     "print_s11": {
-      "depth": 215,
+      "depth": 214,
       "inputs": [
         "reproduce_s1",
         "printing_s3"
       ]
     },
     "publication_s1": {
-      "depth": 216,
+      "depth": 215,
       "inputs": [
         "print_s11",
         "copy_s2",
@@ -368,14 +368,14 @@
       ]
     },
     "print_s1": {
-      "depth": 217,
+      "depth": 216,
       "inputs": [
         "text_s1",
         "publication_s1"
       ]
     },
     "print_s8": {
-      "depth": 218,
+      "depth": 217,
       "inputs": [
         "put_s3",
         "work_s2",
@@ -384,7 +384,7 @@
       ]
     },
     "printer_s2": {
-      "depth": 322,
+      "depth": 321,
       "inputs": [
         "computer_s1",
         "science_s1",
@@ -395,7 +395,7 @@
       ]
     },
     "photography_s3": {
-      "depth": 329,
+      "depth": 328,
       "inputs": [
         "occupation_s1",
         "take_s3",
@@ -433,7 +433,7 @@
       ]
     },
     "attack_s1": {
-      "depth": 401,
+      "depth": 399,
       "inputs": [
         "attack_s5",
         "military_force_s1",
@@ -463,7 +463,7 @@
       ]
     },
     "fight_s2": {
-      "depth": 229,
+      "depth": 228,
       "inputs": [
         "contest_s2",
         "struggle_s2",
@@ -472,7 +472,7 @@
       ]
     },
     "armed_forces_s1": {
-      "depth": 229,
+      "depth": 228,
       "inputs": [
         "group_s1",
         "people_s1",
@@ -483,7 +483,7 @@
       ]
     },
     "military_service_s1": {
-      "depth": 230,
+      "depth": 229,
       "inputs": [
         "branch_s1",
         "nation_s1",
@@ -491,7 +491,7 @@
       ]
     },
     "military_service_s3": {
-      "depth": 230,
+      "depth": 229,
       "inputs": [
         "work_s1",
         "person_s1",
@@ -502,7 +502,7 @@
       ]
     },
     "conscription_s1": {
-      "depth": 231,
+      "depth": 230,
       "inputs": [
         "compulsory_s1",
         "military_service_s3"
@@ -539,7 +539,7 @@
       ]
     },
     "orderly_s1": {
-      "depth": 271,
+      "depth": 270,
       "inputs": [
         "soldier_s1",
         "assign_s1",
@@ -550,7 +550,7 @@
       ]
     },
     "batman_s1": {
-      "depth": 318,
+      "depth": 317,
       "inputs": [
         "orderly_s1",
         "assign_s1",
@@ -634,7 +634,7 @@
       ]
     },
     "parasympathetic_nervous_system_s1": {
-      "depth": 261,
+      "depth": 260,
       "inputs": [
         "part_s1",
         "autonomic_nervous_system_s1",
@@ -644,7 +644,7 @@
       ]
     },
     "parasympathetic_s1": {
-      "depth": 261,
+      "depth": 260,
       "inputs": [
         "part_s1",
         "autonomic_nervous_system_s1",
@@ -662,7 +662,7 @@
       ]
     },
     "adoption_s2": {
-      "depth": 273,
+      "depth": 272,
       "inputs": [
         "legal_s1",
         "process_s1",
@@ -680,7 +680,7 @@
       ]
     },
     "taxonomy_s3": {
-      "depth": 255,
+      "depth": 254,
       "inputs": [
         "practice_s1",
         "classify_s1",
@@ -692,14 +692,14 @@
       ]
     },
     "loved_one_s1": {
-      "depth": 201,
+      "depth": 200,
       "inputs": [
         "person_s1",
         "love_s7"
       ]
     },
     "generation_s2": {
-      "depth": 275,
+      "depth": 274,
       "inputs": [
         "group_s1",
         "organism_s1",
@@ -709,7 +709,7 @@
       ]
     },
     "thrust_s9": {
-      "depth": 213,
+      "depth": 212,
       "inputs": [
         "force_s11",
         "someone_s1",
@@ -718,8 +718,323 @@
         "want_s5"
       ]
     },
+    "body_s1": {
+      "depth": 29,
+      "inputs": [
+        "organism_s1"
+      ]
+    },
+    "human_body_s1": {
+      "depth": 30,
+      "inputs": [
+        "body_s1",
+        "human_being_s1"
+      ]
+    },
+    "human_head_s1": {
+      "depth": 41,
+      "inputs": [
+        "head_s1",
+        "human_being_s1"
+      ]
+    },
+    "forehead_s1": {
+      "depth": 42,
+      "inputs": [
+        "part_s1",
+        "face_s1",
+        "eye_s1"
+      ]
+    },
+    "skull_s1": {
+      "depth": 252,
+      "inputs": [
+        "bony_s2",
+        "skeleton_s3",
+        "head_s1",
+        "vertebrate_s1"
+      ]
+    },
+    "neck_s1": {
+      "depth": 41,
+      "inputs": [
+        "part_s1",
+        "organism_s1",
+        "human_s2",
+        "animal_s1",
+        "connect_s1",
+        "head_s1",
+        "rest_s1",
+        "body_s1"
+      ]
+    },
+    "position_s4": {
+      "depth": 174,
+      "inputs": [
+        "arrangement_s4",
+        "body_s1",
+        "limb_s1"
+      ]
+    },
+    "motion_s3": {
+      "depth": 197,
+      "inputs": [
+        "change_s4",
+        "position_s7",
+        "not_s1",
+        "entail_s3",
+        "change_of_location_s1"
+      ]
+    },
+    "deal_s10": {
+      "depth": 137,
+      "inputs": [
+        "act_s6",
+        "verbally_s2",
+        "form_s2",
+        "artistic_s2",
+        "expression_s3"
+      ]
+    },
+    "matrix_s1": {
+      "depth": 259,
+      "inputs": [
+        "mathematics_s1",
+        "rectangular_s1",
+        "array_s1",
+        "quantity_s1",
+        "expression_s6",
+        "set_out_s2",
+        "row_s1",
+        "column_s3",
+        "treat_s3",
+        "single_s4",
+        "element_s1",
+        "manipulate_s1",
+        "rule_s1"
+      ]
+    },
+    "imitate_s1": {
+      "depth": 151,
+      "inputs": [
+        "reproduce_s1",
+        "someone_s1",
+        "behavior_s1",
+        "look_s3"
+      ]
+    },
+    "use_s8": {
+      "depth": 12,
+      "inputs": [
+        "make_s5",
+        "part_s1",
+        "do_s4",
+        "achieve_s1",
+        "particular_s4",
+        "purpose_s1"
+      ]
+    },
+    "put_to_work_s1": {
+      "depth": 10,
+      "inputs": [
+        "cause_s6",
+        "someone_s1",
+        "do_s4",
+        "work_s1"
+      ]
+    },
+    "job_s1": {
+      "depth": 90,
+      "inputs": [
+        "principal_s7",
+        "activity_s1",
+        "life_s1",
+        "do_s4",
+        "earn_s1",
+        "money_s1"
+      ]
+    },
+    "earn_s1": {
+      "depth": 89,
+      "inputs": [
+        "receive_s1",
+        "money_s1",
+        "work_s1",
+        "buy_s2",
+        "sell_s2"
+      ]
+    },
+    "pay_s2": {
+      "depth": 56,
+      "inputs": [
+        "give_s4",
+        "money_s1",
+        "someone_s1",
+        "usually_s1",
+        "exchange_s4"
+      ]
+    },
+    "hire_s3": {
+      "depth": 57,
+      "inputs": [
+        "agree_s2",
+        "pay_s2",
+        "someone_s1",
+        "work_s1",
+        "do_s4"
+      ]
+    },
+    "employee_s1": {
+      "depth": 99,
+      "inputs": [
+        "worker_s1",
+        "hire_s3",
+        "perform_s1",
+        "job_s1"
+      ]
+    },
+    "chartered_s1": {
+      "depth": 227,
+      "inputs": [
+        "hire_s4",
+        "exclusive_s2",
+        "temporary_s2",
+        "use_s1",
+        "group_s1",
+        "traveler_s1"
+      ]
+    },
+    "union_s1": {
+      "depth": 199,
+      "inputs": [
+        "organization_s1",
+        "employee_s1",
+        "form_s17",
+        "bargain_s4",
+        "employer_s1"
+      ]
+    },
+    "chemical_compound_s1": {
+      "depth": 47,
+      "inputs": [
+        "substance_s1",
+        "chemical_bond_s1",
+        "connect_s1",
+        "atom_s1",
+        "different_s1",
+        "chemical_element_s1",
+        "definite_s1",
+        "ratio_s1"
+      ]
+    },
+    "bound_s10": {
+      "depth": 266,
+      "inputs": [
+        "hold_s16",
+        "element_s3",
+        "substance_s1",
+        "material_s1",
+        "chemical_s2",
+        "physical_s3",
+        "union_s4"
+      ]
+    },
+    "zygote_s1": {
+      "depth": 335,
+      "inputs": [
+        "genetics_s1",
+        "diploid_s2",
+        "cell_s2",
+        "result_s7",
+        "union_s9",
+        "haploid_s2",
+        "spermatozoon_s1",
+        "ovum_s1",
+        "include_s1",
+        "organism_s1",
+        "develop_s1"
+      ]
+    },
+    "head_s1": {
+      "depth": 40,
+      "inputs": [
+        "part_s1",
+        "animal_s1",
+        "body_s1",
+        "sense_organ_s1",
+        "eye_s1",
+        "group_s4",
+        "usually_s1",
+        "front_s1",
+        "human_s1",
+        "top_s1"
+      ]
+    },
+    "caput_s2": {
+      "depth": 40,
+      "inputs": [
+        "part_s1",
+        "animal_s1",
+        "body_s1",
+        "sense_organ_s1",
+        "eye_s1",
+        "group_s4",
+        "usually_s1",
+        "front_s1",
+        "human_s1",
+        "top_s1"
+      ]
+    },
+    "face_s1": {
+      "depth": 41,
+      "inputs": [
+        "front_s1",
+        "part_s1",
+        "person_s1",
+        "head_s1"
+      ]
+    },
+    "human_face_s1": {
+      "depth": 41,
+      "inputs": [
+        "front_s1",
+        "part_s1",
+        "person_s1",
+        "head_s1"
+      ]
+    },
+    "body_s5": {
+      "depth": 81,
+      "inputs": [
+        "body_s1",
+        "exclude_s3",
+        "head_s1",
+        "neck_s1",
+        "limb_s1"
+      ]
+    },
+    "trunk_s3": {
+      "depth": 81,
+      "inputs": [
+        "body_s1",
+        "exclude_s3",
+        "head_s1",
+        "neck_s1",
+        "limb_s1"
+      ]
+    },
+    "torso_s1": {
+      "depth": 81,
+      "inputs": [
+        "body_s1",
+        "exclude_s3",
+        "head_s1",
+        "neck_s1",
+        "limb_s1"
+      ]
+    },
     "kinship_s2": {
-      "depth": 276,
+      "depth": 275,
       "inputs": [
         "connection_s1",
         "person_s1",
@@ -729,7 +1044,7 @@
       ]
     },
     "relationship_s4": {
-      "depth": 276,
+      "depth": 275,
       "inputs": [
         "connection_s1",
         "person_s1",
@@ -739,7 +1054,7 @@
       ]
     },
     "family_relationship_s1": {
-      "depth": 276,
+      "depth": 275,
       "inputs": [
         "connection_s1",
         "person_s1",

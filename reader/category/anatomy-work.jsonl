@@ -1,0 +1,104 @@
+{"label":"side_s4","text":"a [[part|part_s1]] of the [[surface|surface_s2]] of an [[object|object_s1]]","reason":"The surface already means the outer boundary. Forming part of it does not mean giving it a shape."}
+{"label":"face_s6","text":"a [[part|part_s1]] of the [[surface|surface_s2]] of an [[object|object_s1]]","reason":"The surface already means the outer boundary. Forming part of it does not mean giving it a shape."}
+{"label":"top_s1","text":"the [[upper|upper_s5]] [[part|part_s1]] of something","reason":"Upper marks a spatial direction. There need not be exactly two parts."}
+{"label":"human_body_s1","text":"the [[body|body_s1]] of a [[human being|human_being_s1]]","reason":"Name the whole organism directly, without a discussion of alternative names."}
+{"label":"head_s1","text":"the [[part|part_s1]] of an [[animal|animal_s1]]’s [[body|body_s1]] where [[sense organs|sense_organ_s1]] such as the [[eyes|eye_s1]] are [[grouped|group_s4]], [[usually|usually_s1]] at the [[front|front_s1]] or, in [[humans|human_s1]], at the [[top|top_s1]]","reason":"Identify the body region by position and sensory organs. Brain, skull and face can then use head without a return."}
+{"label":"caput_s2","text":"the [[part|part_s1]] of an [[animal|animal_s1]]’s [[body|body_s1]] where [[sense organs|sense_organ_s1]] such as the [[eyes|eye_s1]] are [[grouped|group_s4]], [[usually|usually_s1]] at the [[front|front_s1]] or, in [[humans|human_s1]], at the [[top|top_s1]]","reason":"Identify the body region by position and sensory organs. Brain, skull and face can then use head without a return."}
+{"label":"face_s1","text":"the [[front|front_s1]] [[part|part_s1]] of a [[person|person_s1]]’s [[head|head_s1]]","reason":"The region is identifiable before its subparts. Keep the boundaries in a separate linked description."}
+{"label":"human_face_s1","text":"the [[front|front_s1]] [[part|part_s1]] of a [[person|person_s1]]’s [[head|head_s1]]","reason":"The region is identifiable before its subparts. Keep the boundaries in a separate linked description."}
+{"label":"position_s4","relink":{"body_s5":"body_s1"},"reason":"Posture includes the whole body. Its definition should not exclude the head, neck and limbs."}
+{"label":"posture_s1","relink":{"body_s5":"body_s1"},"reason":"Posture includes the whole body. Its definition should not exclude the head, neck and limbs."}
+{"label":"attitude_s2","relink":{"body_s5":"body_s1"},"reason":"Posture includes the whole body. Its definition should not exclude the head, neck and limbs."}
+{"label":"motion_s3","relink":{"position_s4":"position_s7"},"reason":"A change in spatial position does not assume that the moving thing has a torso or limbs."}
+{"label":"movement_s1","relink":{"position_s4":"position_s7"},"reason":"A change in spatial position does not assume that the moving thing has a torso or limbs."}
+{"label":"move_s3","relink":{"position_s4":"position_s7"},"reason":"A change in spatial position does not assume that the moving thing has a torso or limbs."}
+{"label":"motility_s2","relink":{"position_s4":"position_s7"},"reason":"A change in spatial position does not assume that the moving thing has a torso or limbs."}
+{"label":"put_to_work_s1","text":"[[cause|cause_s6]] [[someone|someone_s1]] or something to [[do|do_s4]] [[work|work_s1]]","reason":"Putting something to work need not mean giving it paid employment."}
+{"label":"work_s19","text":"[[cause|cause_s6]] [[someone|someone_s1]] or something to [[do|do_s4]] [[work|work_s1]]","reason":"Putting something to work need not mean giving it paid employment."}
+{"label":"pay_s2","text":"[[give|give_s4]] [[money|money_s1]] to [[someone|someone_s1]], [[usually|usually_s1]] in [[exchange|exchange_s4]] for something","reason":"Payment involves an exchange, not a chemical reaction. Goods and services illustrate what may be received."}
+{"label":"hire_s3","text":"[[agree|agree_s2]] to [[pay|pay_s2]] [[someone|someone_s1]] for [[work|work_s1]] they are to [[do|do_s4]]","reason":"Hiring requires an agreement for work. It need not give the worker a principal occupation. Do not define this sense by a synonym or by itself."}
+{"label":"engage_s3","text":"[[agree|agree_s2]] to [[pay|pay_s2]] [[someone|someone_s1]] for [[work|work_s1]] they are to [[do|do_s4]]","reason":"Hiring requires an agreement for work. It need not give the worker a principal occupation. Do not define this sense by a synonym or by itself."}
+{"label":"bound_s10","relink":{"union_s1":"union_s4"},"reason":"Union here means a state of connection or unity. It does not refer to a labor organization."}
+{"label":"adhesion_s1","relink":{"union_s1":"union_s4"},"reason":"Union here means a state of connection or unity. It does not refer to a labor organization."}
+{"label":"disunion_s1","relink":{"union_s1":"union_s4"},"reason":"Union here means a state of connection or unity. It does not refer to a labor organization."}
+{"label":"incorporation_s1","relink":{"union_s1":"union_s4"},"reason":"Union here means a state of connection or unity. It does not refer to a labor organization."}
+{"label":"solidarity_s1","relink":{"union_s1":"union_s4"},"reason":"Union here means a state of connection or unity. It does not refer to a labor organization."}
+{"label":"theanthropism_s1","relink":{"union_s1":"union_s4"},"reason":"Union here means a state of connection or unity. It does not refer to a labor organization."}
+{"label":"incarnation_s2","relink":{"union_s1":"union_s4"},"reason":"Union here means a state of connection or unity. It does not refer to a labor organization."}
+{"label":"blessed_trinity_s1","text":"the [[Christian|christian_s2]] [[doctrine|doctrine_s1]] of three [[distinct|distinct_s1]] [[persons|person_s4]] [[united|unite_s1]] in one [[Godhead|godhead_s1]]","reason":"Describe the doctrine of unity without a labor union. The names of the three persons point back to the Trinity, so present them separately."}
+{"label":"holy_trinity_s1","text":"the [[Christian|christian_s2]] [[doctrine|doctrine_s1]] of three [[distinct|distinct_s1]] [[persons|person_s4]] [[united|unite_s1]] in one [[Godhead|godhead_s1]]","reason":"Describe the doctrine of unity without a labor union. The names of the three persons point back to the Trinity, so present them separately."}
+{"label":"sacred_trinity_s1","text":"the [[Christian|christian_s2]] [[doctrine|doctrine_s1]] of three [[distinct|distinct_s1]] [[persons|person_s4]] [[united|unite_s1]] in one [[Godhead|godhead_s1]]","reason":"Describe the doctrine of unity without a labor union. The names of the three persons point back to the Trinity, so present them separately."}
+{"label":"ecumenism_s1","relink":{"union_s1":"union_s4"},"reason":"Union here means a state of connection or unity. It does not refer to a labor organization."}
+{"label":"oecumenism_s1","relink":{"union_s1":"union_s4"},"reason":"Union here means a state of connection or unity. It does not refer to a labor organization."}
+{"label":"jugal_point_s1","relink":{"union_s1":"union_s4"},"reason":"Union here means a state of connection or unity. It does not refer to a labor organization."}
+{"label":"jugale_s1","relink":{"union_s1":"union_s4"},"reason":"Union here means a state of connection or unity. It does not refer to a labor organization."}
+{"label":"chemical_compound_s1","text":"a [[substance|substance_s1]] in which [[chemical bonds|chemical_bond_s1]] [[connect|connect_s1]] [[atoms|atom_s1]] of two or more [[different|different_s1]] [[chemical elements|chemical_element_s1]] in a [[definite|definite_s1]] [[ratio|ratio_s1]]","reason":"State what chemically unites the atoms. The original union link went to collective bargaining and ingredient returned to compound."}
+{"label":"conjugate_s7","relink":{"union_s1":"union_s9"},"reason":"This occurrence of union describes separate parts joining. Collective bargaining is unrelated."}
+{"label":"conjugated_s1","relink":{"union_s1":"union_s9"},"reason":"This occurrence of union describes separate parts joining. Collective bargaining is unrelated."}
+{"label":"hydride_s1","relink":{"union_s1":"union_s9"},"reason":"This occurrence of union describes separate parts joining. Collective bargaining is unrelated."}
+{"label":"synthesis_s1","relink":{"union_s1":"union_s9"},"reason":"This occurrence of union describes separate parts joining. Collective bargaining is unrelated."}
+{"label":"zygote_s1","relink":{"union_s1":"union_s9"},"reason":"This occurrence of union describes separate parts joining. Collective bargaining is unrelated."}
+{"label":"fertilized_ovum_s1","relink":{"union_s1":"union_s9"},"reason":"This occurrence of union describes separate parts joining. Collective bargaining is unrelated."}
+{"label":"isogamy_s1","relink":{"union_s1":"union_s9"},"reason":"This occurrence of union describes separate parts joining. Collective bargaining is unrelated."}
+{"label":"anisogamy_s1","relink":{"union_s1":"union_s9"},"reason":"This occurrence of union describes separate parts joining. Collective bargaining is unrelated."}
+{"label":"genital_system_s1","relink":{"union_s1":"union_s9"},"reason":"This occurrence of union describes separate parts joining. Collective bargaining is unrelated."}
+{"label":"reproductive_system_s1","relink":{"union_s1":"union_s9"},"reason":"This occurrence of union describes separate parts joining. Collective bargaining is unrelated."}
+{"label":"accessory_hemiazygos_vein_s1","relink":{"union_s1":"union_s9"},"reason":"This occurrence of union describes separate parts joining. Collective bargaining is unrelated."}
+{"label":"accessory_hemiazygous_vein_s1","relink":{"union_s1":"union_s9"},"reason":"This occurrence of union describes separate parts joining. Collective bargaining is unrelated."}
+{"label":"central_vein_of_retina_s1","relink":{"union_s1":"union_s9"},"reason":"This occurrence of union describes separate parts joining. Collective bargaining is unrelated."}
+{"label":"common_facial_vein_s1","relink":{"union_s1":"union_s9"},"reason":"This occurrence of union describes separate parts joining. Collective bargaining is unrelated."}
+{"label":"inferior_vena_cava_s1","relink":{"union_s1":"union_s9"},"reason":"This occurrence of union describes separate parts joining. Collective bargaining is unrelated."}
+{"label":"left_gastric_vein_s1","relink":{"union_s1":"union_s9"},"reason":"This occurrence of union describes separate parts joining. Collective bargaining is unrelated."}
+{"label":"obturator_vein_s1","relink":{"union_s1":"union_s9"},"reason":"This occurrence of union describes separate parts joining. Collective bargaining is unrelated."}
+{"label":"postcava_s1","relink":{"union_s1":"union_s9"},"reason":"This occurrence of union describes separate parts joining. Collective bargaining is unrelated."}
+{"label":"vena_centrales_retinae_s1","relink":{"union_s1":"union_s9"},"reason":"This occurrence of union describes separate parts joining. Collective bargaining is unrelated."}
+{"label":"vena_gastrica_sinistra_s1","relink":{"union_s1":"union_s9"},"reason":"This occurrence of union describes separate parts joining. Collective bargaining is unrelated."}
+{"label":"vena_hemiazygos_accessoria_s1","relink":{"union_s1":"union_s9"},"reason":"This occurrence of union describes separate parts joining. Collective bargaining is unrelated."}
+{"label":"vena_obturatoria_s1","relink":{"union_s1":"union_s9"},"reason":"This occurrence of union describes separate parts joining. Collective bargaining is unrelated."}
+{"label":"fusion_bomb_s1","relink":{"union_s1":"union_s9"},"reason":"This occurrence of union describes separate parts joining. Collective bargaining is unrelated."}
+{"label":"h-bomb_s1","relink":{"union_s1":"union_s9"},"reason":"This occurrence of union describes separate parts joining. Collective bargaining is unrelated."}
+{"label":"hydrogen_bomb_s1","relink":{"union_s1":"union_s9"},"reason":"This occurrence of union describes separate parts joining. Collective bargaining is unrelated."}
+{"label":"thermonuclear_bomb_s1","relink":{"union_s1":"union_s9"},"reason":"This occurrence of union describes separate parts joining. Collective bargaining is unrelated."}
+{"label":"united_methodist_church_s1","relink":{"union_s1":"union_s9"},"reason":"This occurrence of union describes separate parts joining. Collective bargaining is unrelated."}
+{"label":"articles_of_confederation_s1","relink":{"union_s1":"union_s7"},"reason":"The union of states is political, not a union of employees."}
+{"label":"union_s10","relink":{"union_s1":"union_s7"},"reason":"The union of states is political, not a union of employees."}
+{"label":"deal_s10","relink":{"expression_s1":"expression_s3"},"reason":"Artistic expression communicates ideas. It need not involve a human face."}
+{"label":"address_s16","relink":{"expression_s1":"expression_s3"},"reason":"Artistic expression communicates ideas. It need not involve a human face."}
+{"label":"cover_s15","relink":{"expression_s1":"expression_s3"},"reason":"Artistic expression communicates ideas. It need not involve a human face."}
+{"label":"handle_s4","relink":{"expression_s1":"expression_s3"},"reason":"Artistic expression communicates ideas. It need not involve a human face."}
+{"label":"plow_s3","relink":{"expression_s1":"expression_s3"},"reason":"Artistic expression communicates ideas. It need not involve a human face."}
+{"label":"treat_s6","relink":{"expression_s1":"expression_s3"},"reason":"Artistic expression communicates ideas. It need not involve a human face."}
+{"label":"spirit_s7","relink":{"expression_s1":"expression_s3"},"reason":"Energy or emphasis may appear in the communication of ideas. A facial display is not required."}
+{"label":"life_s9","relink":{"expression_s1":"expression_s3"},"reason":"Energy or emphasis may appear in the communication of ideas. A facial display is not required."}
+{"label":"sprightliness_s1","relink":{"expression_s1":"expression_s3"},"reason":"Energy or emphasis may appear in the communication of ideas. A facial display is not required."}
+{"label":"liveliness_s2","relink":{"expression_s1":"expression_s3"},"reason":"Energy or emphasis may appear in the communication of ideas. A facial display is not required."}
+{"label":"emphatic_s3","text":"[[strong|strong_s1]] and [[definite|definite_s1]] in [[expression|expression_s3]] or [[action|action_s1]]","reason":"Describe strength of expression directly without presuming a facial expression or first looking up the synonym forceful."}
+{"label":"precise_s2","text":"[[matching|match_s10]] the [[facts|fact_s1]] or [[truth|truth_s1]] without [[error|error_s1]]","reason":"Use the established reading of accurate in the same group. Ideas and expressions are examples, and accurate must not be required via rigorous."}
+{"label":"exact_s4","text":"[[matching|match_s10]] the [[facts|fact_s1]] or [[truth|truth_s1]] without [[error|error_s1]]","reason":"Use the established reading of accurate in the same group. Ideas and expressions are examples, and accurate must not be required via rigorous."}
+{"label":"informally_s2","relink":{"expression_s1":"expression_s4"},"reason":"The expression in this context is linguistic, not facial."}
+{"label":"colloquially_s1","relink":{"expression_s1":"expression_s4"},"reason":"The expression in this context is linguistic, not facial."}
+{"label":"conversationally_s1","relink":{"expression_s1":"expression_s4"},"reason":"The expression in this context is linguistic, not facial."}
+{"label":"incorrect_s3","relink":{"expression_s1":"expression_s4"},"reason":"The expression in this context is linguistic, not facial."}
+{"label":"matrix_s1","relink":{"expression_s1":"expression_s6"},"reason":"Mathematical expressions are symbolic, not facial."}
+{"label":"reduce_s4","relink":{"expression_s1":"expression_s6"},"reason":"Mathematical expressions are symbolic, not facial."}
+{"label":"witty_s1","text":"[[expressing|express_s4]] [[ideas|idea_s1]] in a [[clever|clever_s2]] and [[amusing|amusing_s1]] [[way|way_s1]]","reason":"Wit concerns how an idea is expressed and does not require a facial expression."}
+{"label":"expressive_s1","text":"[[making|make_s5]] a [[feeling|feeling_s1]] or [[idea|idea_s1]] [[perceptible|perceptible_s1]]","reason":"A gesture, a piece of music or an arrangement of words can be expressive without a face."}
+{"label":"upper_s5","text":"at a [[greater|great_s2]] [[height|height_s1]]","reason":"The spatial comparison needed for the top of a body involves height. It requires no specification of a measurement."}
+{"label":"use_s8","text":"[[make|make_s5]] something [[part|part_s1]] of what you [[do|do_s4]] to [[achieve|achieve_s1]] a [[particular|particular_s4]] [[purpose|purpose_s1]]","reason":"Using an object need not put an employee to work. Express the role of the object in an intentional action directly."}
+{"label":"chartered_s1","relink":{"hire_s3":"hire_s4"},"reason":"Hiring a vehicle for exclusive use is renting it, not employing it."}
+{"label":"hired_s2","relink":{"hire_s3":"hire_s4"},"reason":"Hiring a vehicle for exclusive use is renting it, not employing it."}
+{"label":"leased_s1","relink":{"hire_s3":"hire_s4"},"reason":"Hiring a vehicle for exclusive use is renting it, not employing it."}
+{"label":"copy_s6","relink":{"look_s1":"look_s3"},"reason":"Copying how someone looks can involve their whole appearance rather than a facial expression."}
+{"label":"imitate_s1","relink":{"look_s1":"look_s3"},"reason":"Copying how someone looks can involve their whole appearance rather than a facial expression."}
+{"label":"simulate_s1","relink":{"look_s1":"look_s3"},"reason":"Copying how someone looks can involve their whole appearance rather than a facial expression."}
+{"label":"bodily_cavity_s1","relink":{"body_s5":"body_s1"},"reason":"A body cavity can be in the head or elsewhere in the body."}
+{"label":"cavity_s4","relink":{"body_s5":"body_s1"},"reason":"A body cavity can be in the head or elsewhere in the body."}
+{"label":"cavum_s1","relink":{"body_s5":"body_s1"},"reason":"A body cavity can be in the head or elsewhere in the body."}
+{"label":"appendage_s1","relink":{"body_s5":"body_s1"},"reason":"A projecting body part need not project from the trunk."}
+{"label":"extremity_s1","relink":{"body_s5":"body_s1"},"reason":"A projecting body part need not project from the trunk."}
+{"label":"member_s3","relink":{"body_s5":"body_s1"},"reason":"A projecting body part need not project from the trunk."}
+{"label":"internal_organ_s1","relink":{"body_s5":"body_s1"},"reason":"Internal organs are inside the body, which includes the head."}
+{"label":"viscus_s1","relink":{"body_s5":"body_s1"},"reason":"Internal organs are inside the body, which includes the head."}
+{"label":"body_s5","text":"the [[body|body_s1]] [[excluding|exclude_s3]] the [[head|head_s1]], [[neck|neck_s1]] and [[limbs|limb_s1]]","reason":"Keep the whole body and all three exclusions explicit. The narrower sense refers to the torso."}
+{"label":"torso_s1","text":"the [[body|body_s1]] [[excluding|exclude_s3]] the [[head|head_s1]], [[neck|neck_s1]] and [[limbs|limb_s1]]","reason":"Keep the whole body and all three exclusions explicit. The narrower sense refers to the torso."}
+{"label":"trunk_s3","text":"the [[body|body_s1]] [[excluding|exclude_s3]] the [[head|head_s1]], [[neck|neck_s1]] and [[limbs|limb_s1]]","reason":"Keep the whole body and all three exclusions explicit. The narrower sense refers to the torso."}

@@ -38,6 +38,9 @@ Use the HTML intended for publication. Check the release at desktop width and ph
 - [ ] Follow both autonomic branches to **autonomic nervous system**, then **nervous system** and **gland** to **organ**. Neither branch requires the other. Check **accord** does not depend on anatomy.
 - [ ] Follow the family sense of **relationship** to **adoption** to **parent**. Verify **taxonomy**, **generation**, **DNA** and **loved one** do not require legal adoption.
 - [ ] Follow figurative **thrust** to **force**. Confirm **prominent**, **salient**, **striking**, **outstanding** and **spectacular** use the attention sense of **focus** and have no path to figurative **thrust**.
+- [ ] Follow **face** to **head** to the whole **body**. Follow the torso reading to both the whole body and head. Open the optional **forehead** link in *face* and **face** in *head*. Verify the reverse dependencies are absent.
+- [ ] Follow **hire** to **work** and **pay**. Follow the optional **job** link to the task sense. Check **chartered** opens the rental reading and **employee** opens the employment reading. Verify **use** has no residual dependency on the phrase *put to work*.
+- [ ] Confirm **union** in *bound* opens the state of connection, **chemical compound** opens **chemical bonds**, and the labor sense of **union** still links to **employees**.
 
 ## Coverage and publication
 

@@ -159,7 +159,36 @@ requirements = {
     'loved_one_s1': ['love_s7'],
     'generation_s2': ['line_of_descent_s1'],
     'thrust_s9': ['force_s11','accept_s7'],
+    'body_s1': ['organism_s1'],
+    'human_body_s1': ['body_s1','human_being_s1'],
+    'human_head_s1': ['head_s1','human_being_s1'],
+    'forehead_s1': ['face_s1'],
+    'skull_s1': ['head_s1'],
+    'neck_s1': ['head_s1','body_s1'],
+    'position_s4': ['body_s1','limb_s1'],
+    'motion_s3': ['position_s7'],
+    'deal_s10': ['expression_s3'],
+    'matrix_s1': ['expression_s6'],
+    'imitate_s1': ['look_s3'],
+    'use_s8': ['do_s4','purpose_s1'],
+    'put_to_work_s1': ['do_s4','work_s1'],
+    'job_s1': ['earn_s1','money_s1'],
+    'earn_s1': ['work_s1'],
+    'pay_s2': ['money_s1','exchange_s4'],
+    'hire_s3': ['agree_s2','pay_s2','work_s1'],
+    'employee_s1': ['hire_s3','job_s1'],
+    'chartered_s1': ['hire_s4'],
+    'union_s1': ['employee_s1','employer_s1'],
+    'chemical_compound_s1': ['chemical_bond_s1','atom_s1','chemical_element_s1'],
+    'bound_s10': ['union_s4'],
+    'zygote_s1': ['union_s9'],
 }
+for label in ('head_s1','caput_s2'):
+    requirements[label]=['body_s1','animal_s1','sense_organ_s1','eye_s1']
+for label in ('face_s1','human_face_s1'):
+    requirements[label]=['head_s1','front_s1','person_s1']
+for label in ('body_s5','trunk_s3','torso_s1'):
+    requirements[label]=['body_s1','head_s1','neck_s1','limb_s1']
 family='kinship_s2 relationship_s4 family_relationship_s1'
 for label in family.split():
     requirements[label]=['blood_s4','marriage_s1','adoption_s2']
@@ -200,6 +229,14 @@ excludes('accord_s4 parasympathetic_nervous_system_s1 parasympathetic_s1','sympa
 excludes('adoption_s2 parent_s1 marriage_s1',family)
 excludes('relational_s1 taxonomy_s3 generation_s2 dna_s1 loved_one_s1 ungulate_s1 hoofed_mammal_s1','adoption_s2')
 excludes(salience,'thrust_s9')
+excludes('body_s1 human_body_s1','head_s1 face_s1 body_s5')
+excludes('head_s1 caput_s2','face_s1 brain_s1 skull_s1 neck_s1 body_s5')
+excludes('face_s1 human_face_s1','forehead_s1 chin_s1 ear_s3')
+excludes('motion_s3 movement_s1','position_s4 body_s5')
+excludes('body_s1 head_s1 face_s1 use_s8','hire_s3 work_s1 job_s1')
+excludes('pay_s2 work_s1 job_s1 job_s2 chartered_s1','hire_s3 employee_s1')
+excludes('hire_s3','job_s1 employee_s1 union_s1')
+excludes('chemical_compound_s1 compound_s2 bound_s10 zygote_s1','union_s1 employee_s1 hire_s3')
 for j in graph[index['deem_s1']]:
     excludes(labels[j],'hold_s14')
 assert index['human_s1'] in base and index['hold_s14'] in base
@@ -223,7 +260,7 @@ def revisions(file):
     return {index[json.loads(line)['label']] for line in
             (Path(__file__).parent/file).read_text().splitlines() if line.strip()}
 revised = set().union(*(revisions(file+'.jsonl') for file in
-                        ('specific','meanings','usage','people','foundations')))
+                        ('specific','meanings','usage','people','foundations','anatomy-work')))
 revised.update(index[l] for l in ('god_s2','deity_s1'))
 group_bit = Counter()
 for k,i in enumerate(sorted(revised)):

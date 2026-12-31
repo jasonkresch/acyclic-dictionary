@@ -46,6 +46,14 @@ Every explicit revision must pass the solver. The evaluator also checks that non
 
 The evaluator checks reachability across the full graph, including synonym groups. For example, a handwritten symbol must be understandable without a publication. Ordinary fear may be accompanied by an urge to flee or fight. Those two verbs are linked in optional context. The shared reader favors ordinary senses in exact spelling searches for *attack*, *fight*, *anxiety* and *orderly*. Explicit sense labels and the order in the dropdown stay fixed.
 
+## Whole bodies, faces and hiring
+
+[Anatomy and work](anatomy-work.jsonl) records each change. The whole body of an organism precedes the head. The front part of a person's head defines the anatomical face. The forehead depends on the face, and the skull depends on the head. Links to those landmarks in the reverse direction are optional context. The trunk sense of *body* takes the whole body, head, neck and limbs as inputs. The spatial sense of *position* allows motion without first learning human posture.
+
+The hiring sense requires work, payment and agreement. A single job illustrates that use. Employment as an occupation has a different scope. Renting a vehicle uses a separate sense of *hire*. The labor union takes employees as an input. The joining of parts and the state of being connected have their own senses. Chemical compounds depend on elements, atoms and bonds. The three entries for the Christian Trinity that used the labor sense of *union* now follow the wording of the existing Trinity entry and use the broader sense of *person*. The names of the three persons are linked as context.
+
+The source stored the phrase *put something to work* as a dependency of *use* without a continuous text link. The exporter associates that one verified phrase with its existing dependency before the solver replaces the gloss. This keeps unrelated structural inputs intact. The evaluator checks that understanding *use* requires neither employment nor work.
+
 ## Person and human
 
 [Person in everyday use](https://jasonkresch.github.io/acyclic-dictionary/dictionary/Acyclic-Dictionary-Shared.html#person_s1) means a human being. The separate [philosophical reading](https://jasonkresch.github.io/acyclic-dictionary/dictionary/Acyclic-Dictionary-Shared.html#person_s4) means an entity with a mind. Here a mind entails a first-person perspective. This is one philosophical use of the word. It makes no assumption about the species of the subject or its ability to reason. The examples explain the distinction and are optional.
