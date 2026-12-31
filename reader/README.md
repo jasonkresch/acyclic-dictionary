@@ -2,6 +2,10 @@
 
 [Download the reader](https://github.com/jasonkresch/acyclic-dictionary/raw/refs/heads/mathematical-kernel/dictionary/Acyclic-Dictionary-Shared.html) and open the file in a recent browser. Everything needed for reading is included in the HTML. Use the menu beside the headword to switch senses. The top search accepts a spelling, a sense label or many common inflected forms.
 
+## Mathematical audit
+
+[Search the 500 English starts](https://jasonkresch.github.io/acyclic-dictionary/dictionary/Acyclic-Dictionary-Shared.html#view-audit) by spelling, symbol, domain or assessment. [Grammar forms](https://jasonkresch.github.io/acyclic-dictionary/dictionary/Acyclic-Dictionary-Shared.html#view-audit-grammar) covers all 2,495 tagged forms. [Grammar-only inputs](https://jasonkresch.github.io/acyclic-dictionary/dictionary/Acyclic-Dictionary-Shared.html#view-audit-inputs) lets you measure coverage with a different selection of the 31 sense inputs. The comparison leaves the dictionary unchanged. See the [results and limits](../results/formal-audit/).
+
 ## Mathematical notation
 
 Try [not](https://jasonkresch.github.io/acyclic-dictionary/dictionary/Acyclic-Dictionary-Shared.html#not_s1), [one](https://jasonkresch.github.io/acyclic-dictionary/dictionary/Acyclic-Dictionary-Shared.html#one_s1), and [whole](https://jasonkresch.github.io/acyclic-dictionary/dictionary/Acyclic-Dictionary-Shared.html#whole_s2). A dotted link on *one* in *whole* opens the sense for parts considered as a single entity. Select **1 · the number** for the arithmetic sense. The kernel lists supplementary readings separately because they leave the dependency graph unchanged.
@@ -32,6 +36,6 @@ The tree takes up to four direct users with different spellings and WordNet syno
 
 ## Rebuilding
 
-Follow the [notation instructions](notation/README.md) to reproduce the current reader. The [example separation instructions](https://github.com/jasonkresch/acyclic-dictionary/tree/94696e6a0f8de3f089d1cac54660490c46d4bfe2/reader/examples) reproduce its input. The [earlier instructions](https://github.com/jasonkresch/acyclic-dictionary/tree/86ae5304997101db21f63515e52ef48cbf227fe8/reader) reproduce the input at that revision.
+Follow the [audit instructions](audit/README.md) to reproduce the current reader. The [notation instructions](https://github.com/jasonkresch/acyclic-dictionary/tree/1027fc28cd87bcb8544777a43c78771ca275d42a/reader/notation) reproduce the input to this audit. The [example separation instructions](https://github.com/jasonkresch/acyclic-dictionary/tree/94696e6a0f8de3f089d1cac54660490c46d4bfe2/reader/examples) reproduce its input. The [earlier instructions](https://github.com/jasonkresch/acyclic-dictionary/tree/86ae5304997101db21f63515e52ef48cbf227fe8/reader) reproduce the input at that revision.
 
 See the [evaluation record](../results/examples/) for limitations and [source credits](../dictionary/SOURCES.md) for Princeton WordNet 3.0 and the Princeton WordNet Gloss Corpus.

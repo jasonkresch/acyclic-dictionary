@@ -1,0 +1,101 @@
+id	form	stored_spans	verdict	formula	reason
+0	a	70435	grammatical		Introduces singular descriptions such as a worker and a living without asserting existence.
+1	of	66973	mixed		Wood supplies material in made of wood, while of Troy links a king to a place.
+2	the	60626	grammatical		Marks definite noun phrases from the naked eye to the present without asserting unique existence.
+3	or	39930	stable	P ∨ Q	Offers alternatives such as paper or cellophane without explicitly excluding their overlap.
+4	in	30390	mixed		Marks manner in a sparse manner, location in an oven and time in the 19th century.
+5	and	28835	mixed		Serious and dignified conjoins properties, while parasites and pathogens can collect two groups.
+6	to	25692	mixed		Introduces infinitives and destinations. Equal supplies the comparison in equal to 100 centavos.
+7	that	13733	grammatical		Links heads such as coffee maker and instrument to clauses describing what they do.
+8	an	13038	grammatical		Marks a singular indefinite in both an entrance and as an advertisement.
+9	with	12778	mixed		The foot is an instrument, four sides are features and a noisy gait describes manner.
+10	by	11664	mixed		Marks means in by throwing, agency in by a laser and grounds in by prior right.
+11	for	9801	mixed		Toy storage gives a purpose, novels give grounds for recognition and a read head is an infinitive subject.
+12	as	7244	mixed		Introduces a role in as medicine, timing in as the batter bunts and resemblance in as if.
+13	from	6778	mixed		Marks a source at the Rhine, a deviation from a course and exclusion from taking a seat.
+14	who	6151	grammatical		Fills the subject position of relative clauses describing a person or officers.
+15	on	6107	mixed		Marks a location on a golf course, an abstract basis on a premise and a target of maintenance.
+16	is	3541	grammatical		Supports passive is transacted and progressive is troubling without expressing identity.
+17	any	3050	grammatical		Licenses an arbitrary qualifying member in any one of three and any substance without asserting a predicate of all.
+18	which	3035	grammatical		Links a head to a relative gap or refers back in in which case. The preposition determines the relation.
+19	one	2993	mixed		Counts in one or both ears but stands for a person in one who practices divination.
+20	at	2863	mixed		Marks a place, a given time, a price or the target in direct at someone.
+21	into	2452	mixed		Marks a destination in entry into the US and a result in convert into a mineral.
+22	something	2379	grammatical		Fills an unspecified argument in move something and desire to do something without asserting that it exists.
+23	especially	1956	external		Highlights examples such as blood serums by contextual salience without a fixed ranking rule.
+24	it	1798	external		Refers back to an animal, a team or snow depending on the preceding discourse.
+25	its	1772	external		The antecedent supplies the possessor and the noun determines whether the link concerns a body, policy or diameter.
+26	be	1721	grammatical		Forms passives such as be drawn and be tilted. Can and must supply the modality.
+27	between	1563	mixed		Locates a stage between puberty and maturity but introduces participants in combat. Distance supplies the metric.
+28	some	1531	stable	∃x∈D P(x)	Selects an unspecified witness such as a classification, action or point without fixing its count.
+29	two	1521	stable	2	Supplies the same cardinal value for people, shells and the threshold in two or more.
+30	can	1497	external		Ability to fold a roof and permission to divulge information require different admissibility conditions.
+31	are	1235	grammatical		Supports passive are sold and progressive are improving without comparing values.
+32	than	1223	grammatical		Introduces a standard or alternative after more, fewer, less, other or rather without choosing the comparison.
+33	without	1198	stable	¬P(x)	Denies the accompanying condition, whether having parts, giving warning or uttering sounds.
+34	but	1133	stable	P ∧ Q	Affirms both descriptions in different but similar and similar but smaller. Contrast adds no truth condition.
+35	when	1076	mixed		Locates a basketball season but also introduces a triggering condition in when stretched.
+36	through	947	mixed		Marks passage through a pipe, means through services and a degree of change through part of an amplitude.
+37	where	941	grammatical		Introduces a locative clause identifying a site such as a crossing or a pilot’s compartment.
+38	whose	913	grammatical		Links a relative clause to its possessor. Resistance, authorship and body parts supply different relationships.
+39	another	897	mixed		Contrasts one bank with a different bank but participates in the reciprocal phrase one another for variables.
+40	his	848	external		A preceding person anchors the reference to a brother, a portrait or a crime.
+41	this	843	external		Picking the intended peninsula, physician or mineral requires a discourse referent.
+42	their	810	external		The antecedent determines whose parents, operettas, legs or properties are meant.
+43	over	711	mixed		Marks physical position over a door, transmission over a channel and the domain of an integral.
+44	being	708	mixed		Links a subject to willing in being willing but helps form a passive in being hammered.
+45	during	683	external		Locates events relative to periods such as winter or a war without fixing whether they span the whole period.
+46	after	682	stable	t₂ > t₁	Places the described event later than its reference, from sunrise to the end of a siege.
+47	if	654	mixed		If young introduces a condition, while as if boiling describes an appearance.
+48	under	638	mixed		Marks physical position under a glass, authority under a government and circumstances of a landing.
+49	many	547	external		What counts as many varies with the comparison class, from houses to nerves.
+50	your	512	external		The person addressed or imagined supplies the anchor for your father, opinions or place.
+51	no	500	stable	¬∃x∈D P(x)	Excludes any qualifying instance, whether evidence, an apparent limit or a definite form.
+52	around	489	mixed		Describes orbit, encirclement or proximity near filtration plants. Distance supplies the measure.
+53	against	485	mixed		Links opponents in a revolution, surfaces in contact and a signature to a comparison library.
+54	each	482	mixed		Distributes over players or terms but also forms each other in reciprocal attraction and motion.
+55	about	462	mixed		Approximates a length or a date, introduces a topic and marks scattered motion in blown about.
+56	been	458	grammatical		Serves in perfect passives such as having been heated and has been granted.
+57	was	456	mixed		Links a daughter to the description wife of Minos but supports the passive was captured.
+58	one's	424	external		Refers back to the implicit actor whose lips, ambition or property are described.
+59	you	423	external		Picks out a contextually understood participant such as a wrestler, diner or website visitor.
+60	either	411	mixed		Either of two branches selects an alternative, while either logically or causally signals a following coordination.
+61	before	395	mixed		Orders events before payment or midnight but marks presence before a court or official.
+62	three	388	stable	3	Supplies the numeral in counts, age, a month interval and the first position of a musical meter.
+63	order	379	grammatical		Occurs only in the purpose construction in order to or in order for.
+64	has	375	grammatical		Forms perfect verb phrases such as has been reclaimed, has become and has written.
+65	others	362	external		Identifying others depends on the focal participant and comparison group, such as rival sellers.
+66	all	339	stable	∀x∈D P(x)	Requires exhaustive coverage of the relevant domain, including equations, countries or times of year.
+67	they	336	external		The preceding noun phrase identifies the subject, from fluids exerting pressure to eggs setting.
+68	toward	323	mixed		Indicates a spatial direction toward shore or an abstract goal such as mediation or agreement.
+69	them	306	external		Resumes different objects such as particles, arrows and eggs from the preceding text.
+70	four	293	stable	4	Supplies the cardinal value for feet, wheels, rings and the size of the first group of caliphs.
+71	along	290	mixed		Marks an extended path or alignment but denotes accompaniment in taking somebody along.
+72	within	282	mixed		Marks inclusion in an area, a bound on jumping distance and perceptual range in within sight.
+73	above	274	mixed		Compares frequencies or size but also identifies an upper body surface in brown above.
+74	he	271	external		The context identifies the subject as a historical figure, player or taxpayer.
+75	while	269	stable	T₁ ∩ T₂ ≠ ∅	Requires temporal overlap of activities or states, from skiing while towed to unemployment while prices rise.
+76	so	263	mixed		Introduces a purpose for a cowbell and a consequence of a centromere’s position.
+77	below	252	mixed		Orders ranks and temperatures but also identifies a lower body surface in white below.
+78	until	240	external		A deadline, an attained condition or a deferred start supplies the temporal boundary and its interpretation.
+79	more	222	stable	x > y	Compares a count or degree strictly. In two or more the separate or admits equality.
+80	what	219	mixed		Introduces a nominal relative in what is owed and an embedded question in what to do.
+81	those	214	external		Retrieves a contextual set, sometimes with an omitted noun such as distances or shells.
+82	will	203	external		Interpreting future funding, expected outcomes and a vessel’s capacity requires a temporal or dispositional model.
+83	like	196	external		Resemblance to a collar, cat or lily depends on which features are salient.
+84	means	176	grammatical		Occurs in by means of introducing an instrument or method such as a ladle or ultrasound.
+85	does	175	grammatical		Supports the finite verb in does not vary and does not react. The separate not negates.
+86	across	174	mixed		Marks spanning a river, facing another city and scanning a frequency range.
+87	according	173	mixed		According to attributes claims to a text or person and also introduces standards such as a rule or formula.
+88	her	173	mixed		Is the object in deceived her and a possessive determiner in her research.
+89	because	172	external		A causal or explanatory connection between pain and blood supply requires more than joint truth.
+90	may	172	external		Possible symptoms and permitted returns depend on what circumstances or rules allow.
+91	most	166	mixed		Quantifies a majority of bats or people but forms a superlative in most efficient.
+92	among	150	mixed		Marks membership among the first, location among mountains and interaction among several people.
+93	off	150	mixed		Marks removal in chopping off, offshore location near Scotland and cessation in off the air.
+94	1	142	stable	1	Supplies the same numerical value as a unit coefficient, a binary digit and a day index.
+95	have	135	grammatical		Forms perfect verb phrases such as have begun and have been recorded.
+96	beyond	132	mixed		Marks a scalar limit on debt, a scheduled time or a location past a physical boundary.
+97	such	126	mixed		Introduces examples in such as, conditions in such that and a prior kind in such a spirit.
+98	were	126	mixed		Links a subject to inferior in a hypothetical comparison but also supports the passive were murdered.
+99	anything	125	grammatical		Provides an unrestricted indefinite head for qualifiers such as used as a toy horse or considered obscene.

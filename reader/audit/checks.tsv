@@ -1,0 +1,90 @@
+label	decision	formula	reason
+hundred_s1	exact	x = 10 · 10	Ten groups of ten give exactly 100.
+associate_s6	incomplete	-	Logical implication misses causation and the act of making a connection.
+large_intestine_s1	incomplete	-	Order and containment cannot identify the organs or their digestive function.
+inhabit_s1	incomplete	-	A visitor can be inside a place without living there.
+difficulty_s3	incomplete	-	No operation specifies effort or the limits of a person’s ability.
+spider_s1	incomplete	-	Body part counts cannot establish species traits or hunting behavior.
+gross_s1	exact	x = 12 · 12	A dozen is twelve units, so twelve dozen give exactly 144.
+polypodiaceae_s1	incomplete	-	Set partitions alone cannot identify the fern family or its taxonomic history.
+develop_s10	incomplete	-	A changing function need not describe growth or development.
+clause_s1	incomplete	-	A copular pair can express a complete sentence and misses other clause structures.
+100_s1	exact	x = 10 · 10	Ten groups of ten give exactly 100.
+number_s1	exact	n = #U	Counting the individual units in U gives their number even when the count is unspecified.
+therewith_s1	incomplete	-	A pair does not identify the referent or the relation expressed by “with”.
+c_s7	exact	x = 10 · 10	Ten groups of ten give exactly 100.
+list_s1	incomplete	-	An indexed array need not be a database or contain names or topics.
+chess_s2	incomplete	-	Numbers of players and pieces leave the rules and checkmate condition unspecified.
+family_lobeliaceae_s1	incomplete	-	Membership cannot identify the botanical taxa or the competing classifications.
+degree_s1	disputed	p ∈ S	Membership gives a position on a supplied ordered scale S, but an arbitrary order need not measure any attribute.
+specific_s3	incomplete	-	A feature can distinguish a group while applying to every member of that group.
+important_s1	incomplete	-	Neither significance nor a standard for great value is specified.
+unclean_s1	incomplete	-	Neither dirt nor a tendency to transfer dirt is defined.
+alone_s6	exact	C = {x}	Given the full group C, singleton equality includes x and excludes everyone and everything else.
+part_s1	disputed	A ⊆ B	Set inclusion permits equality and does not cover constituents such as a wheel in a car without a representation choice.
+extent_s1	disputed	e = sup S	This gives an upper reach for a bounded scalar range S, but an extent may instead be the span of that range.
+foremost_s5	exact	x ∈ S ∧ ∀y∈S (y ≠ x ⇒ x < y)	The strict order on S places x before every distinct alternative.
+time_s5	incomplete	-	An ordered continuum alone lacks experience and the passage from future to past.
+firstly_s1	exact	x ∈ S ∧ ∀y∈S (y ≠ x ⇒ x < y)	The strict order on S places x before every distinct alternative.
+valid_s1	incomplete	-	Logical validity cannot account for legal force.
+thereof_s1	incomplete	-	Neither reference nor the relation of being about something is specified.
+soiled_s1	incomplete	-	Neither dirt nor a tendency to transfer dirt is defined.
+milliard_s1	exact	x = 10⁹	The numeral milliard specifies the thousand million reading of billion.
+hold_s14	incomplete	-	The truth of a proposition does not establish that anyone holds or conveys it.
+principle_s1	incomplete	-	A universally true statement need not be accepted or used as a basis for conduct.
+continuity_s1	disputed	∀a∈S ∀b∈S ∀t∈L ((a < t ∧ t < b) ⇒ t ∈ S)	This detects gaps in S within a linear order L, while a connection or union need not be linearly ordered.
+establish_s3	incomplete	-	A true implication need not involve evidence or a demonstration.
+lobeliaceae_s1	incomplete	-	Membership cannot identify the botanical taxa or the competing classifications.
+to_it_s1	incomplete	-	An ordered second argument alone does not express direction or identify the referent.
+apart_s7	disputed	d(x,y) > 0	Metric separation works for points, but distinct points on touching objects do not establish separation of those objects.
+golf_s1	incomplete	-	A minimum count and hole count omit the course, strokes and rules of play.
+deem_s1	incomplete	-	The truth of a proposition does not establish that anyone holds or conveys it.
+century_s2	exact	x = 10 · 10	Ten groups of ten give exactly 100.
+logical_s1	incomplete	-	Logical validity of an inference cannot establish a capacity for reasoning.
+semiprecious_s1	incomplete	-	A price comparison cannot identify gemstones or the class of precious stones.
+grade_s2	disputed	r = {s ∈ S ∣ s < x} ∧ x ∈ S	The lower set represents rank in an ordered scale S, but the order alone need not grade a group by value.
+to_that_s1	incomplete	-	An ordered second argument alone does not express direction or identify the referent.
+score_s12	incomplete	-	A numerical increase need not be an award of game points.
+quantifier_s1	incomplete	-	Binding operators are available, but the modules cannot classify words by their syntactic binding role.
+tandem_s3	disputed	∥u∥ = 1 ∧ ∃t∈ℝ (t > 0 ∧ x = y − t · u)	For a supplied forward vector u this requires exact alignment, which a looser reading of behind need not require.
+unaccompanied_s4	exact	C = {x}	Given the full group C, singleton equality includes x and excludes everyone and everything else.
+promotion_s2	disputed	r₀ < r₁	An increase on an ascending rank scale can also occur when a competitor withdraws without anyone raising the subject.
+quantity_s3	incomplete	-	A magnitude alone cannot express the concept of representability by a variable or constant.
+hereof_s1	incomplete	-	The referent of “this” and the relation of being about it are missing.
+first_s13	exact	x ∈ S ∧ ∀y∈S (y ≠ x ⇒ x < y)	The strict order on S places x before every distinct alternative.
+human_being_s1	incomplete	-	Membership alone cannot establish human taxonomy, intelligence, speech or posture.
+precise_s1	incomplete	-	Equality omits accuracy relative to a standard and sharpness of delimitation.
+knowledge_s1	incomplete	-	Truth functions do not represent psychological results or how they were acquired.
+large_s2	disputed	n ∈ ℤ ∧ n > 0 ∧ s(0) = 0 ∧ (∀i∈ℤ ((1 ≤ i ∧ i ≤ n) ⇒ s(i) = s(i−1) + f(i))) ∧ x > s(n) / n	For real measurements f and partial sums s this tests a finite arithmetic mean, while a typical reference level can differ.
+in_tandem_s1	disputed	∥u∥ = 1 ∧ ∃t∈ℝ (t > 0 ∧ x = y − t · u)	For a supplied forward vector u this requires exact alignment, which a looser reading of behind need not require.
+one_c_s1	exact	x = 10 · 10	Ten groups of ten give exactly 100.
+first_of_all_s1	exact	x ∈ S ∧ ∀y∈S (y ≠ x ⇒ x < y)	The strict order on S places x before every distinct alternative.
+accordingly_s2	incomplete	-	An arbitrary binary relation cannot distinguish conformity from other relations.
+cs_gas_s1	incomplete	-	Ordering strengths and durations leaves the substances, deployment and health effects unidentified.
+previous_s1	exact	x ∈ S ∧ y ∈ S ∧ x < y ∧ ¬∃z∈S (x < z ∧ z < y)	The strict order places x before y and excludes every intervening member of S.
+live_s1	incomplete	-	A visitor can be inside a place without living there.
+thereto_s1	incomplete	-	An ordered second argument alone does not express direction or identify the referent.
+personally_s1	incomplete	-	An agent can be the addressee and still act as a representative of someone else.
+on_that_s1	incomplete	-	A pair supplies neither the referent of “that” nor the relation expressed by “on”.
+principle_s3	incomplete	-	A truth value cannot establish basic status or distinguish laws from assumptions.
+human_s1	incomplete	-	Membership alone cannot establish human taxonomy, intelligence, speech or posture.
+on_it_s1	incomplete	-	A pair supplies neither the referent of “that” nor the relation expressed by “on”.
+squadron_s2	incomplete	-	Size bounds cannot identify military units or their organizational levels.
+gene_s1	incomplete	-	Ordered subintervals cannot supply DNA identity or biological function.
+sonata_s1	incomplete	-	Movement count leaves musical composition and contrasting forms unspecified.
+lady_fern_s1	incomplete	-	Maximality cannot identify the species, cultivation practice or motive.
+cognition_s1	incomplete	-	Truth functions do not represent psychological results or how they were acquired.
+only_s7	incomplete	-	Conjunction carries no exception or qualification and set subtraction requires a different argument type.
+sensation_s1	incomplete	-	No operation identifies awareness of a stimulus or its elementary character.
+solve_s1	incomplete	-	Satisfying a condition omits finding the answer and understanding meaning.
+consistent_s1	incomplete	-	Joint satisfiability cannot express reliability or every form of agreement.
+144_s1	exact	x = 12 · 12	A dozen is twelve units, so twelve dozen give exactly 144.
+united_kingdom_of_great_britain_and_northern_ireland_s1	incomplete	-	The named monarchy, its geography and its naming conventions require external facts.
+thereon_s1	incomplete	-	A pair supplies neither the referent of “that” nor the relation expressed by “on”.
+first_off_s1	exact	x ∈ S ∧ ∀y∈S (y ≠ x ⇒ x < y)	The strict order on S places x before every distinct alternative.
+not_s1	disputed	∀w∈W (q(w) ⇔ ¬p(w))	Truth reversal covers propositional content, while some negated words and phrases lack standalone truth values.
+solo_s7	exact	C = {x}	Given the full group C, singleton equality includes x and excludes everyone and everything else.
+arrange_s1	disputed	(∀i∈I ∃!j∈I (π(j) = i)) ∧ (∀j∈I (g(j) = f(π(j)))) ∧ (∀i∈I ∀j∈I (i < j ⇒ g(i) ≤ g(j)))	For π mapping I into I this sorts indexed scalars, but a proper arrangement may use a different criterion and requires an act.
+united_kingdom_s1	incomplete	-	The named monarchy, its geography and its naming conventions require external facts.
+value_s1	disputed	v = f(x) ∧ v ∈ ℝ	A real map gives a numerical assignment, but the mere existence of a map cannot establish how a value was obtained.
+family_polypodiaceae_s1	incomplete	-	Set partitions alone cannot identify the fern family or its taxonomic history.

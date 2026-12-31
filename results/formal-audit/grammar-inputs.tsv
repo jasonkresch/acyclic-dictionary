@@ -1,0 +1,32 @@
+label	pos	synonym_group	gloss	status	domain	formula	reason	direct_users	downstream	top_direct_users_by_reach	initial_screen	second_screen
+personally_s1	adverb	4744	as yourself	outside	reference		The speaker or addressee and the contrast between acting personally and by proxy require pragmatic context.	1	193163	go_through_s1	outside	incomplete
+alone_s6	adverb	3380	without anybody else or anything else	disputed	relation	C = {x}	Requires the context to supply exactly the relevant people and things present together in C and the focal participant x. Second review — Given the full group C, singleton equality includes x and excludes everyone and everything else.	4	162804	sentence_s1 pillar_s4 column_s6	anchored	exact
+first_s13	adverb	3874	before anything else	exact	order	i ∈ I ∧ ∀j ∈ I (j ≠ i ⇒ i < j)	For any strictly ordered index set I, i precedes every other position. If there is no least element then no position qualifies.	88	125352	here_and_there_s1 australia_s1 ginkgoales_s1	exact	exact
+thereof_s1	adverb	6460	of or concerning this or that	outside	reference		The demonstrative antecedent and the intended possessive or topical relation are unspecified.	12	2379	cleanse_s1 clean_s5 kiss_s1	outside	incomplete
+hundred_s1	noun	3329	ten 10s	exact	number	10 · 10	Ten groups of ten fix the integer.	9	60	high-energy_s1 boston_tea_party_s1 gutierrezia_sarothrae_s1	exact	exact
+accordingly_s2	adverb	3343	in accordance with	outside	relation		Accord depends on what rule, instruction or circumstance is relevant and what compliance means.	3	3	certifiable_s1 certified_s2 realist_s2	outside	incomplete
+unaccompanied_s4	adverb	3380	without anybody else or anything else	disputed	relation	C = {x}	Requires the context to supply exactly the relevant people and things present together in C and the focal participant x. Second review — Given the full group C, singleton equality includes x and excludes everyone and everything else.	3	3	pitch_pipe_s1 solo_s3 velleity_s1	anchored	exact
+gross_s1	noun	3330	twelve dozen	exact	number	12 · 12	Twelve groups of twelve fix the integer.	2	2	1728_s1 great_gross_s1	exact	exact
+solo_s7	adverb	3380	without anybody else or anything else	disputed	relation	C = {x}	Requires the context to supply exactly the relevant people and things present together in C and the focal participant x. Second review — Given the full group C, singleton equality includes x and excludes everyone and everything else.	1	2	voluntary_s2	anchored	exact
+c_s7	noun	3329	ten 10s	exact	number	10 · 10	The gloss fixes a cardinal value independently of the written letter.	1	1	roman_numeral_s1	exact	exact
+therewith_s1	adverb	6462	with that or this or it	outside	reference		The antecedent and the instrumental or accompanying sense of with need context.	1	1	kinetic_s1	outside	incomplete
+100_s1	noun	3329	ten 10s	exact	number	10 · 10	The product counts ten groups of ten.	0	0		exact	exact
+144_s1	noun	3330	twelve dozen	exact	number	12 · 12	The two factors are the number of dozens and units per dozen.	0	0		exact	exact
+apart_s7	adverb	3400	one from the other	partial	space	d(x,y) > 0	Positive distance captures separated point locations. The gloss does not specify a space or the respect in which things differ.	0	0		partial	disputed
+century_s2	noun	3329	ten 10s	exact	number	n = 10 · 10	Ten groups of ten determine a single scalar n equal to 100 by integer multiplication.	0	0		exact	exact
+first_of_all_s1	adverb	3874	before anything else	exact	order	x ∈ D ∧ ∀y ∈ D (y ≠ x ⇒ x < y)	Precedence over every other element is precisely the least element test in the displayed order D.	0	0		exact	exact
+first_off_s1	adverb	3874	before anything else	exact	order	i ∈ I ∧ ∀j ∈ I (j ≠ i ⇒ i < j)	For any strictly ordered index set I, i precedes every other position. If there is no least element then no position qualifies.	0	0		exact	exact
+firstly_s1	adverb	3874	before anything else	exact	order	i ∈ I ∧ ∀j ∈ I (j ≠ i ⇒ i < j)	For any strictly ordered index set I, i precedes every other position. If there is no least element then no position qualifies.	0	0		exact	exact
+foremost_s5	adverb	3874	before anything else	exact	order	x ∈ D ∧ ∀y ∈ D (y ≠ x ⇒ x < y)	Precedence over every other element is precisely the least element test in the displayed order D.	0	0		exact	exact
+hereof_s1	adverb	4077	of or concerning this	outside	reference		The demonstrative and the intended relation of concern require a discourse context.	0	0		outside	incomplete
+in_tandem_s1	adverb	4118	one behind the other	anchored	space	⟨x−y,u⟩ < 0	Within a supplied line of travel, use positions x and y, forward unit vector u and x as the trailing member. The orientation determines behind.	0	0		anchored	disputed
+milliard_s1	noun	4374	a billion	disputed	number	10 ^ 9	Reading the gloss by the short scale fixes a billion at this value. The arithmetic module does not specify a scale for English number names. Second review — The numeral milliard specifies the thousand million reading of billion.	0	0		anchored	exact
+on_it_s1	adverb	4475	on that	outside	reference		The demonstrative requires a referent and on can indicate support, location or a topic.	0	0		outside	incomplete
+on_that_s1	adverb	4475	on that	outside	reference		The demonstrative needs a referent and the repeated preposition leaves its relation unresolved.	0	0		outside	incomplete
+one_c_s1	noun	3329	ten 10s	exact	number	10 · 10	The cardinal sense specifies the product of ten and ten.	0	0		exact	exact
+only_s7	adverb	4480	except that	outside	language		A discourse exception qualifies a preceding claim. Two truth values alone do not specify which part is qualified.	0	0		outside	incomplete
+tandem_s3	adverb	4118	one behind the other	anchored	space	∥u∥ = 1 ∧ ∃t ∈ ℝ (t > 0 ∧ y − x = t · u)	Model x and y as positions in one line with supplied forward direction u. Then x trails y.	0	0		anchored	disputed
+thereon_s1	adverb	4475	on that	outside	reference		The demonstrative requires a referent and on can indicate support, location or a topic.	0	0		outside	incomplete
+thereto_s1	adverb	6461	to that	outside	reference		The demonstrative needs a referent and the intended target relation of to must be supplied.	0	0		outside	incomplete
+to_it_s1	adverb	6461	to that	outside	reference		The demonstrative has no target and the relation indicated by the preposition requires context.	0	0		outside	incomplete
+to_that_s1	adverb	6461	to that	outside	reference		The demonstrative needs a referent and the intended target relation of to must be supplied.	0	0		outside	incomplete

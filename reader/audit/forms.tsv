@@ -1,0 +1,981 @@
+id	status	domain	formula	reason
+0	conditional	logic	∃x∈D(P(x)∧Q(x))	An indefinite introduces a witness on a quantified reading. A definition beginning with a noun phrase can instead classify its headword.
+1	conditional	order	x∈D∧∀y∈D(x≤y)	In first of, the complement selects an ordered class D of patriarchs. First supplies the extremum. Composition and kinship differ.
+2	conditional	reference	∃!x ∈ D P(x)	A singular definite can presuppose one matching object in a salient domain D. Plural groups and previously mentioned referents require other analyses.
+3	formal	logic	P∨Q	Inclusive alternatives allow either description or both. The connective alone does not force exclusivity.
+4	conditional	space	A⊆B	A protein complex occupying region A can lie wholly in a fiber region B. Other examples introduce a field, scale or unit.
+5	formal	logic	P(x) ∧ Q(x)	Coordinated descriptions can both hold of the same subject. Conjoined names may instead denote a group or list.
+6	grammar	relation	-	Introduces a complement selected by added, opposed or according. The governing expression supplies the relation.
+7	formal	logic	{x∈D ∣ P(x)∧Q(x)}	Restrictive that narrows a class P by a relative clause Q about the same object. After assertion, that introduces content.
+8	conditional	logic	∃x ∈ D (P(x) ∧ Q(x))	An indefinite can introduce a P satisfying Q in scope D. A dictionary description alone need not assert existence.
+9	grammar	relation	-	Can introduce a fellow participant, an instrument such as a racket, or a grammatical complement.
+10	grammar	relation	-	Introduces a means, family connection, accompanying feature or criterion depending on the governing phrase.
+11	grammar	relation	-	For marks a property, intended players, purpose or exchange depending on its complement.
+12	conditional	relation	m(x)=m(y)	Same mass as compares a shared measurement m. The seasoning example assigns a role instead.
+13	conditional	space	p(s)=a∧p(e)=b∧s<e	A directed path across the isthmus can begin at a and end at b. Materials and ancestry use other senses of source.
+14	formal	language	{x ∈ D ∣ P(x)}	In a restrictive relative, the antecedent supplies D and the clause tests its subject x. The sample also includes a plural antecedent.
+15	conditional	space	p∈S	A play location p can fall in the court region S. This reading omits physical support and does not apply to concentrates on.
+16	conditional	logic	⟨x ⊢ P⟩	On a predicative reading the child x has status P of being entitled. In is added or is varied the verb supports a passive.
+17	formal	logic	x ∈ A	Any of a group permits an arbitrary member x of class A. A gloss of this form does not assert that all members were selected.
+18	formal	logic	{x∈D ∣ P(x)∧Q(x)}	In a restrictive relative, the head supplies P and the clause supplies Q with its gap filled by the same x.
+19	formal	number	#D=1	In one place the numeral fixes a count. In especially one it substitutes for a previously named kind.
+20	conditional	space	p ∈ S	For spatial uses take p as the location and S as the specified end or border. At issue is idiomatic.
+21	conditional	relation	∀x∈D ∃!G∈F(x∈G)	For a subdivision into exhaustive, disjoint groups F of D, each member has one group. Change of state needs another reading.
+22	formal	logic	∃x∈D P(x)	On an indefinite reading there is an object satisfying the description, for instance a recipient of the added component. Uniqueness is unnecessary.
+23	grammar	language	-	Highlights a salient instance or manner without restricting the entire class to it.
+24	grammar	reference	-	Refers back to a component’s host, a city or another salient entity. The antecedent depends on the clause.
+25	grammar	reference	-	Possessive determiner relates a property, use or fruit to its antecedent, which need not be a literal owner.
+26	grammar	language	-	Be supports passive or participial forms such as can be used. It supplies no independent equality test.
+27	conditional	space	(a<x∧x<b)∨(b<x∧x<a)	An interior position on a chosen shoulder to elbow axis excludes both endpoints. Relations between people need no axis.
+28	formal	logic	∃x∈D P(x)	Some classification systems asserts at least one qualifying system. An upper bound does not follow from the quantifier alone.
+29	formal	number	#S = 2	Two counts distinct members of S. In two or more, two instead supplies the inclusive lower bound.
+30	conditional	logic	∃w∈W P(w)	Possibility requires an admissible set W of situations. In cannot, negation takes scope over possibility.
+31	grammar	language	-	Plural present auxiliary in passive forms such as are produced and are spoken. The participle supplies the event.
+32	formal	order	x < 10·y	The less than example compares one scalar with ten times another. Stronger reverses the comparison and rather than marks a contrast.
+33	formal	logic	¬∃x∈O M(x)	Without moving any others excludes movement M of every other stick in O during the attempt.
+34	formal	logic	P∧Q	In the paired assertions both claims hold. Their contrast is pragmatic. In but not Q the second conjunct is negated.
+35	formal	number	x + s = m	In the subtraction example the clause specifies the test for x with subtrahend s and minuend m. Other examples relate events or conditions.
+36	conditional	space	p(s)∈A∧p(e)∈B∧s<e∧∀t∈T((s≤t∧t≤e)⇒p(t)∈C)	A continuous route through channel C runs from entrance A to exit B while remaining in C. The causal sense differs.
+37	conditional	reference	{x∈D ∣ B(p,x)}	A locative relative restricts places D to those where person p was born, using birth relation B. The exponent example introduces an explanation.
+38	formal	relation	{⟨x,y⟩ ∈ ℝ × ℝ ∣ x·y = 1}	Whose links the pair to its product in the reciprocal example. Story, modulation and base require other relations.
+39	conditional	logic	∃y∈D(P(y)∧y≠x)	A distinct second particle differs from the first in identity. Two numerical arguments can have equal values.
+40	grammar	reference	-	Masculine possessive determiner links a son, workplace or private life to the person in context.
+41	grammar	reference	-	This selects a salient prophet, sensation or other referent by context.
+42	grammar	reference	-	Links pieces, views or properties to a contextually supplied group. The association can be distributive.
+43	conditional	space	h(p(t))>h(n)	At the crossing time t, a shuttlecock at p(t) clears the net top n under a common height scale. Coverage uses another sense.
+44	grammar	language	-	Being introduces passive or progressive participles, including being included and being used.
+45	conditional	time	s≤t∧t≤e	An occurrence treated as a point t falls in a closed period from s to e. Extended events may only overlap it.
+46	formal	time	t₁<t₂	When the second event occurs after the first, its reference time is later. Soon adds a separate proximity condition.
+47	formal	logic	p ⇒ q	In q if p, p is sufficient for q. An intended definition may require the converse as a separate condition.
+48	conditional	space	h(x)<h(y)	A tie under a collar can be lower along a chosen axis. Layering may need a depth coordinate instead. A system of units supplies a standard.
+49	conditional	number	#D≥k	For a finite set of plants or subfamilies a contextual threshold k can represent a large count. No fixed cutoff is supplied.
+50	grammar	reference	-	Your identifies an addressee or generic person as the possessor or controller.
+51	formal	logic	¬∃x∈D P(x)	Having no limbs excludes any limb of the subject. With a property such as extension, the denial can apply directly to the property.
+52	conditional	space	∀x∈C d(x,L)=r	For an ideal circular helix C around screw axis L the radius r is fixed and positive. Constant radius alone does not imply winding.
+53	grammar	relation	-	Against can mark an adversary, target antigen or object of rebellion. Direction alone gives no common criterion.
+54	formal	logic	∀x∈D P(x)	Applies the requirement separately to every member of the specified domain, as in the definition of a function.
+55	grammar	relation	-	Usually introduces the topic of a belief or message. Revolution about a body instead names the orbital reference.
+56	grammar	language	-	Been occurs after have or has in perfect passives, including have been found.
+57	conditional	time	∃t∈T(t<r∧P(t))	Past tense locates the adoption or discovery before reference time r. The participle supplies the event and passive reading.
+58	grammar	reference	-	Generic possessive links an ability, body part or mental state to the person under discussion.
+59	grammar	reference	-	You supplies the second-person subject. The fragment you own legs may contain an editing error.
+60	formal	logic	P∨Q	Either introduces the first of two alternatives paired by or. Incompatible choices such as a.m. and p.m. exclude overlap independently.
+61	formal	time	t₁<t₂	The first time precedes the second. Immediately before today also excludes any intervening calendar day.
+62	formal	number	#S = 3	Three counts stumps, wheels, dimensions or forms in a specified collection S.
+63	grammar	relation	-	In order to introduces the purpose of an action. It does not rank the actions or guarantee the result.
+64	conditional	time	∃t∈T(t<r∧P(t))	A completed acquisition in the present perfect occurred before reference time r. This model omits current relevance and continuing states.
+65	formal	relation	D ∖ A	With a fixed group D and previously selected subset A, the others are the remaining members. A bare plural can denote only some of them.
+66	formal	logic	∀x∈D P(x)	Quantifies over the restricted set of states, systems or nuclei. In not all, negation takes scope over the quantifier.
+67	grammar	reference	-	Subject pronoun resumes a group such as cells, rivers or a pair of integers. Its reference comes from prior text.
+68	conditional	space	⟨v,c−x⟩ > 0	Motion v from position x has a positive component toward center c. A disposition toward a condition has no spatial direction.
+69	grammar	reference	-	Object pronoun resumes a group such as the ventricles or a previously mentioned pair.
+70	formal	number	4	Gives the number of right angles or cells and the index following three.
+71	conditional	space	∀t ∈ I (p(t) ∈ C)	Model an ideal route C by requiring all positions p(t) on it. This omits direction of travel and tolerances around the route.
+72	conditional	space	A⊆B	An area A within building region B is contained in it if boundaries count. A numerical tolerance requires a different model.
+73	formal	order	q(x)>q(y)	On a specified ordered scale a rank exceeds another rank or a value exceeds the average. Height provides a spatial scale.
+74	grammar	reference	-	He resumes the person or animal mentioned earlier and may occur within he or she.
+75	conditional	time	∃t∈T(P(t)∧Q(t))	For the temporal sense, the two activities overlap at some instant. This does not require equal durations.
+76	grammar	relation	-	Marks a goal in so that, a consequence between clauses, or degree in so full. These do not share one truth condition.
+77	formal	order	t < 0	Below zero is strict scalar comparison on the given temperature scale. Rank and height uses choose other ordered coordinates.
+78	conditional	time	∀t∈T((s≤t∧t<e)⇒P(t))	The state holds from s up to a supplied endpoint e. Endpoint inclusion and what happens afterward depend on the example.
+79	formal	order	#D≥n	In n or more the count may equal n or exceed it. The examples set n to one or two.
+80	grammar	language	-	What introduces a fused relative denoting a predicate, activity, event or state according to its clause.
+81	grammar	reference	-	Plural substitute for a noun such as attributes or functions, often narrowed by a following modifier.
+82	conditional	time	∃t∈T(r<t∧P(t))	The predicted interaction lies after reference time r within the prediction. A statement of capacity need not predict any actual event.
+83	conditional	space	d(f(x),f(y)) ≤ ε	For shape resemblance, supply feature map f, a metric and tolerance ε. Compound forms may select different features.
+84	grammar	relation	-	By means of marks an instrument or medium, including tendrils, symbols and words.
+85	grammar	language	-	Singular present auxiliary carries tense and agreement in does not. The negative force comes from not.
+86	conditional	space	h(p) < 0 ∧ h(q) > 0	For a continuous crossing, supply signed position h relative to a separating surface and endpoints p,q. Voltage across a membrane instead compares sides.
+87	grammar	reference	-	According to introduces a source of a claim or a standard for conduct. Attribution does not establish truth.
+88	grammar	reference	-	Feminine possessive determiner identifies whose actions, life or use are being described.
+89	grammar	relation	-	Because introduces a cause, explanation or reason. Material implication alone cannot express explanatory force.
+90	conditional	logic	∃w∈W P(w)	Possibility of use, development or existence depends on which circumstances W admits.
+91	conditional	number	2·#A>#D	For finite D and qualifying subset A a strict majority exceeds half. Music and territory may call for duration or area instead.
+92	conditional	relation	A ⊆ G ∧ ∀x ∈ S ∃!g ∈ A (x ∈ g)	For a strict division of species S among selected genera A from G, each goes to one group. Interaction among quarks need not be a partition.
+93	conditional	space	d(p(s),S)=0∧d(p(e),S)>0∧s<e	For departure from a closed surface S, a point moves from contact to separation. Chopping off also involves detachment.
+95	conditional	time	∃t∈T(t<r∧P(t))	For a completed discovery the perfect places it before reference time r. In have never the existential is negated over the relevant past.
+96	conditional	order	x > b	For an upper limit b, beyond places x on its far side. A lower boundary would reverse direction and beyond question is idiomatic.
+97	conditional	logic	{x∈D ∣ P(x)}	Such that restricts a class by the following predicate. Such as instead introduces an example.
+98	conditional	time	∃t∈T(t<r∧P(t))	Things that were joined share an earlier joined state. After as if, were marks a hypothetical and does not assert a past fact.
+99	formal	order	i ∈ I ∧ ∀j ∈ I (j ≠ i ⇒ i < j)	In before anything else, the quantifier ranges over every other index in I. Under without, its scope is negative.
+100	conditional	reference	R(a,a)	In controlling yourself the addressee a fills both roles. By yourself can express acting alone.
+102	formal	logic	x≠a	Something else excludes the salient comparison object a. An outer expression such as without controls negation.
+103	formal	logic	∃x ∈ D P(x)	Existential there introduces a matching object in domain D under the surrounding modal or conditional. From there is locative.
+104	conditional	space	p(s)∈A∧¬(p(e)∈A)∧s<e	Moving out of position can mean leaving a specified region A between two observations. Existence is a separate sense.
+105	formal	number	5	Counts elements, years, equal parts or components in the examples.
+106	formal	number	r = q / t ∧ t > 0	Per second divides count or distance q by elapsed seconds t. Per person may also indicate distribution to each individual.
+107	grammar	relation	-	With respect to limits the topic or aspect of a description, such as the face or statistics.
+108	conditional	logic	∀w∈W P(w)	Necessity requires P in all admissible cases. Which cases count depends on a rule, requirement or physical constraint.
+109	formal	logic	∀x ∈ D P(x)	Every point imposes the property P on all points in D. Repeated hours or days can serve as a different domain.
+110	conditional	space	p∈E∖B	A location lies outside the region B in ambient space E. Include the boundary in B to exclude points on it.
+111	grammar	relation	-	Due to can introduce a cause such as a current. Something due to a person instead expresses entitlement.
+112	formal	logic	∀x ∈ A P(x)	For throughout an area, the relevant property holds at each location of A. Material sameness still needs a property to test.
+113	conditional	space	p∈∂S	For lying upon a solid S, a point of contact p lies on its boundary. This omits orientation and support and excludes figurative uses.
+114	conditional	reference	R(a,a)	In directing oneself, the same person a fills both roles. With oneself can also indicate accompaniment.
+115	formal	order	n ∈ S ∧ ∀m ∈ S (n ≤ m)	As few as possible selects a minimum attainable count from S. Bare few requires a contextual standard.
+116	grammar	relation	-	By virtue of introduces the basis for a property, such as motion for kinetic energy.
+117	formal	number	10^6	The numeral scales a count of periods, equal parts or years by one million.
+118	grammar	language	-	How introduces a question or clause about manner, character or process.
+119	formal	number	#D=6	The numeral fixes the count of a specified class such as the flavors in the example.
+120	conditional	order	q(x)>k	A high degree of effort or knowledge depends on a chosen measure q and contextual standard k. Much greater concerns a gap.
+122	conditional	space	⟨x−y,u⟩ < 0	In a common frame with forward direction u, x trails y. Lagging in progress and leaving something behind require context.
+123	grammar	reference	-	Masculine object pronoun whose referent can be Abraham, Jacob or another salient person.
+124	grammar	reference	-	Often emphasizes the equator, axis or fact already named. In thrusts itself it can also bind the object to the subject.
+125	grammar	language	-	Having marks the perfect participle in having come and the perfect passive in having been flattened.
+126	conditional	space	p∈B∖∂B	Strict interior membership excludes the boundary. For an extended object require this of every point.
+128	formal	logic	D∖{g}	For all the Mariana Islands except Guam, remove g from the island set D. Except when instead introduces a condition.
+129	conditional	order	0 ≤ t ∧ t ≤ b	Up to several weeks supplies an upper bound b on duration t once several is interpreted. Directional up and add up have different uses.
+130	conditional	logic	∀w∈W P(w)	A rule can require P in every compliant case w. Selecting compliant cases and interpreting weaker expectations require context.
+131	conditional	space	d(p(s),S)>0∧p(e)∈S∧s<e	For motion onto a closed target surface S, a point moves from separation to contact. Figurative attention need not move in space.
+132	formal	number	n = 10·10	The first ten counts groups of ten. In the other examples the numeral gives a part count, factor or bound.
+133	formal	logic	{x∈D ∣ Person(x)∧R(y,x)}	In the payment example, whom binds the recipient slot of the relation from payer y to person x.
+134	grammar	relation	-	Relative adverb links a process, construct or means to what it enables or brings about.
+135	grammar	language	-	Would introduces prospective or hypothetical events, including a sale under a condition. No counterfactual selection rule is supplied.
+137	formal	number	#D=7	Counts days or parts. Consecutive days and equal parts add separate conditions.
+139	grammar	social	-	In charge of marks responsibility or authority for people or activities. The examples use the full phrase.
+141	grammar	reference	-	She occurs in alternatives such as he or she and resumes the same person under discussion.
+142	conditional	space	d(p(e),g)<d(p(s),g)∧s<e	With fixed goal g this tests net approach. A direction or intention alone need not achieve it.
+143	formal	number	8	Counts legs, half-hour units, days or parts. Their duration and equality are separate properties.
+144	conditional	time	s ≤ t ∧ t ≤ n	The temporal use delimits the period from contextual start s to reference time n. The parenthetical since introduces a reason instead.
+145	grammar	relation	-	Introduces a sensory channel, transmission medium or route supplied by the surrounding clause.
+146	grammar	reference	-	Introduces the subject matter of a description, such as the face or a particular person.
+147	conditional	space	h(x) < h(s)	Supply a vertical height h and a corresponding point s on the reference surface. Their relative height determines beneath.
+149	grammar	language	-	Provides auxiliary support for not in present clauses. Negation comes from not.
+150	grammar	relation	-	For the purpose of introduces an intended outcome, such as discovery or training, without asserting success.
+151	grammar	language	-	With regard to and in regard to introduce a topic or dimension for interpretation.
+157	grammar	logic	-	Introduces an unresolved question or marks alternatives irrelevant to the main claim. A truth value alone loses that distinction.
+162	conditional	time	|y−r|≤ε	Treat circa as a symmetric tolerance about reported year r on a common calendar scale. The source specifies no width ε.
+173	formal	number	x > 0	Zero is the scalar comparison point in greater than zero. In zero curvature it specifies the value itself.
+177	formal	logic	∀x∈D P(x)	Quantifies over every object in the relevant universe, which the relative clause can restrict.
+178	grammar	relation	-	In terms of introduces a measure, standard or descriptive aspect, ranging from price to weather variables.
+182	conditional	space	⟨x−y,u⟩ > 0	In front of places x ahead of y relative to a facing or travel direction u.
+186	conditional	logic	∃w∈W P(w)	A possible past event needs a set W of alternative histories. The clause never did separately denies actual occurrence.
+188	formal	number	9	Acts as a count of parts or components and as an addend in comparisons.
+189	formal	logic	¬P(x) ∧ ¬Q(x)	Neither P nor Q denies each alternative separately for the subject x.
+196	formal	logic	¬P∧¬Q	Neither paired with nor denies both descriptions, for instance liquid and gaseous.
+205	conditional	logic	∀r∈D S(x,r)	Compliance can mean x satisfies every applicable rule r in D. Agreement with nature or reality needs an interpretation of the standard.
+215	conditional	logic	p ∧ q	When both clauses are asserted, although preserves their joint truth while signaling a contrast with expectations that conjunction omits.
+224	conditional	reference	R(g,g)	In calling themselves a name the group g is both namer and named. Emphatic themselves need not fill an object slot.
+227	conditional	reference	R(a,a)	A self-taught person a occupies both teacher and learner roles. The antecedent comes from the surrounding clause.
+242	grammar	social	-	In return for links an act to compensation, exchange or retaliation. The examples do not specify an inverse map.
+243	conditional	logic	P∧Q	Concessive though asserts both clauses while signaling unexpected contrast. Conjunction omits this signal and does not cover as though.
+251	conditional	logic	∃w∈W P(w)	Speculative possibility requires a set W of circumstances the speaker admits. It supplies no probability.
+269	conditional	space	v = x−y	A spatial position x relative to origin y yields displacement v in a common frame. Other comparisons need a different reference relation.
+281	conditional	number	v(c)=v(u)/100	For the coin c, v measures its value and that of unit u in a common currency. Worth remembering is evaluative.
+296	grammar	reference	-	Plural substitute for previously named rules, people or judgments. It carries no exact count.
+297	grammar	reference	-	These points to previously mentioned states, processes or masses, or to the current times.
+298	formal	number	#D=12	Counts patriarchs, equal parts or units of a dozen. The unit being counted affects the total.
+329	conditional	reference	∃y∈D(y≠a∧R(y,x))	For another’s property, owner y differs from the focal person a. Wishes and achievements involve different associations R.
+330	formal	logic	∀x ∈ D P(x)	Available to anyone permits a universal reading over eligible people D. Without anyone instead excludes interveners.
+341	conditional	logic	P∧Q	In addition to can join two asserted sources of propulsion P and Q. It does not itself add measured quantities.
+355	grammar	social	-	On behalf of identifies the represented person or beneficiary. A message in behalf of a cause can express advocacy.
+356	formal	relation	x ∈ D ∧ y ∈ D ∧ #D = 2 ∧ y ≠ x	Given one member x of a two-element set, the other is its unique remaining member y.
+368	conditional	space	d(A,B)≤ε	A sidewalk beside a road is near it for a chosen threshold ε. Proximity alone omits lateral alignment.
+369	conditional	social	#{p∈D ∣ S(p,a)}	In a vote, count people p supporting alternative a under a specified support relation S. A feeling of approval need not be a vote.
+370	grammar	language	-	In spite of introduces an obstacle, contrary volition or expectation that does not prevent the main event.
+376	formal	space	v∈V∖S	In a nondegenerate triangle with vertex set V and side segment S, the opposite vertex is the unique vertex off S.
+377	formal	number	k·x	A factor k multiplies the measured quantity x, as with three times twenty or one and a half times regular pay.
+378	formal	number	#S = 20	A set of twenty members has cardinality 20. The same numeral is an operand in the addition examples.
+393	conditional	space	p∈V	A passenger position p is within a designated onboard region V, which may include an open deck. Boarding adds a transition.
+394	formal	number	a+b	Combines scalar quantities by addition. The examples listing traits or ingredients instead express inclusion.
+410	conditional	logic	p ∧ q	For a factual concession the main claim p holds alongside circumstance q. Despite also conveys unexpectedness beyond joint truth.
+411	conditional	time	t<r∧r<n	For a completed past perfect event, its time t precedes a past reference r before narration n. An earlier state may persist.
+412	formal	number	60	Gives a count of equal parts or the base integer for successive additions.
+420	formal	number	n = 50 + k	In the examples fifty is the base numeral and k is the stated increment.
+421	formal	number	70	Supplies the integer base to which the example adds one or more units.
+433	conditional	space	p∈S∧∀q∈S(h(q)≤h(p))	A point atop a stalk can occupy a highest position in S under height h. Layered surfaces may require a local comparison.
+434	conditional	logic	p ⇒ q	In case of fire can restrict an instruction q to condition p. Precautions may precede the emergency and instructions need a separate normative reading.
+435	formal	number	100	Names the count in a century or the denominator of a percentage. In hundred million it multiplies another scale.
+436	conditional	physical	I=E/R∧R≠0	In the electrical equation I denotes current, E voltage and R resistance. Group I uses a Roman numeral and I owe you uses a pronoun.
+437	conditional	relation	r = m(x) / m(c) ∧ m(c) ≠ 0	A relative magnitude can use a ratio to criterion c when m has a ratio scale. Topic and axis references need other interpretations.
+438	conditional	logic	∀x∈D(P(x)⇒Q(x))	On the distributive reading every item passing through the device undergoes removal. Using whatever is available need not use all items.
+450	conditional	number	10^9	The short-scale reading fits a present-day dollar amount. The word alone can have another value under long-scale usage.
+451	formal	number	n = 80 + k	Eighty supplies the starting value in examples with a stated increment k.
+452	formal	number	40	Gives the integer from which the examples count upward by small increments.
+453	conditional	space	d(x,S)≤ε	Near a structure or surface requires a chosen distance threshold ε. The added phrase not precisely at excludes zero distance.
+454	formal	number	n = 90 + k	Ninety supplies the starting value, including the case of adding ten.
+455	formal	logic	¬∃x∈D P(x)	Denies a witness among possible contents or actions. Nothing but additionally restricts the excluded class.
+456	conditional	order	q(x)>c	A load exceeds capacity c on a common scale. Flow past a point involves spatial passage instead.
+457	formal	number	n = 30 + k	Thirty serves as the base for increment k and as a count of minutes in the time example.
+472	formal	logic	¬Q⇒P	P unless Q asserts P in the absence of Q. The exception alone does not imply that P fails.
+488	formal	logic	P∨Q	Inclusive alternatives allow either treatment or both. For absence examples take P and Q as the corresponding absence claims.
+489	conditional	order	m(x) < m(y)	Supply a common measure m and comparison item y for size, resource use or importance. Much less adds a degree of difference.
+490	conditional	space	h(x)<h(y)	An underlying layer lies lower along a chosen local axis. The comparison alone omits lateral overlap.
+518	grammar	relation	-	By reason of introduces an explanatory basis such as age, complexity or length of service.
+519	formal	number	p = q / 1000	One of a thousand equal parts of quantity q is p. The same numeral counts years or volts in other examples.
+539	conditional	space	∀x∈A d(x,B)≤ε	One possible test for stretch A running close to B uses a chosen tolerance ε. Direction and side require extra conditions.
+540	grammar	language	-	Provides past tense support in did not clauses. The following base verb describes what failed to occur.
+541	grammar	reference	-	Else’s marks a possessor distinct from the salient person, as in someone else’s home.
+542	conditional	reference	R(a,a)	In a reflexive action the agent and object coincide. The antecedent and gender come from language.
+543	grammar	relation	-	With a view to introduces the aim of reconsidering or completing something. It does not establish the outcome.
+545	formal	number	r = q / t ∧ t > 0	In rate notation the slash divides a quantity q by duration t. Radio/tv instead coordinates alternatives.
+584	formal	relation	F(x)	Application of a function at x. In the integral example uppercase F denotes the primitive and lowercase f its derivative.
+585	formal	time	∀i∈D ∃!e∈E R(e,i)	Each specified period i contains exactly one counted occurrence e. The surrounding words set the period length.
+586	formal	relation	∀x ∈ S ∀y ∈ S (x ≠ y ⇒ R(x,y))	Strong reciprocity relates each distinct ordered pair in group S. Some group readings allow only indirect or local links.
+587	grammar	reference	-	First person plural possessive links actions or a galaxy to the speaker’s group. A garbled snippet has no clear possessive reading.
+588	lexical	relation	-	Past verb or participle meaning supplied information, goods or a basis. The excerpts do not use a conditional conjunction.
+589	formal	number	n = 13 + 1	Thirteen is the first addend in the sum, an age threshold and a count of states elsewhere.
+590	notation	physical	-	The initial dash marks attachment of a group containing one oxygen and one hydrogen.
+645	conditional	language	⟨a,b,a,b⟩	In a quatrain the letters encode two distinct rhyme classes alternating across four successive lines.
+646	formal	logic	∀x ∈ D P(x)	Everyone ranges over people in D. A relative clause such as who wishes to work can narrow this domain.
+647	formal	order	#A<#B	Compares counts of distinct objects. For fewer than seven notes replace the right count by seven.
+648	formal	number	14	Counts days or prayers and serves as the integer to which one is added.
+649	formal	order	x ∈ S ∧ ∀y ∈ S (x ≤ y)	As little as possible selects a minimum feasible expenditure in S. Bare little needs a standard for effort, weight or hope.
+650	formal	number	a−b	Subtract the second scalar from the first, as in cost less depreciation. Matrix subtraction needs a separate interpretation.
+651	conditional	number	10^12	Under short-scale usage the multiplier fits the example of light travel in a year. The naming convention matters.
+652	formal	number	y = a·x + b	Here y is the dependent scalar in a linear model. The proportional example has zero intercept.
+735	formal	number	11	Counts sides, dimensions or states and also serves as an addend.
+736	conditional	logic	P⇒Q	In the event of overload P, the switch interrupts the circuit Q under the described operating rule. The trigger need not be necessary.
+737	formal	number	n = 15 + 1	Fifteen supplies the first addend in the sum and a count of symphonies in another use.
+738	formal	number	x≠0	Excludes the zero value among digits, scalar matrix entries or values of a quantity.
+739	grammar	reference	-	Plural possessive attributes views, concerns or states to people other than the focal person.
+740	notation	language	-	The quoted digraph sh illustrates a single hissing or hushing sound.
+741	formal	number	16	Specifies the number of equal parts or the radix in hexadecimal notation.
+742	grammar	reference	-	The possessive marks an unspecified thing as the bearer of value, motion or some other property.
+743	grammar	language	-	Why introduces a request for explanation, motive or legal grounds.
+744	notation	language	-	The tokenizer splits won’t before the negative contraction. The isolated stem has no independent modal reading.
+745	notation	physical	-	The dash marks attachment of the cyano group containing one carbon and one nitrogen.
+892	formal	number	y = a·x + b	Here b is the constant intercept in the linear expression. The parenthesized b elsewhere is a list label.
+893	conditional	space	h(p(e))<h(p(s))∧s<e	Logs sliding down a chute lose height over the descent. A stripe down a body can simply follow its length.
+894	grammar	language	-	Latin conjunction meaning and in the quoted expansion of et al. It joins names or people within a phrase.
+895	formal	order	x ∈ S ∧ ∀y ∈ S (x ≤ y)	Least selects a minimum value in ordered set S. At least 1400 instead gives an inclusive lower bound.
+896	formal	number	⌊1000·log₁₀(643)⌋/1000=2.808	The example uses a common logarithm. The displayed decimal gives three places, so the equality here uses truncation.
+897	conditional	time	s≤t∧t<e	For an interim arrangement starting at s, t falls before resolution e if one occurs. The wording leaves that endpoint unknown.
+898	notation	physical	-	SiO2 uses chemical subscripts to give a silicon to oxygen count ratio of one to two.
+899	conditional	order	0<q(x)−q(y)∧q(x)−q(y)≤ε	For somewhat quicker, tempo q exceeds the reference by a contextually modest amount bounded by ε.
+900	grammar	reference	-	First person plural object pronoun includes the speaker. Context determines who else belongs to the group.
+901	formal	time	∀t ∈ I (P(t) ⇒ Q(t))	Take I as a set of occasions indexed by t. Whenever requires response Q on every occasion of P within I.
+902	formal	relation	⟨x,f(x)⟩	In a function graph x is the input coordinate. Observed regression data may depart from the fitted value.
+904	notation	physical	-	The initial dash marks attachment of a group with one carbon, one hydrogen and one oxygen in an aldehyde.
+905	notation	physical	-	The leading dash in the group COOH marks an attachment. The letters give one carbon, two oxygens and one hydrogen.
+906	grammar	language	-	A bound suffix forms English participles and gerunds. The construction decides whether the result functions as a noun.
+909	notation	language	-	The slashes delimit a consonant phoneme cited as a stop articulated with both lips.
+916	formal	number	n = #{i ∈ I ∣ b(i) = 1}	Count positions i in bit sequence b indexed by I. Repeated ones are distinct occurrences and n determines parity.
+980	conditional	time	t∈{0,12}	On a 24-hour clock measured in hours after midnight, the unspecified half of the day permits midnight or noon.
+1071	conditional	time	1930≤y∧y<1940	In calendar years y the Berlin and film examples refer to the decade starting in 1930.
+1143	notation	time	-	Four o’clock is a time of day, with morning or afternoon left open by the bell signal.
+1177	conditional	time	t∈{8,20}	In hours after midnight the ship’s clock reading can fall in either half of the day.
+1186	formal	number	⟨a,b⟩∈ℝ×ℝ	Represent the complex value by its ordered real and imaginary coefficients. Purely imaginary values in the second example set a to zero.
+1187	lexical	reference	-	Adrenalin is explicitly given as a trade name for the substance released in response to stress.
+1188	formal	number	a·x	The linear regression expression multiplies the coefficient a by input x before adding the intercept.
+1189	lexical	reference	-	Part of the place name Great Britain, mentioned in a note on loose usage for the United Kingdom.
+1190	conditional	time	ε > 0 ∧ |t−a| ≤ ε	The abbreviation marks an approximate date or age a. A numerical tolerance ε is an editorial assumption.
+1191	notation	physical	-	This salt formula records one calcium, one sulfur and four oxygen atoms per formula unit.
+1192	conditional	language	⟨c,d,c,d⟩	Four successive lines alternate distinct rhyme classes c and d. Their labels also connect to the surrounding verse.
+1193	notation	language	-	The quoted digraph ch is used to illustrate the sound in chin and chair.
+1194	formal	number	12·n	A count of n dozen gives twelve times n individual units. A dozen gross counts groups of a gross.
+1195	formal	number	18	The integer is the addend used to describe the next cardinal.
+1196	formal	number	n = 80 + 5	The numeral supplies 85 as a counting position, or the final 85 in the longer expression for 185.
+1197	conditional	logic	∀x∈D P(x)	On a distributive reading the matter is on each person’s mind. A collective best interest may require a group interpretation.
+1198	formal	relation	f(x)=y	Applying f to input x yields output y. An inverse additionally requires the reverse mapping and the appropriate domain conditions.
+1199	notation	physical	-	Foot per second per second denotes acceleration. Both time factors belong in the denominator.
+1200	formal	number	48	Counts cards in the pack or provides the number whose ordinal is requested.
+1201	formal	number	45	Specifies a counting position or the numerator of a measure in hundredths of an inch.
+1202	lexical	reference	-	Great is part of the quoted geographical name Great Britain.
+1203	grammar	reference	-	Two written pronoun alternatives share a single antecedent, the occupant or motorist.
+1204	lexical	reference	-	The entry lists Hemofil as a trade name for a coagulation factor product.
+1205	grammar	relation	-	In lieu of introduces a substitute for taxes or a dower.
+1206	conditional	physical	u=L/(T^2)	The acceleration unit is a metre L divided twice by one second T. Physical units need an external interpretation.
+1207	grammar	reference	-	First person possessive links the backyard or country to the speaker of the quoted phrase.
+1208	notation	physical	-	The accompanying word univalent supports reading O2- as a two-oxygen group with one negative charge.
+1209	lexical	reference	-	The entry lists Orudis as a trade name for an anti-inflammatory drug also listed under Oruvail.
+1210	conditional	time	t₁<t₂	The prefix in pre-compiled locates compilation before some reference event such as execution. The base word supplies the event.
+1211	grammar	language	-	Rather than contrasts alternatives for interests or ways of knowing. The construction need not assert strict logical exclusion.
+1212	lexical	reference	-	The entry lists Remicade as a trade name for an antibody product.
+1213	notation	language	-	A quoted letter represents a hissing consonant sound in examples of speech articulation.
+1214	notation	language	-	The abbreviation s.th. marks a something slot for the object or the object of a right.
+1215	formal	number	17	The cardinal is the addend preceding one in a sum.
+1216	formal	number	64	Gives the count of equal parts or the index whose ordinal is requested.
+1217	lexical	language	-	The example discusses slow as an informal alternative to slowly.
+1218	formal	number	38	Gives a counting position or the numerator of a measurement in hundredths of an inch.
+1219	formal	number	32	Specifies the denominator for a unit fraction or the position in counting order.
+1220	formal	number	n = 20 + 2	Twenty-two is a cardinal addend or the count of hundredths in the diameter example.
+1221	conditional	relation	⟨w,l⟩	A two-category record can list wins then losses. Ties add a category and the wording alone does not prescribe division.
+1222	grammar	reference	-	Subject pronoun includes the speaker among the people inhabiting the planet.
+1223	grammar	language	-	Wherein links a clause to the mental region or scheme in which its events occur.
+1224	conditional	logic	∀x∈D(H(x)⇒R(x))	The reported prediction applies to anyone who undoes the knot. Its modal force and the identity of a document holder need context.
+1225	conditional	number	v=1·10^6	The following word million scales the displayed dollar amount. Here v measures the quoted minimum investment in dollars.
+1226	notation	number	-	The dollar sign and two decimal places denote one dollar in the example of a nominal award.
+1227	conditional	number	p<1	Reading the apparent typo as less than, the price p is measured in dollars per share.
+1228	conditional	number	v=15·10^6	The attached currency sign and following million make this the quoted purchase amount v in dollars.
+1229	notation	number	-	The currency expression denotes a payment of fifteen million dollars, with commas grouping digits.
+1230	conditional	number	v=24	The numeral specifies a monetary equivalent v measured in dollars. It supplies no conversion across historical periods.
+1231	conditional	number	v=25·n	At the stated par value, n shares have total nominal value v in dollars. The excerpt supplies no market price.
+1232	notation	language	-	An opening quotation mark is attached to et, the first part of the Latin abbreviation et al.
+1239	notation	physical	-	The linkage shows two carbons joined by a double bond and a nitrogen attached by a single bond.
+1240	notation	physical	-	The formula shows a carbon to nitrogen double bond followed by oxygen and hydrogen in an attached group.
+1241	notation	physical	-	In the group CH the flanking marks indicate single and double bond connections to the two rings.
+1242	notation	physical	-	The group contains one carbon, one oxygen, one nitrogen and two hydrogens. The dash marks attachment.
+1243	notation	physical	-	Two terminal dashes mark attachment sites. The group contains two carbons, two oxygens, one nitrogen and one hydrogen.
+1244	notation	physical	-	The group COX contains a placeholder X for a halogen atom. The initial dash marks attachment.
+1245	notation	physical	-	The two terminal dashes indicate attachment sites on a group with two nitrogens and two hydrogens.
+1246	notation	physical	-	The notation marks a pair of doubly bonded nitrogens with attachment sites at both ends.
+1247	notation	physical	-	The group NH2 gives one nitrogen and two hydrogens with a leading attachment mark.
+1248	notation	physical	-	The attached radical contains one nitrogen and two oxygens. The prefix dash is a bond.
+1249	notation	physical	-	The attached group is written with one nitrogen and three oxygens.
+1250	notation	physical	-	The diagram shows two linked oxygen atoms with terminal marks in a divalent group.
+1251	grammar	language	-	The example mentions the bound suffix marking plural nouns. The suffix does not specify an exact count.
+1252	formal	reference	R(a,a)	In the stated reflexive use the agent and affected participant are the same argument of the action relation R.
+1253	grammar	language	-	The suffix in an English patronymic marks descent by a naming convention.
+1254	conditional	number	n∈ℤ∧13≤n∧n≤19	This identifies simple English cardinal names ending in teen below one hundred. Longer compound names can also end this way.
+1255	notation	language	-	A literal domain suffix is cited in a description of an internet business.
+1256	notation	language	-	Slashes enclose the consonant b as an example of a sound produced with both lips.
+1257	notation	language	-	The slashes mark a consonant phoneme cited as a stop.
+1258	notation	language	-	The slashes identify a phoneme in the instruction about a rolled pronunciation.
+1259	notation	language	-	Slashes enclose the consonant t in a list of stop sounds.
+1260	notation	language	-	The slashes mark a phoneme cited for its articulation with both lips.
+1324	formal	number	10·10	The phrase ten tens counts ten groups of ten units.
+1334	notation	time	-	The question mark flags uncertainty in the first biographical date, 1150. The extent of uncertainty is unspecified.
+1347	conditional	reference	{⟨11,v⟩ ∣ v∈ℤ∧1≤v∧v≤11}	With Genesis fixed, the citation specifies chapter eleven and an inclusive verse interval.
+1355	notation	time	-	The final year 1220 is tentative in a biographical range whose start is also uncertain. No error bound is supplied.
+1466	conditional	time	c ∈ {15,16}	Read the shortened historical range as the fifteenth and sixteenth centuries, with c a century index.
+1474	notation	time	-	The question mark makes 1550 a tentative birth year before the stated death in 1618. No error interval is given.
+1480	notation	time	-	The painter’s proposed birth year 1580 is marked uncertain before the stated death year 1666.
+1486	conditional	time	c ∈ {15,16}	The two ordinal endpoints indicate the fifteenth and sixteenth centuries on a supplied chronological scale.
+1495	notation	time	-	The violin maker’s proposed birth year 1626 is marked uncertain without a specified margin.
+1497	notation	time	-	The violin maker’s proposed birth year 1644 bears an uncertainty mark with no stated range.
+1509	notation	time	-	The question mark marks 1687 as an uncertain birth year in the violin maker’s dates.
+1517	notation	time	-	The biographical range flags 1740 as a tentative start and gives 1785 as its end.
+1521	notation	time	-	The biography flags 1795 as a tentative birth year and gives 1858 as the end.
+1523	conditional	time	1800 ≤ y ∧ y < 1900	The phrase late 1800’s suggests a calendar block of one hundred years here. The word late restricts this range without fixing a precise starting year.
+1534	conditional	time	1900≤y∧y<2000	Under a century reading this bounds the years before applying early. A decade reading would end before 1910.
+1535	notation	time	-	The anthropologist’s biographical dates begin with 1905 and omit an end year. No current status follows.
+1536	notation	time	-	The question mark flags an uncertain starting date of 190 BC. Both dates share the concluding era marker.
+1537	notation	time	-	The biography gives 1911 as a birth year and leaves the other endpoint blank. No present status follows.
+1538	notation	time	-	The biography of a presidential successor gives a birth year of 1913 only. The open dash does not date the succession.
+1539	notation	time	-	The biographical range starts in 1915. No end year is provided and the dash makes no current claim.
+1540	conditional	time	1920≤y∧y<1930	For integer calendar years y, the Bauhaus reference names the decade starting in 1920.
+1541	notation	time	-	The astronaut’s birth year is given as 1921 with an empty final endpoint. The separate year 1962 dates an event.
+1542	notation	time	-	The starting year 1923 is followed by a dash with no biographical end year given.
+1543	notation	time	-	The presidential biography gives a 1924 birth year with no end year supplied in the text.
+1544	notation	time	-	The open biographical dates begin with 1926. The adjacent 1952 belongs to a separate event.
+1545	notation	time	-	The dramatist’s dates start with 1928 and omit an endpoint.
+1546	notation	time	-	The open biographical range starts at birth in 1930. The separate lunar landing date is an event in that life.
+1547	notation	time	-	The filmmaker’s birth year is given as 1935 with no later endpoint specified.
+1548	notation	time	-	The politician’s dates start with 1939 and leave the endpoint open.
+1550	notation	time	-	The presidential biography gives the opening year 1946 only. The dash leaves the end unspecified.
+1551	notation	time	-	The senator’s biographical range starts in 1947 and leaves the end blank. It does not specify a term of office.
+1552	conditional	time	1950 ≤ y ∧ y < 1960	Under the calendar decade convention, 1950’s covers integer years 1950 through 1959.
+1554	conditional	time	1960≤y∧y<1970	The clothing example uses integer calendar years y in the decade following the 1950s.
+1555	conditional	reference	⟨1,46⟩	With Luke as the book, the pair indexes the chapter and starting verse of the canticle in that order.
+1613	notation	time	-	The first date, 253 BC, is marked uncertain in the Roman dramatist’s lifespan.
+1644	conditional	reference	{⟨2,v⟩ ∣ v∈ℤ∧29≤v∧v≤32}	With Luke fixed, the chapter precedes an inclusive range of verse numbers for the prayer.
+1650	formal	number	3.3·N	The token multiplies a digit count N by a decimal factor. The resulting bit estimate is approximate and can be nonintegral.
+1666	notation	time	-	The question mark qualifies 331 as a tentative initial year in the date pair.
+1671	notation	time	-	The proposed birth year 340 carries an uncertainty marker. The death year 397 is given separately.
+1705	conditional	time	40≤a∧a<50	The surrounding description concerns age a in years at onset. A calendar decade would need a century.
+1716	notation	time	-	The poet’s second date, 438 BC, is marked uncertain. The year labels decrease within this era.
+1724	notation	time	-	The biography marks 46 as tentative and gives 120 AD as the later endpoint. The uncertainty has no stated width.
+1741	conditional	reference	{c∈ℤ ∣ 5≤c∧c≤7}	Within Matthew the citation denotes an inclusive range of chapters.
+1746	conditional	time	50 ≤ a ∧ a < 60	Here a is age in years at onset. The paired mention of the 40s favors age over a calendar decade.
+1751	notation	time	-	The poet’s proposed birth year is 518 BC. Both endpoints are tentative and BC year labels decrease with elapsed time.
+1761	notation	time	-	The proposed birth year 540 before the given death year 604 has no specified uncertainty interval.
+1790	notation	time	-	The question mark flags an uncertain starting year of 630 BC in the date range.
+1801	conditional	reference	{⟨6,v⟩ ∣ v∈ℤ∧20≤v∧v≤49}	For the Luke citation, chapter six is fixed while verse numbers run inclusively from twenty through forty-nine.
+1802	conditional	reference	{⟨6,v⟩ ∣ v∈ℤ∧9≤v∧v≤13}	With Matthew fixed, the citation specifies chapter six and an inclusive range of verse numbers.
+1809	conditional	time	1970 ≤ y ∧ y < 1980	The preceding 1960s supplies the century needed to expand 70s to calendar years 1970 through 1979.
+1819	uncertain	time	-	The digit grouping in the prehistoric date is irregular. The excerpt cannot establish the intended magnitude securely.
+1821	formal	number	⟨75·k,15·k,10·k⟩	The ordered proportional quantities share a positive scale k. A ratio alone does not specify an absolute quantity.
+1892	notation	physical	-	The bracketed HPO3 group repeats n times, giving n hydrogen, n phosphorus and 3n oxygen atoms under the formula convention.
+1893	formal	relation	A(f+g)(x)=A(f)(x)+A(g)(x)	For common-domain scalar functions with pointwise addition, the displayed law tests additivity at each x. Homogeneity needs a separate law.
+1894	lexical	reference	-	The initials serve as the pen name of an Irish writer.
+1895	conditional	language	r(1) = r(2) ∧ r(2) = r(5) ∧ r(3) = r(4) ∧ r(1) ≠ r(3)	Supply a rhyme class r for each of five lines. The a lines share one class and the b lines another.
+1896	conditional	relation	f(⟨⟨A,B⟩,⟨C,D⟩⟩)=⟨⟨A,D⟩,⟨C,B⟩⟩	The map f swaps chemical partners. Ordered pairs retain roles while a scalar product interpretation would lose them.
+1897	conditional	language	⟨a,b,a⟩	The first and third lines of a tercet share a rhyme class. Its middle line uses a distinct class repeated in the next tercet.
+1898	conditional	language	r(1) = r(3) ∧ r(3) = r(5) ∧ r(2) = r(4) ∧ r(4) = r(6) ∧ r(7) = r(8) ∧ #{r(1),r(2),r(7)} = 3	Given line rhyme classes r, six lines alternate two classes and the final pair introduces a third.
+1899	conditional	language	⟨a,b,b,a,a,b,b,a⟩	Each position labels an octave line by its end rhyme. Equal letters mark one class and a and b stand for distinct classes.
+1900	lexical	reference	-	A former geographical name appears after formerly called in the excerpt.
+1901	lexical	reference	-	Acetate completes the named product Cortone Acetate in the hormone description.
+1902	lexical	reference	-	The entry lists Achromycin as a trade name for an antibiotic derived from microorganisms.
+1903	lexical	reference	-	The entry lists Acrilan as a trade name for a fabric.
+1904	lexical	reference	-	Activase is given as a trade name for a thrombolytic agent.
+1905	lexical	reference	-	The entry lists Acular as a trade name for an anti-inflammatory drug listed alongside Toradol.
+1906	lexical	reference	-	The entry lists Adapin as a trade name for an antidepressant listed with Sinequan.
+1907	lexical	reference	-	Advil is given as a trade name for an analgesic listed with Motrin and Nuprin.
+1908	formal	relation	A(f)	The operator A takes the function f as its input in the first term on the right of the additivity law.
+1909	lexical	reference	-	The entry lists Aflaxen as a trade name for a product listed with Aleve and Anaprox.
+1910	lexical	reference	-	Africa forms part of the geographical names South West Africa and South Africa.
+1911	formal	relation	A(g)	The operator A takes g as its input in the second term on the right. The letters here denote function application.
+1912	notation	physical	-	The silver sulfide formula has two silver atoms for each sulfur in a formula unit.
+1913	lexical	reference	-	Agene is given as a trade name for a volatile oil formerly used in treating flour.
+1914	notation	language	-	The ending of the Latin abbreviation for and others includes a trailing quotation mark.
+1915	lexical	reference	-	The entry lists Aldactone as a trade name for a medication in a hypertension entry.
+1916	lexical	reference	-	Aldomet is given as a trade name for an antihypertensive drug.
+1917	lexical	reference	-	The entry lists Aleve as a trade name for an anti-inflammatory product listed with Anaprox and Aflaxen.
+1918	grammar	language	-	The quotation gives a feminine plural Latin form of others as part of an expanded abbreviation.
+1919	lexical	language	-	Alii is the masculine plural Latin word quoted to expand et al. in the sense of others.
+1920	lexical	reference	-	The entry lists Alkeran as a trade name for an antineoplastic drug.
+1921	lexical	reference	-	The entry lists Altace as a trade name for an ACE inhibitor.
+1922	lexical	reference	-	Alupent is given as a trade name for a bronchodilator.
+1923	lexical	language	-	Plural noun for spoken liturgical responses led by members of a congregation.
+1924	lexical	reference	-	The entry lists Amoxil as a trade name for an oral penicillin preparation listed with Larotid.
+1925	lexical	reference	-	Anacin is the first part of the product name Anacin III in a list of tablet brands.
+1926	lexical	reference	-	The entry lists Anaprox as a trade name for an anti-inflammatory product also listed under Aleve.
+1927	lexical	reference	-	Angora is given as the former name of a city in Turkey. The later reference to goats has a different role.
+1928	lexical	language	-	Anima occurs as a noun in a quoted Latin passage beginning Magnificat.
+1929	lexical	reference	-	The entry lists Ansaid as a trade name for an oral anti-inflammatory drug.
+1930	lexical	reference	-	The entry lists Antabuse as a trade name for a medicine in an alcoholism entry.
+1931	lexical	reference	-	Antivert is given as a trade name for an antihistamine in the motion sickness example.
+1932	formal	logic	¬∃x∈D(x≠a∧P(x))	With D restricted to people, without anybody else excludes a companion distinct from the focal person a. Without supplies negation.
+1933	lexical	reference	-	The entry lists Apresoline as a trade name for an antihypertensive medicine.
+1934	lexical	reference	-	Aqua-Lung is given as a trade name for a diving device.
+1935	lexical	reference	-	The entry lists Arava as a trade name for a medicine in a description of an oral compound.
+1936	lexical	reference	-	The name identifies a river under its ancient designation in the excerpt.
+1937	lexical	reference	-	Argyrol is given as a trade name for a protein and silver compound.
+1938	lexical	reference	-	The entry lists Aristocort as a trade name for a corticosteroid also listed under Kenalog.
+1939	lexical	reference	-	The entry lists Aristopak as a trade name for a product listed with Aristocort and Kenalog.
+1940	lexical	reference	-	Atabrine is given as a trade name for a drug described in the worm infestation example.
+1941	lexical	reference	-	The entry lists Atarax as a trade name for a tranquilizer listed alongside Vistaril.
+1942	lexical	reference	-	The entry lists Ativan as a trade name for a tranquilizer.
+1943	lexical	reference	-	Atromid-S is given as a trade name for a drug in the serum lipid example.
+1944	lexical	reference	-	The entry lists Atrovent as a trade name for an inhaled bronchodilator.
+1945	lexical	reference	-	The entry lists Augmentin as a trade name for a product listed with Amoxil and Trimox.
+1946	lexical	reference	-	Aureomycin is given as a trade name for a yellow crystalline antibiotic.
+1947	lexical	reference	-	The entry lists Azactam as a trade name for an antibiotic in a description of severe infections.
+1948	lexical	reference	-	The entry lists Ballistite as a trade name for an explosive material.
+1949	notation	physical	-	BaSO4 is the mineral formula, with one barium, one sulfur and four oxygens per formula unit.
+1950	lexical	reference	-	The entry lists Baycol as a trade name for a drug in a cholesterol-related entry.
+1951	lexical	reference	-	The entry lists Bayer as a trade name for an analgesic listed with Empirin and St. Joseph.
+1952	conditional	language	r(1) = r(3) ∧ r(4) = r(6) ∧ r(4) = r(2) ∧ r(5) = r(7) ∧ r(5) = r(9) ∧ #{r(1),r(4),r(5),r(8)} = 4	Use rhyme classes r for the three displayed groups of lines. The bcb group links the preceding b to the following c lines while a and d stay distinct.
+1953	conditional	language	⟨b,c,b,c⟩	This middle section of the longer rhyme scheme alternates two distinct rhyme classes shared with surrounding lines.
+1954	conditional	language	⟨b,c,b,d⟩	In this four-line rhyme sequence, lines one and three share class b while c and d label distinct endings.
+1955	lexical	language	-	Beatus is quoted as the Latin word meaning blessed at the start of each saying.
+1956	lexical	reference	-	The entry lists Benadryl as a trade name for an antihistamine.
+1957	lexical	reference	-	The entry lists Bendopa as a trade name for a dopa preparation listed with Brocadopa and Larodopa.
+1958	conditional	relation	F ∖ O ≠ {}	Supply fleshy tissue portions F and ovary tissue O. Besides requires additional portions, while much needs a quantity standard.
+1959	lexical	reference	-	The entry lists Bextra as a trade name for a drug in a description of a Cox-2 inhibitor.
+1960	lexical	language	-	The usage note cites a British noun for a small flat sweet cake.
+1961	lexical	reference	-	Blocadren is given as a trade name for a beta blocker in the heart attack example.
+1962	lexical	reference	-	The entry lists Botox as a trade name for a neurotoxin product.
+1963	lexical	language	-	The quotation cites an exclamation of approval uttered while applauding.
+1964	lexical	reference	-	Brevibloc is given as a trade name for a short-acting intravenous beta blocker.
+1965	lexical	reference	-	The entry lists Brocadopa as a trade name for a dopa preparation listed with Bendopa and Larodopa.
+1966	lexical	language	-	The excerpt cites a regional name in a usage note identifying California.
+1967	lexical	reference	-	Bufferin is given as a trade name for a product containing an acid-neutralizing substance.
+1968	lexical	physical	-	An older anatomical noun for the medulla oblongata is being mentioned.
+1969	lexical	reference	-	The entry lists BuSpar as a trade name for a medication in an anxiety entry.
+1970	lexical	language	-	Busted is cited as an informal synonym for broken.
+1971	lexical	reference	-	The entry lists Butazolidin as a trade name for an anti-inflammatory product.
+1972	formal	number	F(x)+C, C∈ℝ	The constant shifts the primitive by any fixed real amount independent of x.
+1973	notation	physical	-	C16H10 denotes a hydrocarbon with sixteen carbon and ten hydrogen atoms.
+1974	notation	physical	-	The radical formula specifies two carbon atoms and five hydrogens after removal of a hydrogen from ethane.
+1975	notation	physical	-	Reading the condensed amide formula gives three carbons, seven hydrogens, one oxygen and one nitrogen.
+1976	notation	physical	-	C3H4N2 gives three carbon, four hydrogen and two nitrogen atoms in the organic base.
+1977	notation	physical	-	The radical is written with three carbons and five hydrogens. Composition alone omits bond positions.
+1978	notation	physical	-	The propane-derived group contains three carbons and seven hydrogens. The trailing dash marks its attachment.
+1979	notation	physical	-	C4H6 gives four carbon and six hydrogen atoms in the gas.
+1980	notation	physical	-	The acid formula records four carbons, six hydrogens and two oxygens without specifying connectivity.
+1981	notation	physical	-	The dicarboxylic acid is written with four carbons, six hydrogens and four oxygens.
+1982	notation	physical	-	C4H8 gives four carbon and eight hydrogen atoms. The count alone cannot distinguish the three isomers mentioned.
+1983	notation	physical	-	The hydrocarbon radical has four carbons and nine hydrogens. Several structures can share such counts.
+1984	notation	physical	-	The excerpt prints an acid formula with six carbons, ten hydrogens and eight oxygens.
+1985	conditional	time	ε > 0 ∧ |t−1450| ≤ ε	The abbreviation marks the initial year as approximate. A symmetric tolerance ε would need to be chosen.
+1986	notation	physical	-	The calcium salt is printed with Ca and C. The excerpt does not establish whether a subscript is missing.
+1987	notation	physical	-	The binary compound is written with one calcium and two hydrogens per formula unit.
+1988	lexical	reference	-	Calan is given as a trade name for a calcium blocker also listed as Isoptin.
+1989	lexical	reference	-	The entry lists Capoten as a trade name for a medicine mentioned in connection with angiotensin.
+1990	lexical	reference	-	The entry lists Carafate as a trade name for a tablet in a peptic ulcer entry.
+1991	lexical	reference	-	Cardizem is given as a trade name for a calcium blocker in the hypertension example.
+1992	lexical	reference	-	The entry lists Cardura as a trade name for an antihypertensive drug.
+1993	lexical	reference	-	The surname forms part of the pen name Lewis Carroll in a biographical description.
+1994	lexical	reference	-	Cataflam is given as a trade name for a nonsteroidal anti-inflammatory drug.
+1995	lexical	reference	-	The entry lists Catapres as a trade name for a drug in a description of oral and transdermal formulations.
+1996	conditional	language	⟨c,d,c⟩	A tercet reuses rhyme class c on its outer lines and introduces a distinct class d in the middle.
+1997	conditional	language	r(1) = r(3) ∧ r(3) = r(5) ∧ r(2) = r(4) ∧ r(4) = r(6) ∧ r(1) ≠ r(2)	Use rhyme classes r within the sestet. Its odd and even lines alternate two distinct classes in this variant.
+1998	conditional	language	⟨c,d,e,c,d,e⟩	Each position gives the rhyme class of a sestet line. Three distinct classes recur in the same order.
+1999	lexical	reference	-	The entry lists Cefobid as a trade name for a cephalosporin.
+2000	lexical	reference	-	Ceftin is given as a trade name for an oral tablet in the example also mentioning Zinacef.
+2001	lexical	reference	-	The entry lists Celebrex as a trade name for a drug in a Cox-2 inhibitor entry.
+2002	notation	physical	-	A bivalent radical in the excerpt contains one carbon and two hydrogens.
+2003	notation	physical	-	CH3- is shown as an attached group with one carbon and three hydrogens. The trailing mark indicates the open bond in this context.
+2004	notation	physical	-	The molecular formula records one carbon, three hydrogens and one bromine.
+2005	notation	physical	-	The condensed group formula has two carbons, three hydrogens and one oxygen. The trailing dash indicates attachment.
+2006	notation	physical	-	CH3COCl is a condensed formula for a group containing two carbon, three hydrogen, one oxygen and one chlorine atom.
+2007	notation	physical	-	The haloform formula records one carbon, one hydrogen and three bromines.
+2008	notation	physical	-	The haloform formula contains one carbon, one hydrogen and three chlorines.
+2009	notation	physical	-	CHF3 gives one carbon, one hydrogen and three fluorine atoms in the gas.
+2010	notation	physical	-	This haloform is written with one carbon, one hydrogen and three iodines.
+2011	lexical	reference	-	The entry lists Chlor-Trimeton as a trade name for an antihistamine listed with Coricidin.
+2012	lexical	reference	-	Chloromycetin is given as a trade name for an oral antibiotic.
+2013	notation	physical	-	The radical in the aldehyde example has one carbon, one hydrogen and one oxygen.
+2014	conditional	physical	n(C)=1∧n(H)=1∧n(X)=3	For a chosen halogen X, n counts atoms of each indicated type per molecule. X is an element placeholder.
+2015	lexical	reference	-	Cialis is given as a trade name for a drug in the erectile dysfunction example.
+2016	lexical	reference	-	The entry lists Cipro as a trade name for an oral antibiotic.
+2017	lexical	reference	-	The entry lists Claforan as a trade name for a cephalosporin in an infection entry.
+2018	lexical	reference	-	Clinoril is given as a trade name for a nonsteroidal anti-inflammatory drug.
+2019	notation	physical	-	The gas formula specifies one chlorine and two oxygens. Cl is a single element symbol.
+2020	lexical	reference	-	The entry lists Clomid as a trade name for a fertility drug.
+2021	lexical	reference	-	Clozaril is given as a trade name for an antipsychotic drug.
+2022	conditional	physical	u=L/(100·T^2)	With L one metre and T one second, one centimetre per second squared uses a hundredth of L. The units require interpretation.
+2023	conditional	physical	n∈ℤ∧n≥1∧h=2·n+2	The chemical convention interprets n as the number of carbons and h as the hydrogen count in the stated family.
+2024	notation	physical	-	In CnH2n+1 the hydrogen count is twice the carbon count n plus one. The letters identify elements by chemical convention.
+2025	notation	physical	-	The acid is printed with one each of carbon, nitrogen, oxygen and hydrogen. Atom counts alone do not determine its structure.
+2026	notation	physical	-	The excerpt labels an anion with one carbon and three oxygens. Its charge is not written in this token.
+2027	lexical	language	-	Comfy is quoted as an informal adjective describing physical comfort.
+2028	lexical	reference	-	The entry lists Cordarone as a trade name for an antiarrhythmic drug.
+2029	lexical	reference	-	The entry lists Corgard as a trade name for a beta blocker in a hypertension entry.
+2030	lexical	reference	-	Coricidin is given as a trade name for an antihistamine listed with Chlor-Trimeton.
+2031	lexical	reference	-	The entry lists Cortef as a trade name for a hormone product listed alongside Hydrocortone.
+2032	lexical	reference	-	The first word belongs to the product name Cortone Acetate.
+2033	lexical	reference	-	Coumadin is given as a trade name for an anticoagulant.
+2034	lexical	reference	-	The entry lists Crixivan as a trade name for a protease inhibitor.
+2035	notation	physical	-	The formula records one carbon and two sulfurs in the molecule.
+2036	notation	physical	-	CuFeS2 gives one copper, one iron and two sulfur atoms per formula unit of the ore.
+2037	lexical	reference	-	The entry lists Cuprimine as a trade name for a medicine in an entry discussing heavy metals.
+2038	notation	language	-	Parenthetical spelling shows that diesel contributes its initial d to an abbreviation.
+2039	lexical	reference	-	Dalmane is given as a trade name for a tranquilizer in the insomnia example.
+2040	lexical	reference	-	The entry lists Daricon as a trade name for an anticholinergic drug.
+2041	lexical	reference	-	The entry lists Darvon as a trade name for an analgesic drug.
+2042	lexical	reference	-	Datril appears in a list of tablet trade names alongside Tylenol and Panadol.
+2043	lexical	reference	-	The entry lists Daypro as a trade name for a nonsteroidal anti-inflammatory product.
+2044	lexical	reference	-	The entry lists Decadron as a trade name for a corticosteroid listed with Dexone and Hexadrol.
+2045	lexical	reference	-	Declomycin is given as a trade name for a tetracycline antibacterial.
+2046	lexical	reference	-	The entry lists Deepfreeze as a trade name for an electric refrigerator for frozen food.
+2047	lexical	reference	-	The entry lists Deltasone as a trade name for a preparation listed with Orasone and Liquid Pred.
+2048	lexical	reference	-	Demerol is given as a trade name for a synthetic narcotic.
+2049	lexical	reference	-	The entry lists Depokene as a trade name for an anticonvulsant.
+2050	lexical	reference	-	The entry lists Desyrel as a trade name for an oral antidepressant.
+2051	lexical	reference	-	Dexamethasone is part of the listed product name Dexamethasone Intensol.
+2052	lexical	reference	-	The entry lists Dexedrine as a trade name for a stimulant in an entry about an amphetamine isomer.
+2053	lexical	reference	-	The entry lists Dexone as a trade name for a product listed with Decadron and Oradexon.
+2054	formal	number	L = lim_{h→0} ((f(x+h)−f(x))/h)	The notation denotes the derivative at x when the punctured difference quotient has a finite real limit L.
+2055	formal	number	lim_{h→0}((F(x+h)−F(x))/h)=f(x)	The derivative condition uses the finite punctured real limit at each interior point x where F is defined nearby.
+2056	lexical	reference	-	The entry lists DiaBeta as a trade name for an antidiabetic drug listed with Micronase.
+2057	lexical	reference	-	Dilantin is given as a trade name for an anticonvulsant in the epilepsy example.
+2058	lexical	reference	-	The entry lists Dilaudid as a trade name for a narcotic analgesic.
+2059	lexical	reference	-	The entry lists Dimetane as a trade name for an antihistamine.
+2060	lexical	reference	-	Diuril is given as a trade name for a diuretic in the edema example.
+2061	lexical	reference	-	The entry lists Dolobid as a trade name for an anti-inflammatory drug mentioned in an arthritis entry.
+2062	lexical	language	-	A Latin noun meaning Lord appears as the object of the verb in the canticle quotation.
+2063	lexical	reference	-	Dopastat is given as a trade name for a drug listed alongside Intropin.
+2064	lexical	reference	-	The entry lists Doriden as a trade name for a sedative.
+2065	lexical	reference	-	The entry lists Dramamine as a trade name for an antihistamine in a motion sickness entry.
+2066	lexical	reference	-	Durabolin is given as a trade name for an androgen also listed as Kabolin.
+2067	lexical	reference	-	The entry lists Dynapen as a trade name for an antibacterial preparation.
+2068	notation	language	-	Engine contributes the initial e to the abbreviation. The parenthesized letters are omitted.
+2069	lexical	reference	-	E-Mycin is given as a trade name for an antibiotic listed alongside Erythrocin and Ethril.
+2070	conditional	language	b∈D	The abbreviation introduces beans b as an example of a suitable food type in D. The surrounding instruction supplies the class.
+2071	formal	number	E/R	The expression divides the voltage value E by a nonzero resistance R. Physical application requires compatible units.
+2072	lexical	language	-	Easy is quoted as the informal adverbial alternative to easily.
+2073	lexical	reference	-	The entry lists Edecrin as a trade name for a diuretic in an entry mentioning edema.
+2074	conditional	language	⟨e,e⟩	The closing couplet assigns both lines to rhyme class e, distinct from the preceding classes.
+2075	conditional	language	r(1) = r(3) ∧ r(2) = r(4) ∧ r(1) ≠ r(2)	Using local line numbers and rhyme classes r, the efef quatrain alternates two classes. The whole poem has additional rhyme constraints.
+2076	lexical	reference	-	The entry lists Elavil as a trade name for a tricyclic antidepressant.
+2077	lexical	reference	-	The entry lists Elspar as a trade name for an antineoplastic medicine.
+2078	lexical	reference	-	Emeside is given as a trade name for an anticonvulsant listed with Zarontin.
+2079	lexical	reference	-	The entry lists Empirin as a trade name for an analgesic listed alongside Bayer and St. Joseph.
+2080	lexical	reference	-	The entry lists Enbrel as a trade name for a compound discussed in connection with TNF.
+2081	lexical	language	-	The cited British adjective describes a busy telephone line.
+2082	lexical	reference	-	The entry lists Enkaid as a trade name for a medicine in an arrhythmia entry.
+2083	lexical	reference	-	The entry lists Equanil as a trade name for a tranquilizer listed with Miltown and Meprin.
+2084	lexical	reference	-	Ergotrate is the first component of the cited alkaloid product name Ergotrate Maleate.
+2085	lexical	reference	-	The entry lists Erythrocin as a trade name for an antibiotic also listed under Ethril.
+2086	lexical	reference	-	The entry lists Esidrix as a trade name for a diuretic listed with Microzide and HydroDIURIL.
+2087	lexical	reference	-	Eskalith is given as a trade name for a drug also listed as Lithane or Lithonate.
+2088	lexical	reference	-	The entry lists Estronol as a trade name for a synthetic hormone preparation.
+2089	lexical	reference	-	The entry lists Ethocaine as a trade name for a local anesthetic preparation.
+2090	lexical	reference	-	Ethrane is given as a trade name for an inhalation anesthetic.
+2091	lexical	reference	-	The entry lists Ethril as a trade name for an antibiotic listed with Erythrocin and Ilosone.
+2092	conditional	logic	∀p∈D S(p)	The reported surprise applies distributively to each person in a contextually supplied group D, possibly with rhetorical exaggeration.
+2093	formal	space	x ∈ S ∧ ∀y ∈ S (d(o,y) ≤ d(o,x))	For points S and origin o, the spatial superlative selects a point attaining maximum distance. The sample also discusses word preference.
+2094	lexical	social	-	A quoted form of address for priests in certain churches.
+2095	conditional	physical	u=L/(T^2)	The unit u divides one foot L twice by one second T. Length and time units need a physical interpretation.
+2096	lexical	reference	-	Feldene is given as a trade name for a nonsteroidal anti-inflammatory drug in the arthritis example.
+2097	notation	physical	-	The mineral formula pairs iron and sulfur in a one to one ratio.
+2098	formal	order	p∈D∧∀q∈D(#C(p)≤#C(q))	At deck exhaustion compare the sizes of all hands C. A minimum permits ties unless another rule breaks them.
+2099	formal	number	n = 50 + 5	Fifty-five supplies counting position 55 in the ordinal description.
+2100	lexical	reference	-	The entry lists Flagyl as a trade name for an antiprotozoal medication.
+2101	lexical	reference	-	The entry lists Flaxedil as a trade name for a neuromuscular blocking agent.
+2102	lexical	reference	-	Flexeril is given as a trade name for a muscle relaxant.
+2103	lexical	reference	-	The entry lists Fortaz as a trade name for a cephalosporin also listed under Tazicef.
+2104	formal	number	44	The numeral specifies the position corresponding to forty-fourth.
+2105	formal	number	n = 40 + 9	Forty-nine supplies counting position 49 in the ordinal description.
+2106	formal	number	41	The cardinal supplies the position for the corresponding ordinal in counting order.
+2107	formal	number	47	The cardinal supplies the index of the ordinal forty-seventh.
+2108	formal	number	n = 40 + 6	Forty-six supplies counting position 46 in the ordinal description.
+2109	formal	number	43	The cardinal supplies the counting position for the ordinal forty-third.
+2110	formal	number	42	The ordinal in the example uses this integer as its counting position.
+2111	lexical	reference	-	Fosamax is given as a trade name for a tablet in the osteoporosis example.
+2112	conditional	order	q(x)>q(y)	The abstract comparative requires a scale q of extent or progress and a contextual baseline y.
+2113	conditional	order	x∈D∧∀y∈D(q(x)≥q(y))	An abstract superlative requires a measure q of progress or extent and a class D for comparison. Ties are possible.
+2114	formal	relation	∀x ∈ X ∀y ∈ Y (f(x) = y ⇔ g(y) = x)	For total maps f from X to Y and g from Y to X this states mutual inversion. One matching pair alone is insufficient.
+2115	lexical	reference	-	The entry lists Gantanol as a trade name for a sulfonamide.
+2116	lexical	reference	-	The entry lists Gantrisin as a trade name for a sulfonamide.
+2117	lexical	reference	-	Garamycin is given as a trade name for an antibiotic derived from an actinomycete.
+2118	lexical	reference	-	The entry lists Gemonil as a trade name for an anticonvulsant in an epilepsy entry.
+2119	conditional	language	⟨g,g⟩	Both closing lines share a single rhyme class g following the preceding quatrains.
+2120	lexical	reference	-	Glucophage is given as a trade name for an antidiabetic drug.
+2121	lexical	reference	-	The entry lists Glucotrol as a trade name for an oral antidiabetic medicine.
+2122	grammar	language	-	The note cites an informal adverbial intensifier meaning thoroughly. It does not express a measurable degree here.
+2123	lexical	language	-	Groundnut is quoted as a British common noun for the peanut pod.
+2124	notation	physical	-	The label identifies a histamine receptor subtype. Its digit labels a subtype.
+2125	notation	physical	-	The hypothetical acid formula specifies two hydrogens, two chromiums and seven oxygens.
+2126	notation	physical	-	H2MnO4 gives two hydrogen, one manganese and four oxygen atoms for the acid.
+2127	notation	physical	-	The weak acid formula lists two hydrogens, two nitrogens and two oxygens.
+2128	notation	physical	-	The acid formula records two hydrogens, one selenium and four oxygens.
+2129	notation	physical	-	H2SO4 gives two hydrogen, one sulfur and four oxygen atoms for the acid.
+2130	notation	physical	-	The formula lists three hydrogens, one phosphorus and two oxygens. Atom counts do not by themselves establish basicity.
+2131	notation	physical	-	The formula specifies three hydrogens, one phosphorus and four oxygens.
+2132	notation	physical	-	H4P2O6 gives four hydrogen, two phosphorus and six oxygen atoms for the acid.
+2133	lexical	reference	-	The entry lists Halcion as a trade name for a benzodiazepine in a sleeping pill entry.
+2134	lexical	reference	-	The entry lists Haldol as a trade name for a tranquilizer in an entry on psychotic disorders.
+2135	notation	physical	-	HCl denotes one hydrogen and one chlorine atom in the gas.
+2136	notation	physical	-	The acid formula records one hydrogen, one chlorine and two oxygens.
+2137	notation	physical	-	The acid contains one hydrogen, one chlorine and three oxygens as printed.
+2138	notation	physical	-	HCO3 gives one hydrogen, one carbon and three oxygens. The context calls it an anion although no charge sign is shown.
+2139	notation	physical	-	The condensed formula includes two hydrogens, one carbon and two oxygens, with hydrogen written at both ends.
+2140	lexical	reference	-	Hexadrol appears among the product names Decadron, Dexone and Oradexon in a clipped list.
+2141	grammar	reference	-	His/her offers alternative possessive forms referring back to the same pretender. The slash separates forms.
+2142	notation	physical	-	The formula contains one hydrogen, one manganese and four oxygens. Mn names one element.
+2143	lexical	language	-	A quoted British noun names certain white wines from the Rhine valley.
+2144	lexical	language	-	Houseman is quoted as a British occupational term for a medical graduate under supervision.
+2145	lexical	reference	-	The entry lists Humulin as a trade name for an insulin product.
+2146	lexical	reference	-	The entry lists Hyazyme as a trade name for an enzyme in a description of hyaluronic acid.
+2147	lexical	reference	-	Hydrocortone is given as a trade name for an adrenal hormone listed with Cortef.
+2148	lexical	reference	-	The entry lists HydroDIURIL as a trade name for a diuretic listed with Microzide and Esidrix.
+2149	lexical	reference	-	The entry lists Hygroton as a trade name for a diuretic listed with Thalidone.
+2150	lexical	reference	-	Hyperstat is given as a trade name for a vasodilator.
+2151	lexical	reference	-	The entry lists Hypertensin as a trade name for a product in an entry on vasoconstrictors.
+2152	lexical	reference	-	The entry lists Hytrin as a trade name for a drug in a high blood pressure entry.
+2153	formal	logic	(i = j ⇒ F(⟨i,j⟩) = 1) ∧ (i ≠ j ⇒ F(⟨i,j⟩) = 0)	Equality of indices chooses the value one. The otherwise clause fixes zero for distinct indices.
+2154	lexical	reference	-	The Roman numeral completes the brand Anacin III. It does not count tablets.
+2155	grammar	language	-	The note mentions a combining form expressing a poor manner or condition. The modifying word is outside the excerpt.
+2156	lexical	reference	-	Ilosone is given as a trade name for an antibiotic listed with Erythrocin and E-Mycin.
+2157	lexical	reference	-	The entry lists Imavate as a trade name for an antidepressant listed alongside Tofranil.
+2158	lexical	reference	-	The entry lists Imuran as a trade name for an immunosuppressive drug.
+2159	grammar	language	-	Inasmuch as specifies the respect in which the region resembles a laboratory.
+2160	lexical	reference	-	The entry lists Inderal as a trade name for a beta blocker mentioned in connection with hypertension.
+2161	lexical	reference	-	The entry lists Indocin as a trade name for an anti-inflammatory medicine.
+2162	lexical	reference	-	Inocor is given as a trade name for an intravenous drug in the heart failure example.
+2163	lexical	reference	-	The bracketed word completes the multiword product name Dexamethasone Intensol.
+2164	lexical	reference	-	The entry lists Intropin as a trade name for a drug listed with Dopastat.
+2165	lexical	reference	-	Invirase is given as a trade name for a protease inhibitor.
+2166	lexical	reference	-	The entry lists Isoptin as a trade name for a medicine listed alongside Calan.
+2167	lexical	reference	-	The entry lists Isordil as a trade name for a medicine in an angina entry.
+2168	lexical	reference	-	Isuprel is given as a trade name for a drug in the bronchial asthma example.
+2169	lexical	reference	-	The second part of St. Joseph occurs in a list of product names.
+2170	lexical	reference	-	The word is part of the longer product name K-Dur 20 in a list of potassium products.
+2171	lexical	reference	-	K-lor is given as a trade name for a potassium salt listed with Kaochlor.
+2172	lexical	reference	-	The entry lists K-lyte as a trade name for a tablet product in an entry on potassium.
+2173	notation	physical	-	This salt formula specifies two potassium atoms, one carbon and three oxygens per formula unit.
+2174	lexical	reference	-	Kabolin is given as a trade name for an androgen also listed as Durabolin.
+2175	lexical	reference	-	The entry lists Kantrex as a trade name for an antibiotic in an infection entry.
+2176	lexical	reference	-	The entry lists Kaochlor as a trade name for a potassium product listed with K-Dur 20.
+2177	lexical	reference	-	The example identifies Karl-Marx-Stadt as a former city name.
+2178	lexical	reference	-	The entry lists Kavrin as a trade name for an alkaloid preparation.
+2179	notation	physical	-	The crystalline salt formula pairs potassium with bromine in a one to one ratio.
+2180	notation	physical	-	KCl gives one potassium and one chlorine per formula unit of the salt.
+2181	notation	physical	-	The salt formula lists potassium, chlorine and oxygen in a one to one to three ratio.
+2182	notation	physical	-	The salt is represented by one potassium, one carbon and one nitrogen per formula unit.
+2183	lexical	reference	-	Keflex is given as a trade name for an oral cephalosporin listed with Keflin and Keftab.
+2184	lexical	reference	-	The entry lists Keflin as a trade name for a medicine listed with Keflex and Keftab.
+2185	lexical	reference	-	The entry lists Keftab as a trade name for a medicine listed with Keflex and Keflin.
+2186	lexical	reference	-	Kemadrin is given as a trade name for a drug in the tremor example.
+2187	lexical	reference	-	The entry lists Kenalog as a trade name for a corticosteroid listed with Aristocort and Aristopak.
+2188	notation	physical	-	The salt formula lists potassium, hydrogen, carbon and three oxygens.
+2189	lexical	reference	-	Klorvess is given as a trade name for a potassium salt listed with K-lor and K-lyte.
+2190	notation	physical	-	The formula lists one potassium, one nitrogen and three oxygens.
+2191	lexical	reference	-	The entry lists Kotex as a trade name for a disposable absorbent pad.
+2192	lexical	reference	-	KT is part of the product name Orudis KT in a list of drug names.
+2193	lexical	reference	-	The entry lists Kwell as a trade name for a lindane preparation.
+2194	formal	number	k·x	The coefficient k multiplies x in the direct proportionality relation for y.
+2195	lexical	reference	-	Lactaid is given as a trade name for an enzyme product in the lactose example.
+2196	lexical	reference	-	The entry lists Lamisil as a trade name for an antifungal preparation in a nail disease entry.
+2197	lexical	reference	-	The entry lists Lanoxin as a trade name for a digitalis preparation.
+2198	lexical	reference	-	Larium is given as a trade name for an antimalarial drug listed alongside Mephaquine.
+2199	lexical	reference	-	The entry lists Larodopa as a trade name for a dopa preparation listed with Brocadopa and Bendopa.
+2200	lexical	reference	-	The entry lists Larotid as a trade name for a penicillin preparation listed with Amoxil and Trimox.
+2201	lexical	reference	-	Lasix is given as a trade name for a diuretic.
+2202	grammar	language	-	Informal discourse adverb presenting a fallback claim under the gloss if nothing else. It gives no numeric lower bound.
+2203	lexical	reference	-	The term begins the multiword product name Ledercillin VK.
+2204	lexical	reference	-	Lescol is given as a trade name for a statin.
+2205	lexical	reference	-	The entry lists Leukeran as a trade name for a medicine in a cancer treatment entry.
+2206	lexical	reference	-	The entry lists Levitra as a trade name for a medication in an erectile dysfunction entry.
+2207	lexical	reference	-	Lewis is the given name within the pen name Lewis Carroll.
+2208	lexical	reference	-	The entry lists Libritabs as a trade name for a tranquilizer also listed under Librium.
+2209	lexical	reference	-	The entry lists Librium as a trade name for a tranquilizer listed with Libritabs.
+2210	notation	physical	-	Read literally, LiCO3 gives one lithium, one carbon and three oxygen atoms. The sample alone cannot validate the formula or supply a missing index.
+2211	lexical	reference	-	The entry lists Lidocaine as a trade name for an anesthetic listed alongside Xylocaine.
+2212	lexical	reference	-	The entry lists Lincocin as a trade name for an antibiotic in a description of a bacterial source.
+2213	lexical	reference	-	Lipitor is given as a trade name for an oral drug in the triglyceride example.
+2214	lexical	reference	-	The entry lists Lipo-Hepin as a trade name for an anticoagulant also listed under Liquaemin.
+2215	lexical	reference	-	The entry lists Lipo-Lutin as a trade name for a steroid hormone product.
+2216	lexical	reference	-	Liquaemin is given as a trade name for an anticoagulant listed with Lipo-Hepin.
+2217	lexical	reference	-	The adjective belongs to the product name Liquid Pred in a list of alternative names.
+2218	lexical	reference	-	The entry lists Lithane as a trade name for a drug listed with Lithonate and Eskalith.
+2219	lexical	reference	-	Lithonate is given as a trade name for a drug also listed as Lithane or Eskalith.
+2220	lexical	reference	-	The entry lists Lodine as a trade name for a nonsteroidal anti-inflammatory drug.
+2221	lexical	reference	-	The entry lists Loniten as a trade name for a vasodilator.
+2222	lexical	reference	-	Lopid is given as a trade name for a medication in the triglyceride example.
+2223	lexical	reference	-	The entry lists Lopressor as a trade name for a beta blocker in a hypertension entry.
+2224	lexical	reference	-	The entry lists Lorfan as a trade name for a drug mentioned in relation to morphine.
+2225	lexical	reference	-	Loxitane is given as a trade name for a tranquilizer in the schizophrenia example.
+2226	lexical	reference	-	The entry lists Lozal as a trade name for a diuretic in a hypertension entry.
+2227	lexical	language	-	A French phrase meaning to help me is cited as the origin of a distress signal.
+2228	lexical	reference	-	Macrodantin is given as a trade name for a nitrofuran antibacterial.
+2229	lexical	language	-	The Latin quotation opens with a verb meaning magnifies, also used to identify the canticle.
+2230	lexical	reference	-	The term completes the product name Ergotrate Maleate in this example.
+2231	lexical	reference	-	Mandelamine is given as a trade name for an antibacterial agent listed with Urex.
+2232	lexical	reference	-	The entry lists Marplan as a trade name for a monoamine oxidase inhibitor.
+2233	lexical	reference	-	The entry lists Mavik as a trade name for an ACE inhibitor.
+2234	grammar	reference	-	Me is the first-person object of about, referring to the speaker who makes the offer.
+2235	grammar	reference	-	A Latin possessive modifies anima in the quotation and refers to the speaker.
+2236	lexical	reference	-	The entry lists Mebaral as a trade name for a barbiturate.
+2237	lexical	reference	-	Mecholyl appears as a trademark in the parasympathomimetic drug example.
+2238	lexical	reference	-	The entry lists Meclomen as a trade name for an anti-inflammatory medicine in an arthritis entry.
+2239	lexical	reference	-	The entry lists Mefoxin as a trade name for a product in an entry discussing penicillin.
+2240	lexical	reference	-	Mellaril is given as a trade name for a tranquilizer in the psychotic disorder example.
+2241	lexical	reference	-	The entry lists Mephaquine as a trade name for an antimalarial product listed alongside Larium.
+2242	lexical	reference	-	The entry lists Meprin as a trade name for a tranquilizer listed with Miltown and Equanil.
+2243	lexical	reference	-	Merthiolate is given as a trade name for an antiseptic powder.
+2244	lexical	reference	-	The entry lists Mesantoin as a trade name for an anticonvulsant in an epilepsy entry.
+2245	lexical	reference	-	The entry lists Methedrine as a trade name for an amphetamine derivative.
+2246	lexical	reference	-	Meticorten is given as a trade name for an anti-inflammatory drug listed with Orasone and Deltasone.
+2247	lexical	reference	-	The entry lists Mevacor as a trade name for a drug in a cholesterol-related entry.
+2248	lexical	reference	-	The entry lists Mexitil as a trade name for an antiarrhythmic drug.
+2249	lexical	reference	-	Micronase is given as a trade name for an oral antidiabetic drug listed with DiaBeta.
+2250	lexical	reference	-	The entry lists Microzide as a trade name for a diuretic listed with HydroDIURIL and Esidrix.
+2251	lexical	reference	-	The entry lists Milontin as a trade name for an anticonvulsant.
+2252	lexical	reference	-	Miltown is given as a trade name for a sedative listed with Equanil and Meprin.
+2253	lexical	reference	-	The entry lists Minipress as a trade name for an antihypertensive drug.
+2254	lexical	reference	-	The entry lists Minocin as a trade name for a tetracycline antibiotic.
+2255	lexical	reference	-	Mithracin is given as a trade name for an antineoplastic drug.
+2256	lexical	reference	-	The entry lists Moban as a trade name for an antipsychotic drug.
+2257	formal	number	n−4·⌊n/4⌋	For integer n this gives the remainder from zero through three after division by four.
+2258	lexical	reference	-	Monistat is given as a trade name for a product described as usually administered as a nitrate.
+2259	lexical	reference	-	The entry lists Motrin as a trade name for an analgesic listed alongside Advil and Nuprin.
+2260	lexical	reference	-	The entry lists Mutamycin as a trade name for a preparation in a description of a bacterial product.
+2261	lexical	reference	-	Mycostatin is given as a trade name for an antifungal product listed with Nystan.
+2262	lexical	reference	-	The entry lists Mysoline as a trade name for an anticonvulsant in a seizure entry.
+2263	notation	physical	-	The azido group in the excerpt is written with three nitrogen atoms.
+2264	notation	physical	-	N3- gives a three-nitrogen group. The final mark must be interpreted with the stated univalent group convention.
+2265	formal	number	n^2	With n rows and n columns the square gives the number of cells and hence the required count of integers.
+2266	conditional	physical	n(H)=2·10∧n(O)=4+10	With the dot interpreted as hydration, ten water units contribute additional atoms. The map n counts atoms per formula unit.
+2267	notation	physical	-	NaCl gives sodium and chlorine in a one-to-one ratio in the crystalline salt.
+2268	notation	physical	-	The salt formula records one sodium, one chlorine and three oxygens per formula unit.
+2269	notation	physical	-	The salt formula records one sodium, one carbon and one nitrogen.
+2270	notation	physical	-	NaF gives sodium and fluorine in a one-to-one ratio in the salt.
+2271	lexical	reference	-	The entry lists Nafcil as a trade name for a penicillin preparation.
+2272	notation	physical	-	The binary compound pairs sodium and hydrogen in a one to one ratio.
+2273	notation	physical	-	NaHCO3 gives one sodium, one hydrogen, one carbon and three oxygen atoms per formula unit.
+2274	lexical	reference	-	The entry lists Nalfon as a trade name for an anti-inflammatory medicine in a pain relief entry.
+2275	lexical	reference	-	The entry lists Nalline as a trade name for a narcotic antagonist.
+2276	notation	physical	-	NaNO3 gives one sodium, one nitrogen and three oxygen atoms per formula unit.
+2277	notation	physical	-	The salt is written with one sodium, one oxygen and one chlorine per formula unit.
+2278	lexical	reference	-	The entry lists Naprosyn as a trade name for an anti-inflammatory product in an arthritis entry.
+2279	lexical	reference	-	Naqua is given as a trade name for a diuretic in the hypertension example.
+2280	lexical	reference	-	The entry lists Narcan as a trade name for a narcotic antagonist.
+2281	lexical	reference	-	The entry lists Nardil as a trade name for a monoamine oxidase inhibitor.
+2282	lexical	reference	-	Navane is given as a trade name for a tranquilizer in the schizophrenia example.
+2283	lexical	reference	-	The entry lists Nebcin as a trade name for an antibiotic discussed in connection with bacteria.
+2284	lexical	reference	-	The entry lists Nembutal as a trade name for a barbiturate in a sedative entry.
+2285	lexical	reference	-	Neurontin is given as a trade name for an anticonvulsant in the seizure example.
+2286	notation	physical	-	One nitrogen and three hydrogens constitute the molecular formula in the gas example.
+2287	notation	physical	-	The ion is printed with one nitrogen and four hydrogens. The token omits its charge.
+2288	formal	number	n = 19 + 1	Nineteen supplies the first addend in the stated sum.
+2289	formal	number	95	This is the number whose ordinal designates the ninety-fifth counting position.
+2290	notation	physical	-	The gas formula specifies one nitrogen and two oxygens in a molecule.
+2291	formal	logic	¬∃x ∈ D P(x)	Nobody excludes every person in D satisfying the whole predicate P, including may be forced. This scopes the quantifier while leaving legal modality in P.
+2292	lexical	reference	-	The entry lists Norflex as a trade name for a skeletal muscle relaxant.
+2293	lexical	reference	-	The entry lists Norlutin as a trade name for a synthetic hormone product.
+2294	lexical	reference	-	Normodyne is given as a trade name for an antihypertensive drug listed with Trandate.
+2295	lexical	reference	-	The entry lists Norvasc as a trade name for a vasodilator in tablet form.
+2296	lexical	reference	-	The entry lists Norvir as a trade name for a protease inhibitor.
+2297	formal	logic	¬p	The example explicitly lists NOT as a logical operator. It reverses the truth value of proposition p.
+2298	lexical	reference	-	The entry lists Novocain as a trade name for a procaine preparation.
+2299	lexical	reference	-	The entry lists Nuprin as a trade name for a medicine listed with Advil and Motrin.
+2300	lexical	reference	-	Nydrazid is given as a trade name for an antibacterial drug in the tuberculosis example.
+2301	lexical	reference	-	The entry lists Nystan as a trade name for an antifungal product also listed under Mycostatin.
+2302	grammar	language	-	The cited Irish prefix is used to form a family name indicating descent.
+2303	notation	physical	-	O3 denotes three oxygen atoms in a molecule of the gas.
+2304	lexical	reference	-	The entry lists Oncovin as a trade name for a plant-derived product in an antineoplastic drug entry.
+2305	grammar	reference	-	The parenthesized plural permits one or ones as a substitute for an earlier noun. Other than supplies the contrast.
+2306	uncertain	language	-	The doubled possessive spelling appears anomalous. The toes example suggests the intended form was one’s.
+2307	lexical	reference	-	Oradexon appears among the medication names Decadron, Dexone and Hexadrol in a clipped list.
+2308	lexical	reference	-	The entry lists Orasone as a trade name for a product listed with Deltasone and Liquid Pred.
+2309	lexical	reference	-	Orinase is given as a trade name for an oral antidiabetic drug in the sulfonylurea example.
+2310	lexical	reference	-	The entry lists Oruvail as a trade name for an anti-inflammatory product also listed under Orudis.
+2311	lexical	reference	-	The entry lists Osmitrol as a trade name for a diuretic.
+2312	conditional	relation	x ≠ y ∧ R(x,e(y)) ∧ R(y,e(x))	In each other’s effect, use a pair x,y, effects e and interpreted counteraction R. Larger groups need a choice of reciprocal scope.
+2313	conditional	logic	∀w∈W C(w)	In a model of compliant accounts W, credit C was given in each. The norm does not establish actual payment.
+2314	grammar	reference	-	Possessive emphasis links the sensory experience to the person examining it.
+2315	notation	language	-	Parentheses expand P as Patrol in the abbreviation for a torpedo boat. They do not denote function application.
+2316	lexical	social	-	The quotation cites a term of address for clergy in military use.
+2317	lexical	reference	-	The entry lists Pamelor as a trade name for a tricyclic antidepressant.
+2318	lexical	reference	-	Panadol is a tablet brand in the list with Datril and Tylenol.
+2319	lexical	reference	-	The entry lists Paxil as a trade name for a product in an antidepressant entry.
+2320	conditional	physical	n(Pb)=3∧n(As)=2∧n(O)=2·4	The outer subscript repeats every atom count within the brackets. Here n counts atoms in the printed formula unit.
+2321	notation	physical	-	Pb3O4 gives three lead and four oxygen atoms per formula unit of the oxide.
+2322	notation	physical	-	The subscript two repeats the bracketed group as printed. Inferring the intended compound would require checking the notation.
+2323	lexical	reference	-	The entry lists Pediamycin as a trade name for a product listed with Erythrocin and Ethril.
+2324	lexical	reference	-	Pediapred is given as a trade name for a glucocorticoid listed with Prelone.
+2325	lexical	reference	-	The entry lists Pentothal as a trade name for a barbiturate preparation.
+2326	lexical	reference	-	The entry lists Pepcid as a trade name for a histamine blocker.
+2327	lexical	reference	-	Periactin is given as a trade name for an antihistamine in the allergy example.
+2328	lexical	reference	-	The entry lists Peritrate as a trade name for a coronary vasodilator.
+2329	lexical	reference	-	The entry lists Phenaphen as a trade name for a product listed with Tylenol and Panadol.
+2330	lexical	reference	-	Phenergan is given as a trade name for an antihistamine also described as an antiemetic.
+2331	lexical	social	-	A trademark naming the table game played with paddles.
+2332	lexical	reference	-	The entry lists Pipracil as a trade name for a penicillin antibiotic.
+2333	lexical	reference	-	Pitocin is given as a trade name for a hormone in the uterine contraction example.
+2334	lexical	reference	-	The entry lists Pitressin as a trade name for a hormone in a description of pituitary secretion.
+2335	lexical	reference	-	The entry lists Placidyl as a trade name for a sedative and hypnotic medicine.
+2336	lexical	language	-	Plain is discussed as an informal adverb meaning plainly.
+2337	lexical	reference	-	The entry lists Plaquenil as a trade name for an anti-inflammatory drug in a rheumatoid arthritis entry.
+2338	lexical	reference	-	The entry lists Plavix as a trade name for a blood thinner.
+2339	lexical	reference	-	Pneumovax is given as a trade name for a vaccine.
+2340	lexical	reference	-	The entry lists Polycillin as a trade name for a penicillin preparation listed with Principen and SK-Ampicillin.
+2341	lexical	reference	-	The entry lists Polymox as a trade name for a penicillin preparation listed with Larotid and Trimox.
+2342	lexical	reference	-	Ponstel is given as a trade name for an anti-inflammatory analgesic.
+2343	lexical	reference	-	The entry lists Pravachol as a trade name for a medicine discussed in connection with cholesterol.
+2344	lexical	reference	-	The term completes the two-word product name Liquid Pred in a list of names.
+2345	lexical	reference	-	Prelone is given as a trade name for a glucocorticoid listed with Pediapred.
+2346	lexical	reference	-	The entry lists Prevacid as a trade name for a product in an entry on stomach acid.
+2347	lexical	reference	-	The entry lists Prilosec as a trade name for a medication in a stomach acid entry.
+2348	lexical	reference	-	Principen is given as a trade name for a semisynthetic penicillin listed with Polycillin.
+2349	lexical	reference	-	The entry lists Prinival as a trade name for an ACE inhibitor listed alongside Zestril.
+2350	lexical	reference	-	The entry lists Privine as a trade name for a product listed with Sudafed.
+2351	lexical	reference	-	Procardia is given as a trade name for a calcium blocker.
+2352	lexical	reference	-	The entry lists ProSom as a trade name for a sleeping pill.
+2353	lexical	reference	-	The entry lists Prostigmin as a trade name for a cholinergic medicine.
+2354	lexical	reference	-	Proventil is given as a trade name for a bronchodilator listed with Ventolin.
+2355	lexical	reference	-	The entry lists Provera as a trade name for a progestin product.
+2356	lexical	reference	-	The entry lists Prozac as a trade name for an antidepressant listed with Sarafem.
+2357	lexical	language	-	The example discusses psychopath as a formerly used label for a person.
+2358	lexical	language	-	A quoted informal British noun for the dessert course.
+2359	lexical	reference	-	The entry lists Purinethol as a trade name for a drug mentioned in connection with purine metabolism.
+2360	lexical	reference	-	Pyridium is given as a trade name for an analgesic in the urinary tract example.
+2361	lexical	reference	-	The entry lists Quaalude as a trade name for a sedative and hypnotic preparation.
+2362	lexical	reference	-	The entry lists Quinidex as a trade name for a cardiac drug listed with Quinora.
+2363	lexical	reference	-	Quinora is given as a trade name for a cardiac drug listed with Quinidex.
+2364	notation	language	-	Parentheses show that the initial r of road enters an abbreviation while the remaining letters are omitted.
+2365	notation	physical	-	The cation notation uses R for the aromatic group and N twice. Its punctuation belongs to the chemical representation.
+2366	lexical	language	-	Rattled is quoted as an informal adjective for agitated confusion.
+2367	lexical	reference	-	The entry lists Rau-Sed as a trade name for a plant-derived product listed alongside Serpasil.
+2368	lexical	reference	-	The entry lists Raudixin as a trade name for a plant-derived product listed with Rau-Sed and Serpasil.
+2369	notation	physical	-	RCO- uses R as a placeholder for an organic group attached to the carbon and oxygen unit.
+2370	grammar	language	-	An informal intensifier equivalent to really in the citation. No number domain is intended.
+2371	grammar	language	-	An intensifying adverb is cited as the counterpart of informal real. The snippet supplies no numerical scale.
+2372	grammar	language	-	Regarding introduces the topic of food or commodities in a qualification.
+2373	lexical	reference	-	The entry lists Relafen as a trade name for a nonsteroidal anti-inflammatory medicine.
+2374	lexical	social	-	A noun for a connection between people is discussed as an alternative to relation in a usage note.
+2375	lexical	reference	-	Rescriptor is given as a trade name for a reverse transcriptase inhibitor.
+2376	lexical	reference	-	The entry lists Restoril as a trade name for a benzodiazepine preparation.
+2377	lexical	reference	-	The entry lists Retrovir as a trade name for an antiviral drug.
+2378	lexical	reference	-	Rhodesia is cited as a former name of the republic.
+2379	lexical	physical	-	The quoted British noun denotes a painful muscle spasm.
+2380	lexical	reference	-	The entry lists Rifadin as a trade name for an antibacterial product listed with Rimactane.
+2381	lexical	reference	-	Rimactane is given as a trade name for an antibacterial drug listed with Rifadin.
+2382	lexical	reference	-	The entry lists Ritalin as a trade name for a stimulant in a narcolepsy entry.
+2383	lexical	reference	-	The entry lists Robaxin as a trade name for a muscle relaxant.
+2384	lexical	reference	-	Rocephin is given as a trade name for a parenteral cephalosporin.
+2385	lexical	reference	-	The entry lists Rogaine as a trade name for a product in an entry on hair growth.
+2386	lexical	reference	-	The entry lists Rohypnol as a trade name for a tranquilizer and depressant.
+2387	lexical	language	-	Rough is quoted as an informal alternative to roughly in the sense of violent manner.
+2388	conditional	space	C=∂B∧c∈B∖∂B	Idealize the bell strap C as the boundary of a disk B containing the neck center c in a cross section. Its real shape may vary.
+2389	formal	logic	x=y	Sameness can compare two values of the same sort. The verb consider can report a judgment without asserting its truth.
+2390	lexical	reference	-	Sandril is given as a trade name for a product listed with Raudixin and Serpasil.
+2391	lexical	reference	-	The entry lists Sarafem as a trade name for an antidepressant listed alongside Prozac.
+2392	lexical	reference	-	The word is the brand component of Scotch tape in a list of adhesive products.
+2393	lexical	reference	-	Seconal is given as a trade name for a product described as a powder used as a sodium salt.
+2394	lexical	reference	-	The entry lists Sectral as a trade name for an oral beta blocker.
+2395	lexical	reference	-	The entry lists Sellotape as a trade name for an adhesive product listed with Scotch tape.
+2396	lexical	reference	-	Serax is given as a trade name for a tranquilizing drug in the anxiety example.
+2397	lexical	reference	-	The entry lists Serpasil as a trade name for a plant-derived product listed alongside Rau-Sed.
+2398	lexical	reference	-	The entry lists Serzone as a trade name for an antidepressant.
+2399	formal	number	n = 70 + 5	Seventy-five supplies counting position 75 in the ordinal description.
+2400	notation	physical	-	The crystalline compound is written with silicon and carbon in a one to one ratio.
+2401	lexical	reference	-	The entry lists Sinequan as a trade name for an antidepressant listed with Adapin.
+2402	formal	number	n = 60 + 5	Sixty-five supplies counting position 65 in the ordinal description.
+2403	lexical	reference	-	The entry lists SK-Ampicillin as a trade name for a penicillin preparation listed with Polycillin and Principen.
+2404	lexical	language	-	Informal noun for a human face in a quotation listing alternatives to face.
+2405	notation	physical	-	SO2 gives one sulfur and two oxygen atoms in the gas.
+2406	lexical	reference	-	Part of the historical place name South West Africa. This occurrence does not specify a direction of travel.
+2407	lexical	reference	-	The entry lists Sporanox as a trade name for an oral antifungal product.
+2408	lexical	reference	-	St. is the abbreviated first part of the product name St. Joseph.
+2409	lexical	reference	-	The entry lists Sudafed as a trade name for a product listed alongside Privine.
+2410	lexical	reference	-	The entry lists Sulamyd as a trade name for a topical sulfonamide.
+2411	lexical	language	-	Sure is discussed as an informal form of the adverb surely.
+2412	lexical	reference	-	The entry lists Surmontil as a trade name for a tricyclic antidepressant.
+2413	notation	language	-	The spelling shows that torpedo contributes the initial T to the abbreviation for the boat.
+2414	lexical	reference	-	Tagamet is given as a trade name for a drug in the peptic ulcer example.
+2415	lexical	reference	-	The entry lists Talwin as a trade name for an analgesic in an entry comparing it with morphine.
+2416	lexical	reference	-	The entry lists Tambocor as a trade name for an oral antiarrhythmic medication.
+2417	lexical	reference	-	Tandearil is given as a trade name for an anti-inflammatory drug in the bursitis example.
+2418	lexical	physical	-	Material noun within the product name Scotch tape in an adhesive description.
+2419	lexical	reference	-	The entry lists Tazicef as a trade name for a cephalosporin listed with Fortaz.
+2420	lexical	reference	-	Tempra is one of the tablet trademarks listed with Tylenol and Panadol.
+2421	lexical	reference	-	The entry lists Tenormin as a trade name for an oral beta blocker in an angina entry.
+2422	lexical	reference	-	The entry lists Terramycin as a trade name for an antibiotic in a description of a soil organism.
+2423	lexical	reference	-	Thalidone is given as a trade name for a diuretic listed with Hygroton.
+2424	formal	logic	P⇒Q	Paired with IF, the token introduces the consequent Q of a classical implication.
+2425	formal	number	35	The integer provides the index for the counting position thirty-fifth.
+2426	formal	number	n = 30 + 4	Thirty-four supplies counting position 34 in the ordinal description.
+2427	formal	number	39	The cardinal supplies the index for the ordinal thirty-ninth.
+2428	formal	number	37	The integer supplies the position corresponding to thirty-seventh.
+2429	formal	number	n = 30 + 6	Thirty-six supplies counting position 36 in the ordinal description.
+2430	formal	number	33	The cardinal supplies the index for the ordinal thirty-third.
+2431	lexical	reference	-	The entry lists Thorazine as a trade name for a phenothiazine derivative.
+2432	lexical	reference	-	Tofranil is given as a trade name for a tricyclic antidepressant listed with Imavate.
+2433	lexical	language	-	The quotation mentions an informal adjective for an insignificantly small or merely symbolic gesture.
+2434	lexical	reference	-	The entry lists Tolectin as a trade name for an anti-inflammatory drug.
+2435	lexical	reference	-	Tolinase is given as a trade name for a drug in the adult-onset diabetes example.
+2436	lexical	reference	-	The entry lists Tonocard as a trade name for an antiarrhythmic preparation.
+2437	lexical	reference	-	The entry lists Toradol as a trade name for a medicine listed with Acular.
+2438	lexical	reference	-	Torodal is given as a trade name for an oral anti-inflammatory drug.
+2439	lexical	experience	-	A colloquial adjective glossed as bad in the context of discomfort or pain.
+2440	lexical	reference	-	The entry lists Trandate as a trade name for an antihypertensive drug listed with Normodyne.
+2441	lexical	reference	-	Trental is given as a trade name for a drug in the claudication example.
+2442	lexical	reference	-	The entry lists Triavil as a trade name for a tranquilizer and antidepressant.
+2443	lexical	reference	-	The entry lists Trimox as a trade name for a penicillin preparation listed with Amoxil and Polymox.
+2444	formal	number	n = 28 + 1	Twenty-eight supplies the first addend in the stated sum.
+2445	formal	number	25	The integer is the first addend in the description of its successor.
+2446	formal	number	24	This integer is the first addend in a description of its successor.
+2447	formal	number	n = 21 + 1	Twenty-one supplies the first addend in the stated sum.
+2448	formal	number	27	The integer serves as the base to which the example adds one.
+2449	formal	number	26	The example adds one to this cardinal to describe the next number.
+2450	formal	number	n = 23 + 1	Twenty-three supplies the first addend in the stated sum.
+2451	lexical	reference	-	Tylenol occurs in a list of tablet brands alongside Datril and Panadol.
+2452	lexical	reference	-	The entry lists Ultracef as a trade name for a cephalosporin antibiotic.
+2453	conditional	logic	¬P(x)	The negative prefix can express predicate negation if the derived word is a strict complement. Lexical opposites may have a narrower meaning.
+2454	grammar	relation	-	The phrase even unto death names an extreme possible result of punishment. It supplies no measured interval.
+2455	notation	physical	-	The cited bivalent radical has one uranium and two oxygens in the printed formula.
+2456	lexical	reference	-	Urex is given as a trade name for an antibacterial agent listed with Mandelamine.
+2457	notation	language	-	The parenthetical spelling shows that vehicle contributes its initial v to the abbreviation.
+2458	lexical	reference	-	The entry lists Valium as a trade name for a tranquilizer in an anxiety entry.
+2459	lexical	reference	-	Vancocin is given as a trade name for an antibiotic in the bacterial infection example.
+2460	lexical	social	-	A regional name for a cowboy, quoted in a usage note about Texas.
+2461	lexical	reference	-	The entry lists Vasomax as a trade name for a medicine in an erectile dysfunction entry.
+2462	lexical	reference	-	Vasotec is given as a trade name for an ACE inhibitor.
+2463	lexical	reference	-	The entry lists Velban as a trade name for a plant-derived drug in an entry on cell division.
+2464	lexical	reference	-	The entry lists Ventolin as a trade name for a bronchodilator listed with Proventil.
+2465	lexical	reference	-	Versed is given as a trade name for an injectable benzodiazepine.
+2466	lexical	reference	-	The entry lists Viagra as a trade name for a medicine in an entry on erectile dysfunction.
+2467	lexical	reference	-	The entry lists Viocin as a trade name for a polypeptide antibiotic.
+2468	lexical	reference	-	Vioxx is given as a trade name for a Cox-2 inhibitor.
+2469	lexical	reference	-	The entry lists Viracept as a trade name for a protease inhibitor in an HIV entry.
+2470	lexical	reference	-	The entry lists Viramune as a trade name for a reverse transcriptase inhibitor.
+2471	lexical	reference	-	Virazole is given as a trade name for an inhaled antiviral agent.
+2472	lexical	reference	-	The entry lists Visken as a trade name for an oral beta blocker in a hypertension entry.
+2473	lexical	reference	-	The entry lists Vistaril as a trade name for a medicine listed with Atarax.
+2474	lexical	reference	-	VK completes the product name Ledercillin VK in the penicillin example.
+2475	lexical	reference	-	The entry lists Voltaren as a trade name for a nonsteroidal anti-inflammatory product.
+2476	lexical	reference	-	The term is part of the historical place name South West Africa.
+2477	conditional	logic	p ∧ q	Whereas asserts two contrasting behavioral tendencies p and q. Conjunction preserves their assertions while leaving contrast and tendency uninterpreted.
+2478	lexical	language	-	A quoted archaic noun for a human being.
+2479	lexical	language	-	A quoted British noun designates a kind of heavy jacket.
+2480	lexical	reference	-	Wytensin is given as a trade name for an antihypertensive drug.
+2481	grammar	reference	-	The possessive marks X as the subject of existence in the noun phrase. It does not itself assert existence.
+2482	lexical	reference	-	The entry lists Xanax as a trade name for an antianxiety product.
+2483	lexical	reference	-	Xylocaine is given as a trade name for a local anesthetic listed with Lidocaine.
+2484	conditional	relation	y=⟨c(x),e₂⟩	Complete the split expression with x. For a standard unit circle parametrization c by angle from the positive horizontal axis, projection on the vertical unit vector e₂ gives sine.
+2485	lexical	reference	-	The entry lists Zantac as a trade name for a histamine blocker in an antacid entry.
+2486	lexical	reference	-	Zarontin is given as a trade name for an anticonvulsant listed with Emeside.
+2487	lexical	reference	-	The entry lists Zestril as a trade name for an ACE inhibitor listed alongside Prinival.
+2488	lexical	reference	-	The entry lists Zimmer as a trade name for a wheeled support frame with handles.
+2489	lexical	reference	-	Zinacef is given as a trade name for a parenteral cephalosporin listed with Ceftin.
+2490	lexical	reference	-	The entry lists Zithromax as a trade name for an antibacterial medicine.
+2491	lexical	reference	-	The entry lists Zocor as a trade name for a lipid-lowering product.
+2492	lexical	reference	-	Zoloft is given as a trade name for an antidepressant in the cited example.
+2493	lexical	reference	-	The entry lists Zovirax as a trade name for an antiviral preparation.
+2494	lexical	reference	-	The entry lists Zyloprim as a trade name for a medicine in a gout entry.

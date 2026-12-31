@@ -1,0 +1,59 @@
+.maPage{padding:18px 3.2% 32px;line-height:1.54}
+.maPage h1{font:600 clamp(2rem,4vw,3.1rem)/1.1 var(--serif);margin:6px 0 12px;letter-spacing:-.03em}
+.maPage h2{font:600 1.38rem/1.24 var(--serif);margin:0 0 6px}
+.maPage p{max-width:86ch;margin:9px 0 12px}
+.maTabs,.maTools,.maPager{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.maTabs{margin:20px 0 13px}
+.maTabs button,.maPager button{border:1px solid var(--line);border-radius:9px;color:var(--pine);padding:9px 13px;background:white;font-weight:600}
+.maTabs button[aria-pressed=true]{background:var(--pine);color:white;border-color:var(--pine)}
+.maTabs button b{font-variant-numeric:tabular-nums;padding-left:6px}
+.maPage button:hover:not(:disabled),.maNote summary:hover{text-decoration:underline;text-underline-offset:3px}
+.maPage button:disabled{opacity:.47;cursor:default}
+.maPage small,.maNote small{color:var(--soft);font-size:.84rem}
+.maTools{margin:15px 0 12px;align-items:end}
+.maTools label{display:grid;gap:4px;color:var(--soft);font-size:.83rem;font-weight:600;min-width:0;flex:1 1 135px}
+.maTools label:first-child{flex:2 1 235px}
+.maTools input,.maTools select{color:var(--ink);font-family:inherit;font-size:1rem;font-weight:400;line-height:1.4;background:#fff;padding:8px 9px;min-width:0;width:100%;height:42px;border:1px solid #cad9ce;border-radius:8px}
+.maTools select{cursor:pointer}
+.maPage :focus-visible,.maNote :focus-visible{outline:3px solid #81af9e;outline-offset:2px}
+.maNote{margin:10px 0;border-left:3px solid #b8cec1;padding:2px 0 2px 12px;font-size:.935rem;line-height:1.48}
+.maNote p{margin:4px 0;color:#426054}
+.maLegend summary,.maNote summary{cursor:pointer;font-weight:600;color:var(--pine)}
+.maLegend,.maPager{font-size:.9rem}
+.maPager{padding:9px 0 12px;font-variant-numeric:tabular-nums}
+.maPager span{margin-right:auto}
+.maPager button{padding:5px 10px}
+#maResults{scroll-margin-top:84px}
+.maTable{width:100%;border-collapse:collapse;table-layout:fixed;line-height:1.42;text-align:left;font-size:.95rem}
+.maTable th,.maTable td{vertical-align:top;font-weight:400;padding:13px 12px;border-top:1px solid var(--line);overflow-wrap:anywhere}
+.maTable th{width:31%;text-align:left}
+.maTable th:nth-child(2){width:19%}
+.maTable th:nth-child(3){width:50%}
+.maTable thead th{background:var(--light);font-size:.84rem;color:var(--soft);font-weight:600}
+.maTable th button{font-size:1rem;overflow-wrap:anywhere;white-space:normal;text-align:left}
+.maTable th span{display:block;margin-top:5px;color:#395649;font-size:.91rem}
+.maTable small{display:block;margin:2px 0}
+.maTable td b{font-size:.91rem;color:var(--pine);font-weight:600}
+.maTable .kMath,.maNote .kMath{font-family:var(--mono);color:#38488c;font-size:1rem;line-height:1.46;white-space:pre-wrap;overflow-wrap:anywhere;margin:0 0 6px}
+.maStress{border-radius:13px;background:var(--mint);padding:18px 20px;margin:17px 0}
+.maStress p{font-size:.94rem}
+.maMeasure{font-variant-numeric:tabular-nums}
+.maMeasure b{color:var(--pine);font-size:1.45rem;margin-right:8px}
+#maImpact{padding-bottom:6px}
+@media(max-width:710px){
+ .maPage{padding:14px 4% 20px}
+ .maTabs{display:grid;gap:6px}
+ .maTabs button{display:flex;justify-content:space-between;text-align:left}
+ .maTools{display:grid;grid-template-columns:1fr 1fr}
+ .maTools label:first-child,.maTools label:nth-child(2){grid-column:1/-1}
+ .maTable,.maTable th,.maTable td,.maTable tr,.maTable tbody{display:block}
+ .maTable th,.maTable td{width:auto;border:0;padding:4px 0}
+ .maTable thead{display:none}
+ .maTable tr{border-top:1px solid var(--line);padding:10px 1px}
+ .maTable td small{display:inline;margin-left:10px}
+ .maPager{gap:5px;font-size:.84rem}
+ .maPager button{padding:5px 7px}
+ .maStress{padding:14px}
+ .maMeasure b{display:block}
+}
+.maReview{margin:8px 0 2px;padding:7px 0 0;border-top:1px solid var(--line);color:#435b51;font-size:.89rem}.maReview b{display:block;margin-bottom:3px}

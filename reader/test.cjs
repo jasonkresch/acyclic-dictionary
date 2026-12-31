@@ -267,6 +267,53 @@ async function run(){
    pOpen(gId(GR.by.get('one')));assert(pageHTML().includes('one_s1'));
    console.log({recovered,fixed,choices,formulas:P.direct.size+supplements.size})
  }
+ if(typeof MA!=='undefined'){
+   assert.equal(MA.words.size,531);assert.equal(MA.forms.size,2495);
+   assert.equal(MA.rows.audit.length,500);
+   assert.deepEqual(MA.rows.audit.filter(r=>r.status==='exact').map(r=>r.key).sort(),['number_s1','previous_s1']);
+   assert.equal(MA.rows['audit-inputs'].filter(r=>r.status==='exact').length,12);
+   assert.equal(MA.forms.get('007').status,'notation');
+   assert.equal(MA.forms.get('9/11').status,'notation');
+   assert.equal(MA.forms.get('of').review[0],'mixed');
+   assert.equal(MA.forms.get('not').formula,'¬p');
+   assert.equal(MA.forms.get('3/4').formula,'4 · x = 3');
+   assert.equal(MA.forms.get('and').review[0],'mixed');
+   for(const [i,r] of MA.words){
+     assert(!D[i].d.length);assert.equal(r.key,D[i].l);
+     assert.equal(r.direct,P.reverse[i].length);assert.equal(r.weight,D[i].reach);
+     assert(auditFinding(r).includes(esc(r.note)));
+     if(r.formula)assert(auditFinding(r).includes(esc(r.formula)))
+   }
+   for(const f of GR.rows){
+     const r=MA.forms.get(f.key);
+     assert.equal(r.target,gId(f));assert.equal(r.weight,f.raw);
+     assert(auditFinding(r).includes(esc(r.note)));
+     if(r.formula)assert(auditFinding(r).includes(esc(r.formula)))
+   }
+   for(const width of [1440,390]){
+     $('canvas').clientWidth=width-56;
+     pRoute('#view-audit');assert.equal(P.id,'audit');
+     assert(pageHTML().includes('Mathematical audit'));assert($('maResults').innerHTML.includes('human_being_s1'));
+     auditFilter('status','exact');assert($('maResults').innerHTML.includes('previous_s1'));
+     auditFilter('query','previous');assert(!$('maResults').innerHTML.includes('number_s1'));
+     click($('maResults').innerHTML,/onclick="(go[(][0-9]+[)])">previous_s1/);
+     assert.equal(cur,id('previous_s1'));assert(pageHTML().includes('no intervening element'));
+     setMode(2);assert(!pageHTML().includes('Mathematical audit'));setMode(0);
+     pOpen('audit');auditFilter('query','');auditFilter('status','');auditTurn(24);
+     assert($('maResults').innerHTML.includes('25–48'));auditTurn(-24);
+     pOpen('grammar');click(pageHTML(),/onclick="(pOpen[(]'audit-grammar'[)])"/);
+     auditFilter('query','without');assert($('maResults').innerHTML.includes('without ↗'));auditFilter('query','');
+     pOpen(gId(GR.by.get('in')));assert(pageHTML().includes('12-context check'));
+     pOpen('math');click(pageHTML(),/onclick="(pOpen[(]'audit-inputs'[)])"/);
+     assert.equal(P.id,'audit-inputs');
+     MA.rank=300;MA.scenario='without_personally_s1';auditStress();
+     assert($('maImpact').innerHTML.includes('13,505')&&$('maImpact').innerHTML.includes('6.53%'));
+     MA.scenario='top_3_only';auditStress();assert($('maImpact').innerHTML.includes('201,679'));
+     MA.scenario='published';auditStress();assert($('maImpact').innerHTML.includes('204,026'));
+     for(const scenario of Object.keys(MA.summary)){MA.scenario=scenario;auditStress();assert(!$('maImpact').innerHTML.includes('NaN'))}
+   }
+   console.log('Audit navigation, all 3,026 judgments and all coverage scenarios passed')
+ }
  let edges=0,inline=0,withLookups=0;const linkCounts={};
  for(const [i,d] of D.entries()){
    const [text,example,ts]=def(i);

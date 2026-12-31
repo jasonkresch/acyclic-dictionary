@@ -1,0 +1,458 @@
+{
+  "starts": {
+    "labels": 500,
+    "distinct_glosses": 492,
+    "groups": 492,
+    "status": {
+      "outside": 232,
+      "partial": 156,
+      "anchored": 110,
+      "exact": 2
+    },
+    "domains": {
+      "physical": {
+        "outside": 77,
+        "anchored": 67,
+        "partial": 32
+      },
+      "language": {
+        "partial": 8,
+        "anchored": 5,
+        "outside": 18
+      },
+      "relation": {
+        "outside": 8,
+        "partial": 20,
+        "anchored": 7
+      },
+      "time": {
+        "partial": 6
+      },
+      "experience": {
+        "outside": 31,
+        "anchored": 1,
+        "partial": 5
+      },
+      "reference": {
+        "outside": 38,
+        "partial": 42,
+        "anchored": 12
+      },
+      "number": {
+        "exact": 1,
+        "anchored": 2,
+        "partial": 5
+      },
+      "logic": {
+        "partial": 7,
+        "outside": 3
+      },
+      "social": {
+        "outside": 52,
+        "anchored": 9,
+        "partial": 4
+      },
+      "space": {
+        "outside": 1,
+        "partial": 15,
+        "anchored": 1
+      },
+      "order": {
+        "exact": 1,
+        "partial": 12,
+        "anchored": 6
+      },
+      "other": {
+        "outside": 4
+      }
+    },
+    "no_dependents": 6
+  },
+  "grammar-inputs": {
+    "labels": 31,
+    "distinct_glosses": 15,
+    "groups": 15,
+    "status": {
+      "exact": 12,
+      "outside": 12,
+      "disputed": 4,
+      "partial": 1,
+      "anchored": 2
+    },
+    "domains": {
+      "number": {
+        "exact": 7,
+        "disputed": 1
+      },
+      "relation": {
+        "outside": 1,
+        "disputed": 3
+      },
+      "space": {
+        "partial": 1,
+        "anchored": 2
+      },
+      "order": {
+        "exact": 5
+      },
+      "reference": {
+        "outside": 10
+      },
+      "language": {
+        "outside": 1
+      }
+    },
+    "no_dependents": 20
+  },
+  "scope-check": {
+    "forms": 100,
+    "contexts": 1200,
+    "tags": 474794,
+    "counts": {
+      "grammatical": 21,
+      "mixed": 44,
+      "stable": 13,
+      "external": 22
+    }
+  },
+  "grammar-forms": {
+    "forms": 2495,
+    "spellings": 2512,
+    "stored_tags": 490928,
+    "expanded_tags": 843893,
+    "counts": {
+      "conditional": 173,
+      "formal": 149,
+      "grammar": 89,
+      "literal": 1494,
+      "lexical": 433,
+      "notation": 155,
+      "uncertain": 2
+    },
+    "stored_by_status": {
+      "conditional": 285440,
+      "formal": 116050,
+      "grammar": 78761,
+      "literal": 10050,
+      "lexical": 445,
+      "notation": 180,
+      "uncertain": 2
+    },
+    "expanded_by_status": {
+      "conditional": 479250,
+      "formal": 204571,
+      "grammar": 135735,
+      "literal": 22674,
+      "lexical": 1292,
+      "notation": 367,
+      "uncertain": 4
+    },
+    "sample_windows": 1736
+  },
+  "coverage": {
+    "published": [
+      1441,
+      12484,
+      126016,
+      204026,
+      206487,
+      206941
+    ],
+    "no_grammar_terminals": [
+      1409,
+      11261,
+      13296,
+      13474,
+      13617,
+      13746
+    ],
+    "top_1_only": [
+      1410,
+      12453,
+      43330,
+      43774,
+      43966,
+      44103
+    ],
+    "top_2_only": [
+      1412,
+      12455,
+      79483,
+      81122,
+      81396,
+      81552
+    ],
+    "top_3_only": [
+      1413,
+      12456,
+      125965,
+      201679,
+      204029,
+      204466
+    ],
+    "top_4_only": [
+      1414,
+      12457,
+      125968,
+      203927,
+      206388,
+      206842
+    ],
+    "top_5_only": [
+      1415,
+      12458,
+      125981,
+      203988,
+      206449,
+      206903
+    ],
+    "without_100_s1": [
+      1440,
+      12483,
+      126015,
+      204025,
+      206486,
+      206940
+    ],
+    "without_144_s1": [
+      1440,
+      12483,
+      126015,
+      204025,
+      206486,
+      206940
+    ],
+    "without_accordingly_s2": [
+      1440,
+      12483,
+      126012,
+      204022,
+      206483,
+      206937
+    ],
+    "without_alone_s6": [
+      1439,
+      12482,
+      43363,
+      43807,
+      43999,
+      44136
+    ],
+    "without_apart_s7": [
+      1440,
+      12483,
+      126015,
+      204025,
+      206486,
+      206940
+    ],
+    "without_c_s7": [
+      1440,
+      12483,
+      126015,
+      204024,
+      206485,
+      206939
+    ],
+    "without_century_s2": [
+      1440,
+      12483,
+      126015,
+      204025,
+      206486,
+      206940
+    ],
+    "without_first_s13": [
+      1440,
+      12483,
+      79519,
+      81158,
+      81432,
+      81588
+    ],
+    "without_first_of_all_s1": [
+      1440,
+      12483,
+      126015,
+      204025,
+      206486,
+      206940
+    ],
+    "without_first_off_s1": [
+      1440,
+      12483,
+      126015,
+      204025,
+      206486,
+      206940
+    ],
+    "without_firstly_s1": [
+      1440,
+      12483,
+      126015,
+      204025,
+      206486,
+      206940
+    ],
+    "without_foremost_s5": [
+      1440,
+      12483,
+      126015,
+      204025,
+      206486,
+      206940
+    ],
+    "without_gross_s1": [
+      1440,
+      12483,
+      126013,
+      204023,
+      206484,
+      206938
+    ],
+    "without_hereof_s1": [
+      1440,
+      12483,
+      126015,
+      204025,
+      206486,
+      206940
+    ],
+    "without_hundred_s1": [
+      1440,
+      12483,
+      126003,
+      203965,
+      206426,
+      206880
+    ],
+    "without_in_tandem_s1": [
+      1440,
+      12483,
+      126015,
+      204025,
+      206486,
+      206940
+    ],
+    "without_milliard_s1": [
+      1440,
+      12483,
+      126015,
+      204025,
+      206486,
+      206940
+    ],
+    "without_on_it_s1": [
+      1440,
+      12483,
+      126015,
+      204025,
+      206486,
+      206940
+    ],
+    "without_on_that_s1": [
+      1440,
+      12483,
+      126015,
+      204025,
+      206486,
+      206940
+    ],
+    "without_one_c_s1": [
+      1440,
+      12483,
+      126015,
+      204025,
+      206486,
+      206940
+    ],
+    "without_only_s7": [
+      1440,
+      12483,
+      126015,
+      204025,
+      206486,
+      206940
+    ],
+    "without_personally_s1": [
+      1440,
+      11292,
+      13327,
+      13505,
+      13648,
+      13777
+    ],
+    "without_solo_s7": [
+      1440,
+      12483,
+      126015,
+      204023,
+      206484,
+      206938
+    ],
+    "without_tandem_s3": [
+      1440,
+      12483,
+      126015,
+      204025,
+      206486,
+      206940
+    ],
+    "without_thereof_s1": [
+      1440,
+      12483,
+      126013,
+      201774,
+      204124,
+      204561
+    ],
+    "without_thereon_s1": [
+      1440,
+      12483,
+      126015,
+      204025,
+      206486,
+      206940
+    ],
+    "without_thereto_s1": [
+      1440,
+      12483,
+      126015,
+      204025,
+      206486,
+      206940
+    ],
+    "without_therewith_s1": [
+      1440,
+      12483,
+      126014,
+      204024,
+      206485,
+      206939
+    ],
+    "without_to_it_s1": [
+      1440,
+      12483,
+      126015,
+      204025,
+      206486,
+      206940
+    ],
+    "without_to_that_s1": [
+      1440,
+      12483,
+      126015,
+      204025,
+      206486,
+      206940
+    ],
+    "without_unaccompanied_s4": [
+      1440,
+      12483,
+      126012,
+      204022,
+      206483,
+      206937
+    ]
+  }
+}

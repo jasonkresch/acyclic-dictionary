@@ -1,0 +1,532 @@
+label	status	domain	formula	reason
+100_s1	exact	number	10 · 10	The product counts ten groups of ten.
+144_s1	exact	number	12 · 12	The two factors are the number of dozens and units per dozen.
+abandon_s3	outside	social	-	Forsaking involves a change in commitment or care that separation alone cannot express.
+abraham_s1	partial	reference	x ∈ P ∧ ∀y ∈ P (x ≠ y ⇒ t(x) < t(y)) ∧ F(x,i)	Supply Old Testament patriarchs P, their order t, fatherhood F and Isaac i. The Genesis promise, test and identification require narrative reference.
+absolutely_s2	outside	language	-	Emphatic certainty and totality do not entail validity under every admissible valuation.
+accident_s1	outside	experience	-	An unfavorable mishap depends on events, their unintended character and the significance of their effects.
+accordingly_s2	outside	relation	-	Accord depends on what rule, instruction or circumstance is relevant and what compliance means.
+accusation_s2	partial	language	∃x ∈ P ∃y ∈ F ∪ O G(x,y)	With persons P, faults F, offenses O and interpreted guilt G, this models the alleged content only. Assertion need not establish its truth.
+action_s1	outside	social	-	What counts as doing something and the usual contrast with saying it require action and speech semantics.
+actomyosin_s1	partial	physical	ℓ₁(x) < ℓ₀(x)	Given lengths before and after stimulation, this tests shortening. Protein composition, muscle location and causal role remain external.
+add_s2	partial	relation	C = A ∪ B	Union models combining sets A and B. It loses repeated contributions and changes in quality, amount or scope.
+addition_s1	partial	relation	x ∈ B ∖ A	A component present after addition in B was absent from A. The intended improvement and act of insertion are missing.
+adoption_s2	partial	social	¬B(p,c) ∧ ¬P₀(p,c) ∧ P₁(p,c) ∧ N(p) ⊆ E₁(c)	Supply blood relation B, parenthood P before and after, natural child privileges N and entitlements E including inheritance. The legal proceeding itself is missing.
+aggression_s3	outside	social	-	Violence, hostile intent and the usual lack of provocation require social and causal judgments.
+agree_s2	outside	social	-	Assent and commitment to a condition or action require an agent’s communicative intent.
+agricultural_s1	outside	social	-	Relevance to farming, practical use and active promotion require an interpreted agricultural context.
+allergy_s1	outside	physical	-	Allergen specificity, hypersensitivity and possible symptom variation require medical criteria.
+allspice_tree_s2	anchored	physical	x ∈ A ∩ W ∩ T ∧ ∃b ∈ B R(x,b)	Supply aromatic plants A, West Indian range W, trees T, allspice berries B and fruit production R.
+alone_s6	anchored	relation	C = {x}	Requires the context to supply exactly the relevant people and things present together in C and the focal participant x.
+angle_s3	outside	reference	-	The historical people, conquest and later ethnogenesis depend on external group identities and events.
+anxiety_s1	outside	experience	-	Clinical worry, persistence and typical accompanying behaviors require psychiatric interpretation.
+apart_s7	partial	space	d(x,y) > 0	Positive distance captures separated point locations. The gloss does not specify a space or the respect in which things differ.
+arab_s1	outside	social	-	Peoplehood, origins, Arabic use and collective geographic distribution require cultural and historical interpretation.
+arborvitae_s1	anchored	physical	x ∈ C ∩ (A ∪ N) ∩ (T ∪ S)	Supply conifers C, regional classes A and N for Asia and North America and the genera Thuja T and Thujopsis S.
+area_s1	outside	space	-	A crisp Euclidean boundary supplies neither an indefinite geographic extent nor a cultural basis for identifying it.
+arm_s1	partial	physical	s < x ∧ x < e	In a limb ordered from shoulder s toward elbow e this selects the technical span. Common usage covers the entire upper limb.
+armagnac_s1	anchored	reference	x ∈ D ∩ B ∧ l(x) ∈ A	Supply dry beverages D, brandies B, distillation location l and the Armagnac district A in France.
+arrange_s1	partial	order	∀i ∈ I ∀j ∈ I (i < j ⇒ k(f(i)) ≤ k(f(j)))	Given a permutation f of the items indexed by I and a sort key k, this tests one systematic order. It omits the act and other standards of propriety.
+arrowroot_s1	anchored	physical	x ∈ S ∩ N ∧ ∃r ∈ R E(x,r)	Supply starches S, nutritive substances N, roots of arrowroot plants R and extraction records E linking products to sources.
+assign_s1	outside	social	-	An ordered person and task or post pair does not confer a duty or appointment.
+associate_s6	partial	logic	∀w ∈ W (p(w) ⇒ q(w))	Entailment gives one logical connection between propositions. It misses other logical links, causal connections and the act of making the association.
+attack_s1	outside	social	-	Offensive action, enemy roles and weapons require military context and purpose.
+attention_s1	partial	experience	∃x ∈ F ∃y ∈ F a(x) > a(y)	Unequal focus weights a on features F capture relative emphasis only. Perception and concentration need psychological interpretation.
+audience_s2	anchored	social	A = {x ∈ P ∣ I(x,s)}	Supply the general public P, an information or entertainment source s and the interest relation I.
+badminton_s1	outside	social	-	Court, rackets, shuttlecock and conventions for volleying across a net require game-specific interpretation.
+baltic-finnic_s1	partial	language	{f,e} ⊆ G ∧ G ⊆ F	Given Finnish f, Estonian e and Finnic languages F, this constrains group G without determining its other members or its identity.
+basidium_s1	partial	physical	#S = 4	Four spores in S describe the typical case only. Shape, attachment sites and restriction to a fungal group remain biological claims.
+be_born_s1	partial	time	b ∈ T ∧ E(b) ∧ ∀t ∈ T (t < b ⇒ ¬E(t))	A supplied existence test E on times T first holds at b. This does not specify biological birth as the cause.
+behavior_s1	outside	experience	-	Manner of acting and self-control require a behavioral account of agency.
+bethlehem_s2	partial	space	d(x,j) < r ∧ x ∈ B	Supply Jerusalem’s position j, a proximity threshold r and West Bank region B. Size, town identity and historical and religious associations remain open.
+blueberry_s2	anchored	physical	x ∈ B ∩ S ∩ E ∩ D ∧ p(x) ∈ L ∪ H	Requires berries B, sweet S, edible E, dark blue D, source plant p and low and high blueberry plant classes L and H.
+boer_s1	anchored	social	x ∈ W ∩ C ∩ A ∧ ∃s ∈ S P⁺(s,x)	Supply the gloss’s racial classification W, Cape natives C, Afrikaans speakers A, Dutch settlers S and biological parent relation P.
+boll_s1	anchored	physical	x ∈ R ∩ S ∧ p(x) ∈ C ∪ F	Supply rounded structures R, seed capsules S, parent plant p, cotton C and flax F.
+broom_s2	anchored	physical	x ∈ S ∩ (C ∪ G ∪ P) ∩ B ∩ F	Supply shrubs S, the three genus extensions in order, plants with long slender branches B and plants with yellow flower racemes F.
+buckthorn_s1	anchored	physical	x ∈ (S ∪ T) ∩ R ∧ ∃f ∈ F(x) ∃y ∈ Y ∩ (D ∪ P) A(f,y)	Supply shrubs S, shrubby trees T, Rhamnus R, fruits F, yellow Y, dyes D, pigments P and material source relation A.
+building_s1	outside	physical	-	Roof, walls and approximate permanence at a site need a construction model and timescale.
+c_s7	exact	number	10 · 10	The gloss fixes a cardinal value independently of the written letter.
+cacao_bean_s1	outside	physical	-	Plant origin and food production after roasting and grinding require empirical process knowledge.
+capability_s1	outside	other	-	Ability concerns feasible actions or permissions under physical, intellectual or legal conditions.
+caraway_seed_s1	outside	physical	-	Aroma, plant source and widespread seasoning practice require sensory and cultural evidence.
+carnivorous_s1	outside	relation	-	The relevant relationship or characteristic of carnivores is open and requires biological interpretation.
+carpobrotus_s1	outside	reference	-	Family affiliation and repetition of Carpobrotus do not independently identify this genus.
+cat_s1	outside	physical	-	Feline lineage, typical coat, inability to roar and domestic or wild status require zoological evidence.
+catecholamine_s1	partial	physical	{e,n} ⊆ G ∧ G ⊆ C ∩ M	Supply epinephrine e, norepinephrine n, chemicals C and adrenal medulla products M. These constraints leave group G underdetermined.
+cattle_s1	anchored	physical	B ∩ D	Supply all bovines B and domesticated animals D. The resulting group places no age or sex restriction on members.
+celluloid_s1	partial	physical	u(t₂) < u(t₁) ∧ t₁ < t₂	Use u declines between dates t₁ and t₂. The material, applications and relation to alternative plastics need empirical history.
+central_america_s1	partial	space	∃x ∈ N ∃y ∈ S R⁺(x,y)	Land connections R through an isthmus can link the two continents N and S. This does not identify the landform or its national borders.
+centrolobium_s1	outside	reference	-	The gloss repeats Centrolobium and offers no independent way to pick out the genus.
+century_s2	exact	number	n = 10 · 10	Ten groups of ten determine a single scalar n equal to 100 by integer multiplication.
+cephalotaxaceae_s1	outside	reference	-	Repeating the family name gives no independent characters or constituents for identification.
+certainty_s1	outside	experience	-	A subject’s state of certainty has no criterion here. Universal validity of a proposition would describe something different.
+chamaecyparis_s1	outside	reference	-	A genus described using only its own name lacks an independent identifying condition.
+character_s1	outside	social	-	Fictional personhood and representation in a play, film or story require narrative semantics.
+character_s3	outside	experience	-	The claim that inherent attributes determine moral conduct requires causation and ethical interpretation.
+charge_s39	partial	physical	i·j < 0	Signed currents i and j on a common axis flow oppositely. This leaves battery identity, stored energy and the charging process to physics.
+chess_s2	partial	number	#P = 2 ∧ ∀p ∈ P (#S(p) = 16)	Supply players P and each initial piece set S(p). Counts omit the board, legal moves and checkmate objective.
+chianti_s1	anchored	reference	x ∈ D ∩ R ∩ T ∧ o(x) ∈ C	Supply dry D, red R and Italian table wines T, provenance o and the Chianti region C in Tuscany.
+chivalry_s2	outside	social	-	The principles and conduct of medieval knighthood require historically specific norms.
+choose_s1	partial	relation	a ∈ A ∧ #A ≥ 2	A chosen alternative a belongs to a set A of at least two options. The act of deciding remains external.
+chrysanthemum_s2	partial	physical	x ∈ H ∩ (C ∪ A ∪ D ∪ T)	Old World perennial herbs H and the four genus extensions in gloss order constrain specimens. Floral traits and widespread cultivation are external.
+civilize_s2	outside	social	-	The purported cultural change depends on evaluative standards for both states.
+class_hepaticopsida_s1	anchored	relation	G = {a,j,m,s}	Supply order identifiers for Anthocerotales, Jungermanniales, Marchantiales and Sphaerocarpales. Treat the liverwort class G as exactly its listed orders.
+clause_s1	partial	language	⟨x ⊢ P⟩	The ordered subject and predicate slots model predication. The modules lack a test for grammatical expressions and sentence completeness.
+cocaine_s1	outside	physical	-	Chemical class, plant extraction, uses and addiction potential need chemical and behavioral facts.
+coffee_bean_s1	outside	physical	-	Plant identity and use of the ground seed to prepare a drink require botanical and culinary knowledge.
+cognac_s1	anchored	reference	x ∈ B ∩ Q ∧ l(x) ∈ C	Supply grape brandies B, a high quality class Q, distillation location l and the Cognac district C in France.
+cognition_s1	outside	experience	-	Psychological consequences of perception, learning and reasoning require a cognitive model.
+come_into_s1	outside	social	-	Obtaining something and the possible absence of intent require acquisition and agency concepts.
+come_upon_s1	outside	experience	-	Finding contrary to expectation requires a discovery event and an agent's prior expectations.
+communist_manifesto_s1	outside	reference	-	The named authors, date given in the gloss and ideological account of labor history require bibliographic and historical interpretation.
+compensation_s1	outside	social	-	Payment or reparation depends on the purpose and social meaning of a transfer.
+condition_s8	partial	relation	v(p) ≠ v(c) ∧ Δ = y(p) − y(c)	Given experimental and control procedures p,c with manipulated variable v and scalar outcome y, this computes a contrast. It cannot establish causal effect or experimental purpose.
+connect_s1	partial	relation	#P ≥ 2 ∧ ∀a ∈ P ∀b ∈ P (a ≠ b ⇒ R⁺(a,b))	On pieces P with undirected fastening edges R, all pieces are linked. This models a result without the joining act or looser senses of putting together.
+consent_s2	outside	social	-	An affirmative reply is a communicative act and favorable stance. Truth of a proposition cannot supply either.
+consistent_s1	partial	logic	∃w ∈ W (p(w) ∧ q(w))	Joint satisfiability models logical compatibility of two claims, leaving practical agreement and reliability open.
+constantinople_s1	partial	reference	x ∈ C ∧ ∀y ∈ C (m(x) ≥ m(y))	Supply Turkish cities C and a size measure m at a specified date. Maximal size leaves the site, rebuilding, renaming and historical roles unresolved.
+consume_s2	outside	physical	-	Self service and habitual consumption require action types and a contextual standard of regularity.
+consumption_s3	outside	social	-	Economic goods, need satisfaction and manufacturing purposes require an economic interpretation.
+continuity_s1	partial	order	S ⊆ I ∧ S ≠ {} ∧ ∀a ∈ S ∀b ∈ S ∀t ∈ I ((a < t ∧ t < b) ⇒ t ∈ S)	Convexity of occupied positions S within order I excludes internal gaps. Other kinds of connection or union need their own structure.
+corozo_s1	anchored	physical	x ∈ P ∩ T ∩ A ∧ ∃n ∈ N B(x,n)	Supply palms P, tropical and American ranges T and A, corozo nuts N and fruit bearing B.
+cs_gas_s1	partial	order	s(x) > s(c) ∧ t(x) < t(c)	Supply CN gas c, comparable strength s and duration t. This misses the substance’s identity, deployment and health effects.
+cucumber_s1	outside	physical	-	The plant lineage, history and purpose of cultivation and fruit traits require botanical and historical evidence.
+cutting_edge_s2	outside	physical	-	A knife blade’s functional cutting side and sharpness require tool and material criteria.
+deem_s1	outside	experience	-	Believing or conveying a view requires a mental attitude or a speech act beyond propositional truth.
+deep_south_s1	partial	reference	R = {s,g,a,m,l}	The five states in gloss order can specify regional membership. Location and historical production and legal practices remain external.
+degree_s1	anchored	order	r = f(x) ∧ r ∈ I	Supply an ordered scale I of intensity, amount or quality and its calibration f for x. The resulting position r gives the degree.
+desirable_s1	outside	experience	-	Worth depends on an evaluator and standards for possession, pursuit or achievement.
+determine_s1	partial	time	t₁ < t₂	The inquiry precedes establishment of a result. Order alone omits the inquiry type and what counts as establishing the result.
+develop_s10	partial	order	t₀ < t₁ ∧ m(t₀) < m(t₁)	Given a growth measure m on ordered times, an increase models one outcome. Differentiation, evolution and enabling conditions are richer processes.
+difficulty_s3	partial	order	0 ≤ a − d ∧ a − d ≤ ε	Demand d near a capacity a models one reading for a chosen tolerance ε ≥ 0. Effort and the person's actual abilities are external.
+discomycetes_s1	partial	physical	G ⊆ A ∧ ∀x ∈ G ∃b ∈ F (R(x,b) ∧ b ∈ D ∪ C)	Supply Ascomycetes A, fleshy fruiting bodies F, bearing R and disk and cup shape classes D,C. This misses size, taxonomic difficulty and the group’s identity.
+discover_s3	partial	experience	p ∈ K₁ ∖ K₀	For knowledge sets K before and after, p is newly known. Learning an existing result is also possible, so novelty of discovery is unresolved.
+domestic_fowl_s1	outside	physical	-	Domestication, gallinaceous classification and a belief about red jungle fowl ancestry require biological and historical evidence.
+dorotheanthus_s1	outside	reference	-	The family descriptor constrains a genus but the circular genus name supplies no independent identifying feature.
+earn_s1	outside	social	-	Economic gain from a transaction or employment requires institutional rules for income and compensation.
+ebola_virus_s1	outside	physical	-	Viral lineage, disease causation, animal carriage and possible use are empirical properties.
+effort_s2	outside	experience	-	Neither physical exertion nor mental work has a given energy measure or criterion for difficulty.
+egg_s2	outside	physical	-	A loose shape description does not establish reproductive function, avian source or use as food.
+enlightenment_s2	outside	experience	-	Beatitude, reincarnation and extinction of desire, suffering and individual consciousness require religious interpretation.
+enterprise_s1	outside	social	-	An undertaking and its purpose, effort or boldness involve intentional action and evaluation.
+enterprise_s2	outside	social	-	Business purpose at formation requires organizational history and intent.
+entity_s1	outside	reference	-	Distinct identity alone cannot express perceived, known or inferred independent existence.
+eskimo_s1	outside	social	-	The named populations, locations and reported self-designations and translations require cultural and linguistic reference.
+establish_s3	outside	logic	-	Showing validity through evidence requires evidential support and demonstration beyond a truth conditional implication.
+exhibition_s1	outside	social	-	Nominalizing the act of exhibiting gives no independent criterion for that act.
+explicit_s1	outside	language	-	Expression, observability and what a hearer must infer depend on discourse and perception beyond logical implication.
+extent_s1	partial	order	u = sup S	The least upper bound of a nonempty bounded set S of attained degrees models one scalar reading. Direction, dimension and measurement are unspecified.
+face_s1	partial	space	a ≤ u(x) ∧ u(x) ≤ b ∧ c ≤ v(x) ∧ v(x) ≤ d	Coordinates u and v bounded by ears a,b and chin and forehead c,d approximate the span. Curved anatomy and front orientation need data.
+family_colchicaceae_s1	partial	relation	∃c ∈ C (G(c) ⊆ L(c) ∧ {k,g} ⊆ G(c))	Use sets of genera in candidate and lily groups G and L under classifications C, with Colchicum k and Gloriosa g. Inclusion misses rank and degree of acceptance.
+family_helvellaceae_s1	partial	reference	(∃x ∈ F x ∈ E) ∧ (∃y ∈ F y ∈ P)	Family F has edible and poisonous members given classes E and P. These witnesses do not identify the family.
+family_lobeliaceae_s1	partial	reference	(∃c ∈ C ¬R(c,L)) ∧ (∃d ∈ C S ⊆ K(d))	Use classification records C, recognition R of family L and Campanulaceae extensions K for plants S. The family itself remains ungrounded.
+family_polypodiaceae_s1	partial	reference	∃c ∈ C (L ⊆ D(c))	For some classification c the listed families L are among the subdivisions D(c). The names, full split and family identity need a taxonomy.
+family_saxifragaceae_s1	partial	reference	∃c ∈ C ∃g ∈ H g ∈ S(c)	Some classification c includes a Hydrangeaceae genus from H in Saxifragaceae S. Size, diversity, traits and geographic distribution require evidence.
+family_ulmaceae_s1	partial	reference	{u,c,p,t} ⊆ F	The four listed genera are among the genera F in this family. The open list cannot identify the family, dicot status or order.
+favorable_s1	outside	experience	-	Encouragement, approval and pleasure depend on intentions or affective responses.
+feeling_s1	outside	experience	-	Undergoing an emotion requires a subject's affective experience beyond the truth of a proposition.
+firm_s4	outside	experience	-	Unshakable resolve is a disposition under possible challenges beyond mere constancy of a value.
+first_of_all_s1	exact	order	x ∈ D ∧ ∀y ∈ D (y ≠ x ⇒ x < y)	Precedence over every other element is precisely the least element test in the displayed order D.
+first_off_s1	exact	order	i ∈ I ∧ ∀j ∈ I (j ≠ i ⇒ i < j)	For any strictly ordered index set I, i precedes every other position. If there is no least element then no position qualifies.
+first_s13	exact	order	i ∈ I ∧ ∀j ∈ I (j ≠ i ⇒ i < j)	For any strictly ordered index set I, i precedes every other position. If there is no least element then no position qualifies.
+firstly_s1	exact	order	i ∈ I ∧ ∀j ∈ I (j ≠ i ⇒ i < j)	For any strictly ordered index set I, i precedes every other position. If there is no least element then no position qualifies.
+firth_of_forth_s1	outside	reference	-	A particular estuary, coastline, city and river mouth require geographic reference and a local scale for size.
+flint_river_s1	partial	space	⟨b−a,u⟩ < 0 ∧ R(x,j) ∧ R(c,j)	Use river endpoints a,b, north u and inflow to junction j from x and the Chattahoochee c. Net displacement only approximates the course and misses the named geography.
+force_s11	outside	social	-	Causation through pressure or necessity involves agency and compulsion beyond material implication.
+foremost_s5	exact	order	x ∈ D ∧ ∀y ∈ D (y ≠ x ⇒ x < y)	Precedence over every other element is precisely the least element test in the displayed order D.
+form_genus_rhizoctinia_s1	partial	relation	∃s ∈ R (s ∈ P ∪ C)	Supply former form genus R and current Pellicularia and Corticium P,C. The overlap omits discovery of the perfect stages and its explanatory role.
+form_s1	outside	language	-	Sound, spelling and the identifying or descriptive use of a word depend on language-specific conventions.
+form_s18	outside	relation	-	Composition may concern parts while representation may concern meaning. A generic relation or union cannot fix the intended reading.
+formal_s3	anchored	social	∀p ∈ (F ∪ C ∪ R) p(x)	Supply the applicable established forms, conventions and requirements as tests F, C and R with a shared interpretation.
+foundation_s1	outside	relation	-	Grounding may be justificatory, causal or structural. An arbitrary binary edge supplies no criterion for grounding.
+fragment_s1	partial	relation	x ≠ y ∧ P₀(x,y) ∧ ¬P₁(x,y)	Given part-of relations before and after, this tests separation of x from y. It omits breakage or cutting as the cause.
+fukien_s1	anchored	language	x ∈ C ∧ ∃p ∈ F R(x,p)	Supply Chinese varieties C, locations F in the named province and the spoken-at relation R.
+fungus_s1	outside	physical	-	Fungal classification, nutrition, lack of chlorophyll and range of cell structures require biological knowledge.
+gene_s1	partial	order	a ≤ c ≤ d ≤ b ∧ ∀i ∈ I (a ≤ i ∧ i ≤ b ⇒ i ∈ S)	Given DNA positions I, segment S with endpoints a,b and coding span c,d, this permits flanks. It misses exon and intron structure, product and hereditary role.
+general_officer_s1	anchored	social	x ∈ O ∩ (A ∪ F ∪ M) ∧ r(x) > c	Supply officers O, Army A, Air Force F, Marines M and a common rank scale r with colonel level c.
+genital_herpes_s1	outside	physical	-	Viral etiology, typical transmission, recurrence, lesions and pain require clinical information.
+genus_acanthus_s1	outside	reference	-	The common name bear’s breeches supplies no independent criterion for this genus.
+genus_alcea_s1	partial	reference	∃c ∈ C A(c) = H(c)	Equal taxon extensions for Alcea and Althaea in a classification c model coextension only. Synonymy, range and floral traits require more.
+genus_arctotis_s1	outside	reference	-	The growth forms and common name do not determine a botanical genus without a taxonomy.
+genus_bidens_s1	outside	reference	-	The common name bur marigolds supplies no independent mathematical criterion for this genus.
+genus_carpinus_s1	partial	reference	2 · #(G ∩ D) > #G	With species as units, deciduous members D form a majority of finite genus G. Growth form, reproductive biology and classification remain external.
+genus_cassia_s1	partial	relation	∃s ∈ G ∃c ∈ C (s ∈ S(c) ∪ H(c))	Use Cassia species G and classifications C with Senna S and Chamaecrista H. Occurrence does not establish the claimed frequency.
+genus_ceratophyllum_s1	partial	relation	G = F	With species extensions of candidate genus G and Ceratophyllaceae F, equality captures coextension. The hornwort reference and taxonomic ranks are external.
+genus_chrysanthemum_s1	partial	reference	∃c ∈ C (#({h ∈ H ∣ ∃x ∈ G f(⟨c,x⟩) = h} ∖ {g}) ≥ 2)	Classification map f sends usual members G of genus g to at least two other genera in H under some system c. How many move and where remain open.
+genus_dolichos_s1	partial	reference	∃c ∈ C V ⊆ D(c) ∪ L(c) ∪ M(c)	The named genera can cover reassigned vines V in a classification. Frequency of that practice, range and genus identity remain external.
+genus_elymus_s1	outside	physical	-	Height, tufted growth and perennial habit do not identify the named grass genus without taxonomy.
+genus_frasera_s1	partial	reference	∃c ∈ C ∃x ∈ F x ∈ S(c)	At least one Frasera species in F falls under Swertia in some classification c. The taxa, range and growth form need external data.
+genus_gentianopsis_s1	partial	relation	∃c ∈ C (G(c) ⊆ H(c))	Use candidate and Gentiana extensions G,H across classifications C. Inclusion leaves fringed gentian reference and the named genus unresolved.
+genus_geranium_s1	partial	reference	2 · #(G ∩ N) > #G	By species count, North American members N are a majority of finite genus G. Counting units, geography and genus identity are external.
+genus_gerardia_s1	partial	reference	G ⊆ H ∩ (A ∪ P)	Gerardia extension G falls within herbs H of annual or perennial habit A or P. Floral colors and frequent reassignment need botanical records.
+genus_geum_s1	outside	reference	-	The common name avens alone supplies no independent definition or botanical extension.
+genus_haemanthus_s1	partial	reference	G ⊆ A ∩ B ∩ (D ∪ E)	The genus G lies among African plants A and bulbous herbs B with deciduous D or evergreen E habit. These traits do not identify the named genus.
+genus_hymenophyllum_s1	anchored	reference	g = t(H) ∧ g ∈ F	Requires Hymenophyllaceae H, a nomenclatural type genus map t and the genera of filmy ferns F.
+genus_ocimum_s1	outside	reference	-	The common name basil supplies no formal diagnostic for genus Ocimum.
+genus_ozothamnus_s1	partial	relation	∃c ∈ C (O(c) ⊆ H(c))	For classification systems C use Ozothamnus and Helichrysum extensions O,H. This captures optional inclusion only, leaving geography, habit and genus identity open.
+genus_pogonia_s1	outside	reference	-	Orchid kinship, distribution, habitat and relative genus size require empirical taxonomic evidence.
+genus_pomacanthus_s1	outside	reference	-	The common fish name gives no formal criterion identifying the genus.
+genus_ranunculus_s1	partial	reference	R ⊆ H ∩ (A ∪ B ∪ P)	The genus extension R lies among herbs H with the listed life cycles A, B, P. That condition does not identify the genus or common names.
+genus_rhus_s1	partial	physical	G ⊆ (D ∪ E) ∩ (S ∪ T)	With candidate genus G and classes for deciduous and evergreen plants D,E and shrubs and shrubby trees S,T, this misses geography and customary taxonomic exclusions.
+genus_silene_s1	outside	physical	-	The common names, widespread distribution and usual floral appearance need a botanical reference and prevalence standards.
+genus_streptocarpus_s1	partial	reference	G ⊆ H ∩ (A ∪ B)	Genus G lies among herbs H of African A or Asian B origin. Size, usual stemlessness and the common name require botanical context.
+genus_strombus_s1	anchored	reference	g = t(S)	Requires the family Strombidae S and the nomenclatural map t assigning a type genus to each family.
+genus_swainsona_s1	outside	reference	-	The common name and Australian growth forms require a taxonomic link to this particular genus.
+genus_telanthera_s1	partial	reference	t₀ < t₁ ∧ R(t₀,T) ∧ T ⊆ A(t₁)	Earlier recognition R of taxon T and current inclusion in Alternanthera A require dated classifications. The original genus is not identified.
+genus_verbesina_s1	partial	physical	∃s ∈ V ∃t ∈ T (t < n ∧ s ∈ A(t))	Supply present Verbesina V, time n and earlier Actinomeris extensions A(t). Historical overlap omits growth forms and geographical distribution.
+germanic_language_s1	partial	language	G ⊆ I ∧ G ∩ L ⊆ S ∪ W₁	Use Germanic candidates G, Indo-European I, currently spoken L and Scandinavian and West Germanic groups S and W₁. Coverage alone cannot establish historical branch status.
+giant_hyssop_s1	anchored	physical	x ∈ P ∩ A ∩ G	Supply plants P, an aroma criterion A and the genus Agastache G.
+gibson_girl_s1	outside	reference	-	Identifying Gibson’s idealized figure requires the illustrations and their cultural context.
+gladiola_s1	partial	physical	x ∈ G ∩ L ∩ S ∧ ∃f ∈ B ∩ F R(x,f)	Supply Gladiolus G, swordlike leaves L, one-sided spikes S, bright and funnel-shaped flowers B,F and bearing R. Origin and cultivation frequency remain open.
+globe_thistle_s1	anchored	physical	x ∈ P ∩ E ∩ L ∧ ∃h ∈ H (R(x,h) ∧ h ∈ G ∩ B)	Supply plants P, Echinops E, prickly foliage L, dense heads H, bearing R, globose heads G and heads of bluish flowers B.
+globeflower_s1	anchored	physical	x ∈ P ∩ T ∧ ∃y ∈ (G ∩ Y) B(x,y)	Supply plants P, Trollius T, globose flowers G and yellow flowers Y with the flower bearing relation B.
+gnetaceae_s1	partial	reference	∃c ∈ C {e,w,g} ⊆ F(c)	Some classification c includes the three listed genera in family F. The taxa and flower and fruit characters are external.
+goal_s1	partial	time	∀t ∈ T (a < t ⇒ ¬B(t))	After achievement time a, the pursuit B ends. This does not supply intention, a plan or a causal reason for stopping.
+goldenrod_s1	outside	physical	-	Seasonal prevalence, range and a nonexclusive association with Solidago do not specify plant identity.
+golf_s1	partial	number	#H ∈ {9,18} ∧ p ∈ F ∧ ∀q ∈ F (s(p) ≤ s(q))	Use holes H and legal complete rounds F with stroke count s. This encodes the count and goal but omits the course and rules.
+goosefoot_s1	anchored	physical	x ∈ W ∩ C ∧ ∃y ∈ (S ∩ G) B(x,y)	Supply weeds W, Chenopodium C, small flowers S, greenish flowers G and a flower bearing relation B.
+grade_s2	anchored	order	g = v(x) ∧ x ∈ G	Given a graded group G and its ordered value scale v, the assigned value gives relative position and permits ties.
+grammar_s1	outside	language	-	Identifying a linguistic discipline and its occasional coverage of semantics requires disciplinary conventions.
+grasping_s2	outside	physical	-	Firm gripping, the organs used and their contact with the object require a physical action model.
+grease_s1	outside	physical	-	Viscosity, fat content and customary mechanical use require physical and practical criteria.
+gregorian_calendar_s1	partial	time	∀y ∈ Y (((∃k ∈ ℤ (y = 100·k)) ∧ y ∈ L) ⇒ ∃j ∈ ℤ (y = 400·j))	Given integer calendar years Y and leap years L, this encodes the stated centenary restriction only. The date change, adoption and historical identity remain external.
+gross_s1	exact	number	12 · 12	Twelve groups of twelve fix the integer.
+hampton_roads_s1	partial	reference	R⁺(e,c) ∧ R⁺(j,c) ∧ R⁺(c,b)	On a directed flow graph R, the Elizabeth e and James j reach the bay b via channel c. Geography and channel identity remain external.
+hard_fern_s1	anchored	physical	x ∈ F ∩ B	Supply ferns F and the botanical extension B of genus Blechnum.
+harmony_s3	partial	relation	∀p ∈ P (C(p,h) ∧ ∀q ∈ P (q ≠ p ⇒ C(p,q)))	Given parts P of h, this tests pairwise and whole compatibility under supplied C. It leaves aesthetic congruity undefined.
+have_in_mind_s1	outside	language	-	Intending a reference requires an agent, communicative purpose and a context for denotation.
+have_s2	outside	relation	-	The forms of concrete and abstract possession lack a common interpretation in the available relations.
+hawk's-beard_s1	outside	physical	-	Inflorescence arrangement, stem morphology, taxon and range require botanical and geographic observation.
+hawkbit_s1	anchored	physical	x ∈ W ∩ L ∧ r(x) ⊆ E ∪ M	Supply common wildflowers W, Leontodon L and nonempty native ranges r, reading the stated range as confinement to temperate Eurasia E and Mediterranean M.
+head_s1	partial	space	F ∪ B ⊆ H	With face and brain regions F,B and proposed head region H, this tests containment. It misses species and the relevant upper or forward body position.
+hear_s1	outside	experience	-	Sound stimuli and the experience of auditory perception require acoustic and sensory concepts.
+hearing_examiner_s1	outside	social	-	Appointment by an agency, investigative duties and statutory purpose require institutional rules.
+hereof_s1	outside	reference	-	The demonstrative and the intended relation of concern require a discourse context.
+hire_s3	outside	social	-	Work engagement requires an employment arrangement beyond pairing people and jobs.
+hold_s14	outside	experience	-	Believing or conveying a view requires a mental attitude or a speech act beyond propositional truth.
+homogyne_s1	partial	reference	∃c ∈ C H ⊆ T(c)	Some classification c includes Homogyne species H in Tussilago T. Genus size, range and growth form need field data.
+honeysuckle_s1	anchored	physical	x ∈ (S ∪ V) ∩ L	Supply shrub and vine classes S and V and the genus Lonicera L.
+hoof_s1	anchored	physical	∃y ∈ U ∩ M (x ∈ F(y))	Supply ungulates U, mammals M and each animal’s feet F(y).
+horehound_s1	anchored	physical	x ∈ A ∩ H ∩ M	Supply aromatic plants A, herbs H and genus Marrubium M.
+huckleberry_s2	anchored	physical	x ∈ S ∩ G ∧ ∃y ∈ B ∃z ∈ U (F(x,y) ∧ R(y,z))	Supply shrubs S, Gaylussacia G, small berries B, blueberries U, fruit bearing F and a criterion R for resemblance.
+human_being_s1	outside	physical	-	Hominid lineage, intelligence, speech and posture require biological and behavioral criteria.
+human_s1	outside	physical	-	Hominid lineage, intelligence, speech and posture require biological and behavioral criteria.
+human_s4	outside	physical	-	Human likeness and the relevant contrast with animal or divine attributes require interpreted features.
+hundred_s1	exact	number	10 · 10	Ten groups of ten fix the integer.
+icon_s3	outside	social	-	Traditional religious representation, painting materials and veneration in a church require cultural and physical interpretation.
+ii_esdras_s1	outside	reference	-	Which book belongs to an apocryphal canon and contains angelic revelations is a textual and religious question.
+ileum_s1	anchored	physical	I = {x ∈ S ∣ j < x ∧ x < c}	Supply small intestine sites S ordered along the tract and the adjacent jejunal and cecal boundaries j and c.
+immune_response_s1	outside	physical	-	Recognition of an antigen and production of specific antibodies are biological mechanisms without a supplied interpretation.
+important_s1	partial	order	v(x) ≥ t	A high score under a supplied measure v and threshold t models a value judgment. The source and kind of significance remain unspecified.
+in_tandem_s1	anchored	space	⟨x−y,u⟩ < 0	Within a supplied line of travel, use positions x and y, forward unit vector u and x as the trailing member. The orientation determines behind.
+independent_s3	anchored	relation	¬∃y ∈ E(x) (C(y,x) ∨ K(y,x))	Supply external agents or influences E(x) and relations for control C and constraint K. Absence of either kind of influence gives the criterion.
+indo-iranian_s1	partial	language	I ∪ R ⊆ G ∧ G ⊆ E	Given Indic I, Iranian R and Indo-European E, the inclusions constrain G. They cannot identify a genealogical branch or fix its full scope.
+inhabit_s1	outside	relation	-	Presence within a region does not determine habitual residence or habitation.
+inquire_s1	outside	language	-	Seeking information through questioning requires a speech act and a communicative intention.
+intelligible_s2	partial	experience	x ∈ A ∧ ℓ(x) ≥ θ	Supply well-articulated utterances A, loudness ℓ and a threshold θ. Distinct hearing also depends on listener, context and signal quality.
+investment_s1	outside	social	-	Capital expenditure in an enterprise and the investor’s expectation of profit require financial and intentional semantics.
+iran_s1	outside	reference	-	The country, institutions, oil resources and historical naming of an empire depend on geographic and historical records.
+issue_s12	outside	social	-	Preparing and distributing material to the public requires institutional actions and purpose.
+ixodes_scapularis_s1	outside	reference	-	Host relationships, local disease transmission and historical naming require zoological, geographic and linguistic evidence.
+jackstraws_s1	partial	space	∀y ∈ (S ∖ {x}) ∀t ∈ I p(⟨y,t⟩) = p(⟨y,t₀⟩)	During a move I starting at t₀, every other stick in S keeps its pose p. This does not describe the attempted pickup or the game.
+jacob_s2	partial	reference	#P = 12 ∧ ∀y ∈ P F(x,y)	The twelve patriarchs P share a father x under parentage record F. Genealogy alone omits the narrative and renaming.
+japan_s2	outside	reference	-	The archipelago, constitutional monarchy and industrial leadership require geographic and institutional facts.
+jasmine_s1	partial	physical	x ∈ (S ∪ V) ∩ J	Supply shrubs S, vines V and Jasminum J. The group’s predominant Asian origin requires additional distribution data.
+jehovah's_witnesses_s1	outside	reference	-	The denomination's tradition, founder, place and founding date depend on historical records.
+jewelry_s1	outside	physical	-	Adornment, precious material and the craft of setting gems or imitations require cultural and material criteria.
+judgment_s1	outside	experience	-	Opinion formation through evaluation is a mental process without a supplied formal test.
+juniper_berries_s1	outside	physical	-	The specific cone, botanical source, resemblance to berries and use in gin require botanical and production knowledge.
+kauri_pine_s1	anchored	physical	x ∈ T ∩ A ∧ ∃y ∈ D Y(x,y)	Supply trees T, Agathis members A, dammar resin samples D and the biological yield relation Y.
+knapweed_s1	anchored	physical	x ∈ P ∩ C ∧ ∃f ∈ V ∩ T B(x,f)	Supply plants P, Centaurea C, purple flowers V, thistlelike flowers T and bearing B.
+knight_of_the_round_table_s1	anchored	reference	x ∈ K ∩ C(a)	Supply an Arthurian narrative, its knights K, Arthur a and the map C from rulers to members of their courts.
+knowledge_s1	outside	experience	-	Psychological content and its formation by perception, learning and reasoning lack a cognitive model.
+kongo_s1	outside	reference	-	Identifying a Bantu language from speakers, habitat and named countries requires linguistic and geographic evidence.
+lady_fern_s1	partial	order	x ∈ A ∧ ∀y ∈ A g(y) ≤ g(x)	A cultivation measure g ranks Athyrium ferns A. The taxon, measure and reason for cultivation need evidence.
+lappet_moth_s1	anchored	physical	x ∈ M ∩ H ∩ S ∧ ∃y ∈ C L(x,y)	Supply moths M, hairiness H, medium size class S, lappet caterpillars C and the larval-stage relation L.
+large_intestine_s1	partial	order	{c,k,r} ⊆ S ∧ ∀x ∈ S ((x = c ∨ c < x) ∧ (x = r ∨ x < r))	Supply an anatomical order on parts S with cecum c, colon k and rectum r. Bounds omit moisture extraction and subsequent excretion.
+large_s2	anchored	order	m(x) > a	Supply measure m of size, count, quantity, magnitude or extent and the chosen reference population’s average a on that measure.
+lauraceae_s1	outside	reference	-	The gloss repeats Lauraceae without distinguishing the family by independent properties.
+law_s2	outside	social	-	Legal authority, documentary form and regulation of an activity have no built-in interpretation.
+lay_s6	outside	physical	-	Egg production and deposition are biological acts without a given formal model.
+leg_s1	partial	physical	k < x ∧ x < a	On a limb ordered from hip to foot, knee k and ankle a bound the narrow reading. The whole limb reading needs anatomy.
+leguminous_plant_s1	anchored	physical	x ∈ L ∩ (E ∪ C) ∩ (B ∪ P)	Supply Leguminosae L, erect and climbing plants E and C, and bean and pea plants B and P.
+leishmaniasis_s1	outside	physical	-	The infection, lesions and transmission route require specific organisms and causal links.
+lemuroidea_s1	partial	reference	∃c ∈ C (L(c) ⊆ P(c) ∧ L(c) ≠ P(c))	Proper inclusion in Prosimii models a subordinate classification. Replacement usage and the named families require further conventions.
+lepidobotrys_s1	outside	reference	-	Comparative anatomy across plant organs and frequency of reassignment require specimen and taxonomic evidence.
+leptospirosis_s1	outside	physical	-	The causative agent, animal transmission and symptoms require medical facts.
+lettuce_s2	anchored	physical	x ∈ P ∩ L	Requires plants P and a botanical extension L for Lactuca over specimens.
+lieutenant_s4	anchored	social	x ∈ O ∩ (N ∪ C) ∧ j < r(x) ∧ r(x) < l	Supply commissioned officers O, Navy N and Coast Guard C personnel, rank map r and the named adjacent bounds j and l with one intervening rank.
+life_s4	outside	physical	-	The gloss supplies no independent biological test for being alive.
+liliaceae_s1	partial	reference	∃c ∈ C ∀x ∈ S ∃F ∈ L(c) (x ∈ F)	Some classification c assigns the relevant species S among the listed families L(c). The taxonomy and species are external.
+limb_s1	anchored	physical	x ∈ A ∩ J ∩ (L ∪ G)	Supply animal appendages A, jointed structures J and organs used for locomotion L and grasping G. The listed kinds are examples.
+line_s14	outside	physical	-	Track and roadbed are functional components of a railway. Set union alone cannot identify the structure.
+lipfern_s1	outside	physical	-	A fern genus, terrestrial habit and broad distribution over climate zones require botanical and geographic data.
+list_s1	partial	order	A ⊆ I × U ∧ ∀i ∈ I ∃!x ∈ U (⟨i,x⟩ ∈ A)	With ordered indices I and items U, graph A represents an array allowing repeated values. Database containment and names or topics require interpretation.
+literally_s1	outside	language	-	Literal interpretation requires conventions mapping expressions to senses and distinguishing figurative uses.
+live_s1	outside	relation	-	Presence within a region does not determine habitual residence or habitation.
+lobeliaceae_s1	partial	relation	¬∀c ∈ C R(c,l) ∧ ∃c ∈ C (L ⊆ F(c))	Supply classification systems C, recognition R, family l, lobeliaceous plants L and Campanulaceae F. Taxonomic reference and family identity remain external.
+lobster_s2	anchored	physical	x ∈ E ∩ M ∩ C ∩ (H ∪ N ∪ P)	Supply edible, marine and crustacean classes E, M, C and the three named family extensions H, N, P in gloss order.
+logical_s1	partial	logic	∀w ∈ W ((∀p ∈ Γ p(w)) ⇒ q(w))	This tests whether premises Γ entail conclusion q under admissible valuations. A capacity for correct reasoning is a further claim.
+loosestrife_s1	anchored	physical	x ∈ (H ∪ S) ∩ L	Supply the herb and subshrub classes H and S and the botanical extension L of Lythrum.
+loosestrife_s2	anchored	physical	x ∈ (H ∪ S) ∩ L	Supply the herb and subshrub classes H and S and the botanical extension L of Lysimachia.
+lymph_s1	outside	physical	-	Fluid properties, composition and transport through lymphatic vessels need physiology.
+mackerel_s2	anchored	physical	x ∈ F ∩ S	Requires fishes F and a supplied extension S of Scombridae across specimens.
+maidenhair_fern_s1	outside	physical	-	Frond delicacy, branching, growth habit and genus membership require a botanical description of the specimen.
+malaria_parasite_s1	anchored	physical	x ∈ P ∩ G ∧ ∃h ∈ H C(x,h)	Supply parasitic protozoan kinds P, Plasmodium G, humans H and causal records C for malarial infection in a host.
+manchu_s1	outside	reference	-	The ethnonym, historical grouping, language, region and conquest refer to specific peoples and events.
+manglietia_s1	outside	physical	-	Family, growth habit and geographic range cannot identify this particular genus without botanical reference.
+manna_grass_s1	anchored	physical	x ∈ G ∩ M ∩ Y ∩ (F ∪ O)	Supply grasses G, moisture preferring plants M, Glyceria Y and sweet flavor and odor classes F and O.
+marigold_s1	outside	physical	-	Plant origin, cultivated prevalence and the aesthetic appeal of the flowers require external observations and motives.
+marsh_wren_s1	anchored	physical	x ∈ W ∩ C ∩ M	Supply wrens W, genus Cistothorus C and birds meeting an independently specified frequency of marsh use M.
+material_s6	outside	experience	-	Worldly and spiritual concerns depend on a cultural account of interests.
+maurice_barrymore_s1	partial	reference	H(x,g) ∧ F(x,e) ∧ F(x,j) ∧ F(x,l)	Husband and father records H and F over the named family members constrain x. They do not establish the actor's identity or dates.
+medical_procedure_s1	anchored	relation	x ∈ P ∧ ∃y ∈ (M ∪ D) U(y,x)	Supply procedures P, medical and dental practitioners M and D, and a record U of practitioner use.
+melamine_resin_s1	outside	physical	-	Polymer formation, heat response and applications in manufactured goods depend on chemistry and production practice.
+melon_s2	partial	physical	M ∪ W ∪ C ∪ U ⊆ F	The four example classes in order are included in the fruit class F. The list is open and the botanical source external.
+mental_representation_s1	outside	experience	-	An idea or image as presented to a mind requires a theory of mental content.
+mescal_button_s1	outside	physical	-	Button-like shape, cactus anatomy and the source of a named compound require biological and chemical identification.
+mid-atlantic_s1	partial	reference	{d,m,v} ⊆ R	The first three named states belong to a usual regional extent R. Variable membership, frequency and the adjective's link to R remain external.
+midwestern_s1	partial	reference	{o,i,l,a,m,k,n} ⊆ R	The first seven named states belong to a usual regional extent R. Optional inclusions and the adjective's geographic sense require convention.
+military_service_s1	outside	social	-	A branch has organizational status within the armed forces. Arbitrary inclusion of personnel does not confer that status.
+milk_s2	outside	physical	-	Mammary secretion, maternal relationship and the feeding function require physiological and behavioral interpretation.
+milliard_s1	anchored	number	10 ^ 9	Reading the gloss by the short scale fixes a billion at this value. The arithmetic module does not specify a scale for English number names.
+mind_s1	outside	experience	-	The source of thought, feeling and reasoning needs a theory of mental faculties.
+modifier_s1	anchored	language	x ∈ C ∧ ∃y ∈ (N ∪ V) Q(x,y)	Supply content words C, nouns N, verbs V and semantic qualification Q under an explicit interpretation of the language.
+money_s1	anchored	social	x ∈ M ∩ L ∧ ∀y ∈ M f(y) ≤ f(x)	Supply media of exchange M, legal tender L and comparable usage frequencies f for one jurisdiction and period.
+montenegro_s1	partial	reference	t₀ < t₁ ∧ x ∈ C(t₀) ∖ C(t₁) ∧ A(x,t₁) ⊆ U(t₁)	Supply countries C, territorial extent A and the named union U at the gloss’s dates. This misses coastal contact, political membership and identifying history.
+moon_carrot_s1	anchored	physical	x ∈ P ∩ S ∩ D ∧ ∃u ∈ U (R(x,u) ∧ F(u) ⊆ L ∩ (W₁ ∪ K) ∧ #F(u) > 0)	Supply plants P, Seseli S, finely divided foliage D, dense umbels U, bearing R, flowers F and small, white and pink classes L,W₁,K.
+moselle_s1	anchored	reference	x ∈ W ∧ ((x ∈ G ∧ o(x) ∈ V) ∨ (¬(o(x) ∈ V) ∧ ∃y ∈ G (o(y) ∈ V ∧ R(x,y))))	Supply wines W, German white wines G, origins o, the Moselle valley V and the context's similarity criterion R.
+mountain_mint_s1	anchored	physical	x ∈ P ∩ H ∩ G ∩ (E ∪ C)	Supply perennial plants P, herbs H, Pycnanthemum G and the eastern North American and Californian range classes E and C.
+muhammad_s2	partial	reference	x ∈ M ∧ ∀y ∈ M (y ≠ x ⇒ t(y) < t(x))	Supply messengers M and chronological ranking t according to the cited tradition. Last position omits the person’s identity, life and religious history.
+musical_s5	outside	experience	-	Melodic structure and pleasure require musical and perceptual judgments.
+mustard_s1	anchored	physical	x ∈ P ∩ C ∩ B	Supply plants P, a cruciferous class C and botanical genus Brassica B.
+neisseria_gonorrhoeae_s1	outside	physical	-	Bacterial identity, pus production and disease causation require empirical microbiology.
+nettle_s1	outside	physical	-	Stinging hairs, contact irritation and the nonexclusive taxonomic hints require botanical and causal knowledge.
+new_england_s1	anchored	reference	R = {m,h,v,a,r,c}	Identify the six named states in order and treat this northeastern US region extensionally by its complete state membership.
+new_testament_s1	partial	reference	B = G ∪ {a} ∪ P ∪ E ∪ {r}	Supply the Gospels G, Acts a, Pauline and other epistles P,E and Revelation r. Their union omits chronology, biblical position and canonical identity.
+normal_s2	partial	social	m(x) ∈ S	Given measure m and accepted range S, this handles conformity to a scalar standard. It misses constituting a norm and qualitative or social standards.
+northern_baptist_s1	anchored	social	x ∈ A	A must be the independently identified American Baptist Convention membership roll. Membership then supplies the full criterion.
+northern_marianas_s1	partial	reference	T = M ∖ {g}	Island membership is the Mariana Islands M excluding Guam g. Territorial identity and self government require political reference.
+not_s1	partial	language	¬p(w)	Negation reverses proposition p at valuation w ∈ W. A word or phrase need not denote a proposition and its scope needs syntax.
+nucleotide_s1	outside	physical	-	Molecular bonding and structural function in nucleic acids lack chemical interpretations.
+number_s1	exact	number	n = #U	For an arbitrary collection U of distinct units or individuals, its number is its cardinality. An unspecified total leaves n free.
+oak_s2	anchored	physical	x ∈ D ∩ T ∩ Q ∩ A ∩ L	Supply deciduous plants D, trees T, Quercus Q and plants bearing acorns A and lobed leaves L.
+odor_s2	outside	experience	-	The sensation, nasal receptors and chemical stimulation require physiological and experiential facts.
+official_s3	outside	social	-	Official authority and sanction depend on the governing institution.
+offspring_s1	anchored	relation	{x ∈ U ∣ P(p,x)}	Supply the domain of people U and the direct genealogical parent relation P. Selecting parent p’s immediate successors excludes later generations.
+old_testament_s1	partial	reference	B = A ∪ N ∧ ∀a ∈ A ∀n ∈ N (i(a) < i(n))	Supply Christian Bible books B, its two canonical divisions A,N and sequence index i. This tests first position only, omitting Hebrew scripture and historical content.
+on_it_s1	outside	reference	-	The demonstrative requires a referent and on can indicate support, location or a topic.
+on_that_s1	outside	reference	-	The demonstrative needs a referent and the repeated preposition leaves its relation unresolved.
+one_c_s1	exact	number	10 · 10	The cardinal sense specifies the product of ten and ten.
+only_s7	outside	language	-	A discourse exception qualifies a preceding claim. Two truth values alone do not specify which part is qualified.
+opinion_s2	outside	language	-	Message content, confidence in a belief and lack of positive evidence require epistemic and communicative semantics.
+opposed_s1	outside	relation	-	Opposition may involve conflict, rivalry or contrary views. Mere inequality or a generic edge cannot distinguish these.
+orach_s1	anchored	physical	x ∈ H ∩ A ∩ D ∩ S	Requires herbaceous plants H, Atriplex members A and classes thriving in deserts D and salt marshes S under supplied ecological criteria.
+orange_s1	outside	physical	-	Roundness, color range and citrus origin require specimen data and perceptual tolerances.
+order_caryophyllales_s1	partial	relation	#((A ∖ B) ∪ (B ∖ A)) ≤ k	Given finite taxon extensions A,B and mismatch tolerance k, this tests one notion of approximate correspondence. Historical identity and the intended metric remain open.
+order_diapensiales_s1	anchored	reference	∃c ∈ C (R(c,o) ∧ E(⟨c,o⟩) = E(⟨c,f⟩))	Supply classification systems C, order o, family f, recognition R and an extension map E over ranks with a common taxonomic universe.
+order_ebenales_s1	anchored	relation	G = (T ∪ S) ∩ (E ∪ A ∪ B ∪ Y)	Supply trees T, shrubs S and four family extensions E,A,B,Y in the stated order. Treat the named order G extensionally under that classification.
+order_myricales_s1	anchored	reference	O = M	Supply the order and Myricaceae extensions O and M over the same taxa. Equality captures coextension without identifying their ranks.
+order_myrtales_s1	anchored	relation	G = {m,c,e,h,b,l,y,r,o,p}	Supply family identifiers in order of first mention and treat the order G as its member families. Repeated Lecythidaceae contributes no new member.
+orderly_s1	anchored	social	x ∈ S ∧ ∃y ∈ O (r(y) > r(x) ∧ A(x,y))	Supply soldiers S, officers O, comparable military rank r and personal attendance A.
+ostryopsis_s1	partial	physical	∃c ∈ C (G(c) ⊆ K(c))	Use classifications C with candidate and Carpinaceae extensions G,K. Occasional inclusion omits resemblance to Ostrya, geography, growth and rank.
+ovary_s1	anchored	physical	x ∈ O ∧ ∃f ∈ F (V(f) ≠ {} ∧ ∀v ∈ V(f) B(x,v))	Supply organs O, flowers F, their ovule sets V(f) and anatomical bearing relation B.
+own_s1	outside	social	-	Legal ownership and actual possession require different social interpretations beyond a generic binary link.
+own_s2	partial	language	B(x,p) ∨ A(x,p)	Relations of belonging B and acting on behalf A need a specified person p. Possessive syntax and reflexive emphasis are omitted.
+pamlico_s1	outside	reference	-	Peoplehood and former residence in a particular river valley require historical and geographic reference.
+panic_grass_s1	anchored	physical	x ∈ G ∩ P ∩ C ∩ F	Supply grasses G, Panicum P and classes cultivated for grain C and fodder F.
+paper_s1	outside	physical	-	Cellulose pulp, manufacturing history and dominant material sources require physical information.
+part_s1	partial	relation	A ⊆ B	Set inclusion models an extensional part A of a whole B. Components of objects need a separate account of what counts as a part.
+pasqueflower_s1	anchored	physical	x ∈ P ∩ G ∧ ∃c ∈ C G ⊆ A(c)	Supply plants P, Pulsatilla specimens G and classifications C with Anemone extensions A on the same specimens.
+pasture_s1	partial	space	F ⊆ G ∪ H	Given a field footprint F and grass and herbage coverage G,H, this tests complete coverage. It misses grazing suitability and ordinary tolerance for gaps.
+paul_mccartney_s1	partial	reference	2 · #C > #M	For a finite nonempty Beatles catalogue M, jointly written works C ⊆ M form a majority by count. Neither authorship nor personal identity follows.
+peer_s2	anchored	social	x ∈ P ∩ N ∩ (D ∪ M ∪ E ∪ V ∪ B)	Supply the British peerage P, noblemen N and the five title classes in gloss order.
+pepsi_s1	outside	reference	-	Trademark and cola status cannot select this particular brand without a commercial referent and registry.
+perceive_s2	anchored	experience	x ∈ A₁ ∖ A₀	Supply an individual’s conscious contents A₀,A₁ immediately before and after the transition. Gaining x models the onset of awareness.
+perianth_s1	partial	physical	P = C ∪ K	The calyx C and corolla K can be combined as sets of floral parts. This omits enclosure and botanical identity.
+personality_s1	partial	experience	{a ∈ A ∣ H(i,a)}	Given attribute inventory A and attribution H for individual i, this collects the specified traits but omits their psychological organization.
+personally_s1	outside	reference	-	The speaker or addressee and the contrast between acting personally and by proxy require pragmatic context.
+phenomenon_s1	partial	experience	x ∈ (S ∪ P) ∩ (A ∖ (I ∪ R))	A source partition for states S and processes P can single out sensory knowledge A over intuition I or reasoning R. Mixed sources and knowing remain unresolved.
+photograph_s1	outside	physical	-	Camera recording on light-sensitive material, subject and form of the resulting representation are empirical.
+photographic_emulsion_s1	outside	physical	-	Light sensitivity, substrate and the material suspension of silver bromide in gelatin are empirical.
+phrase_s1	partial	language	n ∈ ℤ ∧ n ≥ 1 ∧ ∀i ∈ {j ∈ ℤ ∣ 1 ≤ j ≤ n} (f(i) ∈ W₁)	Supply word tokens W₁ and sequence f of length n. Nonemptiness and token order cannot establish grammatical constituency within a sentence.
+physically_s1	anchored	physical	∀L ∈ F L(x)	Requires a physically interpreted state or process x and the applicable physical laws F expressed as tests.
+pink_s2	partial	physical	∃p ∈ D R(p,x)	With Dianthus plants D and flower bearing R, x is a flower of a candidate plant. Cultivation for fragrance remains external.
+pisces_s3	partial	space	(a < x ∧ x < b) ∨ (b < x ∧ x < a)	Choose a local zodiacal arc with Aquarius and Aries positions a,b. The order misses the constellation’s size, faintness, extent and identity.
+plasma_cell_s1	outside	physical	-	Differentiation in response to an antigen and tissue distribution require immunological interpretation.
+play_s1	outside	social	-	Dramatic genre and intended performance by actors on a stage require artistic conventions and intent.
+polo_s2	outside	social	-	Game identity depends on rules, comparison to another sport, riding and specialized equipment.
+polypodiaceae_s1	partial	relation	∃c ∈ C ({a,b,d,e,f,o,p} ⊆ S(c))	Use the seven cited family names in order and proposed subdivisions S under classifications C. This cannot identify the fern family or determine its relative size.
+portrayal_s2	outside	social	-	Dramatic enactment of a role through speech, action and gesture requires stage and representation conventions.
+potamogetonaceae_s1	partial	reference	∃c ∈ C Z ⊆ P(c)	Some classification c places Zosteraceae members Z inside Potamogetonaceae P. Habitat and taxon identity require botanical evidence.
+powdery_mildew_s1	outside	physical	-	The fungal taxon, spore type and production on a host surface require biological observations.
+power_s1	outside	social	-	Controlling influence involves a capacity to direct others beyond bare possession or relatedness.
+precise_s1	partial	order	∣x − t∣ ≤ ε	A scalar tolerance ε ≥ 0 around target t models one accuracy test. Sharp delimitation and the standard of precision remain open.
+previous_s1	exact	order	x ∈ D ∧ y ∈ D ∧ x < y ∧ ¬∃z ∈ D (x < z ∧ z < y)	In a specified linear order D, x precedes y with no intervening element.
+prickly_ash_s1	anchored	physical	x ∈ (T ∪ S) ∩ Z ∩ B	Supply trees T, shrubs S, Zanthoxylum members Z and plants with spiny branches B.
+primate_s2	anchored	physical	x ∈ M ∩ P ∩ V ∩ H ∩ F	Supply placental mammals M, order Primates P, good vision V and flexibility standards H and F for hands and feet.
+principle_s1	outside	logic	-	Acceptance, foundational role and practical use of a generalization cannot be inferred from its truth function.
+principle_s3	outside	logic	-	Foundational status, lawhood and adoption as an assumption require context beyond truth at a valuation.
+print_s8	outside	language	-	Reproducing content in print requires a medium and production process absent from the modules.
+problem_s2	outside	language	-	Asking a question for consideration or solution requires a communicative purpose.
+production_s7	outside	social	-	Industrial or agricultural activity and commercial purpose depend on economic actions and intentions.
+promotion_s2	anchored	order	r₁(x) > r₀(x)	Supply an act affecting x and its before and after offices or ranks on a common scale increasing with seniority. The inequality tests the act’s effect.
+publication_s1	outside	social	-	Printed copy status and an offer of distribution require publishing practices and intent.
+purkinje_network_s1	partial	relation	∀v ∈ V R⁺(a,v)	With conducting links R, node a reaches ventricles V. Connectivity alone omits fiber identity, impulse transmission and contraction.
+quaker_s1	partial	social	x ∈ F	Supply the Society of Friends membership F. This omits the founding and historical claim about self-designation.
+quantifier_s1	partial	logic	⟨∃x ∈ D P(x), ⟨∀x ∈ D P(x), ¬∃x ∈ D P(x)⟩⟩	The three forms bind x over D for some, all and no. Binding in use does not define the class of words or syntactic binding itself.
+quantity_s3	partial	number	m ∈ ℝ ∧ m ≥ 0	A nonnegative scalar m can represent a magnitude. A concept and the syntactic roles of constants and variables are outside this representation.
+question_s8	anchored	language	n ∈ ℤ ∧ n ≥ 2 ∧ ∀i ∈ {j ∈ ℤ ∣ 1 ≤ j ≤ n} (r(q(i)) = a)	Supply a single speaker’s time-ordered series q of n question events and recipient map r. Each question is addressed to a.
+ragwort_s2	anchored	physical	x ∈ A ∩ R ∧ ∃f ∈ Y B(x,f)	Supply American origin A, ragworts R, yellow flowers Y and flower bearing B.
+rat_s1	partial	physical	s(x) > s(m)	On a specified size measure s the rodent x exceeds a comparison mouse m. Tail length, resemblance and species identity need zoological criteria.
+real_s4	outside	reference	-	Valuations lack a designated actual world, verification standard and distinction between genuine and illusory experience.
+reference_s1	outside	language	-	A remark and its attention directing function require speakers, discourse and mental effects.
+refuse_s3	outside	social	-	An intentional rejection cannot be inferred from the absence of acceptance.
+relationship_s4	anchored	relation	⟨x,y⟩ ∈ B ∪ M ∪ A	Supply the culturally recognized kinship links through blood B, marriage M and adoption A. Arbitrary chains need not count.
+relative_pronoun_s1	anchored	language	x ∈ P ∧ ∃c ∈ C ∃a ∈ A (I(x,c) ∧ R(c,a))	Supply pronouns P, relative clauses C, antecedents A, clause introduction I and clause reference R under an explicit grammar.
+relevant_s1	outside	relation	-	An arbitrary relation does not distinguish a substantive bearing on the issue from an incidental link.
+reovirus_s1	partial	physical	r ∈ G ∧ G ⊆ V ∖ A	A group G of viruses V excludes arboviruses A and includes rotavirus r. Group identity and disease causation remain external.
+require_s1	outside	social	-	Demanding something as useful, just or proper depends on an agent and a normative standard.
+resist_s5	outside	physical	-	An immune response to introduced tissue requires an organism and physiological mechanisms.
+return_s1	outside	social	-	Tax liability, taxpayer, collector and the communicative role of the document require institutional semantics.
+rh_factor_s1	partial	physical	∀x ∈ P H(x,a)	Given Rh positive people P and antigen possession H, each has antigen a. The potential consequences of transfusion require clinical causality.
+ricegrass_s1	anchored	physical	x ∈ G ∩ O	Requires the class G of grasses and the extension O of Oryzopsis over individual plants.
+rickettsial_disease_s1	outside	physical	-	The infected vectors, bacteria and disease causation require medical evidence.
+right_s1	outside	social	-	What a person or government is owed depends on an external legal, customary or moral standard.
+rioja_s1	anchored	physical	x ∈ D ∩ R ∩ T ∧ o(x) ∈ G	Supply dry and red classes D,R, table wines T, origin o and the identified Spanish Rioja region G.
+rock_cress_s1	anchored	physical	x ∈ C ∩ R ∩ A	Supply cresses C, a rocky-habitat preference criterion R and genus Arabis A.
+romany_s3	outside	social	-	The people, their language and culture require reference, and the intended kind of association is open.
+room_s1	partial	space	R ⊆ B ∧ ∂R ⊆ W ∪ F ∪ C	For idealized interior R in building B, wall, floor and ceiling surfaces cover its boundary. This cannot identify those surfaces or handle openings.
+rose_s1	anchored	physical	x ∈ S ∩ R ∧ ∃y ∈ F B(x,y)	Supply shrubs S, Rosa specimens R, rose flowers F and the bearing relation B.
+rotenone_s1	outside	physical	-	Chemical structure, relative mammalian toxicity, extraction and garden use need empirical evidence.
+rule_s1	outside	social	-	Customary force in determining behavior depends on social regularity and normative interpretation.
+ruth_s2	partial	reference	x ∈ F ∧ ∃y ∈ D ∃z ∈ D (P(x,y) ∧ P(y,z) ∧ P(z,d))	Given people D, women F, parentage P and David d, three links give the kinship role. The text and specific woman remain external.
+sage_s3	anchored	physical	x ∈ P ∩ S ∩ H ∩ C	Supply plants P, genus Salvia S, herbs H and a botanical standard C for cosmopolitan distribution.
+sandfly_fever_s1	outside	physical	-	Clinical severity, viral etiology and transmission by a named insect require medical and entomological evidence.
+sapodilla_s1	partial	physical	x ∈ T ∩ A ∩ E ∧ ∃g ∈ G R(x,g) ∧ ∃f ∈ F R(x,f)	Supply tropical American evergreen classes T,A,E, chicle G, edible fruit F and production R. Size and alternative Achras classification are omitted.
+satisfy_s3	outside	experience	-	Meeting a want or need requires a subject, an understood goal and a criterion of fulfillment.
+scandinavia_s2	partial	reference	(∃c ∈ C f ∈ S(c)) ∧ (∃d ∈ C i ∈ S(d))	Each of Finland f and Iceland i is included by some convention in C, possibly different ones. The regional core and cultural ties are external.
+scholasticism_s2	outside	other	-	The tradition and what constitutes its orthodoxy require intellectual and historical context.
+score_s12	anchored	number	s₁ = s₀ + p ∧ p > 0	Supply an isolated game scoring event with a player's point totals s₀ and s₁ and no simultaneous adjustment.
+scratch_s13	outside	physical	-	The scraping or rubbing movement and its apparent purpose of relieving itch need perceptual and behavioral interpretation.
+semen_s1	outside	physical	-	Texture, color, sperm content and the anatomical process of ejaculation require physiological facts.
+semiprecious_s1	anchored	order	x ∈ G ∧ v(x) < p	Supply gemstones G, a market valuation v on comparable stones and the relevant precious-stone benchmark p.
+sensation_s1	outside	experience	-	Elementary awareness and stimulation require an account of perception.
+sense_s1	outside	experience	-	General conscious awareness has no supplied criterion in the vocabulary.
+serbia_s1	partial	reference	{6,7} ⊆ T	Settlement centuries T include both named centuries. The people, settlement history and historical region are not thereby identified.
+services_s1	outside	social	-	Duties, practical provision and benefit to others are social and purposive criteria.
+sexual_intercourse_s1	outside	physical	-	Body structures, reproductive activity and physiological responses require a biological event model.
+shamanism_s2	outside	social	-	Religious belief, spiritual mediation and a regional tradition require cultural interpretation.
+sharp_s11	outside	physical	-	An edge or point needs contextual dimensions and a material model to establish cutting or piercing ability.
+shell_s10	outside	physical	-	Hardness, calcareous content, protective covering and organism class require biological and material criteria.
+shoe_s1	partial	physical	m(s) > m(u) ∧ m(h) > m(u)	Given material weight measure m, sole s and heel h use heavier material than upper u. Fit, form and flexibility are unmodeled.
+sioux_s1	outside	reference	-	Membership in a historical group of peoples, past language and geographic range require historical identification.
+skill_s1	outside	experience	-	An acquired ability requires training history and the capacity to act beyond observed success.
+smoke_s9	outside	physical	-	Inhalation, exhalation and the source of smoke require a physiological action model.
+smoke_tree_s1	anchored	physical	x ∈ (S ∪ T) ∩ C	Supply shrubs S, shrubby trees T and genus Cotinus C.
+sodom_s2	outside	reference	-	City identity, divine action, joint destruction and the attributed motive belong to a particular narrative.
+soiled_s1	outside	physical	-	Dirt and grime require physical criteria, and likelihood of soiling requires a model of exposure.
+solo_s7	anchored	relation	C = {x}	Requires the context to supply exactly the relevant people and things present together in C and the focal participant x.
+solve_s1	partial	logic	x ∈ D ∧ P(x)	Given candidate domain D and constraint P, this tests a proposed solution. It omits finding the solution and comprehending meaning.
+sonata_s1	partial	number	#M ∈ {3,4}	Count distinct movement occurrences M. Musical composition and contrast of forms require an external account.
+south_america_s1	partial	space	S ∩ I ≠ {} ∧ I ∩ N ≠ {}	Use geographic sets S and N for the continents and I for the isthmus. Contact alone leaves connectedness, western location and identity open.
+southwestern_united_states_s1	partial	space	{n,a,t,v,c} ⊆ R ∧ R ⊆ U	For a typical region R in the US U, use named state identifiers for New Mexico, Arizona, Texas, Nevada and California. Optional states and varying boundaries remain unresolved.
+spanish_mackerel_s2	anchored	physical	x ∈ F ∩ L ∩ M ∩ S	Supply food fishes F, a size class L for large specimens, marine fishes M and Scomberomorus S.
+specific_s3	partial	logic	∃!x ∈ D P(x)	Unique satisfaction of a property P distinguishes one object in D. Particular application or special character need not imply uniqueness.
+spermaceti_s1	outside	physical	-	Waxy consistency, color and derivation from sperm whale oil require material and biological facts.
+spermatocyte_s1	partial	physical	#{y ∈ S ∣ R(x,y)} = 4	Count four spermatid products in S using developmental links R. The originating cell type and biological process require interpretation.
+spider_s1	partial	number	#L = 8 ∧ #F = 2 ∧ #A = 2	For legs L, venomous fangs F and feelers A, this captures fixed counts. It omits taxonomy, usual spinneret count and silk uses.
+spiderwort_s1	anchored	physical	x ∈ P ∩ C	Supply plants P and family membership C for Commelinaceae.
+spoken_s1	outside	language	-	Expression through speech requires a distinction between linguistic media.
+sponsor_s3	outside	social	-	Assuming a sponsorship role requires social commitments that the gloss leaves unspecified.
+spurred_gentian_s1	anchored	physical	x ∈ P ∩ H ∧ ∃f ∈ F R(x,f)	Supply plants P, Halenia H, flowers with spurred lobes F and flower bearing R.
+squadron_s2	anchored	order	x ∈ A ∧ f < m(x) ∧ m(x) < g	Supply air force units A, an organizational size scale m and the flight and group reference levels f and g.
+standing_s1	outside	social	-	Reputation and social, financial or professional status need a community and its evaluation practices.
+statement_s1	outside	language	-	Declarative communication, its medium and its informative content require linguistic semantics.
+statistics_s1	outside	other	-	Scalar arithmetic does not identify a field of inquiry or supply sampling, probability and estimation.
+stinkhorn_s1	anchored	physical	x ∈ F ∩ P ∩ B ∩ O	Supply fungi F, Phallales P, brown capped specimens B and the class O judged to smell unpleasant.
+stitch_s1	outside	physical	-	A link, loop or knot must be produced by an implement in a specified craft. Geometry alone omits this provenance.
+streptomyces_erythreus_s1	outside	reference	-	Being a source of a named antibiotic requires empirical production evidence and cannot identify a unique organism unaided.
+streptomycin_s1	anchored	physical	x ∈ A ∧ (∃s ∈ S P(s,x)) ∧ T(x,b)	Supply antibiotics A, Streptomyces griseus organisms S, production P, treatment use T and tuberculosis b.
+strychnine_s1	outside	physical	-	The alkaloid, typical extraction source, toxicity and historical use require chemical and historical evidence.
+suggestion_s6	outside	experience	-	Inducing hypnosis requires a psychological state criterion and a causal account.
+sunflower_s1	anchored	physical	x ∈ P ∩ H ∧ ∃h ∈ L (R(x,h) ∧ h ∈ D ∩ Y)	Supply plants P, Helianthus H, large heads L, bearing R, heads with dark disk florets D and those with showy yellow rays Y.
+supraorbital_vein_s1	partial	physical	R(x,a) ∧ R(s,a) ∧ x ≠ s	With vessel junction graph R and named veins s and a, the two inputs converge on a. Scalp drainage and anatomical identity remain external.
+symbol_s1	outside	language	-	A sign and meaning can be paired, but arbitrariness and acquired conventional significance require a community and a history.
+sympathetic_nervous_system_s1	partial	physical	s₁ < s₀ ∧ h₁ > h₀ ∧ r₁ < r₀	Compare secretion rate s, heart rate h and vessel radius r before and after activation. Anatomy and causation remain external.
+take_s6	outside	physical	-	Acquisition by physical handling requires embodiment and control beyond a spatial relation.
+tandem_s3	anchored	space	∥u∥ = 1 ∧ ∃t ∈ ℝ (t > 0 ∧ y − x = t · u)	Model x and y as positions in one line with supplied forward direction u. Then x trails y.
+taste_s3	outside	experience	-	Fine aesthetic discrimination requires perceivers, values and sensitivity criteria.
+tatahumara_s1	outside	language	-	The language family and the community that speaks this particular language need identification.
+taurus_s3	partial	reference	a < t ∧ t < g	An oriented local sky order can put Taurus t between Aries a and Gemini g. This omits constellation identity, hemisphere and proximity to Orion.
+tea_leaf_s1	outside	physical	-	Leaf origin, drying and intended use in preparing tea require material and functional information.
+tendency_s3	outside	experience	-	Characteristic likelihood and natural disposition require a probability model or a theory of dispositions.
+theory_s1	outside	other	-	Evidential support, acceptance and explanatory power are epistemic claims beyond formal entailment.
+thereof_s1	outside	reference	-	The demonstrative antecedent and the intended possessive or topical relation are unspecified.
+thereon_s1	outside	reference	-	The demonstrative requires a referent and on can indicate support, location or a topic.
+thereto_s1	outside	reference	-	The demonstrative needs a referent and the intended target relation of to must be supplied.
+therewith_s1	outside	reference	-	The antecedent and the instrumental or accompanying sense of with need context.
+thing_s8	anchored	language	x ∈ D ∧ ¬∃n ∈ N R(n,x)	Supply discourse entities D, specific name occurrences N and their contextual reference relation R.
+thorn_apple_s1	anchored	physical	x ∈ P ∩ D	Supply the plants P and the extension D of genus Datura.
+thrust_s9	outside	social	-	Imposition and the manner of insistence or urgency require social and pragmatic interpretation.
+thyme_s1	anchored	physical	x ∈ M ∩ T	Supply the botanical mint class M and the Thymus specimen extension T.
+tie_s1	partial	space	ℓ/w > k	With measured length ℓ, positive width w and a chosen aspect threshold k, this captures elongation alone. Neckwear use, knot and position are unspecified.
+time_s5	partial	time	t₁ < e ∧ t₂ = e ∧ e < t₃	On a real timeline, event e is future, present and past relative to three successive viewpoints. The continuum of lived experience remains unexplained.
+to_it_s1	outside	reference	-	The demonstrative has no target and the relation indicated by the preposition requires context.
+to_that_s1	outside	reference	-	The demonstrative needs a referent and the intended target relation of to must be supplied.
+tocantins_river_s1	partial	space	⟨b−a,u⟩ > 0 ∧ R(x,p)	Supply river endpoints a,b, north u, Para River p and flow relation R. Net displacement approximates the course and misses the river’s location and identity.
+tom_sawyer_s1	outside	reference	-	Fictional identity, a boy protagonist and authorship of a novel require a literary source.
+trent_river_s1	partial	space	⟨b−a,u⟩ > 0 ∧ ⟨b−a,v⟩ > 0 ∧ R(x,h) ∧ R(o,h)	Supply endpoints a,b, east and north u,v, tributary edges R, Ouse o and Humber h. Net displacement approximates the course and omits the location and identity.
+treponema_s1	outside	physical	-	Microbial classification and the ability to cause disease in people require biological evidence.
+tripleurospermum_s1	partial	relation	∃c ∈ C (G ∩ M(c) ≠ {})	Given candidate plants G and Matricaria extensions M under classifications C, overlap misses frequency, relative size and genus identity.
+true_fir_s1	partial	physical	x ∈ E ∩ T ∩ A	Requires evergreen plants E, trees T and Abies A. The usual upland distribution is a population claim beyond individual membership.
+true_heath_s1	anchored	physical	x ∈ P ∩ E	Supply plants P and the botanical extension E of Erica.
+tube_foot_s1	outside	physical	-	Shape, anatomical attachment, prevalence among echinoderms and biological uses require organism-specific knowledge.
+tuberculosis_s1	outside	physical	-	Infection route, organism, symptoms and typical lesion distribution require medical knowledge.
+typhoid_fever_s1	outside	physical	-	The pathogen, ingestion route, intestinal injury and severity require medical facts.
+uighur_s1	anchored	reference	∃g ∈ G (x ∈ g ∧ S(g,u) ∧ L(g,X) ∧ L(g,A))	Supply peoples G, group speech S and residence L, the Uighur language u, Xinjiang X and adjoining areas A.
+ukraine_s1	outside	reference	-	The republic’s geography, former political status and historic role require world and historical reference.
+unaccompanied_s4	anchored	relation	C = {x}	Requires the context to supply exactly the relevant people and things present together in C and the focal participant x.
+unclean_s1	outside	physical	-	Dirt and grime require physical criteria, and likelihood of soiling requires a model of exposure.
+understand_s1	outside	experience	-	Knowledge and comprehension of nature or meaning require an account of cognition.
+unification_church_s1	outside	social	-	The church, its founder and its communal practices require religious and historical identification. A year alone cannot identify the institution.
+unite_s1	partial	social	#A ≥ 2 ∧ ∃p ∈ D ∀a ∈ A (p ∈ B(a))	Given agents A and their beliefs B over contents D, a shared belief covers one case. It misses common action, purpose and the act of joining.
+united_kingdom_of_great_britain_and_northern_ireland_s1	partial	reference	D = {e,s,w,n}	The four named constituent countries in order give the division D. Monarchy, geography and loose naming remain external.
+united_kingdom_s1	partial	reference	D = {e,s,w,n}	The four named constituent countries in order give the division D. Monarchy, geography and loose naming remain external.
+urban_area_s1	anchored	space	x ∈ G ∩ (C ∪ T)	Take G as geographic areas and C,T as legally or conventionally defined city and town footprints.
+usuli_s1	outside	reference	-	The movement’s participants, place, period and doctrinal opposition require historical identification.
+utah_s1	outside	reference	-	The state's geographic identity and the dated settlement by a particular group and leader need historical reference.
+valid_s1	partial	logic	∀w ∈ W (p(w) ⇒ q(w))	Truth preservation from premise conjunction p to conclusion q captures deductive validity. Broader justification and legal force are separate.
+value_s1	anchored	number	x ∈ N ∧ ∃s ∈ M ∪ A ∪ C (f(s) = x)	Supply numerical range N, measurement, assignment and computation events M,A,C and their output map f. This tests numerical provenance.
+vas_deferens_s1	partial	physical	R(e,x) ∧ R(x,j)	In an anatomical transport graph R with epididymis e and ejaculatory duct j, x lies between them. The route does not establish sperm transport or duct identity.
+veracruz_s1	anchored	reference	x ∈ P ∩ M ∧ l(x) ∈ V ∩ G	Supply major ports P, Mexican places M, locations l, Veracruz state V and Gulf coastline G with a shared geographic convention.
+veratrum_s1	partial	reference	∃c ∈ C V ⊆ M(c)	Some classification in C includes Veratrum species V in Melanthiaceae M. This omits botanical identification and traits.
+versification_s2	outside	language	-	Poetic form and meter need a linguistic account of lines, syllables, stress and verse conventions.
+vetchling_s1	outside	physical	-	Plant size, genus and a usual means of climbing require botanical observations and a frequency standard.
+viscaceae_s1	partial	relation	∃c ∈ C (V(c) ⊆ L(c))	Given classifications C and taxon extensions V and L for Viscaceae and Loranthaceae, inclusion leaves the subfamily rank unresolved.
+vitamin_b1_s1	outside	physical	-	Vitamin identity, prevention of beriberi and effects on appetite and growth are physiological facts.
+viti_levu_s1	outside	reference	-	Volcanic origin and location in Fiji provide no unique island identifier in the modules.
+vx_gas_s1	outside	physical	-	The substance's identity, toxic action, military use and persistence require chemical and empirical facts.
+walnut_tree_s1	anchored	physical	x ∈ T ∩ J	Supply trees T and the taxonomic extension J of Juglans.
+war_of_greek_independence_s1	partial	time	t₀ = 1821 ∧ t₁ = 1828 ∧ 2·a = b	Supply years of revolt and independence t₀,t₁ and areas a then and b at the gloss’s reference date. The participants, alliances and place remain external.
+water_pimpernel_s1	anchored	physical	x ∈ W ∩ A ∩ S	Supply white flowering plants W, aquatic plants A and Samolus specimens S.
+waterleaf_s1	anchored	physical	x ∈ P ∩ H	Requires plants P and the Hydrophyllum extension H over individual specimens.
+way_s6	partial	space	a ≠ b ∧ R⁺(a,b)	Use places a,b and traversable links R on the proposed way. Reachability omits the artifact’s construction, form and function.
+well_s10	outside	language	-	Standards for satisfactory performance and dialectal acceptability are contextual conventions.
+wicket_s1	partial	physical	#S = 3	The stump set S has three distinct members. Crosspieces, construction and cricket use are external.
+wild_bergamot_s1	anchored	physical	x ∈ H ∩ A ∩ M	Supply classes of herbs H, aromatic plants A and Monarda specimens M.
+wild_s4	partial	physical	x ∈ U ∖ (T ∪ D ∪ C)	Given organisms U and tamed, domesticated and cultivated classes T,D,C, this expresses the exclusions. A natural state may require further conditions.
+willow_s1	anchored	physical	x ∈ D ∩ (T ∪ S) ∩ G	Supply deciduous plants D, trees T, shrubs S and genus Salix G.
+wintergreen_s1	anchored	physical	x ∈ E ∩ P ∩ G	Supply evergreen plants E, perennials P and Pyrola specimens G.
+witch_hazel_s1	partial	physical	x ∈ (S ∪ T) ∩ H	Shrubs S or trees T in Hamamelis H give the taxonomy conditional on external classes. This omits the use of bark for lotion.
+withdrawal_symptom_s1	outside	physical	-	Addiction, deprivation and the associated disturbance require clinical interpretation beyond temporal coincidence.
+wood_mint_s1	partial	physical	x ∈ A ∩ H ∩ B ∩ (P ∪ U)	American plants A, herbs H, Blephilia B and purple or blue flower classes P and U constrain membership. Leaf hair, shade and clustering need more detail.
+wood_tick_s1	outside	physical	-	Tick identity, prevalence and capacity to transmit the named diseases are empirical.
+woodruff_s2	anchored	physical	x ∈ P ∩ A	Supply plants P and the botanical extension A of Asperula.
+word_s1	outside	language	-	Language units, native speakers and their ability to recognize a unit need linguistic and cognitive conventions.
+work_of_art_s1	outside	social	-	Artistic production, fine-art classification and merit depend on cultural practices and judgments.
+worm_wheel_s1	outside	physical	-	Gear construction and the technical meaning of worm threading require an engineering model.
+worship_s4	outside	social	-	Devotion, its outward expression and the deity addressed require religious and intentional interpretation.
+worthy_s2	outside	social	-	Merit, honor and admiration require evaluative standards and are not fixed by an arbitrary ordering.
+yam_s2	partial	physical	x ∈ T ∩ V ∩ D	The tropical, vine and Dioscorea classes T, V and D filter candidates. The prevalence of edible tuberous roots remains unspecified.
+yellow-green_algae_s1	outside	physical	-	The algal division and pigment interaction that conceals chlorophyll require biological and optical evidence.

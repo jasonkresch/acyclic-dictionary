@@ -8,7 +8,9 @@ A research project proposed by Jason K. Resch. The initial aim is an ordered dic
 
 ## Read the dictionary
 
-**[Download the offline dictionary](https://github.com/jasonkresch/acyclic-dictionary/raw/refs/heads/mathematical-kernel/dictionary/Acyclic-Dictionary-Shared.html)** · [How the reader works](reader/) · [Ranked starting senses](results/examples/coverage.tsv) · [Definition and example audit](results/examples/) · [Sense-link audit](results/links/)
+**[Download the offline dictionary](https://github.com/jasonkresch/acyclic-dictionary/raw/refs/heads/mathematical-kernel/dictionary/Acyclic-Dictionary-Shared.html)** · [How the reader works](reader/) · [Ranked starting senses](results/examples/coverage.tsv) · [Definition and example audit](results/examples/) · [Sense-link audit](results/links/) · [Mathematical audit](results/formal-audit/)
+
+[Explore all 500 starting senses](https://jasonkresch.github.io/acyclic-dictionary/dictionary/Acyclic-Dictionary-Shared.html#view-audit), [inspect 2,495 tagged forms](https://jasonkresch.github.io/acyclic-dictionary/dictionary/Acyclic-Dictionary-Shared.html#view-audit-grammar) or [test the effect of withholding a grammar-only input](https://jasonkresch.github.io/acyclic-dictionary/dictionary/Acyclic-Dictionary-Shared.html#view-audit-inputs). The mathematical audit records candidate readings separately from the published dependencies.
 
 [Open the live reader](https://jasonkresch.github.io/acyclic-dictionary/dictionary/Acyclic-Dictionary-Shared.html#hops_s1) to inspect *hops*. Its definition identifies the plant. The use of its flowers in beer is an optional example. The [coverage table](https://jasonkresch.github.io/acyclic-dictionary/dictionary/Acyclic-Dictionary-Shared.html#coverage) now ranks 500 English starting senses. Rank zero supplies 52 model entries and 31 grammar-only entries.
 
