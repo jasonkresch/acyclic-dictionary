@@ -45,6 +45,9 @@ print('Review notation overlap',sorted(set(rev)&set(notes['notes'])))
 live={l for l,t in terms.values()}
 audit['senses']=[r for r in audit['senses'] if r[0] in live]
 assert len(audit['senses'])==n+31
+for row in audit['senses']:
+    if row[0]=='human_s1':
+        row[-1]='The symbol ∈ can express membership. Deciding which organisms belong to the genus Homo requires biological evidence.'
 audit['forms']=[r for r in audit['forms'] if r[1] in forms]
 new=sorted(forms-{r[1] for r in audit['forms']})
 print('New forms',new)
@@ -81,7 +84,7 @@ swap('<h1>How much can you define?</h1>',"""<h1>How much can you define?</h1>${p
 swap("fmt(D.length)+' senses'","fmt(D.length)+' senses · "+str(len(data['extras']))+" editorial additions'")
 swap('${fmt(c.n)} WordNet senses','${fmt(c.n)} senses')
 swap("P.direct.has(i)?'Formula inputs':'Other inputs'","P.direct.has(i)?'Formula inputs':missing.every(j=>CR.cats.has(j))?'Category':'Other inputs'")
-swap('All dictionary data, code and fonts', 'The geographic index uses <a href="https://github.com/mledoze/countries">mledoze/countries</a> under the <a href="https://opendatacommons.org/licenses/odbl/1-0/">Open Database License</a>. The <a href="https://github.com/jasonkresch/acyclic-dictionary/blob/mathematical-kernel/reader/category/countries.tsv">adapted country index</a> is available under the same license. The dictionary also includes additional entries for countries, regions and other named entities.</p><p>All dictionary data, code and fonts')
+swap('All dictionary data, code and fonts', 'The geographic index uses <a href="https://github.com/mledoze/countries">mledoze/countries</a> under the <a href="https://opendatacommons.org/licenses/odbl/1-0/">Open Database License</a>. The <a href="https://github.com/jasonkresch/acyclic-dictionary/blob/mathematical-kernel/reader/category/countries.tsv">adapted country index</a> is available under the same license. The dictionary also includes additional entries for places, military service and the philosophical sense of person.</p><p>All dictionary data, code and fonts')
 swap('const get=(k,d)=>{try{', "const checking=location.search==='?checks=1';\nconst get=(k,d)=>{if(checking)return d;try{")
 swap('put=(k,v)=>{try{', 'put=(k,v)=>{if(checking)return true;try{')
 swap('Research archive and code ↗','Method and code ↗')

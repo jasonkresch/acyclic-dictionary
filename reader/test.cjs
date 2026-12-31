@@ -192,7 +192,7 @@ async function run(){
  enter('electron_s1');assert(pageHTML().includes('Particle physics'));
  setMode(1);setMode(2);setMode(0);
  coverage();
- for(const [query,target] of [['sensation_s1','sensation_s1'],['human being','human_being_s1'],['form_s18','form_s18'],['form_s1','form_s1'],['have','have_s2']]){
+ for(const [query,target] of [['sensation_s1','sensation_s1'],['have in mind','have_in_mind_s1'],['form_s18','form_s18'],['form_s1','form_s1'],['have','have_s2']]){
    cvFind(query);const j=CV.rows[CV.k-1][0];assert.equal(D[j].l,target);
    assert($('cvNow').innerHTML.includes(cvWord(j)));assert(cvWord(j).includes('>'+esc(D[j].n)+'</a>'));
  }
@@ -232,6 +232,9 @@ async function run(){
        }
      }
      for (const [label,inputs] of Object.entries({
+       person_s1:['human_being_s1'],person_s4:['entity_s1','have_s2','mind_s1'],
+       human_being_s1:['human_s1','person_s4'],human_s4:['human_being_s1'],
+       piece_s1:['part_s1'],deem_s1:['form_s17','judgment_s1'],
        print_s8:['put_s3','print_s1'],written_symbol_s1:['symbol_s1','write_s7'],
        printing_s3:['written_symbol_s1'],fear_s1:['emotion_s1','danger_s3'],
        attack_s1:['attack_s5','military_force_s1'],fight_s2:['fight_s6'],
@@ -247,6 +250,16 @@ async function run(){
          assert(P.reverse[j].includes(cur))
        }
      }
+     enter('person_s4');
+     assert.deepEqual(others(cur).map(j=>D[j].l),['person_s1','person_s2','person_s3','person_s4']);
+     assert(pageHTML().includes('first-person perspective'));
+     assert(!D[cur].d.includes(id('human_s1')));
+     assert.equal(D[cur].h,1);
+     enter('human_s1');
+     assert(D[cur].s && !D[cur].d.length);
+     assert(pPreview(cur).includes(id('human_being_s1')));
+     assert(displayTokens(cur).some(t=>t[3]===1 && t[2].includes(id('genus_homo_s1'))));
+     assert(!D[id('human_s4')].s && !D[id('human_being_s1')].s);
      assert.equal(CR.new.size,3);assert(!('review' in CR));assert(!pExtra('categories'));
      assert.equal(CR.geo.length,202);
      for(const {i,j} of CR.geo)assert(D[i].d.includes(j),D[i].l);
@@ -367,7 +380,7 @@ async function run(){
      $('canvas').clientWidth=width-56;
      pRoute('#view-audit');assert.equal(P.id,'audit');
      assert.equal(pHash(),'#view-notation');pRoute('#view-notation');assert.equal(P.id,'audit');
-     assert(pageHTML().includes('Words and symbols'));assert($('maResults').innerHTML.includes('human being ↗'));
+     assert(pageHTML().includes('Words and symbols'));assert($('maResults').innerHTML.includes('human ↗'));
      auditFilter('status','exact');assert($('maResults').innerHTML.includes('>previous ↗'));
      auditFilter('query','previous');assert(!$('maResults').innerHTML.includes('>number ↗'));
      click($('maResults').innerHTML,/onclick="(go[(][0-9]+[)])">previous ↗/);

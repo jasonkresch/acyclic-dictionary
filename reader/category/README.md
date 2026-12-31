@@ -36,6 +36,18 @@ Every explicit revision must pass the solver. The evaluator also checks that non
 
 The evaluator checks reachability across the full graph, including synonym groups. For example, a handwritten symbol must be understandable without a publication. Ordinary fear may be accompanied by an urge to flee or fight. Those two verbs are linked in optional context. The shared reader favors ordinary senses in exact spelling searches for *attack*, *fight*, *anxiety* and *orderly*. Explicit sense labels and the order in the dropdown stay fixed.
 
+## Person and human
+
+[Person in everyday use](https://jasonkresch.github.io/acyclic-dictionary/dictionary/Acyclic-Dictionary-Shared.html#person_s1) means a human being. The separate [philosophical reading](https://jasonkresch.github.io/acyclic-dictionary/dictionary/Acyclic-Dictionary-Shared.html#person_s4) means an entity with a mind. Here a mind entails a first-person perspective. This is one philosophical use of the word. It makes no assumption about the species of the subject or its ability to reason. The examples explain the distinction and are optional.
+
+[Human being](people.jsonl) combines that philosophical meaning with the biological noun *human*. The word *is* links to the copula. The ordinary meaning of *person* follows from this compound. Its philosophical meaning depends directly on *entity*, *have* and *mind*. The biological noun counts as a starting sense because its proposed input *genus Homo* leads through *family Hominidae* and *modern man* back to *human*. Readers can still follow the taxonomic links. For examples of the biological usage see the Smithsonian entries for [Homo sapiens](https://humanorigins.si.edu/evidence/human-fossils/species/homo-sapiens) and [Homo erectus](https://humanorigins.si.edu/evidence/human-fossils/species/homo-erectus).
+
+WordNet groups the noun *human* and the compound *human being* together. [Export](export.py) gives the compound its own group because it now adds a condition. The packed format numbers groups by first appearance. Sense IDs and their order remain stable. The evaluator checks that the only path from the compound into its original group is the direct link to the biological noun. All other names retain their group memberships. Every starting label counts separately, even when several labels share one source group.
+
+The general *piece* uses the general part of a whole. The narrower part of a human artifact would require knowledge of humans to understand a piece of knowledge. [Deem](people.jsonl) uses the formation of a judgment. The separate sense of *hold* remains a supplied input. The evaluator checks that neither physical motion nor the meaning of *hold* enters the definition of *deem*.
+
+These are exploratory editorial decisions. The philosophical reading was requested explicitly. The source inventory contains 206,941 entries. The [additional readings](usage.jsonl) and other supplemental records bring in 13 more senses. Two add headwords, *South Sudan* and *Pamlico River*. The rest add meanings to existing spellings.
+
 ## Provenance
 
 The base data and notices are from Princeton WordNet 3.0 and the Princeton WordNet Gloss Corpus. Rewrites and supplementary senses are project annotations. The scope, names and codes of the [geographic index](countries.tsv) draw on [mledoze/countries](https://github.com/mledoze/countries) (`countries.json` blob `ea3a00874fa0e7909ac560a81446810f56bd8e2d`). The adapted index is available under the [Open Database License 1.0](https://opendatacommons.org/licenses/odbl/1-0/). The source database's ordinary names and codes are mapped to the reader's own sense labels. Some groups include historical aliases. Membership in a group does not confer current official status on a name.

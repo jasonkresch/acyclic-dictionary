@@ -36,6 +36,10 @@ const release=JSON.parse(fs.readFileSync(require('node:path').join(__dirname,'..
    }
    for (const [spelling,target] of [['attack','attack_s5'],['fight','fight_s2'],['anxiety','anxiety_s2'],['orderly','orderly_s4']])await enter(spelling,target);
    for (const [from,word,to] of [
+     ['person_s1','human being','human_being_s1'],['human_being_s1','person','person_s4'],
+     ['person_s4','entity','entity_s1'],['person_s4','has','have_s2'],['person_s4','mind','mind_s1'],
+     ['human_being_s1','human','human_s1'],['human_s4','human being','human_being_s1'],
+     ['deem_s1','judgment','judgment_s1'],['piece_s1','part','part_s1'],
      ['print_s8','put','put_s3'],['print_s8','print','print_s1'],
      ['written_symbol_s1','written','write_s7'],['written_symbol_s1','symbol','symbol_s1'],
      ['printing_s3','written symbols','written_symbol_s1'],['fear_s1','emotion','emotion_s1'],

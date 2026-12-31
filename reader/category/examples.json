@@ -609,5 +609,53 @@
       ]
     ],
     "Context"
+  ],
+  "206953": [
+    "In this philosophical sense, having a mind means having a first-person perspective. A conscious extraterrestrial would count as a person even without being human.",
+    [
+      [
+        96,
+        112,
+        88769,
+        17
+      ],
+      [
+        156,
+        161,
+        1302,
+        17
+      ]
+    ],
+    "Context"
+  ],
+  "5743": [
+    "In ordinary use this means a human being. In philosophy, a person can also mean any subject with a first-person perspective.",
+    [
+      [
+        57,
+        65,
+        206953,
+        17
+      ]
+    ],
+    "Context"
+  ],
+  "1302": [
+    "This biological sense includes both Homo sapiens and extinct species such as Homo erectus.",
+    [
+      [
+        36,
+        48,
+        113182,
+        17
+      ],
+      [
+        77,
+        89,
+        95882,
+        17
+      ]
+    ],
+    "Context"
   ]
 }

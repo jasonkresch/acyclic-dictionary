@@ -7,7 +7,7 @@ log=get('log.json')
 assert not log['summary']['unknown']
 extra=get('supplement.json')
 last=max(json.loads(s)[6] for s in (w/'source.jsonl').open())
-shutil.copyfile(w/'live.jsonl',w/'input.jsonl')
+shutil.copyfile(w/'readings.jsonl',w/'input.jsonl')
 with (w/'input.jsonl').open('a') as f:
     for g,(label,name,text,ds,spans) in enumerate(extra,last+1):
         assert ds and all(0<=i<206941 for i in ds)

@@ -128,6 +128,12 @@ requirements = {
     'coherent_s1': ['orderly_s4'],
     'orderly_s1': ['soldier_s1','officer_s1'],
     'batman_s1': ['orderly_s1'],
+    'person_s1': ['human_being_s1'],
+    'person_s4': ['entity_s1','have_s2','mind_s1'],
+    'human_being_s1': ['person_s4','be_s2','human_s1'],
+    'human_s4': ['characteristic_s5','human_being_s1'],
+    'piece_s1': ['part_s1'],
+    'deem_s1': ['form_s17','judgment_s1','be_s2'],
 }
 for label, parents in requirements.items():
     for parent in parents:
@@ -155,6 +161,22 @@ excludes('fear_s1 fear_s2 fear_s4 fear_s5 fright_s1 fearfulness_s1 anxiety_s2 af
          'fight_s6 fight_s1 flee_s1 attack_s5 attack_s1 military_service_s1 military_service_s3 armed_forces_s1 anxiety_s1')
 excludes('fear_s1 anxiety_s2 attack_s5','symbol_s1 written_symbol_s1 print_s8')
 excludes('coherent_s1 consistent_s3 logical_s3 ordered_s3 arrangement_s2 fear_s1 fight_s6','orderly_s1')
+excludes('person_s4','person_s1 person_s2 person_s3 human_s1 human_being_s1 human_s4')
+excludes('piece_s1','part_s2 human_s4')
+excludes('human_being_s1','person_s1 judgment_s1 deem_s1')
+excludes('deem_s1','distance_s1 move_s6 reach_s5')
+for j in graph[index['deem_s1']]:
+    excludes(labels[j],'hold_s14')
+assert index['human_s1'] in base and index['hold_s14'] in base
+assert {labels[j] for j in graph[index['person_s4']]}=={'entity_s1','have_s2','mind_s1'}
+# The compound has a more specific reading than the biological noun. Its
+# only route into the original source group is the direct biological input.
+compound=index['human_being_s1']
+assert groups[compound]!=groups[index['human_s1']] and groups.count(groups[compound])==1
+for j in graph[compound]:
+    if j!=index['human_s1']:
+        excludes(labels[j],'human_s1 human_being_s1')
+assert index['knowledge_s1'] in base and index['cognition_s1'] in base
 excludes('attack_s5 attack_s13 attack_s15 fight_s2 fight_s6 vulnerable_s1 harm_s1 orient_s4 arrest_s4',
          'attack_s1 military_service_s1 military_service_s3 military_force_s1 armed_forces_s1 war_s1')
 for entry in log['records']:
@@ -165,7 +187,7 @@ for entry in log['records']:
 def revisions(file):
     return {index[json.loads(line)['label']] for line in
             (Path(__file__).parent/file).read_text().splitlines() if line.strip()}
-revised = revisions('specific.jsonl') | revisions('meanings.jsonl') | revisions('usage.jsonl')
+revised = revisions('specific.jsonl') | revisions('meanings.jsonl') | revisions('usage.jsonl') | revisions('people.jsonl')
 revised.update(index[l] for l in ('god_s2','deity_s1'))
 group_bit = Counter()
 for k,i in enumerate(sorted(revised)):

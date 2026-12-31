@@ -46,7 +46,7 @@ function tag(id,term){
  check(el('.pHeading h1')?.innerText.toLowerCase()===term,'Grammar link · '+term);
  hit('[aria-label="Previous entry"]');sense(id)
 }
-const release={"starts":112,"total":"206,953","at100":"30,347","thresholds":[112,112,112,112]};
+const release={"starts":109,"total":"206,954","at100":"46,334","thresholds":[109,109,109,109]};
 const tests=[
  ['Sense selector and linked definition',()=>{openWord('bank_s1');const p=el('#sensePicker');check(p?.options.length>1&&p.offsetWidth>0,'No sense choices');change(p,p.options[1].value);sense('bank_s2');follow('organism_s1','living','alive_s1');hit(word('.definition','having'));sense('have_s2')}],
  ['Two-way tree and expansion',()=>{openWord('organism_s1');check(el('#graph')?.offsetHeight>0&&el('.pNode.left')&&el('.pNode.right'),'Tree missing');check(el('.pNode.left').getBoundingClientRect().left<el('.pNode.right').getBoundingClientRect().left,'Reversed tree');check(doc.documentElement.scrollWidth<=win.innerWidth+1,'Horizontal overflow');hit('[data-key="l0"] .pFold');check(el('[data-key="l00"]'),'Branch did not open');hit('#levels button');hit('[data-key="l0"] .pName');sense('alive_s1')}],
@@ -58,7 +58,22 @@ const tests=[
  ['One, negation and pairing',()=>{follow('whole_s2','one','one_s8');openWord('one_s1');check(page().includes('S(0)'),'One formula');openWord('not_s1');check(page().includes('¬true = false'),'NOT formula');openWord('unpaired_s1');check(page().includes('∖')&&!el('.definition').innerText.includes('sock'),'Pair reading');hit(word('.definition','pair'));sense('pair_s1')}],
  ['Optional examples and active inputs',()=>{follow('beer_s1','hops','hops_s1');check(!el('.definition').innerText.includes('beer')&&!all('.pNode.left .pName strong').some(b=>b.textContent.trim()==='beer'),'Beer prerequisite');hit(word('.examples','beer'));sense('beer_s1');follow('sage_s3','genus Salvia','genus_salvia_s1');hit(word('.examples','sage'));sense('sage_s3');openWord('aquatic_mammal_s1');hit(word('.examples','whale'));sense('whale_s2')}],
  ['Kernel and physical readings',()=>{openWord('electron_s1');check(page().includes('Particle physics'),'Particle notation');openWord('water_s1');hit(word('.pHeading','hydrogen_s1'));sense('hydrogen_s1');openWord('water_s1');hit(all('.pNode.left .pName').find(n=>n.textContent.includes('Mathematical kernel')));check(el('h1').textContent==='Mathematical kernel','Kernel view')}],
- ['Coverage, thresholds and rank search',()=>{hit('[data-page="coverage"]');check(el('#cvRow0').innerText.includes('83 model & grammar inputs'),'Rank zero');check(Number(el('#cvSlider').max)===release.starts&&el('#cvRow'+release.starts).textContent.includes('100.00%'),'Coverage total');check(all('.cvPills b').map(x=>x.textContent).join()===release.thresholds.join(),'Thresholds');for(const m of ['derived','nonterminal','known']){change(el('.cvChart select'),m);check(el('.cvChart select').value===m&&!el('#cvNow').innerText.includes('NaN'),'Coverage metric')}change(el('#cvRank'),'100');check(el('#cvNow').innerText.includes(release.at100),'Rank 100');hit('.cvChart input[type=checkbox]');check(Number(el('#cvSlider').max)===release.starts+83,'Terminal count');hit('.cvChart input[type=checkbox]');const links=all('#cvBody a.cvWord');check(links.length===release.starts&&links.every(a=>!/_s[0-9]+$/.test(a.innerText)&&a.title&&a.hash),'Readable links');check(links.some(a=>a.textContent==='human being'&&a.hash==='#human_being_s1'),'Multiword spelling');check(links.filter(a=>a.textContent==='form').map(a=>a.hash).sort().join()==='#form_s1,#form_s18','Two meanings');change(el('#cvFind'),'have','input');hit('.cvCurrent .cvWord');sense('have_s2');hit('[data-page="coverage"]');change(el('#cvFind'),'sensation_s1','input');hit('.cvCurrent .cvWord');sense('sensation_s1')}],
+ ['Coverage, thresholds and rank search',()=>{hit('[data-page="coverage"]');check(el('#cvRow0').innerText.includes('83 model & grammar inputs'),'Rank zero');check(Number(el('#cvSlider').max)===release.starts&&el('#cvRow'+release.starts).textContent.includes('100.00%'),'Coverage total');check(all('.cvPills b').map(x=>x.textContent).join()===release.thresholds.join(),'Thresholds');for(const m of ['derived','nonterminal','known']){change(el('.cvChart select'),m);check(el('.cvChart select').value===m&&!el('#cvNow').innerText.includes('NaN'),'Coverage metric')}change(el('#cvRank'),'100');check(el('#cvNow').innerText.includes(release.at100),'Rank 100');hit('.cvChart input[type=checkbox]');check(Number(el('#cvSlider').max)===release.starts+83,'Terminal count');hit('.cvChart input[type=checkbox]');const links=all('#cvBody a.cvWord');check(links.length===release.starts&&links.every(a=>!/_s[0-9]+$/.test(a.innerText)&&a.title&&a.hash),'Readable links');check(links.some(a=>a.textContent==='have in mind'&&a.hash==='#have_in_mind_s1'),'Multiword spelling');check(links.filter(a=>a.textContent==='form').map(a=>a.hash).sort().join()==='#form_s1,#form_s18','Two meanings');change(el('#cvFind'),'have','input');hit('.cvCurrent .cvWord');sense('have_s2');hit('[data-page="coverage"]');change(el('#cvFind'),'sensation_s1','input');hit('.cvCurrent .cvWord');sense('sensation_s1')}],
+ ['Everyday and philosophical senses of person',()=>{
+   openWord('person','person_s1');
+   const p=el('#sensePicker');check(p.options.length===4,'Missing sense of person');
+   change(p,p.options[3].value);sense('person_s4');
+   check(el('.examples').innerText.includes('first-person perspective'),'Missing philosophical context');
+   follow('person_s4','entity','entity_s1');follow('person_s4','has','have_s2');follow('person_s4','mind','mind_s1');
+   follow('person_s1','human being','human_being_s1');hit(word('.definition','person'));sense('person_s4')
+ }],
+ ['Human, human being and judgment',()=>{
+   follow('human_s4','human being','human_being_s1');hit(word('.definition','human'));sense('human_s1');
+   const compound=all('.pNode.right .pName').find(b=>b.querySelector('strong')?.textContent.trim()==='human being');
+   check(compound,'Missing compound in dependents');hit(compound);sense('human_being_s1');
+   follow('human_s1','genus Homo','genus_homo_s1');follow('piece_s1','part','part_s1');
+   follow('deem_s1','form','form_s17');follow('deem_s1','judgment','judgment_s1')
+ }],
  ['Writing, printing and publication',()=>{
    follow('print_s8','put','put_s3');follow('print_s8','print','print_s1');
    follow('written_symbol_s1','written','write_s7');follow('written_symbol_s1','symbol','symbol_s1');

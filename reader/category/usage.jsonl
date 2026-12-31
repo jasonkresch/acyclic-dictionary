@@ -400,3 +400,4 @@
 {"label": "potency_s1", "relink": {"order_s2": "order_s1"}, "reason": "The orders given are instructions."}
 {"label": "say-so_s3", "relink": {"order_s2": "order_s1"}, "reason": "The orders given are instructions."}
 {"label": "systematic_s1", "relink": {"order_s1": "order_s4"}, "reason": "A system has an order in which things are arranged."}
+{"label":"person_s4","name":"person","text":"an [[entity|entity_s1]] that [[has|have_s2]] a [[mind|mind_s1]]","reason":"The philosophical reading concerns a subject with a first-person perspective. Keep the everyday, bodily and grammatical senses separate."}

@@ -95,13 +95,13 @@ def missing(g,p,strict):
                 gaps.append(w.group())
     return gaps
 
-def parse(text):
+def parse(text,lookup):
     g=''; pos=0; p=[]
     for t in tag.finditer(text):
         surface,label=t.groups()
         require(surface.strip()==surface and word.search(surface),'invalid linked surface')
         g+=text[pos:t.start()]; pos=t.end()
-        p.append([len(g),len(g)+len(surface),[index[label]],0,17]); g+=surface
+        p.append([len(g),len(g)+len(surface),[lookup[label]],0,17]); g+=surface
     g+=text[pos:]
     require(not re.search(r'[\[\]|\r\n\t]',g),'malformed markup')
     require(bool(p),'missing lexical readings')
@@ -158,7 +158,7 @@ def compose(i,records,original):
         require(len(set(x['text'] for x in edits))==1,'conflicting rewrites')
         # Preserve structural prerequisites not represented by any of the original spans.
         old=[x for x in d if x not in links(p,0)]
-        g,p=parse(edits[0]['text'])
+        g,p=parse(edits[0]['text'],index)
         d=links(p,0)+old
         for edit in edits:
             if 'extra' in edit:add.extend(resolve_list(edit['extra']))
@@ -274,7 +274,7 @@ def run(paths):
                     l=record['label']; nme=record['name']
                     require(l.strip() and l not in reserved and nme.strip() and record['reason'].strip(),'invalid or duplicate supplement')
                     require(set(record)=={'label','name','text','reason'},'unexpected supplement fields')
-                    text,spans=parse(record['text'])
+                    text,spans=parse(record['text'],index)
                     supplement.append([l,nme,text,links(spans,0),spans])
                     reserved.add(l)
                     added.append(dict(label=l,status='accepted',action='new',records=[record]))
